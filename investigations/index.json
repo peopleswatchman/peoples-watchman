@@ -1,0 +1,603 @@
+{
+ "updated": "December 22, 2026",
+ "intro": {
+  "n": "$186 billion",
+  "t": "in federal payments in fiscal 2025 that should not have been made or were the wrong amount, by agencies’ own estimates. That includes honest mistakes; it is not all fraud.",
+  "src": "Government Accountability Office",
+  "u": "https://www.gao.gov/products/gao-26-108694"
+ },
+ "cases": [
+  {
+   "id": "usaid",
+   "sector": "Foreign aid",
+   "status": "Bribery proven; agency closed",
+   "headline": "USAID: real lifesaving work, a decade-long bribery scheme, and a shutdown",
+   "summary": "A contracting officer sold access to contracts worth over $550 million. That is proven. The larger claim, that the whole agency was a money grab, is not.",
+   "photo": {
+    "file": "photos/reagan-building.jpg",
+    "alt": "Ronald Reagan Building in Washington, D.C.",
+    "credit": "File photo of the Reagan Building, USAID’s former headquarters: CBP Photography, public domain, via Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$550 million+",
+     "t": "value of the contracts tied to the bribery scheme, not the amount stolen"
+    },
+    {
+     "n": "$1 million+",
+     "t": "bribes prosecutors say the officer took"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "1961",
+     "what": "President Kennedy creates USAID to run foreign aid."
+    },
+    {
+     "when": "2013",
+     "what": "A contracting officer begins taking bribes from a contractor, prosecutors say. At least 14 contracts are involved."
+    },
+    {
+     "when": "June 2025",
+     "what": "Guilty pleas by the officer and three executives are announced. Two companies admit guilt."
+    },
+    {
+     "when": "July 1, 2025",
+     "what": "USAID closes. What remains moves to the State Department."
+    },
+    {
+     "when": "March 2026",
+     "what": "Congress’s watchdog, the GAO, says 29 of its 51 recommendations on fraud risk since 2016 are still not done."
+    },
+    {
+     "when": "December 2026",
+     "what": "As of Dec. 6, court records showed no sentence yet for the officer."
+    }
+   ],
+   "facts": [
+    "The bribery is settled by guilty pleas in federal court.",
+    "Smaller thefts were also proven, including a kickback scheme in Pakistan and stolen health supplies in Kenya.",
+    "The programs did real work. A study in The Lancet estimated they helped prevent about 91 million deaths over 20 years. The administration said the agency had little to show for its spending."
+   ],
+   "claims": [
+    {
+     "claim": "USAID was just a money grab",
+     "verdict": "Not supported",
+     "why": "No audit or court has found that. No document we found gives a fraud total for the whole agency."
+    },
+    {
+     "claim": "Fraud is why the agency had to close",
+     "verdict": "Disputed",
+     "why": "The administration cited waste, fraud and drift from its mission. The inspector general it fired said fraud was not rampant."
+    }
+   ],
+   "left": "NPR stressed that officials offered little proof for their fraud and waste claims.",
+   "right": "Fox News stressed the bribery case and that Democrats had fought to protect the agency.",
+   "bottom": "Serious, proven corruption existed inside an agency that also saved lives. Auditors also found weak controls. The evidence supports “badly policed,” not “fake from the start.”",
+   "watch": [
+    {
+     "t": "C-SPAN: House hearing on foreign aid cuts, 2025",
+     "u": "https://c-span.org/program/house-committee/hearing-on-government-efficiency-and-foreign-aid-hearing/656269"
+    },
+    {
+     "t": "House Foreign Affairs hearing on fraud after USAID’s closure, March 2026",
+     "u": "https://www.firstbranch.ai/hearing/118979"
+    }
+   ],
+   "sources": [
+    {
+     "name": "USAID Inspector General",
+     "url": "https://oig.usaid.gov/taxonomy/term/39",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "The True Daily, records review",
+     "url": "https://thetruedaily.com/stories/usaid-records-fraud-waste/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/four-plead-guilty-massive-bribery-scheme-agency-democrats-fought-protect-from-doge",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "NPR, via OPB",
+     "url": "https://www.opb.org/article/2025/07/16/rescission-of-foreign-aid-linked-to-fraud-waste-and-abuse-is-there-proof/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "AP, via MyNorthwest",
+     "url": "https://mynorthwest.com/?p=4105765",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "UCLA, on the Lancet study",
+     "url": "https://newsroom.ucla.edu/stories/USAID-cuts-global-impact-14-million-deaths",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "cair",
+   "sector": "Nonprofits",
+   "status": "Under federal review; no finding yet",
+   "headline": "CAIR: what courts have said, what is alleged, and what is still open",
+   "summary": "CAIR is a private Muslim civil rights group, not a government agency. Its California chapter received federal refugee money, and how it was spent is under review.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$27 million+",
+     "t": "refugee money federal officials say California passed to CAIR-California"
+    },
+    {
+     "n": "$3.6 million",
+     "t": "amount critics say it wrongly gave itself and its chapters; not proven"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "1994",
+     "what": "CAIR is founded to defend the civil rights of Muslims."
+    },
+    {
+     "when": "2007",
+     "what": "In a Dallas terror-funding case against the Holy Land Foundation, prosecutors list CAIR as linked to the plot but do not charge it."
+    },
+    {
+     "when": "2008",
+     "what": "A jury convicts the foundation and five leaders of supporting Hamas. One was a founding board member of CAIR’s Texas chapter."
+    },
+    {
+     "when": "2009",
+     "what": "A federal judge finds “ample evidence” of associations between CAIR and Hamas-linked groups. He also says naming uncharged groups in public violated their rights."
+    },
+    {
+     "when": "November 2025",
+     "what": "Gov. Abbott labels CAIR a terrorist group under Texas law. CAIR sues."
+    },
+    {
+     "when": "June 2026",
+     "what": "The federal government starts reviewing refugee grants to CAIR’s California and Washington chapters."
+    },
+    {
+     "when": "November 2026",
+     "what": "A judge lets a similar Florida label take effect but does not decide if it is true. Another judge had blocked an earlier version. CAIR has appealed. Texas drops a separate lawsuit against CAIR."
+    }
+   ],
+   "facts": [
+    "CAIR was never charged with a crime in the Holy Land case.",
+    "We found no federal label of CAIR as a terrorist group, and no result yet from the grant review."
+   ],
+   "claims": [
+    {
+     "claim": "CAIR stole refugee money",
+     "verdict": "Not proven yet",
+     "why": "A complaint and members of Congress say grant rules were broken. We found no ruling on that yet. CAIR-California says the state chose which groups got the money."
+    },
+    {
+     "claim": "A court ruled CAIR is a terrorist group",
+     "verdict": "False",
+     "why": "The Florida judge left that question undecided."
+    }
+   ],
+   "left": "Al Jazeera led with CAIR’s argument that the Texas label is unconstitutional and false.",
+   "right": "Townhall and the Middle East Forum stress the Holy Land case and the grant money. The Forum campaigns against CAIR.",
+   "bottom": "A judge cited past associations. CAIR denies supporting terrorism. No one has proven grant fraud. We will update this either way.",
+   "sources": [
+    {
+     "name": "Dallas Morning News, 2010 ruling",
+     "url": "https://www.dallasnews.com/news/2010/11/06/judge-ruled-prosecutors-should-not-have-publicly-released-holy-land-unindicted-co-conspirators-list/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Jewish Telegraphic Agency",
+     "url": "https://www.jta.org/2010/11/26/culture/the-holy-land-foundation-trial-and-the-three-muslim-groups",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Dallas Express, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/florida-cair-terrorist-designation-takes-164805173.html",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "WBAP",
+     "url": "https://www.wbap.com/2026/11/16/paxton-drops-texas-lawsuit-seeking-to-shut-down-cair-muslim-brotherhood/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Center Square",
+     "url": "https://www.thecentersquare.com/national/article_9f6fac80-a1ea-4b3f-8316-1f5c2844fafe.amp.html",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2025/11/21/cair-sues-texas-governor-over-unconstitutional-terror-designation",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Just the News, HHS letter",
+     "url": "https://justthenews.com/nation/states/center-square/hhs-investigating-cair-response-texas-led-congressional-delegation",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "ACLU case page (represents CAIR)",
+     "url": "https://www.aclu.org/cases/cair-foundation-inc-and-cair-florida-inc-v-desantis-et-al",
+     "lean": "left",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "feeding-our-future",
+   "sector": "Child nutrition",
+   "status": "Proven in court",
+   "headline": "Feeding Our Future: about $250 million meant for hungry children",
+   "summary": "A Minnesota nonprofit claimed to feed kids during the pandemic. Many of the meals never existed. Its founder is serving more than 41 years.",
+   "photo": {
+    "file": "photos/minneapolis-courthouse.jpg",
+    "alt": "Federal courthouse in downtown Minneapolis",
+    "credit": "File photo: Tony Webster, CC BY 2.0, via Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$242–250 million",
+     "t": "fraud tied to the group; some reports put the wider case near $400 million"
+    },
+    {
+     "n": "41 years, 8 months",
+     "t": "sentence for the founder"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2016",
+     "what": "Aimee Bock founds the nonprofit to help sites collect federal meal money."
+    },
+    {
+     "when": "2020",
+     "what": "The pandemic loosens the money. Claims soar from about $3.4 million before it."
+    },
+    {
+     "when": "2020–2021",
+     "what": "State officials raise doubts. The group fights them in court, and payments continue."
+    },
+    {
+     "when": "2022",
+     "what": "Federal charges begin. About 80 people are eventually charged."
+    },
+    {
+     "when": "March 2025",
+     "what": "A jury convicts Bock on seven counts."
+    },
+    {
+     "when": "May 2026",
+     "what": "She gets 500 months in prison, then appeals."
+    },
+    {
+     "when": "December 2026",
+     "what": "37 people have now been sentenced."
+    }
+   ],
+   "facts": [
+    "More than 60 people have pleaded guilty or been convicted.",
+    "One vendor took $10.1 million for 4.8 million claimed meals and spent about $475,000 on food."
+   ],
+   "claims": [
+    {
+     "claim": "This was USAID money",
+     "verdict": "False",
+     "why": "It came from U.S. Department of Agriculture child nutrition programs. USAID handles foreign aid."
+    }
+   ],
+   "left": "Sahan Journal, a Minnesota outlet covering immigrant communities, tracked each defendant and noted the strain on the Somali community.",
+   "right": "Fox News and Just the News tied it to wider fraud in Minnesota programs.",
+   "bottom": "Here, a jury found that a charity’s founder ran a fraud. The food program itself is real; the oversight failed.",
+   "watch": [
+    {
+     "t": "Twin Cities PBS: how the case unfolded",
+     "u": "https://www.pbs.org/video/feeding-our-future-attorney-general-race-opioid-crisis-39730"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Minnesota Star Tribune",
+     "url": "https://www.startribune.com/aimee-bock-sentenced-to-more-than-41-years-in-prison-for-feeding-our-future-fraud/601843327",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Sahan Journal",
+     "url": "https://sahanjournal.com/public-safety/who-has-been-sentenced-feeding-our-future/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/nation/crime/four-more-sentenced-250-million-feeding-our-future-fraud-ordered-repay-102-million",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "AMAC",
+     "url": "https://amac.us/newsline/four-more-sentenced-in-250-million-feeding-our-future-fraud-ordered-to-repay-10-2-million",
+     "lean": "right",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "mississippi-welfare",
+   "sector": "Welfare",
+   "status": "Guilty pleas; civil suit filed",
+   "headline": "Mississippi welfare: $77 million misspent, auditor says",
+   "summary": "The state’s welfare chief steered aid money to friends, pet projects and sports figures in one of the poorest states in the country.",
+   "photo": {
+    "file": "photos/mississippi-capitol.jpg",
+    "alt": "Mississippi State Capitol in Jackson",
+    "credit": "File photo: formulanone, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$77 million+",
+     "t": "welfare money the state auditor says was misspent"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2016",
+     "what": "John Davis takes over the state welfare agency."
+    },
+    {
+     "when": "2017–2019",
+     "what": "Money for needy families is routed through nonprofits to people and projects with little link to poverty."
+    },
+    {
+     "when": "2019",
+     "what": "The state auditor starts investigating."
+    },
+    {
+     "when": "May 2022",
+     "what": "The state sues to get money back."
+    },
+    {
+     "when": "2022",
+     "what": "Davis pleads guilty to state and federal charges."
+    },
+    {
+     "when": "March 2026",
+     "what": "A federal jury finds former wrestler Ted DiBiase Jr. not guilty on all 13 counts."
+    },
+    {
+     "when": "May 2026",
+     "what": "Accountant Anne McGrew gets one year in prison. Six others await sentencing."
+    }
+   ],
+   "facts": [
+    "Seven people have pleaded guilty, according to the state auditor.",
+    "Retired quarterback Brett Favre is a defendant in the civil suit. He has not been criminally charged and denies wrongdoing."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "note": "Reports conflict on Davis’s final sentence, so we are not stating one.",
+   "bottom": "The misuse is proven. Being sued or charged is not being guilty. A jury cleared one man.",
+   "watch": [
+    {
+     "t": "C-SPAN: Brett Favre answers questions in Congress",
+     "u": "https://www.c-span.org/clip/public-affairs-event/brett-favre-defends-himself-against-charges-he-misused-mississippi-welfare-funds/5133764"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Magnolia Tribune",
+     "url": "https://magnoliatribune.com/2026/03/20/dibiase-found-not-guilty-on-all-13-counts-for-his-alleged-role-in-mississippis-largest-ever-public-welfare-scandal/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "WJTV, via NewsNation",
+     "url": "https://www.newsnationnow.com/us-news/mid-south/ted-dibiase-jr-mississippi-welfare-fraud-case/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "AP, via Yahoo",
+     "url": "https://news.yahoo.com/federal-sentencing-delayed-mississippi-welfare-191604595.html?fr=sycsrp_catchall",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Mississippi Free Press",
+     "url": "https://www.mississippifreepress.org/accountant-anne-mcgrew-is-first-person-sentenced-in-mississippi-welfare-scandal-but-6-remain-unsentenced/",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "fat-leonard",
+   "sector": "Military",
+   "status": "Proven in court",
+   "headline": "“Fat Leonard”: the contractor who bribed the U.S. Navy",
+   "summary": "A supplier plied officers with bribes, got ships sent to ports he serviced, then overcharged taxpayers by more than $35 million.",
+   "photo": {
+    "file": "photos/uss-blue-ridge.jpg",
+    "alt": "USS Blue Ridge at sea with another ship and a helicopter",
+    "credit": "File photo of the 7th Fleet command ship: U.S. Navy / Mel Orr, public domain, via Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$35 million+",
+     "t": "overcharged for food, water and trash services"
+    },
+    {
+     "n": "$20 million",
+     "t": "he was ordered to repay the Navy"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2000s",
+     "what": "Leonard Francis’s company services Navy ships in Asian ports and pays officers for inside help."
+    },
+    {
+     "when": "2013",
+     "what": "He is arrested in San Diego."
+    },
+    {
+     "when": "2015",
+     "what": "He pleads guilty to bribery and fraud."
+    },
+    {
+     "when": "2022",
+     "what": "Weeks before sentencing, he cuts off his ankle monitor and flees to Venezuela."
+    },
+    {
+     "when": "November 2024",
+     "what": "Back in custody, he gets 15 years. An appeals court upholds it in 2025."
+    }
+   ],
+   "facts": [
+    "Dozens of Navy officers were swept up in the investigation. Some felony cases were later dropped.",
+    "He must also forfeit $35 million in proceeds."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Corruption is not only a charity or welfare problem. Here it reached into military command.",
+   "sources": [
+    {
+     "name": "U.S. Naval Institute News",
+     "url": "https://news.usni.org/2024/11/05/fat-leonard-sentenced-to-15-years-in-prison-for-masterminding-navy-corruption-case",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/navy-briber-fat-leonard-sentenced-to-15-years-in-prison/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "AP, via PBS",
+     "url": "https://www.pbs.org/newshour/nation/ex-military-defense-contractor-behind-navy-bribery-scandal-sentenced-to-15-years",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/usao-sdca/pr/leonard-glenn-francis-sentenced-15-years-prison-massive-bribery-fraud-and",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "USNI News, 2026 appeal",
+     "url": "https://news.usni.org/2026/01/15/appeals-court-denies-fat-leonard-request-to-shorten-15-year-sentence",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "we-build-the-wall",
+   "sector": "Nonprofits",
+   "status": "Proven in court",
+   "headline": "We Build the Wall: donors gave $25 million, and some went into pockets",
+   "summary": "Ordinary people gave to build a private border wall. Four leaders were later convicted or pleaded guilty. This was donated money, not tax money.",
+   "photo": {
+    "file": "photos/sunland-park.jpg",
+    "alt": "Desert hills near the border at Sunland Park, New Mexico",
+    "credit": "File photo of the border area at Sunland Park, N.M.: Dugan Meyer, CC BY 4.0, via Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$25 million+",
+     "t": "raised from donors"
+    },
+    {
+     "n": "$350,000",
+     "t": "prosecutors say the founder spent on himself"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2018",
+     "what": "Air Force veteran Brian Kolfage starts the online fundraiser."
+    },
+    {
+     "when": "2020",
+     "what": "Federal prosecutors charge Kolfage, Steve Bannon and two others."
+    },
+    {
+     "when": "January 2021",
+     "what": "President Trump pardons Bannon on the federal charges."
+    },
+    {
+     "when": "April 2023",
+     "what": "Kolfage gets 4 years and 3 months. Andrew Badolato gets 3 years."
+    },
+    {
+     "when": "February 2025",
+     "what": "Bannon pleads guilty in New York state court and avoids jail."
+    }
+   ],
+   "facts": [
+    "A fourth man, Timothy Shea, was convicted and sent to prison.",
+    "Kolfage was ordered to forfeit more than $17.8 million."
+   ],
+   "claims": [
+    {
+     "claim": "Bannon was cleared by the pardon",
+     "verdict": "Needs context",
+     "why": "The pardon covered federal charges only. He later pleaded guilty to a state felony. His lawyer said he did so partly out of doubt about a fair jury in Manhattan."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Good people gave to a cause they believed in and were lied to. It can happen on any side of politics.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/brian-kolfage-andrew-badolato-sentenced-prison-we-build-the-wall-steve-bannon/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "AP, via U.S. News",
+     "url": "https://www.usnews.com/news/best-states/new-york/articles/2025-02-11/trump-ally-steve-bannon-pleads-guilty-and-avoids-jail-time-in-border-wall-fraud-case",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/bannon-allies-sentenced-prison-build-wall-scheme-rcna81620",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/two-sentenced-prison-we-build-wall-online-fundraising-fraud-scheme",
+     "lean": "official",
+     "read": false
+    }
+   ]
+  }
+ ]
+}

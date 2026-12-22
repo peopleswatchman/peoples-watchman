@@ -1,0 +1,828 @@
+{
+ "date": "2026-12-22",
+ "updated": "10:41 a.m. Central",
+ "stories": [
+  {
+   "id": "red-cross-sale",
+   "place": "us",
+   "topic": "Politics",
+   "lead": true,
+   "headline": "Government agrees to sell Red Cross headquarters block to Trump library foundation for $25 million",
+   "summary": "The price is far under the tax assessment. The agency selling it says the deal beat its own appraisal. Whether the sale is legal has not been settled.",
+   "photo": {
+    "file": "photos/red-cross-hq.jpg",
+    "alt": "White marble front of the American Red Cross headquarters with a red cross",
+    "credit": "File photo: Sarah Stierch, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Washington Post reported Monday that the General Services Administration (GSA) agreed to sell the Washington, D.C. block to President Trump’s library foundation.",
+    "The most recent tax assessment put the property above $111 million.",
+    "The block was not publicly listed, and other bidders were not considered, according to the Post.",
+    "The Red Cross says it learned of the deal from a reporter."
+   ],
+   "claims": [
+    {
+     "claim": "It was sold at a steep discount",
+     "verdict": "Needs context",
+     "why": "$25 million is under a quarter of the tax assessment. The GSA says it is 45% above its appraisal, which assumed the Red Cross stays and historic protections remain. Both numbers are real; they measure different things."
+    },
+    {
+     "claim": "The sale is illegal",
+     "verdict": "Not settled",
+     "why": "The Red Cross sees no legal basis for it and Democrats cite a 1913 act of Congress. The GSA says it followed the law. We found no court ruling."
+    },
+    {
+     "claim": "The Red Cross can stay in the building",
+     "verdict": "Not proven yet",
+     "why": "The GSA says so, but it did not give the Post a copy of the agreement or explain the terms."
+    }
+   ],
+   "left": "Common Dreams led with Rep. Joaquin Castro, a Texas Democrat, alleging “theft”. Raw Story called it a secret deal. Both put the discount and the lack of bidding first.",
+   "right": "The Washington Examiner led with the Red Cross saying it was never consulted and sees no legal basis.",
+   "bottom": "The agreement and the price are well supported. The low price against the tax assessment is a fair concern, and so is the GSA’s point that restrictions lower the value. The legal question is open.",
+   "sources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4842277/red-cross-not-consulted-gsa-sale-headquarters/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "LiveNOW from FOX",
+     "url": "https://www.livenowfox.com/news/trump-administration-sell-red-cross-hq-presidents-library-foundation-below-assessed-value-report-says",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "BBC, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/democrats-vow-block-reported-sale-123357413.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Common Dreams",
+     "url": "https://www.commondreams.org/news/trump-red-cross-headquarters",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Raw Story",
+     "url": "https://www.rawstory.com/trump-red-cross-headquarters/",
+     "lean": "left",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "iraq-drone-strike",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "U.S. officials say American forces struck in Iraq; Iran says it fired at a base in Kuwait",
+   "summary": "Four people were killed Monday when a car was hit in southern Iraq. The military has not confirmed it publicly. Iran vows revenge.",
+   "photo": {
+    "file": "photos/baghdad.jpg",
+    "alt": "Wide view over Baghdad and the Tigris River",
+    "credit": "File photo of Baghdad, not the strike site: Mohammed Qays, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The strike hit a car on the Basra–Baghdad highway in Dhi Qar province.",
+    "Iraqi officials told the AP that the dead were a commander of the Iran-backed militia Kataib Hezbollah and three Iranian advisers linked to the Revolutionary Guard.",
+    "U.S. Central Command declined to comment.",
+    "Iran tied the Kuwait attack to a U.S. attack near Jask, Iran. Kuwait said it was intercepting missiles and drones."
+   ],
+   "claims": [
+    {
+     "claim": "The United States carried out the strike",
+     "verdict": "Reported, not officially confirmed",
+     "why": "Unnamed U.S. officials told Axios, Al-Monitor and the Washington Post it did. Iran says so too. The military has made no public statement."
+    },
+    {
+     "claim": "Iran hit a Patriot air defense system in Kuwait",
+     "verdict": "Not proven yet",
+     "why": "Iran’s Revolutionary Guard says it fired at one. We found no independent confirmation of a hit."
+    }
+   ],
+   "left": "The Washington Post quoted its own official source.",
+   "right": "We did not find a separate right-leaning report in this morning’s search.",
+   "bottom": "Four people were killed. The evidence now points to a U.S. strike, but it rests on unnamed officials. The risk of a wider fight is real.",
+   "note": "Updated at 9:21 a.m. An earlier version said the U.S. had neither claimed nor denied the strike. A senior U.S. official has since been quoted saying American forces did it.",
+   "sources": [
+    {
+     "name": "AP, via The Hill",
+     "url": "https://thehill.com/homenews/ap/ap-international/ap-iran-blames-us-for-a-rare-drone-strike-in-iraq-killing-3-iranians-and-an-iraqi/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/22/iran-us-patriot-kuwait/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Independent, via Yahoo",
+     "url": "https://uk.news.yahoo.com/iran-targets-kuwait-military-us-083509392.html",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Khaama Press",
+     "url": "https://www.khaama.com/iran-claims-strike-on-us-patriot-missile-defence-system-in-kuwait/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/22/iran-us-patriot-kuwait/",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "texas-storms-freeze",
+   "place": "texas",
+   "topic": "Weather",
+   "headline": "Texas gets storms tonight, Panhandle snow, then a Christmas Eve freeze",
+   "summary": "Hail and damaging wind are possible from DFW to Houston and East Texas. Most of the state will freeze Thursday morning.",
+   "photo": {
+    "file": "photos/texas-supercell.jpg",
+    "alt": "Dark storm clouds over a plowed Texas field",
+    "credit": "File photo of a 2019 storm near Needmore, Texas: Raychel Sanner, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The storm risk is level 2 of 5 for DFW, Waco, College Station, Houston, Beaumont and Tyler. It is level 1 for Austin and San Antonio.",
+    "The main storms are expected this evening and overnight, reaching Houston before dawn Wednesday.",
+    "The Panhandle could get 1 to 2 inches of snow, mostly along and north of I-40, with more in spots.",
+    "West Texas may see wind gusts of 50 to 60 mph and blowing dust.",
+    "Forecast lows Christmas Eve: about 30 in Fort Worth, 17 in Amarillo and 26 in El Paso."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Forecasts can shift. Check your local National Weather Service office before you drive, and protect pipes, pets and plants Wednesday night.",
+   "links": [
+    {
+     "t": "National Weather Service",
+     "u": "https://www.weather.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Texas Storm Chasers",
+     "url": "https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-21-tuesday-storms-christmas-freeze/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS Texas",
+     "url": "https://www.cbsnews.com/texas/news/north-texas-fawd-storms-12-22-2026/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "MySA",
+     "url": "https://www.mysanantonio.com/news/weather/article/hail-cold-front-texas-22591175.php",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "house-district-93",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Tarrant County’s House District 93 will vote again after the winner was ruled ineligible",
+   "summary": "Democrat Ericka Lomick won in November, but a 2011 federal fraud conviction bars her from serving. Gov. Abbott has now ordered a new special election.",
+   "photo": {
+    "file": "photos/tarrant-courthouse.jpg",
+    "alt": "Tarrant County Courthouse in Fort Worth under a blue sky",
+    "credit": "File photo: Jruizalvarez, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Lomick beat Republican Alan Blaylock by 844 votes in the general election.",
+    "She had suspended her campaign in September, but her name stayed on the ballot.",
+    "The Texas Supreme Court said the secretary of state had authority to decide her eligibility. He declared her ineligible on Dec. 4.",
+    "The district covers parts of Fort Worth, Saginaw and Haslet. Blaylock says he will run again."
+   ],
+   "claims": [
+    {
+     "claim": "Lomick said she was “fully qualified” to take office",
+     "verdict": "Contradicted",
+     "why": "The court found public records conclusively establish that she is ineligible. She argued that finishing prison and supervision made her eligible."
+    },
+    {
+     "claim": "The runner-up gets the seat",
+     "verdict": "False",
+     "why": "Texas law requires a new special election to fill the vacancy."
+    }
+   ],
+   "left": "The Texas Tribune, which some readers place left of center, focused on the new election and also reported her conviction and sentence.",
+   "right": "Texas Scorecard put “convicted felon” in its headline and stressed that her sworn ballot application said she had no final felony conviction.",
+   "bottom": "Both outlets report the same core facts. The difference is tone and what gets mentioned first.",
+   "note": "The governor’s office set the special election for Tuesday, Feb. 2, 2027. Check VoteTexas.gov or the Tarrant County elections office for early voting and deadlines.",
+   "links": [
+    {
+     "t": "Governor’s press office",
+     "u": "https://x.com/GovAbbottPress/status/2135133846181990658"
+    },
+    {
+     "t": "VoteTexas.gov",
+     "u": "https://www.votetexas.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/21/texas-house-house-district-93-special-election-lomick/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "FOX 26 Houston",
+     "url": "https://www.fox26houston.com/news/gov-abbott-sets-special-election-texas-house-district-93-after-winner-ruled-ineligible",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/tarrant/texas-bars-democrat-convicted-of-bank-fraud-from-tarrant-county-house-seat/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/secretary-of-state-declares-convicted-felon-democrat-ineligible-to-serve-in-texas-house/",
+     "lean": "right",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "houston-ice-lawsuit",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Houston mayor keeps police limits on ICE calls as the Justice Department sues",
+   "summary": "The federal government says the mayor’s order breaks the law. He says he stands by it.",
+   "photo": {
+    "file": "photos/houston-city-hall.jpg",
+    "alt": "Houston City Hall under a blue sky",
+    "credit": "File photo: Another Believer, CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Mayor John Whitmire’s Nov. 6 order says police may contact ICE about someone only if that person is already going to jail on other charges or warrants.",
+    "The Justice Department sued Dec. 16 and asked a federal judge to block it. We found no ruling yet.",
+    "The lawsuit says police referred about 170 people to ICE this year before the order. ICE took 50; 23 had pending charges or convictions. Since the order, it says, police have turned over no one.",
+    "Officials in Austin and San Antonio have announced plans to scale back cooperation too."
+   ],
+   "claims": [
+    {
+     "claim": "The order makes Houston a sanctuary city",
+     "verdict": "Disputed",
+     "why": "The Justice Department describes it that way. Whitmire rejects the label and says immigration enforcement is a federal job."
+    },
+    {
+     "claim": "The order breaks federal law",
+     "verdict": "Not settled",
+     "why": "The lawsuit says federal law does not require local police to share information. It argues a city cannot stop officers who choose to. A judge will decide."
+    }
+   ],
+   "left": "The Washington Post also covered the lawsuit, but we could not open the full article to compare it.",
+   "right": "Fox News stressed public safety and the federal case, and gave more space to federal officials. It also quoted the mayor’s defense of the order.",
+   "bottom": "The numbers in the lawsuit are the government’s own claims. Whether the order is legal is an open question for the court.",
+   "sources": [
+    {
+     "name": "Texas Public Radio",
+     "url": "https://www.tpr.org/border-immigration/2026-12-16/trump-administration-sues-houston-over-ice-restrictions-puts-other-texas-cities-on-notice",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "KHOU 11",
+     "url": "https://khou.com/article/news/politics/national-politics/houston-whitmire-ice-enforcement-policy-christmas/285-a51cf2d3-680b-4909-951d-30233dc45017",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/17/doj-sues-houston-over-new-policy-restricting-police-cooperation-with-ice/",
+     "lean": "left",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "chip-export-bill",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Congress sends Trump a bill to tighten AI chip exports to China",
+   "summary": "The House voted 331–0 on Monday, a day after the Senate passed it unanimously. It is not known whether the president will sign.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "West front of the U.S. Capitol",
+    "credit": "File photo: Architect of the Capitol, public domain"
+   },
+   "facts": [
+    "The package combines three bills. One requires exported chips to carry location checks or similar tracking.",
+    "It follows reports that Nvidia’s most advanced chips reached China despite U.S. restrictions.",
+    "China’s Commerce Ministry warned of possible countermeasures. The European Union has also objected."
+   ],
+   "claims": [
+    {
+     "claim": "Half of China’s computing power runs on Nvidia chips",
+     "verdict": "Not proven yet",
+     "why": "Sen. John Kennedy (R-La.) said this. The report we checked gave no data behind it."
+    },
+    {
+     "claim": "Only one party is unhappy with how exports were handled",
+     "verdict": "False",
+     "why": "Republican and Democratic senators both criticized Commerce Secretary Howard Lutnick at a hearing last week."
+    }
+   ],
+   "left": "CBS, often rated left of center, tied the bill to a congressional investigation of the Trump administration’s handling of exports.",
+   "right": "Fox News stressed the unanimous vote and the smuggling questions facing Nvidia’s CEO.",
+   "bottom": "This is rare full agreement in Congress. The split is over who is to blame for the chips that already got through.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "ukraine-war",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Ukraine says its own ballistic missile hit a Russian target for the first time",
+   "summary": "Russia says it struck a bridge and ships in southern Ukraine. Both sides are going after supply routes.",
+   "photo": {
+    "file": "photos/crimean-bridge.jpg",
+    "alt": "Crimean Bridge arch with collapsed sections beside it",
+    "credit": "Photo released by Ukraine’s Ministry of Defence, which is a party to the war. Date not confirmed. CC BY 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "President Zelensky announced the FP-7 missile strike today and shared video.",
+    "Russia’s Defense Ministry says it hit a bridge in Zaporizhzhia, and cargo ships at or near the port of Chornomorsk. Zaporizhzhia’s governor reported two people hurt.",
+    "Ukraine attacked the Crimean Bridge over the weekend, halting rail traffic. Russia says limited service has resumed.",
+    "Both sides say a ceasefire will run from early Dec. 24 to early Dec. 26."
+   ],
+   "claims": [
+    {
+     "claim": "Ukraine’s missile destroyed its target",
+     "verdict": "Not proven yet",
+     "why": "The claim comes from Ukraine. The location shown in the video was not disclosed, and the damage has not been independently confirmed in the reports we found."
+    },
+    {
+     "claim": "The Crimean Bridge rail line is destroyed",
+     "verdict": "Disputed",
+     "why": "Ukraine says it disabled the rail section. A Russian-installed official confirmed an attack but described no damage. Neither side’s account has been independently verified."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "note": "Most reports we found rely on one side’s military. Kyiv Independent is a Ukrainian outlet.",
+   "bottom": "The attacks are real on both sides. Claims about damage come from the armies fighting, so treat them with care.",
+   "sources": [
+    {
+     "name": "Reuters, via U.S. News",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-22/russia-hits-bridge-in-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/20/russia-says-ukraine-fired-over-200-drones-missiles-at-crimean-bridge/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "lake-dallas-remains",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Police investigate apparent human remains near trail in Lake Dallas",
+   "summary": "FOX 4 reports a tip Monday led police to the Denton Katy Trail, north of Swisher Road. The public is asked to stay away.",
+   "photo": {
+    "file": "photos/lewisville-lake.jpg",
+    "alt": "Aerial view of Lewisville Lake and its dam",
+    "credit": "File photo of nearby Lewisville Lake, not the scene: U.S. Army Corps of Engineers, public domain"
+   },
+   "facts": [
+    "Lake Dallas police opened a criminal investigation with the Tarrant County Medical Examiner.",
+    "The examiner’s anthropology team was due there Tuesday morning.",
+    "Anyone with information can call Lake Dallas police at 972-497-2226, ext. 202."
+   ],
+   "claims": [
+    {
+     "claim": "The remains are human",
+     "verdict": "Not proven yet",
+     "why": "Police describe them as “apparent” human remains. Who it is and how long they were there are also unknown."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Very little is confirmed. Treat any name or theory on social media as a rumor until police say more.",
+   "sources": [
+    {
+     "name": "FOX 4 Dallas–Fort Worth",
+     "url": "https://www.fox4news.com/news/apparent-human-remains-found-near-denton-katy-trail",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-data-centers",
+   "place": "texas",
+   "topic": "Business",
+   "headline": "Data centers could raise Texas power demand 28% next year; attorney general says county cannot pause them",
+   "summary": "The state grid operator surveyed more than 400 planned sites. The attorney general says Hood County has no power to pause them.",
+   "photo": {
+    "file": "photos/texas-power-lines.jpg",
+    "alt": "Electric transmission tower on Texas ranch land",
+    "credit": "File photo of power lines in Clay County, Texas: Jphill19, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "ERCOT, the grid operator, counted 429 facilities asking for about 177 gigawatts by 2032.",
+    "Last summer’s record demand for the whole grid was about 91 gigawatts.",
+    "Attorney General Ken Paxton issued his opinion Dec. 16. Hood County commissioners had already rejected a six-month pause twice in February.",
+    "Residents there have raised concerns about water, emissions and traffic."
+   ],
+   "claims": [
+    {
+     "claim": "All of these data centers will be built",
+     "verdict": "Needs context",
+     "why": "The figures come from what companies say they plan. Requests are not finished projects."
+    },
+    {
+     "claim": "The opinion settles whether counties can pause projects",
+     "verdict": "Not settled",
+     "why": "An attorney general’s opinion is legal guidance, not a court ruling."
+    }
+   ],
+   "left": "",
+   "right": "Texas Scorecard stressed Paxton’s point about private property rights. It also laid out the state law that supporters of a pause relied on.",
+   "bottom": "How much demand will grow is uncertain. FOX 4 reports incoming Gov. Gina Hinojosa wants new permits paused until the Legislature sets rules.",
+   "sources": [
+    {
+     "name": "ERCOT report",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "Wimberley View",
+     "url": "https://wimberleyview.com/news/article_b630941c-8b5e-4803-8982-e0e45783e126.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "FOX 4 Dallas–Fort Worth",
+     "url": "https://www.fox4news.com/news/hood-county-data-centers-cannot-be-halted-texas-ag-rules",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/ag-opinion-hood-county-cannot-impose-data-center-moratorium/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/text/256695",
+     "lean": "left",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "health-care-bill",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Health care bill heads to Trump: price rules, rural hospitals and doctor pay",
+   "summary": "The House passed it 358–6 and the Senate by voice vote early Sunday. It is not law until the president signs.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Stethoscope on a gray table",
+    "credit": "File photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "It extends money for community health centers and several Medicare and Medicaid programs through 2027.",
+    "It heads off a 2.3% cut in what Medicare pays doctors.",
+    "Hospitals and health plans would have to disclose more about prices.",
+    "Drug-plan middlemen could no longer charge Medicaid more than they pay pharmacies and keep the difference."
+   ],
+   "claims": [
+    {
+     "claim": "It caps insulin at $35 for people with private insurance",
+     "verdict": "False",
+     "why": "That idea, called the INSULIN Act, was left out of the bill."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Both parties backed this one. Hospital price rules would start in 2028 and some health plan rules in 2029, so those will take time.",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/20/senate-passes-bipartisan-health-care-measure/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Becker’s",
+     "url": "https://www.beckerspayer.com/leadership/senate-passes-healthcare-package-7-things-to-know/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Hill, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/senate-passes-bipartisan-health-care-081938822.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Worthy News",
+     "url": "https://www.worthynews.com/119879-senate-passes-bipartisan-health-care-package",
+     "lean": "right",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "trump-eisenkot",
+   "place": "world",
+   "topic": "Politics",
+   "headline": "Trump meets Israel’s new prime minister for the first time this afternoon",
+   "summary": "Gadi Eisenkot, sworn in Dec. 10, is due at Mar-a-Lago at 4 p.m. Central. Iran, Gaza and U.S. military aid are on the agenda.",
+   "photo": {
+    "file": "photos/mar-a-lago.jpg",
+    "alt": "Black and white view of the Mar-a-Lago estate",
+    "credit": "Historic photo: Jack Boucher, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "The meeting is scheduled for about 75 minutes and is closed to the press.",
+    "The current U.S. aid agreement is worth about $3.8 billion a year and runs through fiscal 2028.",
+    "Eisenkot is reported to want it extended by at least five years. Trump said in November that financial aid would end after this year."
+   ],
+   "claims": [
+    {
+     "claim": "Eisenkot called off a planned Israeli strike on Iran",
+     "verdict": "Disputed",
+     "why": "Former prime minister Benjamin Netanyahu says so. Eisenkot’s party denies it. U.S. officials say they knew of no imminent strike."
+    }
+   ],
+   "left": "The Forward treated it as a political test: will Trump’s public welcome weaken Netanyahu’s claim that only he can manage Trump?",
+   "right": "Fox News stressed continuity between the two governments and Eisenkot’s hard line on Iran, quoting U.S. Ambassador Mike Huckabee.",
+   "bottom": "The main topics are known. The outcome is not known yet; anything said about results before the meeting is prediction.",
+   "sources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "The Forward",
+     "url": "https://forward.com/news/869931/eisenkot-trump-mar-a-lago-israel-us/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6296041-trump-eisenkot-mar-a-lago/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Reuters, via Yahoo",
+     "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-22nd-110016636.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Jewish Telegraphic Agency",
+     "url": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "yemen-war",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Yemen’s Houthis say a Saudi strike killed at least 17 at a camp near the capital",
+   "summary": "The Saudi-led coalition says it hit Houthi fighters and supplies near Taiz. The U.N. food agency warns of famine there.",
+   "photo": {
+    "file": "photos/sanaa.jpg",
+    "alt": "Old brick tower houses in Sanaa, Yemen",
+    "credit": "File photo of Sanaa’s old city from 2013, not the strike site: Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A truce that began in 2022 collapsed in July.",
+    "The coalition says it shot down a missile and two drones aimed at Saudi Arabia.",
+    "The World Food Programme says Taiz could reach famine between February and May if the siege continues.",
+    "UNICEF says 22.3 million Yemenis will need aid in 2027."
+   ],
+   "claims": [
+    {
+     "claim": "A Saudi strike killed at least 17 people at a minority group’s camp",
+     "verdict": "Not proven yet",
+     "why": "The count comes from the Houthis, who are fighting in this war. An AFP photographer visited the site, but we found no independent count and no Saudi response to this strike."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "The hunger warning comes from the United Nations. Death tolls from either side of the war need outside confirmation.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "AFP, via The Sun Malaysia",
+     "url": "https://thesun.my/news/world-news/yemens-houthis-say-17-killed-in-saudi-strike-on-sanaa-outskirts/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "christmas-storm",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Christmas storm threatens travel; severe weather is possible in Texas today",
+   "summary": "A system crossing the country could bring heavy snow, flooding and flight delays through Friday. Washington state was hit first.",
+   "photo": {
+    "file": "photos/snow-plow.jpg",
+    "alt": "Snow plow clearing a highway between snowy evergreens",
+    "credit": "File photo: Oregon Department of Transportation, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Rain and thunderstorms are forecast from Oklahoma and Texas to the lower Mississippi Valley. Some could be severe, with hail, wind and a few tornadoes.",
+    "Significant flight delays are possible Wednesday in the central and eastern U.S.",
+    "Snow is forecast from the Rockies into the upper Midwest."
+   ],
+   "claims": [
+    {
+     "claim": "“Hundreds of thousands” or “almost 200,000” without power?",
+     "verdict": "Needs context",
+     "why": "Washington state had over 300,000 customers out Monday morning and nearly 232,000 that evening. Outage counts fall as crews make repairs, so check the time on any number."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "No political split here. The forecast is the part that matters: check your flight and local warnings before you leave.",
+   "links": [
+    {
+     "t": "National Weather Service",
+     "u": "https://www.weather.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Weather Channel",
+     "url": "https://weather.com/2026/12/22/travel/christmas-travel-forecast-storm",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Yahoo News Australia",
+     "url": "https://au.news.yahoo.com/us-braces-storm-could-bring-020938388.html",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "cowboys-eliminated",
+   "place": "local",
+   "topic": "Sports",
+   "headline": "Cowboys fall 30–23 to the Rams and are out of the playoffs",
+   "summary": "At 5–9, Dallas has a third straight losing season.",
+   "photo": {
+    "file": "photos/sofi-stadium.jpg",
+    "alt": "SoFi Stadium at sunset beside its lake",
+    "credit": "File photo of SoFi Stadium: Troutfarm27, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The loss Sunday in Los Angeles mathematically ended the Cowboys’ playoff hopes.",
+    "Three games remain, starting with Jacksonville."
+   ],
+   "claims": [
+    {
+     "claim": "A coaching change is coming",
+     "verdict": "Not proven yet",
+     "why": "The reports we found say no change has been confirmed."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "The score and standings are settled. Everything about next year is opinion for now.",
+   "sources": [
+    {
+     "name": "Yahoo Sports / Cowboys Wire",
+     "url": "https://sports.yahoo.com/nfl/articles/cowboys-lose-30-23-drop-003832430.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Bolavip",
+     "url": "https://bolavip.com/en/nfl/dallas-cowboys-news-and-rumors-today-december-21-2026",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "pope-leo-curia",
+   "place": "world",
+   "topic": "Religion",
+   "headline": "Pope Leo presses Vatican officials to do more for abuse survivors",
+   "summary": "He used Monday’s yearly Christmas greeting to senior officials to call for openness and for Vatican offices to work together.",
+   "photo": {
+    "file": "photos/st-peters.jpg",
+    "alt": "St. Peter’s Basilica in Vatican City",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The speech was given Dec. 21 in the Apostolic Palace.",
+    "He spoke about sexual abuse and also abuse of power and conscience.",
+    "He also spoke about unity, hope and gratitude."
+   ],
+   "claims": [
+    {
+     "claim": "The speech was only about abuse",
+     "verdict": "Needs context",
+     "why": "Some headlines suggest that. The Vatican’s own report shows unity was a main theme as well."
+    }
+   ],
+   "left": "National Catholic Reporter, a progressive Catholic outlet, led with the call to confront abuse.",
+   "right": "We did not find a right-leaning report this morning. Vatican News, the church’s own outlet, led with unity and mentioned abuse second.",
+   "bottom": "Both themes were in the speech. Which one leads depends on the outlet.",
+   "sources": [
+    {
+     "name": "AP, via Local 10",
+     "url": "https://www.local10.com/news/world/2026/12/21/pope-leo-xiv-presses-vatican-to-show-transparency-and-help-abuse-survivors-heal/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-roman-curia-christmas-greetings-unity-gratitude.html",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "National Catholic Reporter",
+     "url": "https://www.ncronline.org/vatican/vatican-news/pope-leo-asks-curia-confront-sexual-abuse-year-end-address",
+     "lean": "left",
+     "read": false
+    }
+   ]
+  }
+ ]
+}

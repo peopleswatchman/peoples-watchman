@@ -1,0 +1,1162 @@
+{
+ "updated": "December 22, 2026",
+ "dates": [
+  [
+   "Jan. 12",
+   "Texas lawmakers start work"
+  ],
+  [
+   "March 12",
+   "Last day to file most new bills"
+  ],
+  [
+   "Nov. 2, 2027",
+   "Day you may get to vote on some of these"
+  ]
+ ],
+ "power": "A bill is an idea for a law. It has to pass the House and the Senate, then the governor or president signs it. In Texas next year, Democrats run the House and Republicans run the Senate, so both have to agree. Changes to the Texas Constitution go to voters instead of the governor.",
+ "bills": [
+  {
+   "id": "bill-under-21-rifles",
+   "num": "SB 80",
+   "topic": "Guns",
+   "title": "Should you have to be 21 to own an AR-15 style gun?",
+   "short": "Adults 21 and older could still own them. It would make it a crime for anyone under 21 to buy or have guns the bill calls assault weapons.",
+   "does": [
+    "Makes it a crime for anyone under 21 to knowingly buy or possess an “assault weapon,” as the bill defines it.",
+    "The definition covers many semi-automatic rifles that take a detachable magazine and have a feature such as a pistol grip, folding stock or flash suppressor. It also covers some shotguns and pistols.",
+    "Selling or giving one to someone under 21 would be a felony. Buying or having one would be a misdemeanor."
+   ],
+   "who": "Texans 18 to 20, and anyone who sells or gives them these guns. It has exceptions for police and military on duty.",
+   "now": "Texas bars selling guns to anyone under 18 without a parent’s permission. Federal rules set 21 for handguns bought from a licensed dealer and 18 for rifles.",
+   "yes": "Supporters say it would treat these guns the way federal rules already treat handguns sold by dealers, with a minimum age of 21.",
+   "no": "Opponents say it takes a constitutional right from adults who can vote and serve in the military, and who have done nothing wrong.",
+   "sources": [
+    {
+     "name": "SB 80, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00080I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Western Sport gun bill tracker (a gun retailer)",
+     "url": "https://www.westernsport.com/gun-law-watch/texas-gun-bills-2027/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/2nd-amendment/2026/11/11/blue-wave-results-democrats-file-red-flag-bill-other-gun-controls-in-texas-legislature/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Sen. Judith Zaffirini, Democrat",
+   "eff": "Sept. 1, 2027, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "It does not ban these guns for adults 21 and older.",
+    "It does not take guns from someone under 21 who lawfully had one on Aug. 31, 2027. The bill gives that person a legal defense."
+   ],
+   "claims": [
+    {
+     "claim": "“Texas is about to ban AR-15s”",
+     "verdict": "Needs context",
+     "why": "The bill is only about people under 21. It has not passed."
+    }
+   ],
+   "note": "Similar bills with different details are HB 173, HB 806 and HB 857.",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track SB 80",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB80"
+    }
+   ],
+   "easy": {
+    "what": "You would have to be 21 to buy or own certain semi-automatic guns, like many AR-15s.",
+    "points": [
+     "21 or older? You can own one, but not sell or give one to someone under 21.",
+     "Under 21? Buying or having one becomes a crime.",
+     "Under 21 and already own one legally? You have legal protection."
+    ],
+    "yes": "It uses the age federal rules set for buying a handgun from a dealer.",
+    "no": "If you can vote and join the Army at 18, you should keep this right.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-red-flag",
+   "num": "HB 218",
+   "topic": "Guns",
+   "title": "Should a judge be able to take someone’s guns for a while?",
+   "short": "This is a “red flag” bill. Family or police could ask a judge to act when a serious mental illness makes someone an immediate danger.",
+   "does": [
+    "A family or household member, or a police officer, could ask a court for an order.",
+    "A judge could order guns turned in within 24 hours, before the person has a hearing.",
+    "A hearing must follow within 14 days. To keep the order, the judge must find clear and convincing evidence of danger.",
+    "The order lasts one year and can be renewed. The person can ask for a review after 90 days.",
+    "Guns must be held and can be returned after a background check. Lying to police to get an order would be a crime."
+   ],
+   "who": "People alleged to be an immediate danger because of a serious mental illness, and their families.",
+   "now": "Texas passed a law in 2025 that blocks red flag orders. This bill would repeal it.",
+   "yes": "It gives families and police a legal way to step in before a suicide or shooting, with a judge making the decision.",
+   "no": "Someone could lose their guns before getting to speak in court, based on another person’s account, without being charged with a crime.",
+   "sources": [
+    {
+     "name": "HB 218, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00218I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Pew Pew Tactical",
+     "url": "https://www.pewpewtactical.com/texas-lawmakers-file-gun-bills/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/11/12/texas-gun-control-bills-explained/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Ann Johnson, Democrat",
+   "eff": "Sept. 1, 2027, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "It does not apply to everyone with a mental illness. The person must be an immediate danger."
+   ],
+   "claims": [],
+   "note": "A second bill on the same subject, HB 1601, was filed Dec. 21. We could not open its text yet.",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 218",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB218"
+    }
+   ],
+   "easy": {
+    "what": "Family or police could ask a judge to take guns from someone who is a danger because of serious mental illness.",
+    "points": [
+     "The judge can act right away, before the person gets a hearing.",
+     "A hearing must happen within 14 days.",
+     "The order lasts one year. The guns can be given back after a background check."
+    ],
+    "yes": "It could stop a suicide or a shooting before it happens.",
+    "no": "You could lose your guns before you get to tell your side.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-private-gun-sales",
+   "num": "HB 613",
+   "topic": "Guns",
+   "title": "Should private gun sales need a background check?",
+   "short": "Someone who is not a dealer would have to go through a licensed dealer before selling or handing over a gun.",
+   "does": [
+    "Before delivery, a licensed dealer would run the national background check on the person getting the gun.",
+    "The dealer could charge a reasonable fee.",
+    "Breaking the rule would be a misdemeanor."
+   ],
+   "who": "Anyone who sells or transfers a gun privately, including online and at gun shows.",
+   "now": "Licensed dealers must run checks. Private sellers in Texas generally do not have to.",
+   "yes": "It closes a gap that lets people who cannot legally own a gun buy one from a private seller.",
+   "no": "It adds cost and hassle for law-abiding owners, and critics say it could lead to a gun registry.",
+   "sources": [
+    {
+     "name": "HB 613, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00613I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Gun Rights bill tracker (opposes the bill)",
+     "url": "https://texasgunrights.org/90th-bill-tracker/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Suleman Lalani, Democrat",
+   "eff": "Sept. 1, 2027, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "The bill text does not create a list of gun owners.",
+    "It also does not spell out an exception for gifts or inheritances within a family."
+   ],
+   "claims": [],
+   "note": "",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 613",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB613"
+    }
+   ],
+   "easy": {
+    "what": "If you sell or give someone a gun, a licensed dealer would have to check them first.",
+    "points": [
+     "This covers person-to-person deals, not just stores.",
+     "The dealer can charge a fee.",
+     "Skipping the check is a crime."
+    ],
+    "yes": "It makes it harder for people who can’t legally own a gun to get one.",
+    "no": "It adds cost and trouble for honest gun owners.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-under-21-all-guns",
+   "num": "HB 606",
+   "topic": "Guns",
+   "title": "Should you have to be 21 to own any gun?",
+   "short": "This goes further than the other bills. It would bar anyone under 21 from buying or having any firearm.",
+   "does": [
+    "Makes it a misdemeanor for anyone under 21 to knowingly buy or possess any firearm.",
+    "Makes it a crime to sell or give any firearm to someone under 21."
+   ],
+   "who": "All Texans under 21, including young hunters.",
+   "now": "Texans 18 and older can own rifles and shotguns, and younger people can use them with a parent’s consent.",
+   "yes": "It sets one clear age for every gun, matching the age for alcohol.",
+   "no": "It would reach hunting rifles and shotguns and leaves adults 18 to 20 with no gun for self-defense.",
+   "sources": [
+    {
+     "name": "HB 606, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00606I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Western Sport gun bill tracker (a gun retailer)",
+     "url": "https://www.westernsport.com/gun-law-watch/texas-gun-bills-2027/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "by": "Rep. Suleman Lalani, Democrat",
+   "eff": "Sept. 1, 2027, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "We found no exception in the bill text for hunting, the military or police."
+   ],
+   "claims": [],
+   "note": "",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 606",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB606"
+    }
+   ],
+   "easy": {
+    "what": "No one under 21 could buy or own any gun at all.",
+    "points": [
+     "This includes hunting rifles and shotguns.",
+     "Selling or giving a gun to someone under 21 becomes a crime.",
+     "We found no exception for hunting or the military."
+    ],
+    "yes": "One simple age limit for every gun.",
+    "no": "It shuts out young hunters and adults 18 to 20 who want protection.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-handguns-at-schools",
+   "num": "SB 497",
+   "topic": "Guns",
+   "title": "Should people with a license be able to carry a gun at school?",
+   "short": "This one expands gun rights. License holders could carry on school campuses, and school districts could not forbid it.",
+   "does": [
+    "Lets a handgun license holder carry a concealed handgun on public school and charter school campuses.",
+    "Lets licensed school employees carry at work.",
+    "School districts could not pass rules against it."
+   ],
+   "who": "Parents, visitors, teachers and staff with a handgun license, and every public school.",
+   "now": "Guns are generally barred at schools unless the school gives written permission.",
+   "yes": "Licensed, vetted adults could respond to an attacker before police arrive.",
+   "no": "More guns around children raises the risk of accidents and theft, and local school boards would lose their say.",
+   "sources": [
+    {
+     "name": "SB 497, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00497I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Western Sport gun bill tracker (a gun retailer)",
+     "url": "https://www.westernsport.com/gun-law-watch/texas-gun-bills-2027/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "by": "Sen. Bob Hall, Republican",
+   "eff": "Sept. 1, 2027, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "It does not allow openly displaying a gun at school."
+   ],
+   "claims": [],
+   "note": "Sen. Hall also filed SB 504, which would create a $100 lifetime handgun license.",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track SB 497",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB497"
+    }
+   ],
+   "easy": {
+    "what": "People with a handgun license could carry a hidden handgun at public schools.",
+    "points": [
+     "This covers parents, visitors and school workers with a license.",
+     "School districts could not say no.",
+     "The gun must stay hidden."
+    ],
+    "yes": "A trained adult could stop an attacker before police get there.",
+    "no": "More guns near kids means more chance of an accident.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-mosques-sharia",
+   "num": "No bill found yet",
+   "topic": "Religion",
+   "title": "Is Texas banning Sharia law or mosques?",
+   "short": "Not right now. Republican leaders have made Sharia a priority for 2027, but we found no filed state bill that bans mosques or Muslim schools.",
+   "does": [
+    "The Texas Republican Party made “Don’t Sharia Our Texas” a priority for the 2027 session.",
+    "Lt. Gov. Dan Patrick told senators in January to study “preventing Sharia law.” Patrick leaves that office in January, and Democrat Vikki Goodwin takes over.",
+    "In August, the Texas Tribune reported some Republican leaders want limits on hijabs and closing Islamic charter schools. We found no filed bills."
+   ],
+   "who": "Texas Muslims, and anyone who cares about religious freedom or about keeping religious law out of the courts.",
+   "now": "State and federal law already govern every Texas court. The Constitution protects the free exercise of religion for all faiths. A 2017 Texas law, HB 45, limits the use of foreign law in some family cases.",
+   "yes": "Supporters say new laws would make clear that no religious code or private tribunal can override Texas law.",
+   "no": "Opponents say Sharia has no force in Texas courts now, and that these plans single out one faith.",
+   "sources": [
+    {
+     "name": "Texas Tribune, via Denton Record-Chronicle",
+     "url": "https://dentonrc.com/news/state/dan-patrick-lists-property-tax-cuts-preventing-sharia-law-among-priorities-for-2027-session/article_d96b0c57-7f5e-45f2-a34b-c4548ee1b083.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/texas-gop-priority-dont-sharia-our-texas/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Dallas Morning News",
+     "url": "https://www.dallasnews.com/news/faith/article/texas-republicans-offer-blueprint-plan-ban-islam-22373511.php",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Snopes, via Yahoo",
+     "url": "https://www.yahoo.com/news/fact-check-texas-banned-shariah-023000776.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, August 2026",
+     "url": "https://www.texastribune.org/2026/08/31/texas-sharia-muslims-islam-republican-party/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": -1,
+   "status": "No bill found yet.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [
+    {
+     "claim": "“Texas already banned Sharia law”",
+     "verdict": "False",
+     "why": "No law does that by name. People often point to a 2017 law about foreign laws in family court, or the 2025 housing law. Neither one names Sharia."
+    }
+   ],
+   "note": "Checked Dec. 22, 2026. Lawmakers can file bills until March 12, 2027, so this can change.",
+   "vote": "Not yet. If a bill is filed, it will be listed here.",
+   "track": [
+    {
+     "t": "Search all Texas bills",
+     "u": "https://capitol.texas.gov/Home.aspx"
+    }
+   ],
+   "easy": {
+    "what": "No. We found no bill in Texas that bans mosques, Muslim schools or Sharia law.",
+    "points": [
+     "Republican leaders say stopping Sharia is a goal for 2027.",
+     "A bill could still be filed until March 12.",
+     "A 2017 law already limits foreign law in some family cases."
+    ],
+    "yes": "A new law would make it clear that no religious rules come before Texas law.",
+    "no": "Texas law already comes first, and this singles out one religion.",
+    "vote": "Not now. We found no bill to vote on."
+   }
+  },
+  {
+   "id": "bill-halal-meals",
+   "num": "HB 401, HB 426",
+   "topic": "Religion",
+   "title": "Should schools have to offer halal food if asked?",
+   "short": "If a student or parent asks, a public school would have to offer a halal option at breakfast or lunch.",
+   "does": [
+    "HB 401 covers every public school district and charter school in Texas.",
+    "HB 426 covers only the largest counties, including Tarrant and Dallas, and counties next to them.",
+    "A student or parent has to ask first."
+   ],
+   "who": "Public schools, their cafeterias and Muslim students.",
+   "now": "Schools may offer halal meals if they choose. State law does not require it.",
+   "yes": "The sponsor says some students go hungry without a meal they can eat, and that simple options are affordable.",
+   "no": "A school nutrition group says it needs funding first and is hard for small districts. A Republican lawmaker calls it a double standard on religion in schools.",
+   "sources": [
+    {
+     "name": "HB 401, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00401I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "HB 426, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00426I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Newsweek, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-beef-halal-school-meals-004510312.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/state/texas-democrat-who-voted-against-ten-commandments-mandate-wants-schools-to-offer-halal-meals/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Suleman Lalani, Democrat",
+   "eff": "2027–28 school year, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "It does not make any student eat halal food.",
+    "It does not include money to pay for the meals."
+   ],
+   "claims": [],
+   "note": "A separate bill, HB 236, would name Feb. 4 Muslim Heritage Day. It would not create a day off.",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 401",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB401"
+    },
+    {
+     "t": "Track HB 426",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB426"
+    }
+   ],
+   "easy": {
+    "what": "If a student or parent asks, a public school would have to offer a halal meal. Halal means food that follows Muslim rules.",
+    "points": [
+     "Only if someone asks.",
+     "No child has to eat it.",
+     "The bill gives schools no extra money for it."
+    ],
+    "yes": "Some kids go hungry when they can’t eat what is served.",
+    "no": "It costs schools more, and critics call it a double standard on religion.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "law-hb4211",
+   "num": "HB 4211 (2025)",
+   "topic": "Religion",
+   "title": "What does the “Sharia compound” law do?",
+   "short": "This is already law. It sets rules for housing projects where buyers purchase a share of a company instead of a lot.",
+   "does": [
+    "Sellers must tell buyers they are getting a share of a business, not the property itself.",
+    "Disputes must be able to go to a state or federal court, not a private tribunal.",
+    "Sellers cannot discriminate in ways fair housing law forbids, and owners can sell their share without approval.",
+    "A court can halt a project that breaks the rules.",
+    "Religious groups of any faith lose a fair housing exemption for homes on tracts of 25 acres or more."
+   ],
+   "who": "Developers who sell housing this way, and their buyers. It was written in response to a 402-acre project near Josephine first called EPIC City and now called The Meadow.",
+   "now": "In force since 2025.",
+   "yes": "Gov. Abbott said it stops developments that shut out people of other faiths and protects buyers.",
+   "no": "The developer’s side says the project was never going to be Muslims-only, and that it is being singled out.",
+   "sources": [
+    {
+     "name": "HB 4211, official final text",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB04211F.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Governor’s office",
+     "url": "https://gov.texas.gov/news/post/governor-abbott-signs-law-banning-sharia-compounds-in-texas",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "Dallas Morning News",
+     "url": "https://www.dallasnews.com/news/faith/2025/09/12/texas-lawmakers-cheer-new-law-to-ban-sharia-compounds-epic-city-says-it-isnt-one/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "KERA News",
+     "url": "https://www.keranews.org/government/2025-09-13/muslim-community-east-plano-islamic-center-mosque",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "NBC 5",
+     "url": "https://www.nbcdfw.com/news/local/meadow-muslim-centric-development-project-legal-roadblock/4003442/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "2025",
+   "stage": 5,
+   "status": "This is the law now.",
+   "scope": "Texas",
+   "nott": [
+    "The text does not mention Islam or Sharia.",
+    "It does not ban mosques."
+   ],
+   "claims": [],
+   "note": "A trial over the utility district tied to The Meadow was set for Nov. 16, 2026. We could not find how it came out.",
+   "vote": "No. It has already passed. Lawmakers could change it in 2027.",
+   "track": [
+    {
+     "t": "Track HB 4211",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4211"
+    }
+   ],
+   "easy": {
+    "what": "It sets rules for housing projects where you buy a share of a company instead of the house itself.",
+    "points": [
+     "The law’s text does not mention Islam or Sharia.",
+     "They can’t turn you away because of your religion.",
+     "You can’t be forced to settle a fight outside a real court."
+    ],
+    "yes": "It protects buyers and stops neighborhoods that shut people out.",
+    "no": "The builder says the project was open to everyone and was unfairly singled out.",
+    "vote": "No. It is already the law."
+   }
+  },
+  {
+   "id": "bill-voucher-repeal",
+   "num": "SB 106",
+   "topic": "Schools",
+   "title": "Should Texas end school vouchers?",
+   "short": "The state gives families public money for private school or homeschooling. This bill would shut the program down.",
+   "does": [
+    "Repeals the education savings account program lawmakers passed in 2025.",
+    "Leftover money would go back to the state’s general fund.",
+    "Money already given for the 2026–27 school year would keep the same rules."
+   ],
+   "who": "Families in the program or waiting to get in, and public schools.",
+   "now": "The program is in its first school year, with $1 billion set aside.",
+   "yes": "Supporters of repeal say public money should go to public schools, which serve every child.",
+   "no": "Supporters of the program say parents deserve a choice, and that demand shows families want it.",
+   "sources": [
+    {
+     "name": "SB 106, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00106I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Standard, via Denton Record-Chronicle",
+     "url": "https://dentonrc.com/news/texas_legislature/texas-democrats-set-sights-on-2027-legislative-session-as-bill-filing-begins/article_d134ffe0-0221-4c65-a867-90b29b93aaa4.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/education/who-pays-for-texas-schools-90-of-funding-is-state-and-local/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "RealClearPolitics",
+     "url": "https://www.realclearpolitics.com/democratic-party/articles/texas-is-test-case-for-democrats-crusade-against-school-choice-2026-12-20",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Sen. José Menéndez, Democrat",
+   "eff": "Sept. 1, 2027, at the latest, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "HB 164 is a similar bill in the House. Republicans control the Senate, so repeal faces long odds there.",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track SB 106",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB106"
+    }
+   ],
+   "easy": {
+    "what": "Texas gives some families public money for private school or homeschool. This would end that.",
+    "points": [
+     "The program is in its first school year.",
+     "Money already given for this school year keeps the same rules.",
+     "Leftover money goes back to the state."
+    ],
+    "yes": "Public money should go to public schools.",
+    "no": "Parents should get to pick the school that fits their child.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "case-muslim-schools",
+   "num": "Federal lawsuits",
+   "topic": "Schools",
+   "title": "Can Muslim schools get voucher money?",
+   "short": "Yes, they are in it now. The state first left them out, and they got in after a lawsuit. The case is not over.",
+   "does": [
+    "When applications opened in February 2026, no Islamic school was known to be on the approved list.",
+    "The comptroller had asked whether he could bar schools linked to certain groups. The attorney general said he could.",
+    "Muslim parents and schools sued. On March 17 a federal judge ordered the state to let the schools that sued apply.",
+    "By March 31 the state said it had approved every eligible Islamic school that applied."
+   ],
+   "who": "Islamic private schools, their families and taxpayers who fund the program.",
+   "now": "Religious private schools of any faith can take part if they meet the state’s rules.",
+   "yes": "The schools say the state judged them by their religion, with no finding that any school did wrong.",
+   "no": "The state says it did not single them out. It was reviewing about 700 schools, and had raised concerns about terror ties.",
+   "sources": [
+    {
+     "name": "Houston Public Media",
+     "url": "https://www.houstonpublicmedia.org/articles/education/2026/03/18/546507/islamic-private-schools-that-sued-state-officials-have-now-been-accepted-to-texas-voucher-program/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/07/17/texas-vouchers-islamic-private-schools-sam-westrop/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "News 4 San Antonio",
+     "url": "https://news4sanantonio.com/news/local/texas-school-voucher-award-notices-sent-to-first-group-of-families-san-antonio-schools-parents-children-private-applications-disabilities",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Center Square",
+     "url": "https://www.thecentersquare.com/texas/article_522fd150-9ab2-46b8-8887-9010dfeae5a6.html",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": -1,
+   "status": "In court.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "As of a July report, the schools were still asking the judge for an order covering all Islamic schools. We found no later ruling.",
+   "vote": "No. A judge decides this one.",
+   "track": [],
+   "easy": {
+    "what": "Yes. The state left them out at first. They sued, and now they are in.",
+    "points": [
+     "A federal judge stepped in, in March 2026.",
+     "The state says it then approved every Muslim school that qualified.",
+     "We have not found a final ruling in the case."
+    ],
+    "yes": "The schools say they were left out because of their religion.",
+    "no": "The state says it did not single out Muslim schools and was reviewing hundreds of schools.",
+    "vote": "No. A judge decides this."
+   }
+  },
+  {
+   "id": "bill-property-tax-end",
+   "num": "HB 731",
+   "topic": "Taxes",
+   "title": "Should Texas get rid of property taxes?",
+   "short": "It would end property taxes in 2033, but only if voters agree first. Lawmakers would study replacing the money with local sales taxes.",
+   "does": [
+    "Ends all state and local property taxes on Jan. 1, 2033.",
+    "Sets up a committee to study replacing the money, mainly with higher or broader local sales taxes.",
+    "Takes effect only if voters approve a constitutional amendment."
+   ],
+   "who": "Every homeowner, landlord, renter and business, plus schools, cities and counties that run on the tax.",
+   "now": "Property taxes are a main source of money for local schools, cities and counties.",
+   "yes": "Homeowners would truly own their homes and could not lose them over a tax bill.",
+   "no": "The money has to come from somewhere. Higher sales taxes fall hardest on people with lower incomes.",
+   "sources": [
+    {
+     "name": "HB 731, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00731I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Brian Harrison, Republican",
+   "eff": "2033, if lawmakers and voters approve",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "It does not settle what tax would replace the money."
+   ],
+   "claims": [],
+   "note": "The Texas Tribune calls this one a long shot.",
+   "vote": "Maybe. If lawmakers pass the matching amendment, Texans would vote on it.",
+   "track": [
+    {
+     "t": "Track HB 731",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB731"
+    }
+   ],
+   "easy": {
+    "what": "Property taxes would end in 2033, but only if voters say yes.",
+    "points": [
+     "Voters must approve it first.",
+     "The state would study using higher sales taxes instead.",
+     "Property taxes help pay for schools, police and roads."
+    ],
+    "yes": "You would never lose your home over a tax bill.",
+    "no": "You could pay more at the store to make up for it.",
+    "vote": "Maybe. If lawmakers pass it, voters get the final say."
+   }
+  },
+  {
+   "id": "bill-appraisal-cap",
+   "num": "HB 563",
+   "topic": "Taxes",
+   "title": "Should your home’s tax value go up slower?",
+   "short": "The yearly limit on how fast a homestead’s taxable value can go up would drop from 10% to 3%.",
+   "does": [
+    "Lowers the yearly homestead cap from 10% to 3%.",
+    "New additions to a house would still be taxed at market value.",
+    "Takes effect only if voters approve a constitutional amendment."
+   ],
+   "who": "People who own and live in their home. Rentals and businesses are not included.",
+   "now": "A homestead’s taxable value can rise up to 10% a year.",
+   "yes": "It protects owners, especially retirees, from big jumps in their tax bill.",
+   "no": "It can shift more of the tax onto newer buyers, renters and businesses, and slow money for schools and cities.",
+   "sources": [
+    {
+     "name": "HB 563, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00563I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Jared Patterson, Republican",
+   "eff": "Jan. 1, 2028, if lawmakers and voters approve",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "It does not cap the tax rate, so a bill can still rise."
+   ],
+   "claims": [],
+   "note": "",
+   "vote": "Maybe. If lawmakers pass the matching amendment, Texans would vote on it.",
+   "track": [
+    {
+     "t": "Track HB 563",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB563"
+    }
+   ],
+   "easy": {
+    "what": "The value you are taxed on could go up only 3% a year. Today it can go up 10%.",
+    "points": [
+     "Only for the home you live in.",
+     "Not for rentals or businesses.",
+     "Your tax rate could still change."
+    ],
+    "yes": "It protects you from big jumps in your tax bill.",
+    "no": "New buyers, renters and businesses could end up paying more.",
+    "vote": "Maybe. If lawmakers pass it, voters get the final say."
+   }
+  },
+  {
+   "id": "bill-casinos",
+   "num": "HJR 52",
+   "topic": "Gambling",
+   "title": "Should Texas allow casinos and sports betting?",
+   "short": "This would put the question on the ballot. It would not legalize anything by itself.",
+   "does": [
+    "Asks voters to let lawmakers legalize and regulate casinos and sports betting.",
+    "Allows no more than 10 casinos.",
+    "Limits the special tax on casino and sports betting revenue to 15%."
+   ],
+   "who": "All Texas voters, casino companies and the state’s three federally recognized tribes.",
+   "now": "The Texas Constitution bars most casino gambling and sports betting.",
+   "yes": "Texans already spend this money in other states, and voters should get to choose.",
+   "no": "Gambling can lead to addiction and debt, and the 15% limit would tie the state’s hands.",
+   "sources": [
+    {
+     "name": "HJR 52, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00052I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Charlie Geren, Republican",
+   "eff": "After voters approve and lawmakers write the rules",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "It does not open any casino without another law."
+   ],
+   "claims": [],
+   "note": "It needs two-thirds of both the House and the Senate to reach voters.",
+   "vote": "Yes, if it passes. The bill sets the public vote for Nov. 2, 2027.",
+   "track": [
+    {
+     "t": "Track HJR 52",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR52"
+    }
+   ],
+   "easy": {
+    "what": "You would get to vote on whether Texas can allow casinos and sports betting.",
+    "points": [
+     "No more than 10 casinos.",
+     "A yes vote does not open casinos right away. Lawmakers still have to write the rules."
+    ],
+    "yes": "Texans already spend this money in other states.",
+    "no": "Gambling can lead to addiction and debt.",
+    "vote": "Yes, if lawmakers pass it. The vote would be Nov. 2, 2027."
+   }
+  },
+  {
+   "id": "bill-marijuana",
+   "num": "HB 362",
+   "topic": "Drugs",
+   "title": "Should marijuana be legal for adults?",
+   "short": "Adults 21 and older could buy, carry and grow limited amounts. The state would license and tax stores.",
+   "does": [
+    "Lets adults 21 and older carry up to 2 ounces and grow up to 12 plants at home, locked and out of sight.",
+    "Adds a 20% tax at the store, on top of sales tax.",
+    "Splits the tax money: 10% goes to local oversight, 15% to drug prevention, 25% to veterans’ help and the rest to the permanent school fund."
+   ],
+   "who": "Adults 21 and older, police, employers and cities.",
+   "now": "Recreational marijuana is illegal in Texas. A limited medical program exists.",
+   "yes": "It would stop arrests for small amounts and raise money for schools and veterans.",
+   "no": "Critics worry about impaired driving, teen use and health harms.",
+   "sources": [
+    {
+     "name": "HB 362, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00362I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Standard",
+     "url": "https://texasstandard.org/stories/texas-legislature-2027-bill-filing-begins/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "Rep. John Bucy, Democrat",
+   "eff": "Sept. 1, 2027, if it passes. Licenses by Nov. 2028.",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [
+    "Cities could not ban it outright, though they could limit hours and locations."
+   ],
+   "claims": [],
+   "note": "HB 369 is a similar bill.",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 362",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB362"
+    }
+   ],
+   "easy": {
+    "what": "Adults 21 and older could buy, carry and grow a small amount of marijuana.",
+    "points": [
+     "You could carry up to 2 ounces.",
+     "You could grow up to 12 plants at home, locked up.",
+     "It would be taxed. The money helps schools and veterans."
+    ],
+    "yes": "It stops arrests over small amounts and brings in money.",
+    "no": "More people may drive high, and teens may use it more.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-social-media",
+   "num": "HB 212",
+   "topic": "Kids",
+   "title": "Should kids under 16 be kept off social media?",
+   "short": "Platforms would have to check ages and block anyone under 16 from having an account.",
+   "does": [
+    "Bars Texans under 16 from using social media, as far as federal law allows.",
+    "Platforms must verify age before opening an account.",
+    "Parents could have a child’s account deleted within 10 days.",
+    "Data collected to check age must be deleted right away."
+   ],
+   "who": "Children under 16, parents, and every user who would have to prove their age.",
+   "now": "Texas has no full ban on social media for this age group that we found.",
+   "yes": "It could protect children from bullying, predators and mental health harms.",
+   "no": "Everyone may have to share personal data to prove their age, and courts have questioned similar laws on free speech grounds.",
+   "sources": [
+    {
+     "name": "HB 212, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00212I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Jared Patterson, Republican",
+   "eff": "Jan. 1, 2028, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 212",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB212"
+    }
+   ],
+   "easy": {
+    "what": "Kids under 16 could not have social media accounts.",
+    "points": [
+     "Apps would have to check everyone’s age.",
+     "Parents could have a child’s account deleted.",
+     "Apps must erase the age-check information right away."
+    ],
+    "yes": "It protects kids from bullies and predators.",
+    "no": "Everyone may have to prove their age to get online.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-minimum-wage",
+   "num": "HB 110",
+   "topic": "Work",
+   "title": "Should the lowest pay go up to $15 an hour?",
+   "short": "The state minimum would rise to $15 an hour, or the federal rate if that is higher.",
+   "does": [
+    "Sets the minimum wage at $15 an hour."
+   ],
+   "who": "Workers paid under $15 and the businesses that employ them.",
+   "now": "Texas uses the federal minimum, $7.25 an hour.",
+   "yes": "It would help workers keep up with the cost of living.",
+   "no": "Small businesses may raise prices, cut hours or hire fewer people.",
+   "sources": [
+    {
+     "name": "HB 110, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00110I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Ana-María Rodríguez Ramos, Democrat",
+   "eff": "Sept. 1, 2027, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "HB 132 also sets $15. HB 246 would set $17.",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 110",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB110"
+    }
+   ],
+   "easy": {
+    "what": "The lowest pay allowed in Texas would go from $7.25 to $15 an hour.",
+    "points": [
+     "It would start Sept. 1, 2027."
+    ],
+    "yes": "Workers need more to keep up with the cost of living.",
+    "no": "Small businesses may raise prices or cut jobs.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "bill-sick-leave",
+   "num": "HB 1497",
+   "topic": "Work",
+   "title": "Should your boss have to give paid sick days?",
+   "short": "Workers would earn one hour of paid sick leave for every 30 hours on the job.",
+   "does": [
+    "Employers with 15 or more workers could cap it at 64 hours a year. Smaller ones could cap it at 48.",
+    "Unused time carries over up to those amounts.",
+    "Breaking the rules could cost an employer up to $100 per violation, or $500 for punishing a worker who uses leave."
+   ],
+   "who": "Private employers of every size, including small contractors, and their workers.",
+   "now": "Texas does not require private employers to offer paid sick leave.",
+   "yes": "Workers could stay home sick without losing pay.",
+   "no": "Business groups say it adds cost and paperwork, most of all for small firms.",
+   "sources": [
+    {
+     "name": "HB 1497, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01497I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "KPRC 2 Houston",
+     "url": "https://www.click2houston.com/news/texas/2026/12/22/could-texas-finally-require-employers-to-provide-paid-sick-leave/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "Rep. Lauren Ashley Simmons, Democrat",
+   "eff": "Jan. 1, 2029, if it passes",
+   "stage": 0,
+   "status": "Just filed. No vote yet.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Lawmakers vote on this. You can weigh in with your state representative and senator.",
+   "track": [
+    {
+     "t": "Track HB 1497",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1497"
+    }
+   ],
+   "easy": {
+    "what": "You would earn 1 hour of paid sick time for every 30 hours you work.",
+    "points": [
+     "Businesses with 15 or more workers could cap it at 64 hours a year.",
+     "Smaller ones could cap it at 48.",
+     "It would start in 2029."
+    ],
+    "yes": "You could stay home sick and still get paid.",
+    "no": "It costs small businesses more.",
+    "vote": "No. Your state lawmakers vote. You can call and tell them what you think."
+   }
+  },
+  {
+   "id": "us-health-bill",
+   "num": "Health Care Extenders and Improvement Act",
+   "topic": "Health",
+   "title": "What is in the new health care bill?",
+   "short": "Congress passed it. It keeps several Medicare and Medicaid programs going and adds rules on hospital prices and drug plans.",
+   "does": [
+    "Extends Medicare payment programs through 2027, including help for rural hospitals.",
+    "Puts hospital price disclosure rules into law, starting in 2028.",
+    "Bans a practice in Medicaid where drug-plan middlemen charge more than they pay the pharmacy and keep the difference.",
+    "Provides $4.6 billion for community health centers."
+   ],
+   "who": "People on Medicare or Medicaid, rural hospitals, clinics and pharmacies.",
+   "now": "Some of these programs run only on short-term extensions.",
+   "yes": "Members of both parties said it keeps care available and makes prices easier to see.",
+   "no": "Some wanted more, such as a $35 insulin cap for private insurance, which was left out.",
+   "sources": [
+    {
+     "name": "Becker’s",
+     "url": "https://www.beckerspayer.com/leadership/senate-passes-healthcare-package-7-things-to-know/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Hill, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/senate-passes-bipartisan-health-care-081938822.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/20/senate-passes-bipartisan-health-care-measure/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Different dates, once signed",
+   "stage": 4,
+   "status": "Passed. Waiting for the president to sign.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Congress has voted. The House vote was 358–6.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It keeps some Medicare and Medicaid programs going and makes hospitals show their prices.",
+    "points": [
+     "Extends money for rural hospitals and local clinics.",
+     "Hospital price rules start in 2028.",
+     "It leaves out a $35 insulin limit for people with private insurance."
+    ],
+    "yes": "It keeps care going and helps you see prices.",
+    "no": "Some say it should do more to cut drug costs.",
+    "vote": "No. Congress already voted yes."
+   }
+  }
+ ]
+}

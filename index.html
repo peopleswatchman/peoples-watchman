@@ -1,15 +1,148 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>The People’s Watchman: coming soon</title>
+<html lang="en"><head><meta charset="utf-8"><title>The People's Watchman</title>
+<meta name="description" content="Local, Texas, U.S. and world news in everyday words. Facts checked. Both sides shown. Texas bills explained in plain English.">
+<meta property="og:title" content="The People’s Watchman">
+<meta property="og:description" content="News in everyday words. Facts checked. Both sides shown.">
+<meta property="og:url" content="https://thepeopleswatchman.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Plain, fact-checked news for everyday people. Coming soon.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Zilla+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&family=Zilla+Slab:wght@700&display=swap">
 <style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100dvh;display:grid;align-items:center;background:#14171a;color:#f4f1e8;font:19px/1.55 "Libre Franklin",Arial,sans-serif}
-main{width:100%;max-width:860px;margin:auto;padding:48px max(24px,6vw);display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 56px;align-items:center}
-svg{width:clamp(150px,26vw,250px);height:auto;overflow:visible}
-h1{font:700 clamp(42px,7.5vw,72px)/1 "Zilla Slab",Rockwell,Georgia,serif;margin:0 0 16px;text-wrap:balance}
-p{margin:0 0 10px;max-width:34ch}.y{color:#ffd84a;font-weight:600}
-@media(max-width:640px){main{grid-template-columns:minmax(0,1fr)}}
-</style></head><body><main><svg viewBox="0 0 120 120" width="112" height="112" role="img" aria-label="A watchman holding up a lantern"><defs><radialGradient id="gl"><stop offset="0" stop-color="#ffd84a" stop-opacity=".75"/><stop offset=".45" stop-color="#ffd84a" stop-opacity=".22"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient></defs><circle cx="86" cy="46" r="46" fill="url(#gl)"/><g fill="#f4f1e8"><path d="M22 27c8-2 9-13 21-13s13 11 21 13c2 .6 2 4 0 4H22c-2 0-2-3.400 0-4z"/><path d="M33 33h20v7c0 7-4 12-10 12s-10-5-10-12z"/><path d="M31 53c7 5 17 5 24 0l9 4 17-26 7 5-20 33 5 45H15l6-48c.6-6 4-10 10-13z"/></g><path d="M43 58v56" stroke="#14171a" stroke-width="2"/><g><path d="M79 34a8 8 0 0 1 16 0" fill="none" stroke="#f4f1e8" stroke-width="2.500"/><path d="M77 34h20l3 6H74z" fill="#f4f1e8"/><rect x="77" y="40" width="20" height="25" fill="#ffd84a"/><path d="M87 45c4 5 5 8 5 11a5 5 0 0 1-10 0c0-3 1-6 5-11z" fill="#fff7d6"/><path d="M77 40v25M97 40v25" stroke="#f4f1e8" stroke-width="2.500"/><rect x="74" y="64" width="26" height="5" rx="1" fill="#f4f1e8"/></g></svg><div><h1>The People’s Watchman</h1><p class="y">Coming soon</p><p>Local, Texas, U.S. and world news in everyday words. Facts checked. Both sides shown.</p><p>Not left. Not right.</p></div></main></body></html>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121416);--ink:light-dark(#14171a,#f1f2f3);--mut:light-dark(#555c63,#adb4bb);--line:light-dark(#d9dcdf,#33383d);--soft:light-dark(#f3f4f5,#1c2023);--L:light-dark(#1d56b8,#8ab4ff);--R:light-dark(#b8261f,#ff9a92);--y:#ffd84a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+.w{max-width:1200px;margin:auto;padding-inline:max(16px,4vw)}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{line-height:1.15;font-weight:800;text-wrap:balance}
+img{display:block;width:100%;object-fit:cover;background:var(--soft)}
+a{color:inherit}button,input,select{font:inherit;font-size:16px;color:inherit;min-height:44px}
+:focus-visible{outline:3px solid var(--L);outline-offset:2px}[hidden]{display:none!important}
+.mut{color:var(--mut);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header .w{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:16px}
+header{background:#14171a;color:#f4f1e8}header .mut{color:#c3c7cb}
+header h1{font:700 clamp(30px,5vw,50px)/1.02 "Zilla Slab",Rockwell,Georgia,serif}.brand{display:flex;align-items:center;gap:18px;flex:1 1 100%}.brand svg{flex:none;overflow:visible;width:clamp(84px,14vw,120px);height:auto}.brand p{font-size:17px;margin-top:6px}.brand p+p{margin-top:0;color:#ffd84a}
+#day option{background:#14171a;color:#f4f1e8}header h1 a{text-decoration:none}
+.tabs{display:flex;flex-wrap:wrap;gap:0 22px;font-weight:600}.tabs a{text-decoration:none;padding:9px 0;border-bottom:3px solid transparent}.tabs a[aria-current]{border-color:var(--y)}
+.bar{border-bottom:1px solid var(--line)}.bar .w{display:flex;flex-wrap:wrap;gap:10px;padding-block:10px}
+.bar button,.bar input,.bar select{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 14px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar input{flex:1 1 170px}
+</style>
+<header><div class="w"><div class="brand"><svg viewBox="0 0 120 120" width="112" height="112" role="img" aria-label="A watchman holding up a lantern"><defs><radialGradient id="gl"><stop offset="0" stop-color="#ffd84a" stop-opacity=".75"/><stop offset=".45" stop-color="#ffd84a" stop-opacity=".22"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient></defs><circle cx="86" cy="46" r="46" fill="url(#gl)"/><g fill="#f4f1e8"><path d="M22 27c8-2 9-13 21-13s13 11 21 13c2 .6 2 4 0 4H22c-2 0-2-3.400 0-4z"/><path d="M33 33h20v7c0 7-4 12-10 12s-10-5-10-12z"/><path d="M31 53c7 5 17 5 24 0l9 4 17-26 7 5-20 33 5 45H15l6-48c.6-6 4-10 10-13z"/></g><path d="M43 58v56" stroke="#14171a" stroke-width="2"/><g><path d="M79 34a8 8 0 0 1 16 0" fill="none" stroke="#f4f1e8" stroke-width="2.500"/><path d="M77 34h20l3 6H74z" fill="#f4f1e8"/><rect x="77" y="40" width="20" height="25" fill="#ffd84a"/><path d="M87 45c4 5 5 8 5 11a5 5 0 0 1-10 0c0-3 1-6 5-11z" fill="#fff7d6"/><path d="M77 40v25M97 40v25" stroke="#f4f1e8" stroke-width="2.500"/><rect x="74" y="64" width="26" height="5" rx="1" fill="#f4f1e8"/></g></svg><div><h1><a href="#home">The People’s Watchman</a></h1><p><b>Watching the powerful. Telling it straight.</b></p><p>Not left. Not right.</p></div></div><nav class="tabs"><a href="#home" id="tn">Today’s news</a><a href="#bills" id="tb">Bills &amp; laws</a><a href="#investigations" id="ti">Investigations</a></nav><label class="mut" id="dl">Edition <select id="day" style="border:1px solid #596068;background:#14171a;color:#f4f1e8;border-radius:6px;padding:0 8px;max-width:100%"></select></label></div></header>
+<nav class="bar" id="bar"><div class="w"><button data-p="all" aria-pressed="true">All</button><button data-p="local" aria-pressed="false">Local</button><button data-p="texas" aria-pressed="false">Texas</button><button data-p="us" aria-pressed="false">U.S.</button><button data-p="world" aria-pressed="false">World</button><select id="topic" aria-label="Topic"><option value="">Every topic</option></select><input id="q" type="search" placeholder="Search stories" aria-label="Search stories"></div></nav>
+<style>
+#list{padding-block:24px 48px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:32px 28px}
+.card{display:block;text-decoration:none}.card img{aspect-ratio:3/2;border-radius:4px}
+.card h2{font-size:21px;margin:6px 0}.card:hover h2{text-decoration:underline}.card .k{margin-top:10px}
+.lead{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:center}.lead h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:8px 0 12px}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr);gap:4px}}
+.k{font-size:14px;font-weight:600;color:var(--mut)}
+#one{max-width:820px;padding-block:20px 56px}#one h1{font-size:clamp(28px,5vw,42px);margin:6px 0 14px}#one>img{aspect-ratio:16/9;border-radius:4px;margin-top:20px}
+#one h2{font-size:23px;margin:36px 0 12px}#one li{margin-bottom:8px}#one ul{padding-left:22px}
+.cl{border-top:1px solid var(--line);padding:14px 0}.cl b{display:block}.v{display:inline-block;font-size:14px;font-weight:600;padding:1px 9px;border-radius:4px;background:var(--soft);margin:5px 0}.v.x{background:var(--ink);color:var(--bg)}
+.lr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}.lr h3{font-size:17px;margin-bottom:6px}
+.bot{background:var(--y);color:#14171a;padding:18px 20px;border-radius:4px;margin-top:32px}.bot h2{margin:0 0 6px!important}
+.src a{display:inline-block;padding:6px 0}
+</style>
+<main><style>
+#lt{border:1px solid var(--line);border-radius:4px;padding:18px 20px 6px;margin-bottom:28px}#lt h2{font-size:22px;display:inline;margin-right:10px}
+.up{display:grid;grid-template-columns:140px minmax(0,1fr);gap:2px 18px;padding:11px 0;border-top:1px solid var(--line);margin-top:0}#lt .mut+div{margin-top:12px}.up .v{margin:0 6px 0 0}
+@media(max-width:600px){.up{grid-template-columns:minmax(0,1fr)}}
+</style><section class="w" id="list"><div id="lt" hidden></div><p class="mut" id="stamp" style="margin-bottom:18px">Loading today’s news…</p><div id="grid"></div></section><style>
+#inv{padding-block:28px 56px}#inv h2.t{font-size:clamp(28px,4vw,42px);max-width:22ch}
+.gao{background:var(--y);color:#14171a;border-radius:4px;padding:20px 24px;margin:22px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 28px;align-items:center}.gao b{font-size:clamp(32px,5vw,52px);line-height:1;font-weight:800}
+@media(max-width:600px){.gao{grid-template-columns:minmax(0,1fr)}}
+.sec{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}.sec button{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 14px}.sec button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#ig{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:32px 28px}
+.mon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 28px;margin-top:22px}.mon b{display:block;font-size:32px;line-height:1.1;font-weight:800}
+.tl{display:grid;grid-template-columns:clamp(92px,18vw,150px) minmax(0,1fr);gap:6px 18px;padding:10px 0;border-top:1px solid var(--line)}.tl b{font-weight:600}
+</style>
+<section class="w" id="inv" hidden><h2 class="t">Follow the money</h2><p style="margin-top:10px;max-width:68ch">How programs and groups started, what went wrong, what was proven, and how it ended. Allegations are labeled as allegations.</p><div class="gao" id="gao"></div><div class="sec" id="sec"></div><div id="ig"></div></section><style>
+#bl{padding-block:28px 56px}#bl h2.t{font-size:clamp(28px,4vw,42px)}
+.dts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px 28px;margin:24px 0 18px}.dts b{display:block;font-size:24px;font-weight:800;line-height:1.2}
+#bs{margin:26px 0 8px}#bs input{flex:1 1 200px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 14px}
+.bill{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:10px 40px;padding:22px 0;border-top:1px solid var(--line);text-decoration:none}.bill h3{font-size:22px;margin:4px 0 6px}.bill:hover h3{text-decoration:underline}
+@media(max-width:760px){.bill{grid-template-columns:minmax(0,1fr)}}
+.st{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:4px 0 6px}.st i{height:9px;background:var(--line);border-radius:2px}.st i.on{background:var(--ink)}
+.big .st{max-width:560px;grid-template-columns:repeat(6,minmax(0,1fr))}.big .st span{font-size:13px;line-height:1.25;color:var(--mut)}.big .st span.on{color:var(--ink);font-weight:600}
+#one .what{font-size:22px;line-height:1.45}.yn{margin-top:30px}.yn h3{font-size:19px}.more{margin-top:32px;border-top:1px solid var(--line)}.more summary{cursor:pointer;font-weight:600;padding:16px 0}
+.act{border:2px solid var(--ink);border-radius:4px;padding:18px 20px;margin-top:32px}.act h2{margin:0 0 8px!important}.act p+p{margin-top:8px}
+</style><section class="w" id="bl" hidden><h2 class="t">Bills and laws made simple</h2><p style="margin-top:10px;max-width:68ch">What it does, in everyday words. You decide if you like it.</p><div class="dts" id="bd"></div><p id="bp" style="max-width:72ch"></p><div class="sec" id="bs"></div><div id="bg"></div></section><article class="w" id="one" hidden></article></main>
+<footer style="background:var(--soft)"><div class="w" style="padding-block:32px;max-width:820px"><h2 style="font-size:21px;margin-bottom:10px">How this is put together</h2><p>Claude, an AI, compares reports from several outlets through the day. A fact is listed as confirmed when named officials, records or solid reporting support it. When the evidence is thin, the story says so.</p><p style="margin-top:10px">The app follows the evidence. It does not split the difference, because sometimes one side is simply right. Left and right labels are rough estimates of an outlet’s general reputation, not official ratings. AI can make mistakes and news changes fast, so open the sources before acting on anything important.</p><p style="margin-top:10px">Bill summaries are based on the official text where it is marked as read. The arguments on each side are short summaries of the usual public debate, not endorsements. Bills often change before a vote.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),url=u=>/^https:\/\//.test(u)?e(u):'#';
+const PL={local:'Local',texas:'Texas',us:'U.S.',world:'World'},LN={left:'leans left',right:'leans right',center:'center or wire',official:'official source'};
+let ed={stories:[]},iv={cases:[]},bi={bills:[]},lt={items:[]},place='all',sc='';
+const nice=d=>{const[a,b,c]=d.split('-');return new Date(+a,b-1,+c).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})};
+const img=(s,l)=>`<img src="${e(s.photo.file)}" alt="${e(s.photo.alt)}"${l?' loading="lazy"':''}>`;
+function list(){late();
+ const q=$('q').value.trim().toLowerCase(),t=$('topic').value;
+ const r=ed.stories.filter(s=>(place=='all'||s.place==place)&&(!t||s.topic==t)&&(!q||JSON.stringify([s.headline,s.summary,s.facts,s.topic]).toLowerCase().includes(q)));
+ $('grid').innerHTML=r.map((s,i)=>`<a class="card ${s.lead&&i==0?'lead':''}" href="#${e(s.id)}">${img(s,i>3)}<div><p class="k">${PL[s.place]||''} · ${e(s.topic)}</p><h2>${e(s.headline)}</h2><p class="mut">${e(s.summary)}</p></div></a>`).join('')||'<p>No stories match. Try another filter or search word.</p>';
+}
+const watch=s=>s.watch?.length?`<h2>Watch</h2>${s.watch.map(l=>`<p style="margin-bottom:8px"><a href="${url(l.u)}">${e(l.t)}</a></p>`).join('')}<p class="mut">Videos open on the publisher’s site.</p>`:'';
+function late(){
+ const q=$('q').value.trim(),t=$('topic').value,now=new Date(),d=new Date(lt.checked),h=(now-d)/36e5,it=lt.items.filter(x=>place=='all'||x.place==place),today=$('day').selectedIndex<1;
+ $('lt').hidden=!it.length||q!=''||t!=''||!today||isNaN(d);
+ $('lt').innerHTML=`<h2>Latest</h2><span class="mut">Last checked ${d.toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit'})}${h>14?'. This feed may be out of date.':''}</span><div>${it.map(x=>`<div class="up"><span class="k">${e(x.when)}</span><div><span class="v">${e(x.status)}</span>${e(x.text)} <a class="mut" href="${url(x.url)}">${e(x.source)}</a></div></div>`).join('')}</div>`;
+}
+function invs(){
+ const g=iv.intro;if(g)$('gao').innerHTML=`<b>${e(g.n)}</b><p>${e(g.t)} <a href="${url(g.u)}">${e(g.src)}</a></p>`;
+ $('sec').innerHTML=['',...new Set(iv.cases.map(c=>c.sector))].map(x=>`<button data-s="${e(x)}" aria-pressed="${x==sc}">${e(x||'All sectors')}</button>`).join('');
+ $('ig').innerHTML=iv.cases.filter(c=>!sc||c.sector==sc).map(s=>`<a class="card" href="#${e(s.id)}">${img(s,1)}<div><p class="k">${e(s.sector)}</p><h2>${e(s.headline)}</h2><span class="v">${e(s.status)}</span><p class="mut">${e(s.summary)}</p></div></a>`).join('')||'<p>Investigations could not be loaded. Close the page and open it again.</p>';
+}
+const mins=s=>{const n=[s.headline,s.summary,...s.facts,s.left,s.right,s.bottom,s.note,...s.claims.flatMap(c=>[c.claim,c.verdict,c.why]),...(s.money||[]).flatMap(m=>[m.n,m.t]),...(s.timeline||[]).flatMap(m=>[m.when,m.what])].join(' ').split(/\s+/).length;return Math.max(1,Math.ceil(n/200))+' min read'};
+function story(s){
+ $('one').innerHTML=`<p><a href="#${s.sector?'investigations':'home'}">${s.sector?'Back to investigations':'Back to all stories'}</a></p><p class="k" style="margin-top:18px">${s.sector?e(s.sector)+' · '+e(s.status):(PL[s.place]||'')+' · '+e(s.topic)} · ${mins(s)}</p><h1>${e(s.headline)}</h1><p>${e(s.summary)}</p>${img(s)}<p class="mut" style="margin-top:6px">${e(s.photo.credit)}</p>
+ ${s.money?`<div class="mon">${s.money.map(m=>`<div><b>${e(m.n)}</b><span class="mut">${e(m.t)}</span></div>`).join('')}</div>`:''}${s.timeline?`<h2>How it began and how it ended</h2>${s.timeline.map(t=>`<div class="tl"><b>${e(t.when)}</b><span>${e(t.what)}</span></div>`).join('')}`:''}
+ <h2>What is confirmed</h2><ul>${s.facts.map(f=>`<li>${e(f)}</li>`).join('')}</ul>${s.note?`<p style="margin-top:12px"><strong>Please note:</strong> ${e(s.note)}</p>`:''}${(s.links||[]).map(l=>`<p style="margin-top:8px"><a href="${url(l.u)}">${e(l.t)}</a></p>`).join('')}
+ ${s.claims.length?`<h2>Claims we checked</h2>${s.claims.map(c=>`<div class="cl"><b>${e(c.claim)}</b><span class="v ${/False|Contradicted/.test(c.verdict)?'x':''}">${e(c.verdict)}</span><p>${e(c.why)}</p></div>`).join('')}`:''}
+ ${s.left||s.right?`<h2>How each side told it</h2><div class="lr"><div><h3 style="color:var(--L)">Left-leaning coverage</h3><p>${e(s.left)}</p></div><div><h3 style="color:var(--R)">Right-leaning coverage</h3><p>${e(s.right)}</p></div></div>`:''}
+ <div class="bot"><h2>What the evidence supports</h2><p>${e(s.bottom)}</p></div>
+ ${watch(s)}<h2>Sources</h2><div class="src">${s.sources.map(x=>`<div><a href="${url(x.url)}">${e(x.name)}</a> <span class="mut">${LN[x.lean]||''}, ${x.read?'article checked':'search excerpt only'}</span></div>`).join('')}</div>`;
+}
+const SG=['Filed','Hearing','House vote','Senate vote','Governor','Law'],SU=['Filed','Hearing','House vote','Senate vote','President','Law'];
+const bar=(b,n)=>b.stage<0?'':`<div class="st" role="img" aria-label="Stage ${b.stage+1} of 6: ${(b.scope=='U.S.'?SU:SG)[b.stage]}">${SG.map((x,i)=>`<i class="${i<=b.stage?'on':''}"></i>`).join('')}${n?(b.scope=='U.S.'?SU:SG).map((x,i)=>`<span class="${i==b.stage?'on':''}">${x}</span>`).join(''):''}</div>`;
+let bt='',bq='';
+function blist(){$('bg').innerHTML=bi.bills.filter(b=>(!bt||b.topic==bt)&&(!bq||JSON.stringify(b).toLowerCase().includes(bq))).map(b=>`<a class="bill" href="#${e(b.id)}"><div><p class="k">${e(b.scope)} · ${e(b.topic)}</p><h3>${e(b.title)}</h3><p>${e((b.easy||{}).what||b.short)}</p></div><div>${bar(b)}<p class="mut">${e(b.status)}</p></div></a>`).join('')||'<p style="padding:20px 0">Nothing matches. Try another topic or word.</p>'}
+function bills(){
+ if(!bi.bills.length){$('bg').innerHTML='<p>The bills could not be loaded. Close the page and open it again.</p>';return}
+ $('bd').innerHTML=bi.dates.map(d=>`<div><b>${e(d[0])}</b><span class="mut">${e(d[1])}</span></div>`).join('');$('bp').textContent=bi.power+' Last checked '+bi.updated+'.';
+ if(!$('bs').innerHTML)$('bs').innerHTML=['',...new Set(bi.bills.map(b=>b.topic))].map(x=>`<button data-b="${e(x)}" aria-pressed="${x==bt}">${e(x||'All topics')}</button>`).join('')+'<input type="search" id="bqi" placeholder="Search bills" aria-label="Search bills">';
+ blist()}
+const ul=a=>`<ul>${a.map(f=>`<li>${e(f)}</li>`).join('')}</ul>`;
+function billp(b){const z=b.easy||{what:b.short,points:b.does.slice(0,3),yes:b.yes,no:b.no,vote:b.vote};
+ $('one').innerHTML=`<p><a href="#bills">Back to bills and laws</a></p><p class="k" style="margin-top:18px">${e(b.scope)} · ${e(b.topic)}</p><h1>${e(b.title)}</h1><p class="what">${e(z.what)}</p>
+ <h2>What to know</h2>${ul(z.points)}
+ <div class="lr yn"><div><h3>Why some people want it</h3><p>${e(z.yes)}</p></div><div><h3>Why some people don’t</h3><p>${e(z.no)}</p></div></div>
+ <h2>Is it the law yet?</h2><div class="big">${bar(b,1)}</div><p>${e(b.status)}</p>
+ <div class="act"><h2>Do I get to vote on it?</h2><p>${e(z.vote)}</p><p><a href="https://wrm.capitol.texas.gov/home">Find your lawmakers</a></p></div>
+ ${b.claims.length?`<h2>Heard this?</h2>${b.claims.map(c=>`<div class="cl"><b>${e(c.claim)}</b><span class="v ${/False|Contradicted/.test(c.verdict)?'x':''}">${e(c.verdict)}</span><p>${e(c.why)}</p></div>`).join('')}`:''}
+ <details class="more"><summary>More details and sources</summary>
+ <p class="mut">${e(b.num)}${b.by?`. Filed by ${e(b.by)}`:''}${b.eff?`. Takes effect: ${e(b.eff)}`:''}</p>
+ <h2>The full rundown</h2>${ul(b.does)}${b.nott.length?`<h2>What it does not do</h2>${ul(b.nott)}`:''}<h2>Who it affects</h2><p>${e(b.who)}</p><h2>How it works now</h2><p>${e(b.now)}</p>
+ <h2>The longer case on each side</h2><div class="lr"><p>${e(b.yes)}</p><p>${e(b.no)}</p></div>${b.note?`<p style="margin-top:20px"><strong>Please note:</strong> ${e(b.note)}</p>`:''}${b.track.map(l=>`<p style="margin-top:10px"><a href="${url(l.u)}">${e(l.t)}</a></p>`).join('')}
+ <h2>Sources</h2><div class="src">${b.sources.map(x=>`<div><a href="${url(x.url)}">${e(x.name)}</a> <span class="mut">${LN[x.lean]||''}, ${x.read?'read for this page':'search excerpt only'}</span></div>`).join('')}</div></details>`}
+function route(){const k=location.hash.slice(1),b=bi.bills.find(x=>x.id==k),c=iv.cases.find(x=>x.id==k),s=c||ed.stories.find(x=>x.id==k),n=k=='investigations',l=k=='bills',t=b||l?'tb':c||n?'ti':'tn';$('one').hidden=!s&&!b;$('inv').hidden=!n;$('bl').hidden=!l;$('list').hidden=$('bar').hidden=!!s||n||l||!!b;$('dl').hidden=t!='tn';['tn','tb','ti'].forEach(x=>x==t?$(x).setAttribute('aria-current','page'):$(x).removeAttribute('aria-current'));if(n)invs();if(l)bills();if(b)billp(b);else if(s)story(s);scrollTo(0,0)}
+async function load(d){
+ try{const r=await fetch('editions/'+d+'.json');if(!r.ok)throw 0;ed=await r.json();
+ $('stamp').textContent=nice(ed.date)+'. Updated '+ed.updated+'.';
+ $('topic').innerHTML='<option value="">Every topic</option>'+[...new Set(ed.stories.map(s=>s.topic))].sort().map(t=>`<option>${e(t)}</option>`).join('');list();route()}
+ catch{$('stamp').textContent='This edition could not be loaded. Close the page and open it again.'}
+}
+$('bar').onclick=v=>{const b=v.target.closest('[data-p]');if(!b)return;place=b.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x==b));list()};
+$('q').oninput=$('topic').onchange=list;$('day').onchange=()=>{location.hash='home';load($('day').value)};addEventListener('hashchange',route);
+$('sec').onclick=v=>{const b=v.target.closest('[data-s]');if(b){sc=b.dataset.s;invs()}};
+fetch('latest.json').then(r=>r.json()).then(j=>{lt=j;late()}).catch(()=>{});
+$('bs').onclick=v=>{const b=v.target.closest('[data-b]');if(!b)return;bt=b.dataset.b;document.querySelectorAll('[data-b]').forEach(x=>x.setAttribute('aria-pressed',x==b));blist()};
+$('bs').oninput=v=>{bq=v.target.value.trim().toLowerCase();blist()};
+fetch('bills/index.json').then(r=>r.json()).then(j=>{bi=j;route()}).catch(()=>{});
+fetch('investigations/index.json').then(r=>r.json()).then(j=>{iv=j;route()}).catch(()=>{});
+fetch('editions/index.json').then(r=>r.json()).then(a=>{$('day').innerHTML=a.map(d=>`<option value="${e(d)}">${e(nice(d))}</option>`).join('');load(a[0])}).catch(()=>{$('stamp').textContent='The news could not be loaded. Close the page and open it again.'});
+}
+</script></body></html>

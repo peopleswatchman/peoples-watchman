@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-22T10:41:00-06:00",
+ "items": [
+  {
+   "when": "Today, 7:00 a.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "FOX 4 reports Lake Dallas police are investigating apparent human remains found near the Denton Katy Trail. Police ask people to avoid the area.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/apparent-human-remains-found-near-denton-katy-trail"
+  },
+  {
+   "when": "Today, 6:33 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "Dallas–Fort Worth is at level 2 of 5 for severe storms this evening. Hail and damaging wind are the main threats, and the tornado risk is low but not zero.",
+   "source": "CBS Texas",
+   "url": "https://www.cbsnews.com/texas/news/north-texas-fawd-storms-12-22-2026/"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Developing",
+   "text": "Unnamed U.S. officials told several news outlets that U.S. forces carried out a strike in Iraq. The U.S. military has made no public statement.",
+   "source": "The Defense Post and others",
+   "url": "https://thedefensepost.com/2026/12/22/iran-us-patriot-kuwait/"
+  },
+  {
+   "when": "Monday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Congress passed a bill tightening export rules on advanced computer chips. The House approved it 331–0, and it now goes to President Trump.",
+   "source": "DrydenWire",
+   "url": "https://drydenwire.com/news/morning-headlines-tuesday-dec-22-2026"
+  },
+  {
+   "when": "Monday",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Gov. Abbott called a special election for Texas House District 93 in Tarrant County for Feb. 2. The November winner, Democrat Ericka Lomick, was ruled ineligible over a 2011 federal fraud conviction.",
+   "source": "Governor’s press office",
+   "url": "https://x.com/GovAbbottPress/status/2135133846181990658"
+  }
+ ]
+}
