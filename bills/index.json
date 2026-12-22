@@ -1096,6 +1096,68 @@
    }
   },
   {
+   "id": "us-farm-bill",
+   "num": "H.R. 11270",
+   "topic": "Farms and food",
+   "title": "What is in the new farm bill?",
+   "short": "It sets the rules for farm help and food stamps (SNAP) for five years.",
+   "does": [
+    "States get two more years, until October 2029, before they must pay part of food stamp costs.",
+    "Gas with more ethanol, called E15, could be sold all year.",
+    "It does not undo the stricter food stamp work rules passed in 2025."
+   ],
+   "who": "Farmers, ranchers, people who use food stamps, and states.",
+   "now": "The last full farm bill passed in 2018 and has been extended since.",
+   "yes": "Farmers can plan ahead, and states get time before the new food stamp costs hit.",
+   "no": "Some say it leaves too many food stamp cuts in place. A few Republican senators voted no.",
+   "sources": [
+    {
+     "name": "National Association of Counties",
+     "url": "https://www.naco.org/news/congress-passes-bipartisan-farm-bill-key-county-wins-heads-presidents-desk",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Mid-West Farm Report",
+     "url": "https://www.midwestfarmreport.com/2026/12/18/farm-bill-awaits-trumps-signature/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Legis1",
+     "url": "https://legis1.com/news/farm-bill-senate-passes-delays-snap-cuts-two",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Different dates, once signed",
+   "stage": 4,
+   "status": "Passed. Waiting for the president to sign.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Congress has voted. The House vote was 376–43 and the Senate vote was 88–9.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It sets the rules for farm help and food stamps (SNAP) for five years.",
+    "points": [
+     "States get two more years, until October 2029, before they must pay part of food stamp costs.",
+     "Gas with more ethanol, called E15, could be sold all year.",
+     "It does not undo the stricter food stamp work rules passed in 2025."
+    ],
+    "yes": "Farmers can plan ahead, and states get time before the new food stamp costs hit.",
+    "no": "Some say it leaves too many food stamp cuts in place. A few Republican senators voted no.",
+    "vote": "No. Congress already voted yes."
+   }
+  },
+  {
    "id": "us-health-bill",
    "num": "Health Care Extenders and Improvement Act",
    "topic": "Health",
@@ -1157,6 +1219,741 @@
     "no": "Some say it should do more to cut drug costs.",
     "vote": "No. Congress already voted yes."
    }
+  },
+  {
+   "id": "us-fisa",
+   "num": "Spying program extension (FISA)",
+   "topic": "Privacy",
+   "title": "Can the government search your messages without a warrant?",
+   "short": "It keeps a spying program going until June 17, 2027. The program targets foreigners overseas, but it can also pick up messages from Americans who talk to them.",
+   "does": [
+    "The FBI would still not need a warrant to search for Americans’ messages in what was collected.",
+    "The government would have to release a secret court ruling about the program.",
+    "The next Congress will have to decide what to do by June."
+   ],
+   "who": "Anyone who calls, texts or emails people in other countries.",
+   "now": "The law behind the program ran out in June, but spying went on under court orders already in place.",
+   "yes": "Supporters say it has stopped terrorist attacks.",
+   "no": "Critics in both parties say searching Americans’ messages should take a warrant.",
+   "sources": [
+    {
+     "name": "Military.com",
+     "url": "https://www.military.com/senate-passes-fisa-extension-without-new-warrant-requirements",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/12/20/senate-passes-extension-of-warrantless-spying-tool/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Until June 17, 2027, once signed",
+   "stage": 4,
+   "status": "Passed. Waiting for the president to sign.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Congress has voted. The House vote was 333–88 and the Senate vote was 73–25.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It keeps a spying program going until June 17, 2027. The program targets foreigners overseas, but it can also pick up messages from Americans who talk to them.",
+    "points": [
+     "The FBI would still not need a warrant to search for Americans’ messages in what was collected.",
+     "The government would have to release a secret court ruling about the program.",
+     "The next Congress will have to decide what to do by June."
+    ],
+    "yes": "Supporters say it has stopped terrorist attacks.",
+    "no": "Critics in both parties say searching Americans’ messages should take a warrant.",
+    "vote": "No. Congress already voted yes."
+   }
+  },
+  {
+   "id": "us-college-sports",
+   "num": "S. 4668",
+   "topic": "Sports",
+   "title": "What would change in college sports?",
+   "short": "It would set one national set of rules for college athletes on pay, transfers and how long they can play.",
+   "does": [
+    "Athletes could switch schools once without sitting out. After that, most would sit out a year.",
+    "It limits how much schools can pay athletes.",
+    "It protects the NCAA from many lawsuits over its rules."
+   ],
+   "who": "College athletes, schools, coaches and fans.",
+   "now": "Rules now differ from state to state, and many are being fought in court.",
+   "yes": "Supporters say it brings order and protects smaller sports.",
+   "no": "Critics say it limits what players can earn but does not limit pay for coaches.",
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/senate/4840697/senate-protect-college-sports-act/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-sports/articles/protect-college-sports-act-explained-015001787.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Some parts right after it is signed",
+   "stage": 4,
+   "status": "Passed. Waiting for the president to sign.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Congress has voted. The House vote was 218–205 and the Senate vote was 71–27.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It would set one national set of rules for college athletes on pay, transfers and how long they can play.",
+    "points": [
+     "Athletes could switch schools once without sitting out. After that, most would sit out a year.",
+     "It limits how much schools can pay athletes.",
+     "It protects the NCAA from many lawsuits over its rules."
+    ],
+    "yes": "Supporters say it brings order and protects smaller sports.",
+    "no": "Critics say it limits what players can earn but does not limit pay for coaches.",
+    "vote": "No. Congress already voted yes."
+   }
+  },
+  {
+   "id": "us-ai-chips",
+   "num": "S. 6088",
+   "topic": "Technology",
+   "title": "Should the U.S. limit selling AI chips to China?",
+   "short": "It would write into law strict limits on selling the most powerful American computer chips to China and some other countries.",
+   "does": [
+    "The most advanced AI chips could not be sold to companies in China.",
+    "Some less advanced chips could be sold after Congress gets 15 days’ notice.",
+    "Fines for breaking the rules would go up to as much as $1.2 million, or four times what the chips sold for."
+   ],
+   "who": "Chip makers such as Nvidia, and companies that use AI chips.",
+   "now": "The administration sets these limits now and can change them without Congress.",
+   "yes": "Supporters say it keeps powerful technology away from China’s military.",
+   "no": "Chip makers have fought limits like these, saying they cost American companies sales.",
+   "sources": [
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/congress-just-voted-331-0-to-track-exported-ai-chips/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "CloudNews",
+     "url": "https://cloudnews.tech/us-senate-passes-s6088-chip-export-control-package-nvidia-asml/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Capitol Wire",
+     "url": "https://www.thecapitolwire.com/bills/s-6088-export-controls-modernization-act.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "Sen. Tom Cotton, Republican",
+   "eff": "Different dates, once signed",
+   "stage": 4,
+   "status": "Passed. Waiting for the president to sign.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Congress has voted. The House vote was 331–0, and no senator objected.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It would write into law strict limits on selling the most powerful American computer chips to China and some other countries.",
+    "points": [
+     "The most advanced AI chips could not be sold to companies in China.",
+     "Some less advanced chips could be sold after Congress gets 15 days’ notice.",
+     "Fines for breaking the rules would go up to as much as $1.2 million, or four times what the chips sold for."
+    ],
+    "yes": "Supporters say it keeps powerful technology away from China’s military.",
+    "no": "Chip makers have fought limits like these, saying they cost American companies sales.",
+    "vote": "No. Congress already voted yes."
+   }
+  },
+  {
+   "id": "us-funding",
+   "num": "H.R. 1520",
+   "topic": "Government money",
+   "title": "Will the government shut down?",
+   "short": "Not right now. This law pays for most of the government through March 19, 2027.",
+   "does": [
+    "Congress has to pass more money by March 19, or parts of the government could shut down.",
+    "Veterans programs and military construction are paid for through September.",
+    "Most other agencies keep about the same money as last year."
+   ],
+   "who": "Federal workers, troops, veterans and anyone who uses federal services.",
+   "now": "Congress has passed only 2 of its 12 yearly spending bills.",
+   "yes": "It kept the government open and gave Congress more time.",
+   "no": "Critics say Congress keeps putting off the hard choices about spending.",
+   "sources": [
+    {
+     "name": "Committee for a Responsible Federal Budget",
+     "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Dec. 12, 2026",
+   "stage": 5,
+   "status": "This is the law now.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. It passed 344–74 in the House and 82–14 in the Senate.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Not right now. This law pays for most of the government through March 19, 2027.",
+    "points": [
+     "Congress has to pass more money by March 19, or parts of the government could shut down.",
+     "Veterans programs and military construction are paid for through September.",
+     "Most other agencies keep about the same money as last year."
+    ],
+    "yes": "It kept the government open and gave Congress more time.",
+    "no": "Critics say Congress keeps putting off the hard choices about spending.",
+    "vote": "No. It is already the law."
+   }
+  },
+  {
+   "id": "us-housing",
+   "num": "H.R. 6644",
+   "topic": "Housing",
+   "title": "Can big investors still buy up houses?",
+   "short": "The largest ones mostly can’t. Starting in January, companies that own 350 or more houses are barred from buying most single-family homes.",
+   "does": [
+    "They do not have to sell the homes they already own.",
+    "There are exceptions, such as building new homes to rent.",
+    "It also makes factory-built homes easier to build and finance."
+   ],
+   "who": "Home buyers, renters, and big companies that own houses.",
+   "now": "Until this law, there was no federal limit on how many houses a company could buy.",
+   "yes": "Supporters say families should not have to outbid big companies for a home.",
+   "no": "Some experts say it won’t fix high prices, because there are still too few homes.",
+   "sources": [
+    {
+     "name": "Latham & Watkins, law firm",
+     "url": "https://www.lw.com/en/insights/21st-century-road-to-housing-act-becomes-law",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/issue-brief/inside-the-deal-whats-in-the-final-21st-century-road-to-housing-act/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/a-rare-bipartisan-housing-bill-just-became-law-but-americans-will-still-struggle-with-affordability-287286",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Jan. 7, 2027",
+   "stage": 5,
+   "status": "This is the law now. It starts Jan. 7, 2027.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. It passed 358–32 in the House and 85–5 in the Senate. The president did not sign it, but it became law without his signature.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "The largest ones mostly can’t. Starting in January, companies that own 350 or more houses are barred from buying most single-family homes.",
+    "points": [
+     "They do not have to sell the homes they already own.",
+     "There are exceptions, such as building new homes to rent.",
+     "It also makes factory-built homes easier to build and finance."
+    ],
+    "yes": "Supporters say families should not have to outbid big companies for a home.",
+    "no": "Some experts say it won’t fix high prices, because there are still too few homes.",
+    "vote": "No. It is already the law."
+   }
+  },
+  {
+   "id": "us-ice-money",
+   "num": "Secure America Act",
+   "topic": "Immigration",
+   "title": "How much money did ICE and the Border Patrol get?",
+   "short": "This law gives immigration agencies about $70 billion to spend through September 2029.",
+   "does": [
+    "About $38.5 billion goes to ICE, the agency that arrests and deports people.",
+    "More than $22 billion goes to border agencies.",
+    "It did not add the new limits on ICE that Democrats wanted."
+   ],
+   "who": "Immigrants, border communities, and local police who work with ICE.",
+   "now": "The money was approved ahead of time, so the next Congress cannot easily cut it off.",
+   "yes": "Supporters say it pays for border security and removing people who are here illegally.",
+   "no": "Critics say it gives ICE too much money with too few rules.",
+   "sources": [
+    {
+     "name": "The Epoch Times",
+     "url": "https://www.theepochtimes.com/us/trump-signs-70-billion-bill-to-fund-ice-border-patrol-for-3-years-6045913",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-70-billion-secure-181750461.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Polialert",
+     "url": "https://www.polialert.com/political-news/trump-signs-70-billion-immigration-funding-bill-boosting-ice-and-border-patrol-through-2029/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "June 10, 2026",
+   "stage": 5,
+   "status": "This is the law now.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. It passed 214–212 in the House and 52–47 in the Senate.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "This law gives immigration agencies about $70 billion to spend through September 2029.",
+    "points": [
+     "About $38.5 billion goes to ICE, the agency that arrests and deports people.",
+     "More than $22 billion goes to border agencies.",
+     "It did not add the new limits on ICE that Democrats wanted."
+    ],
+    "yes": "Supporters say it pays for border security and removing people who are here illegally.",
+    "no": "Critics say it gives ICE too much money with too few rules.",
+    "vote": "No. It is already the law."
+   }
+  },
+  {
+   "id": "us-permits",
+   "num": "H.R. 2347",
+   "topic": "Energy",
+   "title": "What is the new law on power lines, pipelines and energy projects?",
+   "short": "It speeds up federal approval for big building projects such as power lines, pipelines, and wind and solar farms.",
+   "does": [
+    "It sets deadlines for how long environmental reviews can take.",
+    "Some upgrades to existing power and gas lines can skip a full review.",
+    "It covers both clean energy and oil and gas."
+   ],
+   "who": "People who live near big projects, energy companies and anyone who pays a power bill.",
+   "now": "Before this law, reviews could take years.",
+   "yes": "Supporters say faster building means more power and lower bills.",
+   "no": "Critics say it weakens protections for land, wildlife and tribes, and gives neighbors less say.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Dec. 3, 2026",
+   "stage": 5,
+   "status": "This is the law now.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "Its full name is the Bipartisan American Affordability and Jobs Act.",
+   "vote": "No. The House vote was 249–176. The president signed it Dec. 3.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It speeds up federal approval for big building projects such as power lines, pipelines, and wind and solar farms.",
+    "points": [
+     "It sets deadlines for how long environmental reviews can take.",
+     "Some upgrades to existing power and gas lines can skip a full review.",
+     "It covers both clean energy and oil and gas."
+    ],
+    "yes": "Supporters say faster building means more power and lower bills.",
+    "no": "Critics say it weakens protections for land, wildlife and tribes, and gives neighbors less say.",
+    "vote": "No. It is already the law."
+   }
+  },
+  {
+   "id": "us-epstein",
+   "num": "H.R. 185",
+   "topic": "Open records",
+   "title": "What does the new Epstein files law do?",
+   "short": "It lets victims, state attorneys general and members of Congress sue the government if it holds back Epstein files.",
+   "does": [
+    "It adds to a 2025 law that told the Justice Department to release the files.",
+    "The president vetoed it on Dec. 16.",
+    "Congress voted it into law anyway the next day."
+   ],
+   "who": "Victims of Jeffrey Epstein, and anyone who wants the records made public.",
+   "now": "The Justice Department missed the deadline in the first law to release everything.",
+   "yes": "Supporters say the first law was not being followed and needed teeth.",
+   "no": "President Trump called it unconstitutional and a waste of the Justice Department’s time.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Daily Caller",
+     "url": "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/17/Trump-vetos-Jeffrey-Epstein-bill/3151797485893",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Dec. 17, 2026",
+   "stage": 5,
+   "status": "This is the law now.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "Its name is the Epstein Files Transparency Act II.",
+   "vote": "No. To beat the veto, the House voted 415–5 and the Senate voted 98–1.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It lets victims, state attorneys general and members of Congress sue the government if it holds back Epstein files.",
+    "points": [
+     "It adds to a 2025 law that told the Justice Department to release the files.",
+     "The president vetoed it on Dec. 16.",
+     "Congress voted it into law anyway the next day."
+    ],
+    "yes": "Supporters say the first law was not being followed and needed teeth.",
+    "no": "President Trump called it unconstitutional and a waste of the Justice Department’s time.",
+    "vote": "No. It is already the law."
+   }
+  },
+  {
+   "id": "us-troop-pay",
+   "num": "S. 4784",
+   "topic": "Military",
+   "title": "Will troops get a bigger raise?",
+   "short": "Not from this bill for now. The yearly defense bill was blocked in the Senate on Dec. 20.",
+   "does": [
+    "It would have allowed raises of up to 6% for most troops and 5% for higher officers.",
+    "Without it, troops could get the regular 3.6% raise in January, unless the president’s own plan goes ahead.",
+    "It is the first time in 65 years that Congress did not finish this bill on time."
+   ],
+   "who": "Service members and their families.",
+   "now": "The defense bill sets military rules and pay each year.",
+   "yes": "Supporters say troops and the military need it now.",
+   "no": "Many Democrats voted no because they wanted limits on the war with Iran.",
+   "sources": [
+    {
+     "name": "Military.com, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/2027-military-pay-raises-defense-192430952.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Fiscal Times",
+     "url": "https://www.thefiscaltimes.com/2026/12/21/119th-Congress-Closes-Out-Messy-Lame-Duck-Session",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Military.com pay charts",
+     "url": "https://www.military.com/benefits/military-pay/charts/proposed-pay-charts.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": 2,
+   "status": "Blocked in the Senate. It moves to the new Congress.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. The Senate vote was 56–42, and it needed 60.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Not from this bill for now. The yearly defense bill was blocked in the Senate on Dec. 20.",
+    "points": [
+     "It would have allowed raises of up to 6% for most troops and 5% for higher officers.",
+     "Without it, troops could get the regular 3.6% raise in January, unless the president’s own plan goes ahead.",
+     "It is the first time in 65 years that Congress did not finish this bill on time."
+    ],
+    "yes": "Supporters say troops and the military need it now.",
+    "no": "Many Democrats voted no because they wanted limits on the war with Iran.",
+    "vote": "No, but a new Congress starts Jan. 3. You can tell your U.S. representative and senators what you think."
+   }
+  },
+  {
+   "id": "us-save-act",
+   "num": "S. 1383",
+   "topic": "Voting",
+   "title": "Should you have to prove you are a citizen to register to vote?",
+   "short": "The SAVE America Act would make people show papers proving they are citizens to register, and show ID to vote.",
+   "does": [
+    "The House passed it in February.",
+    "It failed in the Senate in June.",
+    "Voting by noncitizens in federal elections is already illegal."
+   ],
+   "who": "Anyone who registers to vote or moves and has to register again.",
+   "now": "You now swear under penalty of law that you are a citizen when you register.",
+   "yes": "Supporters say it makes sure only citizens vote.",
+   "no": "Critics say many citizens do not have a passport or birth certificate handy and could be blocked.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/06/04/nx-s1-5751145/save-act-senate-vote-trump",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Rep. Chip Roy, the sponsor",
+     "url": "https://roy.house.gov/sites/evo-subsites/roy.house.gov/files/evo-media-document/save-america-senate.pdf",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Vote.org",
+     "url": "https://www.vote.org/save-act/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "by": "Rep. Chip Roy of Texas, Republican",
+   "eff": "",
+   "stage": 2,
+   "status": "Did not pass. It has to start over in January.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Members of Congress vote on this.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "The SAVE America Act would make people show papers proving they are citizens to register, and show ID to vote.",
+    "points": [
+     "The House passed it in February.",
+     "It failed in the Senate in June.",
+     "Voting by noncitizens in federal elections is already illegal."
+    ],
+    "yes": "Supporters say it makes sure only citizens vote.",
+    "no": "Critics say many citizens do not have a passport or birth certificate handy and could be blocked.",
+    "vote": "No, but a new Congress starts Jan. 3. You can tell your U.S. representative and senators what you think."
+   }
+  },
+  {
+   "id": "us-carry",
+   "num": "H.R. 38",
+   "topic": "Guns",
+   "title": "Should your gun permit work in every state?",
+   "short": "It would make every state that allows hidden carry honor a permit from another state.",
+   "does": [
+    "If you can legally carry in Texas, you could carry in other states too.",
+    "You would still have to follow each state’s rules on where guns are allowed.",
+    "It passed a House committee in 2025 but never got a full House vote."
+   ],
+   "who": "Gun owners who travel, and states with stricter permit rules.",
+   "now": "Each state decides which other states’ permits it accepts.",
+   "yes": "Supporters say a right should not stop at the state line, like a driver’s license.",
+   "no": "Critics say it would force states to accept weaker rules from other states.",
+   "sources": [
+    {
+     "name": "Congress.gov",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/38",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "Minuteman University",
+     "url": "https://minutemanuniversity.com/resources/carrying-guns/concealed-carry-reciprocity/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Richard Hudson, Republican",
+   "eff": "",
+   "stage": 1,
+   "status": "Did not pass. It has to start over in January.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Members of Congress vote on this.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It would make every state that allows hidden carry honor a permit from another state.",
+    "points": [
+     "If you can legally carry in Texas, you could carry in other states too.",
+     "You would still have to follow each state’s rules on where guns are allowed.",
+     "It passed a House committee in 2025 but never got a full House vote."
+    ],
+    "yes": "Supporters say a right should not stop at the state line, like a driver’s license.",
+    "no": "Critics say it would force states to accept weaker rules from other states.",
+    "vote": "No, but a new Congress starts Jan. 3. You can tell your U.S. representative and senators what you think."
+   }
+  },
+  {
+   "id": "us-dreamers",
+   "num": "H.R. 1589",
+   "topic": "Immigration",
+   "title": "Should people brought here as children be able to stay?",
+   "short": "It would give people who were brought here illegally as children, often called Dreamers, a way to stay and become citizens.",
+   "does": [
+    "It never got a vote in this Congress.",
+    "A push to force a vote fell one signature short, with 217 of the 218 needed.",
+    "Democrats, who will run the House in January, say they will bring it back early."
+   ],
+   "who": "People who came here as children without papers, and their families and employers.",
+   "now": "Some have short-term protection through a program called DACA, but not a way to become citizens.",
+   "yes": "Supporters say they grew up here and did not choose to break the law.",
+   "no": "Critics say it rewards breaking the law and could draw more people to come.",
+   "sources": [
+    {
+     "name": "Immigration Analytics",
+     "url": "https://immigration-analytics.com/2026/12/22/119th-congress-immigration-bills-expire/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": 0,
+   "status": "Did not pass. It has to start over in January.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "Its name is the Dream and Promise Act.",
+   "vote": "No. Members of Congress vote on this.",
+   "track": [
+    {
+     "t": "Look up federal bills at Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "It would give people who were brought here illegally as children, often called Dreamers, a way to stay and become citizens.",
+    "points": [
+     "It never got a vote in this Congress.",
+     "A push to force a vote fell one signature short, with 217 of the 218 needed.",
+     "Democrats, who will run the House in January, say they will bring it back early."
+    ],
+    "yes": "Supporters say they grew up here and did not choose to break the law.",
+    "no": "Critics say it rewards breaking the law and could draw more people to come.",
+    "vote": "No, but a new Congress starts Jan. 3. You can tell your U.S. representative and senators what you think."
+   }
   }
+ ],
+ "fed": "These are federal bills, so they cover the whole country. This Congress ends Jan. 3, 2027. Any bill that has not passed by then has to start over. Democrats will run both the House and the Senate in the new Congress.",
+ "feddates": [
+  [
+   "Jan. 3",
+   "A new Congress starts"
+  ],
+  [
+   "Jan. 7",
+   "The new housing law starts"
+  ],
+  [
+   "March 19",
+   "Government money runs out"
+  ]
  ]
 }
