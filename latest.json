@@ -1,13 +1,21 @@
 {
- "checked": "2026-12-22T17:19:11-06:00",
+ "checked": "2026-12-22T17:27:00-06:00",
  "items": [
   {
-   "when": "Today, 1:45 p.m.",
+   "when": "Today, until 9:00 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "A tornado watch covers Houston, Southeast Texas and the Wichita Falls area until 9 p.m. It also covers Cooke and Montague counties, northwest of Dallas–Fort Worth. A watch means tornadoes are possible, so keep your phone alerts on.",
+   "source": "National Weather Service",
+   "url": "https://www.spc.noaa.gov/products/watch/"
+  },
+  {
+   "when": "Tonight",
    "place": "local",
    "status": "Forecast",
-   "text": "As of the 1:45 p.m. forecast, the last one we could verify, the severe storm risk tonight was level 1 of 5 for Dallas and Fort Worth and level 2 for Houston. Large hail, damaging wind and a few tornadoes were possible across the wider storm area. Check the National Weather Service link for updates.",
+   "text": "As of 5:24 p.m., Dallas and Fort Worth were not in the tornado watch. Their storm risk was level 1 of 5, with a 40% chance of rain tonight. A wind advisory starts at 3 a.m. Wednesday, with gusts up to 40 mph.",
    "source": "National Weather Service",
-   "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-96.8"
   },
   {
    "when": "Today",

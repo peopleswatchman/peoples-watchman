@@ -157,6 +157,7 @@
     "credit": "File photo of a 2019 storm near Needmore, Texas: Raychel Sanner, CC BY-SA 4.0, via Wikimedia Commons"
    },
    "facts": [
+    "A tornado watch covers Houston, Southeast Texas and the Wichita Falls area until 9 p.m. Tuesday. As of 5:24 p.m., it did not include Dallas or Fort Worth.",
     "As of 1:45 p.m. Tuesday, the storm risk is level 2 of 5 around Houston. It is level 1 for Dallas, Fort Worth, Austin and San Antonio.",
     "The main storms are expected this evening and overnight, reaching Houston before dawn Wednesday.",
     "The Panhandle could get 1 to 2 inches of snow, mostly along and north of I-40, with more in spots.",
@@ -181,6 +182,12 @@
      "read": true
     },
     {
+     "name": "National Weather Service: current watches",
+     "url": "https://www.spc.noaa.gov/products/watch/",
+     "lean": "official",
+     "read": true
+    },
+    {
      "name": "Texas Storm Chasers",
      "url": "https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-21-tuesday-storms-christmas-freeze/",
      "lean": "center",
@@ -199,7 +206,7 @@
      "read": false
     }
    ],
-   "note": "Updated Tuesday afternoon. This story first said DFW was at level 2. The federal Storm Prediction Center has since lowered it to level 1."
+   "note": "Updated Tuesday at 5:27 p.m. to add the tornado watch. This story first said DFW was at level 2. The federal Storm Prediction Center has since lowered it to level 1."
   },
   {
    "id": "house-district-93",
