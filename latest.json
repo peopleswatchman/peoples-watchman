@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T13:15:04-06:00",
+ "checked": "2026-12-22T15:14:04-06:00",
  "items": [
   {
    "when": "Today, 9:43 a.m.",
@@ -8,6 +8,14 @@
    "text": "Fort Worth police charged a 39-year-old man with murder after a Dec. 17 fight and shooting on Hatcher Street that killed a 36-year-old man. Police believe it was an isolated incident.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight"
+  },
+  {
+   "when": "Today, 9:00 a.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "U.S. consumer confidence fell in December, according to the Conference Board’s monthly survey. Its index dropped 10.2 points to 92.2, from 102.4 in November.",
+   "source": "The Conference Board via PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
   },
   {
    "when": "This morning",
@@ -34,14 +42,6 @@
    "url": "https://www.fox4news.com/news/apparent-human-remains-found-near-denton-katy-trail"
   },
   {
-   "when": "Today, 6:33 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "Severe storms are possible in Dallas–Fort Worth this evening, CBS Texas forecasters say. Hail and damaging wind are the main threats, and the tornado risk is low but not zero.",
-   "source": "CBS Texas",
-   "url": "https://www.cbsnews.com/texas/news/north-texas-fawd-storms-12-22-2026/"
-  },
-  {
    "when": "This morning",
    "place": "world",
    "status": "Developing",
@@ -56,6 +56,14 @@
    "text": "Iran’s Revolutionary Guard said it fired missiles at a U.S. Patriot air defense system at Ali Al Salem air base in Kuwait. Kuwait’s army said it was responding to drone and missile threats.",
    "source": "Just Security, citing Reuters",
    "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/"
+  },
+  {
+   "when": "Monday, 4:54 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Attorney General Ken Paxton’s office has asked the Texas Supreme Court to dismiss his lawsuit against Harris County’s legal aid fund for immigrants facing deportation. The motion was filed Friday, days after the state’s lead lawyers on the case withdrew.",
+   "source": "Houston Public Media via TPR",
+   "url": "https://www.tpr.org/government-politics/2026-12-21/texas-ag-ken-paxton-dismisses-lawsuit-targeting-harris-countys-immigrant-legal-aid-program"
   },
   {
    "when": "Monday",
@@ -88,14 +96,6 @@
    "text": "Gov. Abbott called a special election for Texas House District 93 in Tarrant County for Feb. 2. The November winner, Democrat Ericka Lomick, was ruled ineligible over a 2011 federal fraud conviction.",
    "source": "Governor’s press office",
    "url": "https://x.com/GovAbbottPress/status/2135133846181990658"
-  },
-  {
-   "when": "Monday, 12:05 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Gov. Abbott said Texas has cleared its backlog of untested sexual assault kits identified in a 2019 audit. The last 715 tests were finished in October.",
-   "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/21/texas-rape-kit-backlog-cleared/"
   }
  ]
 }
