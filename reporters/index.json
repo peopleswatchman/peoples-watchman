@@ -1,0 +1,98 @@
+{
+ "updated": "December 22, 2026",
+ "people": [
+  {
+   "id": "rep-nick-shirley",
+   "name": "Nick Shirley",
+   "side": "Leans right",
+   "who": "A YouTuber who walks into a place with a camera and asks questions. His 2025 video on Minnesota day cares got national attention. One center he showed later closed. State inspectors visited nine and found children at eight.",
+   "channel": "https://www.youtube.com/@NickShirley",
+   "title": "Inside Canada’s Deadly Billion Dollar Addiction Industry",
+   "kind": "Video, 37 minutes",
+   "date": "Dec. 18, 2026",
+   "u": "https://www.youtube.com/watch?v=1-XqAypPQVw",
+   "says": "He walks through a Vancouver neighborhood hit hard by drugs. He says 194 nonprofits there took $797 million in public money while people kept dying.",
+   "items": [
+    {
+     "claim": "You can walk up to an alley window and get free needles and pipes.",
+     "verdict": "True",
+     "why": "The Western Standard, a conservative Canadian outlet, checked this and says it is accurate."
+    },
+    {
+     "claim": "194 nonprofits in a 1.5-mile area took $797 million.",
+     "verdict": "Needs context",
+     "why": "The numbers are close to a city list. But only about $66.5 million went to groups that work just in that neighborhood. The rest covers groups that work across the city, the province or Canada."
+    },
+    {
+     "claim": "Canada took down the web page he used.",
+     "verdict": "Not supported",
+     "why": "The loan page he appears to have used was still online Dec. 21, and he has not said which address failed."
+    },
+    {
+     "claim": "More than 650,000 people from India became permanent residents since 2020.",
+     "verdict": "True",
+     "why": "Canada’s own count is 655,065 from 2020 through 2025."
+    }
+   ],
+   "other": "Some Canadian lawmakers shared the video and blamed government drug policy. Guy Felicella, who works to help drug users, says it makes money off people’s suffering. Drug deaths in the province are still high, with 1,826 in 2025, but that was down 21% from the year before.",
+   "sources": [
+    {
+     "name": "Western Standard fact check",
+     "url": "https://www.westernstandard.news/bc/fact-checking-nick-shirleys-vancouver-video-what-he-got-right-and-what-he-got-wrong/79726"
+    },
+    {
+     "name": "Castanet: supporters and critics",
+     "url": "https://www.castanet.net/news/Metro-Vancouver/641867/U-S-YouTuber-sparks-debate-over-Vancouver-s-Downtown-Eastside"
+    },
+    {
+     "name": "B.C. government: 2025 drug deaths",
+     "url": "https://news.gov.bc.ca/releases/2026PSSG0011-000138"
+    },
+    {
+     "name": "CBS Minnesota: day care visits",
+     "url": "https://www.cbsnews.com/amp/minnesota/news/minneapolis-day-care-quality-learning-center-closed-after-nick-shirley-video"
+    }
+   ]
+  },
+  {
+   "id": "rep-isaac-saul",
+   "name": "Isaac Saul",
+   "side": "Middle",
+   "who": "He started Tangle, a newsletter that takes one big story a day and shows the best points from the left and the right. Then he gives his own view.",
+   "channel": "https://www.readtangle.com/",
+   "title": "A year-end economic snapshot",
+   "kind": "Article",
+   "date": "December 2026",
+   "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
+   "says": "He looks at prices, jobs and interest rates. He says the signs are mixed and doubts any one decision in Washington will bring prices down soon.",
+   "items": [
+    {
+     "claim": "The Federal Reserve raised interest rates to between 4% and 4.25% on Dec. 9.",
+     "verdict": "True",
+     "why": "Several news reports on the Fed’s announcement give the same numbers. The vote was 12 to 0."
+    },
+    {
+     "claim": "The country lost 6,000 jobs in November.",
+     "verdict": "True",
+     "why": "News reports on the government’s jobs report give the same number, with unemployment at 4%."
+    },
+    {
+     "claim": "No single decision will bring prices down soon.",
+     "verdict": "His opinion",
+     "why": "This is his view of where things are headed, not something that can be checked yet."
+    }
+   ],
+   "other": "Writers on the left blame the Iran war, tariffs and energy costs for high prices. Some on the right say the Fed’s rate increases are holding the economy back.",
+   "sources": [
+    {
+     "name": "Forbes: rates and jobs",
+     "url": "https://forbes.com/sites/danirvine/2026/12/21/fewer-tickets-bigger-box-office-what-avengers-doomsday-tells-the-fed"
+    },
+    {
+     "name": "Tangle’s article",
+     "url": "https://www.readtangle.com/year-end-economic-snapshot-2026/"
+    }
+   ]
+  }
+ ]
+}
