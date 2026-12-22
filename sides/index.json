@@ -1,0 +1,81 @@
+{
+ "updated": "December 22, 2026",
+ "items": [
+  {
+   "id": "side-defense",
+   "date": "2026-12-20",
+   "headline": "The Senate blocks the yearly defense bill",
+   "sum": "The vote was 56–42 on Dec. 20, short of the 60 needed. It is the first time in 65 years that Congress will miss the deadline.",
+   "left": "Common Dreams called it a victory for people against the war with Iran. It said Democrats wanted limits on the war added first. It barely mentioned troop pay.",
+   "right": "Legal Insurrection led with Democrats ending a 65-year streak. It stressed that troops could miss a raise of up to 6% and some bonuses.",
+   "mid": "Both are true. Most Democrats voted no because they wanted limits on the war. That also stalls the bigger raise. The new Congress can take it up in January.",
+   "link": "us-troop-pay",
+   "sources": [
+    [
+     "Common Dreams",
+     "https://www.commondreams.org/news/ndaa-fails-to-clear-senate"
+    ],
+    [
+     "Legal Insurrection",
+     "https://legalinsurrection.com/2026/12/senate-democrats-block-ndaa-end-65-year-streak/"
+    ],
+    [
+     "GV Wire",
+     "https://gvwire.com/2026/12/21/senate-democrats-block-1-15-trillion-defense-bill-over-iran-war/"
+    ]
+   ]
+  },
+  {
+   "id": "side-fema",
+   "date": "2026-12-16",
+   "headline": "The government stops disaster aid to Minnesota",
+   "sum": "FEMA, the federal disaster agency, told its staff in mid-December to stop all aid and grants to the state.",
+   "left": "Minnesota Public Radio led with state leaders who called it wrong and dangerous. It noted that a flooded town is still waiting for help.",
+   "right": "The Daily Signal put “Rampant Fraud” in its headline. It led with the state’s fraud cases, then gave Gov. Tim Walz’s answer.",
+   "mid": "The fraud in Minnesota’s health and food programs is real, with dozens convicted. But the Associated Press and FOX 9 found no public claim of fraud in its disaster aid.",
+   "link": "",
+   "sources": [
+    [
+     "MPR News",
+     "https://www.mprnews.org/story/2026/12/15/federal-emergency-management-agency-halts-disaster-aid-to-minnesota"
+    ],
+    [
+     "The Daily Signal",
+     "https://www.dailysignal.com/2026/12/15/rampant-fraud-trumps-fema-strikes-disaster-funding-in-minnesota-walz-calls-it-madness/"
+    ],
+    [
+     "FOX 9",
+     "https://www.fox9.com/news/gov-walz-blasts-trump-administration-over-fema-freeze-cites-no-evidence-fraud"
+    ],
+    [
+     "CBS Minnesota / Associated Press",
+     "https://www.cbsnews.com/minnesota/news/fema-suspends-minnesota-disaster-aid-trump-administration/"
+    ]
+   ]
+  },
+  {
+   "id": "side-farm",
+   "date": "2026-12-18",
+   "headline": "Congress passes a farm bill that delays a food stamp change",
+   "sum": "It passed 88–9 in the Senate and 376–43 in the House. It now waits for the president.",
+   "left": "Common Dreams said it does nothing for about 6 million people who already lost food stamps after the 2025 law.",
+   "right": "Fox News said it helps farmers but delays a key Republican food stamp reform. It gave space to conservatives who wanted stricter work and citizenship rules.",
+   "mid": "States get two more years, until October 2029, before they must pay part of the cost. The bill does not restore food stamps to anyone who lost them, and the work rules stay.",
+   "link": "us-farm-bill",
+   "sources": [
+    [
+     "Common Dreams",
+     "https://www.commondreams.org/news/farm-bill-snap-cuts"
+    ],
+    [
+     "Fox News story, reposted by News Beep",
+     "https://www.newsbeep.com/844191/"
+    ],
+    [
+     "National Association of Counties",
+     "https://www.naco.org/news/congress-passes-bipartisan-farm-bill-key-county-wins-heads-presidents-desk"
+    ]
+   ]
+  }
+ ]
+}
