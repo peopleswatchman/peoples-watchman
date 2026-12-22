@@ -1,0 +1,30 @@
+{"updated":"December 22, 2026",
+"items":[
+{"d":"2026-11-09","who":"Texas","t":"Lawmakers could start filing bills","x":"This is why you already see bills on this site before anyone has voted."},
+{"d":"2027-01-03","who":"U.S.","t":"The new Congress starts","x":"New members are sworn in. The House picks its Speaker and sets its rules."},
+{"d":"2027-01-12","who":"Texas","t":"Texas lawmakers start work","x":"They meet at noon in Austin. They get 140 days, once every two years."},
+{"d":"2027-03-12","who":"Texas","t":"Last day to file most new bills","x":"After this, a new idea usually needs special permission to be filed."},
+{"d":"2027-03-19","who":"U.S.","t":"Money for most federal agencies runs out","x":"Congress must pass new spending by then, or part of the government could shut down."},
+{"d":"2027-05-14","who":"Texas","t":"House deadline for its own bills","x":"Last day for the Texas House to take a final vote on bills that started in the House."},
+{"d":"2027-05-26","who":"Texas","t":"House deadline for Senate bills","x":"Last day for the Texas House to take a final vote on bills that came over from the Senate."},
+{"d":"2027-05-30","who":"Texas","t":"Last day to approve compromises","x":"When the House and Senate pass different versions of a bill, they must agree on one by this day."},
+{"d":"2027-05-31","who":"Texas","t":"Texas lawmakers finish","x":"Bills that did not pass are dead. The governor can call lawmakers back for a special session."},
+{"d":"2027-06-20","who":"Texas","t":"Governor’s last day to sign or veto","x":"A veto means the governor says no. A bill that is not signed or vetoed by the deadline still becomes law."},
+{"d":"2027-08-02","who":"U.S.","t":"Congress takes its summer break","x":"The House is due back Sept. 7 and the Senate Sept. 13."},
+{"d":"2027-11-02","who":"Texas","t":"Day you may get to vote","x":"If lawmakers approve any changes to the Texas Constitution, voters decide. Check VoteTexas.gov for the official date and where to vote."}
+],
+"note":"Lawmakers can change their own rules and schedules, so dates can move.",
+"links":[
+{"t":"Texas House hearings coming up","u":"https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=H"},
+{"t":"Texas Senate hearings coming up","u":"https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=S"},
+{"t":"Official Texas voting information","u":"https://www.votetexas.gov/"}
+],
+"sources":[
+{"name":"Texas Policy Research: session calendar","url":"https://www.texaspolicyresearch.com/legislative-calendar-89th-legislative-session/"},
+{"name":"Texas Policy Research: key dates, including the veto deadline","url":"https://www.texaspolicyresearch.com/legislative-directory/#texas-house"},
+{"name":"Texas Roundtable (txroundtable.com): 90th Legislature dates","url":"https://txroundtable.com/90th-legislature-dates-of-interest/"},
+{"name":"City of Horseshoe Bay: Texas Legislature 101","url":"https://www.horseshoe-bay-tx.gov/978/Texas-Legislature-101"},
+{"name":"Roll Call: House 2027 calendar","url":"https://rollcall.com/2026/11/20/house-unveils-2027-calendar"},
+{"name":"Banner Public Affairs: 2027 congressional calendar","url":"https://www.bannerpublicaffairs.com/congressional-calendar"},
+{"name":"Polling Desk: Congress in 2027, with the funding deadline","url":"https://polling-desk.com/explainers/congress-2027-calendar"}
+]}
