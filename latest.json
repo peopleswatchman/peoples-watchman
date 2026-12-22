@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T11:34:40-06:00",
+ "checked": "2026-12-22T13:15:04-06:00",
  "items": [
   {
    "when": "Today, 9:43 a.m.",
@@ -8,6 +8,22 @@
    "text": "Fort Worth police charged a 39-year-old man with murder after a Dec. 17 fight and shooting on Hatcher Street that killed a 36-year-old man. Police believe it was an isolated incident.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Developing",
+   "text": "President Trump and Israeli Prime Minister Gadi Eisenkot were due to hold their first face-to-face meeting today at Mar-a-Lago in Florida. An official in Eisenkot’s office told CBS News he would tell Trump that Iran’s government cannot be toppled from the air.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "The European Commission sent Ukraine almost €10 billion in loan money today. Separately, Russia and Ukraine have agreed to three 48-hour holiday ceasefires between Dec. 24 and Jan. 8.",
+   "source": "Eunews",
+   "url": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/"
   },
   {
    "when": "Today, 7:00 a.m.",
@@ -21,7 +37,7 @@
    "when": "Today, 6:33 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "Dallas–Fort Worth is at level 2 of 5 for severe storms this evening. Hail and damaging wind are the main threats, and the tornado risk is low but not zero.",
+   "text": "Severe storms are possible in Dallas–Fort Worth this evening, CBS Texas forecasters say. Hail and damaging wind are the main threats, and the tornado risk is low but not zero.",
    "source": "CBS Texas",
    "url": "https://www.cbsnews.com/texas/news/north-texas-fawd-storms-12-22-2026/"
   },
@@ -80,14 +96,6 @@
    "text": "Gov. Abbott said Texas has cleared its backlog of untested sexual assault kits identified in a 2019 audit. The last 715 tests were finished in October.",
    "source": "Texas Tribune",
    "url": "https://www.texastribune.org/2026/12/21/texas-rape-kit-backlog-cleared/"
-  },
-  {
-   "when": "Monday, 7:36 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "A winter storm knocked out power overnight to more than 500,000 customers in Washington, Oregon and northwestern California. It is expected to spread east during Christmas week.",
-   "source": "ABC News",
-   "url": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
   }
  ]
 }
