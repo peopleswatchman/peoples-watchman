@@ -1,13 +1,21 @@
 {
- "checked": "2026-12-22T15:14:04-06:00",
+ "checked": "2026-12-22T17:19:11-06:00",
  "items": [
   {
    "when": "Today, 1:45 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The severe storm risk tonight is now level 1 of 5 for Dallas and Fort Worth, down from level 2 this morning. Houston is at level 2. Large hail, damaging wind and a few tornadoes are possible across the wider storm area.",
+   "text": "As of the 1:45 p.m. forecast, the last one we could verify, the severe storm risk tonight was level 1 of 5 for Dallas and Fort Worth and level 2 for Houston. Large hail, damaging wind and a few tornadoes were possible across the wider storm area. Check the National Weather Service link for updates.",
    "source": "National Weather Service",
    "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
+  },
+  {
+   "when": "Today",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "President Trump and Israeli Prime Minister Gadi Eisenkot met today at Mar-a-Lago in Florida, their first face-to-face meeting. Iran, Gaza and Syria were on the agenda.",
+   "source": "Local 10 (WPLG)",
+   "url": "https://www.local10.com/news/world/2026/12/22/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
   },
   {
    "when": "Today, 9:43 a.m.",
@@ -24,14 +32,6 @@
    "text": "U.S. consumer confidence fell in December, according to the Conference Board’s monthly survey. Its index dropped 10.2 points to 92.2, from 102.4 in November.",
    "source": "The Conference Board via PR Newswire",
    "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
-  },
-  {
-   "when": "This morning",
-   "place": "world",
-   "status": "Developing",
-   "text": "President Trump and Israeli Prime Minister Gadi Eisenkot were due to hold their first face-to-face meeting today at Mar-a-Lago in Florida. An official in Eisenkot’s office told CBS News he would tell Trump that Iran’s government cannot be toppled from the air.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
   },
   {
    "when": "This morning",
