@@ -5,7 +5,7 @@
    "id": "rep-nick-shirley",
    "name": "Nick Shirley",
    "side": "Leans right",
-   "who": "A YouTuber who walks into a place with a camera and asks questions. His 2025 video on Minnesota day cares got national attention. One center he showed later closed. State inspectors visited nine and found children at eight.",
+   "who": "A YouTuber who walks into a place with a camera and asks questions. His 2025 video on Minnesota day cares got national attention. State inspectors visited nine of them and found children at eight. In May, the owner of one was charged with fraud.",
    "channel": "https://www.youtube.com/@NickShirley",
    "title": "Inside Canada’s Deadly Billion Dollar Addiction Industry",
    "kind": "Video, 37 minutes",
@@ -51,6 +51,10 @@
     {
      "name": "CBS Minnesota: day care visits",
      "url": "https://www.cbsnews.com/amp/minnesota/news/minneapolis-day-care-quality-learning-center-closed-after-nick-shirley-video"
+    },
+    {
+     "name": "FOX 9: day care owner charged",
+     "url": "https://www.fox9.com/news/minneapolis-day-care-owner-featured-nick-shirley-video-charged"
     }
    ],
    "more": [
@@ -62,7 +66,8 @@
     {
      "t": "The Dangerous Cost of Taking Down The Somali Fraud Empire | David Hoch Interview",
      "d": "Nov. 24, 1 hour 8 minutes",
-     "u": "https://www.youtube.com/watch?v=Rnd6ycB6xMU"
+     "u": "https://www.youtube.com/watch?v=Rnd6ycB6xMU",
+     "c": "chk-minnesota"
     },
     {
      "t": "Inside San Francisco's Deadly Fentanyl Crisis",
@@ -72,12 +77,169 @@
     {
      "t": "Inside the Largest Government Funded Human Trafficking Ring in History",
      "d": "Nov. 2, 43 minutes",
-     "u": "https://www.youtube.com/watch?v=H7v7vdBp0kA"
+     "u": "https://www.youtube.com/watch?v=H7v7vdBp0kA",
+     "c": "chk-children"
     },
     {
      "t": "Brazil Erupts… Lula Wins a Controversial Election",
      "d": "Oct. 26, 21 minutes",
      "u": "https://www.youtube.com/watch?v=PSTcRF0GBvo"
+    }
+   ],
+   "checks": [
+    {
+     "id": "chk-minnesota",
+     "title": "The Dangerous Cost of Taking Down The Somali Fraud Empire",
+     "kind": "Video interview, 1 hour 8 minutes",
+     "date": "Nov. 24, 2026",
+     "u": "https://www.youtube.com/watch?v=Rnd6ycB6xMU",
+     "short": "The Minnesota fraud is real and very large. But several of the biggest numbers in this interview do not hold up.",
+     "says": "Nick talks with David Hoch, the man who showed him the Minnesota day cares. They say their video exposed the fraud and saved billions.",
+     "items": [
+      {
+       "claim": "Fraud in Minnesota adds up to $100 billion, and Dr. Oz agrees.",
+       "verdict": "Not supported",
+       "why": "Dr. Oz, who runs Medicaid, gave $100 billion as his estimate for the whole country. A federal prosecutor said Minnesota’s could be $9 billion or more. That is still huge."
+      },
+      {
+       "claim": "Over 400 day cares were shut down and $185 million was saved.",
+       "verdict": "Needs context",
+       "why": "The state says it forced 44 to close since December 2025. Another 822 closed by choice in the last budget year, out of more than 8,000. The $185 million was frozen, but a judge blocked the freeze in February."
+      },
+      {
+       "claim": "A judge threw out a guilty verdict in a $7.2 million fraud case, and it was put back.",
+       "verdict": "True",
+       "why": "An appeals court put back all six guilty verdicts on Oct. 26. They say it happened only because of them. The state attorney general’s office brought the case in 2024, before their video, and won the appeal."
+      },
+      {
+       "claim": "89% of those convicted of the fraud are Somali.",
+       "verdict": "Needs context",
+       "why": "The number is close, but it is for people charged, not convicted. Officials said 85 of 98 people charged were of Somali descent. That is a small part of a community of more than 80,000. The woman who led the largest scheme is white."
+      },
+      {
+       "claim": "The Quality Learning Center’s phone number rang at the governor’s office.",
+       "verdict": "Not supported",
+       "why": "This story was about a different day care. Its Google listing showed the governor’s number for a time. Its state license page listed another number."
+      }
+     ],
+     "other": "One day care owner from their first video was charged with fraud in May. A charge is not proof of guilt. The interview also makes harsh claims about Muslims as a group. Fraud cases against some people do not prove anything about a whole religion.",
+     "sources": [
+      {
+       "name": "Fox News: Dr. Oz’s $100 billion estimate",
+       "url": "https://www.foxnews.com/politics/heavily-redacted-audit-finds-minnesota-medicaid-had-widespread-vulnerabilities"
+      },
+      {
+       "name": "CBS Minnesota: $9 billion estimate",
+       "url": "https://www.cbsnews.com/minnesota/news/billions-paid-out-by-medicaid-in-minnesota-may-be-fraudulent-us-attorney/"
+      },
+      {
+       "name": "State of Minnesota: day care closings",
+       "url": "https://dcyf.mn.gov/facts-first"
+      },
+      {
+       "name": "FOX 9: judge blocks the freeze",
+       "url": "https://www.fox9.com/news/court-extends-federal-funding-freeze-block-minnesota-child-care-programs-feb-11"
+      },
+      {
+       "name": "Minnesota attorney general: verdicts put back",
+       "url": "https://www.ag.state.mn.us/Office/Communications/2026/10/26_Medicaid-Fraud.asp"
+      },
+      {
+       "name": "KSTP: verdicts put back",
+       "url": "https://kstp.com/kstp-news/top-news/court-reinstates-guilty-verdict-in-7-2-million-medicaid-fraud-case/"
+      },
+      {
+       "name": "PolitiFact: who has been charged",
+       "url": "https://politifact.com/factchecks/2026/jan/08/pam-bondi/doj-minnesota-fraud-trump-biden-somalis/"
+      },
+      {
+       "name": "PBS: leader of the largest scheme sentenced",
+       "url": "https://www.pbs.org/newshour/nation/woman-at-center-of-sprawling-minnesota-fraud-case-gets-nearly-42-year-prison-sentence"
+      },
+      {
+       "name": "Lead Stories: phone number check",
+       "url": "https://leadstories.com/hoax-alert/2025/12/fact-check-sweet-angel-child-care-phone-number-does-not-dial-minnesota-gov-walz.html"
+      },
+      {
+       "name": "FOX 9: day care owner charged",
+       "url": "https://www.fox9.com/news/minneapolis-day-care-owner-featured-nick-shirley-video-charged"
+      }
+     ]
+    },
+    {
+     "id": "chk-children",
+     "title": "Inside the Largest Government Funded Human Trafficking Ring in History",
+     "kind": "Video, 43 minutes",
+     "date": "Nov. 2, 2026",
+     "u": "https://www.youtube.com/watch?v=H7v7vdBp0kA",
+     "short": "The government did a poor job of checking who took these children in, and some were hurt. But the video does not show that 300,000 were trafficked, or that the government ran a trafficking ring.",
+     "says": "He says the government and groups it paid trafficked over 300,000 children who crossed the border alone, then lost track of them.",
+     "items": [
+      {
+       "claim": "300,000 children were trafficked and are missing.",
+       "verdict": "Not supported",
+       "why": "This number comes from a 2024 government watchdog report. It said 291,000 children had not been given court papers, and 32,000 more missed court. It did not say they were missing or trafficked. In June, officials said they had located 146,000."
+      },
+      {
+       "claim": "The government did not properly check who took the children.",
+       "verdict": "True",
+       "why": "A government watchdog looked at cases from early 2021. In 16% of the files, there was no proof that a required safety check was done. In October, the health department said it found fraud by many sponsors, and children forced to work."
+      },
+      {
+       "claim": "Border agents did not fingerprint children under 14.",
+       "verdict": "Mostly true",
+       "why": "That was the general rule until February 2025, when agents were told to do it at any age. There were some exceptions starting in 2019."
+      },
+      {
+       "claim": "One nonprofit got $895 million to traffic children.",
+       "verdict": "Needs context",
+       "why": "The contract is real, at $895.8 million. But Acuity is a company, not a nonprofit. The deal was to drive, fly and escort children in government care, for up to five years. We found no proof that it trafficked them."
+      },
+      {
+       "claim": "The Tucson groups get nothing now that the border is shut.",
+       "verdict": "False for one",
+       "why": "Federal records show VisionQuest, the largest one he visits, was awarded more than $5 million since October 2025."
+      }
+     ],
+     "other": "The watchdog numbers cover 2019 to 2023, so they include part of President Trump’s first term and part of President Biden’s. An advocate for the children says agents usually find them at the address on their paperwork. Trump officials say many were abused, and they are still looking for others.",
+     "sources": [
+      {
+       "name": "PolitiFact, in Minnesota Reformer: lost children claim",
+       "url": "https://minnesotareformer.com/2026/03/09/has-the-us-government-found-145000-lost-migrant-children-fact-checking-kristi-noem/"
+      },
+      {
+       "name": "CBS News: 300,000 children fact check",
+       "url": "https://www.cbsnews.com/amp/colorado/news/trump-claims-biden-lost-300000-migrant-children-fact-check"
+      },
+      {
+       "name": "Washington Times: 146,000 located",
+       "url": "https://www.washingtontimes.com/news/2026/jun/11/feds-identify-146000-unaccompanied-migrant-children-smuggled-country/"
+      },
+      {
+       "name": "Health department watchdog: sponsor checks",
+       "url": "https://oig.hhs.gov/reports/all/2024/gaps-in-sponsor-screening-and-followup-raise-safety-concerns-for-unaccompanied-children/"
+      },
+      {
+       "name": "Epoch Times: health department fraud review",
+       "url": "https://www.theepochtimes.com/us/hhs-report-finds-fraud-in-bidens-unaccompanied-minors-program-6098846"
+      },
+      {
+       "name": "Fingerprint rule for children under 14",
+       "url": "https://immpolicytracking.org/policies/reported-leaked-cbp-memo-orders-collection-of-biometric-data-of-immigrant-children/"
+      },
+      {
+       "name": "CNN: 2019 fingerprint exceptions",
+       "url": "https://www.cnn.com/2019/04/24/politics/us-border-patrol-fingerprinting-children-new-policy/index.html"
+      },
+      {
+       "name": "U.S. GAO: the $895.8 million contract",
+       "url": "https://www.gao.gov/products/b-421788.3,b-421788.4"
+      },
+      {
+       "name": "Federal grant records: VisionQuest",
+       "url": "https://taggs.hhs.gov/Detail/RecipDetail?arg_EntityId=MikdEnOMCsY5y9297w7ilA%3D%3D"
+      }
+     ]
     }
    ]
   },
