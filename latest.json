@@ -2,6 +2,14 @@
  "checked": "2026-12-22T15:14:04-06:00",
  "items": [
   {
+   "when": "Today, 1:45 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The severe storm risk tonight is now level 1 of 5 for Dallas and Fort Worth, down from level 2 this morning. Houston is at level 2. Large hail, damaging wind and a few tornadoes are possible across the wider storm area.",
+   "source": "National Weather Service",
+   "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
+  },
+  {
    "when": "Today, 9:43 a.m.",
    "place": "local",
    "status": "Confirmed",
@@ -80,14 +88,6 @@
    "text": "Congress passed a bill tightening export rules on advanced computer chips. The House approved it 331–0, and it now goes to President Trump.",
    "source": "DrydenWire",
    "url": "https://drydenwire.com/news/morning-headlines-tuesday-dec-22-2026"
-  },
-  {
-   "when": "Monday",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "The U.N. Security Council recommended Catherine Pollard of Guyana as caretaker secretary-general for two months after failing to agree on a permanent choice. The General Assembly must still approve her. António Guterres’ term ends Dec. 31.",
-   "source": "UN News",
-   "url": "https://news.un.org/en/story/2026/12/1169042"
   },
   {
    "when": "Monday",

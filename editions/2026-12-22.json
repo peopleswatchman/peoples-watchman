@@ -157,7 +157,7 @@
     "credit": "File photo of a 2019 storm near Needmore, Texas: Raychel Sanner, CC BY-SA 4.0, via Wikimedia Commons"
    },
    "facts": [
-    "The storm risk is level 2 of 5 for DFW, Waco, College Station, Houston, Beaumont and Tyler. It is level 1 for Austin and San Antonio.",
+    "As of 1:45 p.m. Tuesday, the storm risk is level 2 of 5 around Houston. It is level 1 for Dallas, Fort Worth, Austin and San Antonio.",
     "The main storms are expected this evening and overnight, reaching Houston before dawn Wednesday.",
     "The Panhandle could get 1 to 2 inches of snow, mostly along and north of I-40, with more in spots.",
     "West Texas may see wind gusts of 50 to 60 mph and blowing dust.",
@@ -174,6 +174,12 @@
     }
    ],
    "sources": [
+    {
+     "name": "National Weather Service Storm Prediction Center",
+     "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+     "lean": "official",
+     "read": true
+    },
     {
      "name": "Texas Storm Chasers",
      "url": "https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-21-tuesday-storms-christmas-freeze/",
@@ -192,7 +198,8 @@
      "lean": "center",
      "read": false
     }
-   ]
+   ],
+   "note": "Updated Tuesday afternoon. This story first said DFW was at level 2. The federal Storm Prediction Center has since lowered it to level 1."
   },
   {
    "id": "house-district-93",
