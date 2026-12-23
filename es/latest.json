@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-23T11:18:49-06:00",
- "h0": "8e104d08",
+ "checked": "2026-12-23T13:16:24-06:00",
+ "h0": "647ac989",
  "items": [
+  {
+   "when": "Hoy, 9:00 a.m.",
+   "place": "texas",
+   "status": "Developing",
+   "text": "Una persona murió y varias resultaron heridas cuando un tornado azotó las zonas de Evadale y Buna, en el sur del condado de Jasper, el martes por la noche, dicen autoridades locales. El juez del condado, Mark Allen, calculó que unas 100 casas, y posiblemente hasta 200, sufrieron daños. Se esperaba que el National Weather Service (Servicio Nacional de Meteorología) evaluara los daños y asignara una categoría al tornado.",
+   "source": "KFDM",
+   "url": "https://kfdm.com/news/local/officials-give-update-one-dead-several-injured-after-tornado-tears-through-jasper-co",
+   "h": "78b2ac7"
+  },
   {
    "when": "Hoy, 7:48 a.m.",
    "place": "us",

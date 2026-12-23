@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-23T11:18:49-06:00",
+ "checked": "2026-12-23T13:16:24-06:00",
  "items": [
+  {
+   "when": "Today, 9:00 a.m.",
+   "place": "texas",
+   "status": "Developing",
+   "text": "One person died and several were hurt when a tornado hit the Evadale and Buna areas of southern Jasper County on Tuesday evening, local officials say. County Judge Mark Allen estimated that about 100 homes, and possibly as many as 200, were damaged. The National Weather Service was expected to survey the damage and assign a rating.",
+   "source": "KFDM",
+   "url": "https://kfdm.com/news/local/officials-give-update-one-dead-several-injured-after-tornado-tears-through-jasper-co"
+  },
   {
    "when": "Today, 7:48 a.m.",
    "place": "us",
