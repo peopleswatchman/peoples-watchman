@@ -1,15 +1,42 @@
 {
- "checked": "2026-12-23T13:16:24-06:00",
- "h0": "647ac989",
+ "checked": "2026-12-23T15:19:31-06:00",
+ "h0": "66c2b244",
  "items": [
   {
-   "when": "Hoy, 9:00 a.m.",
-   "place": "texas",
+   "when": "Hoy, 3:01 p.m.",
+   "place": "world",
    "status": "Developing",
-   "text": "Una persona murió y varias resultaron heridas cuando un tornado azotó las zonas de Evadale y Buna, en el sur del condado de Jasper, el martes por la noche, dicen autoridades locales. El juez del condado, Mark Allen, calculó que unas 100 casas, y posiblemente hasta 200, sufrieron daños. Se esperaba que el National Weather Service (Servicio Nacional de Meteorología) evaluara los daños y asignara una categoría al tornado.",
+   "text": "Una tregua navideña de 48 horas entre Rusia y Ucrania debía entrar en vigor hoy a las 3:01 p.m., hora del Centro, después de que ambas partes la aceptaran, informó el medio ucraniano Censor.net. El presidente de Ucrania, Volodymyr Zelenskyy, dijo que Ucrania responderá de la misma manera a cualquier violación rusa.",
+   "source": "Censor.net",
+   "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25",
+   "h": "5b20dfc2"
+  },
+  {
+   "when": "Hoy, 2:27 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "El tornado que golpeó las zonas de Evadale y Buna, en el condado de Jasper, el martes por la noche fue un EF3 preliminar, con vientos máximos estimados en 140 mph, dice el Servicio Nacional de Meteorología. Una persona murió y siete resultaron heridas. Las conclusiones del servicio meteorológico todavía podrían cambiar.",
    "source": "KFDM",
-   "url": "https://kfdm.com/news/local/officials-give-update-one-dead-several-injured-after-tornado-tears-through-jasper-co",
-   "h": "78b2ac7"
+   "url": "https://kfdm.com/newsletter-daily/just-in-nws-rates-evadale-buna-tornado-ef3-one-person-killed-seven-injured",
+   "h": "d7190ca8"
+  },
+  {
+   "when": "Hoy, 5:06 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "Esta noche baja a cerca de 27 °F en Fort Worth, por debajo del punto de congelación. Cubra tuberías y plantas y meta a las mascotas a la casa. La Navidad se ve soleada, cerca de 64 °F. Este es el pronóstico de las 5:06 a.m.; consulte el enlace para ver actualizaciones.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+   "h": "485451ed"
+  },
+  {
+   "when": "Hoy",
+   "place": "us",
+   "status": "Developing",
+   "text": "El presidente Trump tenía previsto firmar hoy a las 3 p.m., hora del Centro, un proyecto de ley agrícola de cinco años, informa CBS News. Fue aprobado 376–43 en la Cámara de Representantes y 88–9 en el Senado, y da a los estados dos años más antes de que deban pagar parte del costo de los cupones de alimentos. Hasta las 3:15 p.m., no habíamos encontrado ningún informe que confirmara que lo firmó.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+   "h": "e11049fa"
   },
   {
    "when": "Hoy, 7:48 a.m.",
@@ -21,15 +48,6 @@
    "h": "d4c6863f"
   },
   {
-   "when": "Hoy, 5:06 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "Un aviso de viento cubre Fort Worth hasta las 3 p.m. de hoy, con ráfagas de unas 35 mph. Esta noche baja a cerca de 27 °F, bajo cero grados centígrados. Cubra tuberías y plantas y meta a las mascotas a la casa. La Navidad se ve soleada, cerca de 64 °F.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "63929125"
-  },
-  {
    "when": "Hoy, 5:34 a.m.",
    "place": "texas",
    "status": "Forecast",
@@ -37,24 +55,6 @@
    "source": "KSAT",
    "url": "https://ksat.com/weather/2026/12/23/prepare-for-a-freeze-tonight-tomorrow-night",
    "h": "f7bcb6f"
-  },
-  {
-   "when": "Esta mañana",
-   "place": "world",
-   "status": "Developing",
-   "text": "Ataques rusos mataron al menos a 10 personas en toda Ucrania, informa The Guardian; otro reporte dijo que al menos a ocho. Partes de Kiev se quedaron sin luz, calefacción ni agua. Una tregua de 48 horas que aceptaron los dos lados debe empezar hoy a las 3 p.m., hora del Centro.",
-   "source": "The Guardian, via AOL",
-   "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-105006000.html",
-   "h": "c4949745"
-  },
-  {
-   "when": "Hoy",
-   "place": "us",
-   "status": "Developing",
-   "text": "El presidente Trump planea firmar hoy a las 4 p.m., hora del Este (3 p.m., hora del Centro), un proyecto de ley agrícola de cinco años, informa CBS News. Pasó 376–43 en la Cámara y 88–9 en el Senado, y les da a los estados dos años más antes de tener que pagar parte del costo de las estampillas de comida. No es ley hasta que él lo firme.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-   "h": "3309d1b5"
   },
   {
    "when": "Hoy",

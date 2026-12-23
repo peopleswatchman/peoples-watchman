@@ -1,13 +1,37 @@
 {
- "checked": "2026-12-23T13:16:24-06:00",
+ "checked": "2026-12-23T15:19:31-06:00",
  "items": [
   {
-   "when": "Today, 9:00 a.m.",
-   "place": "texas",
+   "when": "Today, 3:01 p.m.",
+   "place": "world",
    "status": "Developing",
-   "text": "One person died and several were hurt when a tornado hit the Evadale and Buna areas of southern Jasper County on Tuesday evening, local officials say. County Judge Mark Allen estimated that about 100 homes, and possibly as many as 200, were damaged. The National Weather Service was expected to survey the damage and assign a rating.",
+   "text": "A 48-hour Christmas truce between Russia and Ukraine was due to take effect at 3:01 p.m. Central today, after both sides agreed to it, Ukrainian outlet Censor.net reported. Ukrainian President Volodymyr Zelenskyy said Ukraine will respond in kind to any Russian violations.",
+   "source": "Censor.net",
+   "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
+  },
+  {
+   "when": "Today, 2:27 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "The tornado that hit the Evadale and Buna areas of Jasper County on Tuesday evening was a preliminary EF3 with peak winds estimated at 140 mph, the National Weather Service says. One person was killed and seven were hurt. The weather service’s findings could still change.",
    "source": "KFDM",
-   "url": "https://kfdm.com/news/local/officials-give-update-one-dead-several-injured-after-tornado-tears-through-jasper-co"
+   "url": "https://kfdm.com/newsletter-daily/just-in-nws-rates-evadale-buna-tornado-ef3-one-person-killed-seven-injured"
+  },
+  {
+   "when": "Today, 5:06 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "Tonight drops to near 27 in Fort Worth, below freezing. Cover pipes and plants and bring pets inside. Christmas Day looks sunny, near 64. This is the forecast from 5:06 a.m.; check the link for updates.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
+  {
+   "when": "Today",
+   "place": "us",
+   "status": "Developing",
+   "text": "President Trump was scheduled to sign a five-year farm bill at 3 p.m. Central today, CBS News reports. It passed the House 376–43 and the Senate 88–9, and gives states two more years before they must pay part of food stamp costs. As of 3:15 p.m., we had not found a report confirming that he signed it.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
   },
   {
    "when": "Today, 7:48 a.m.",
@@ -18,36 +42,12 @@
    "url": "https://kfgo.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels"
   },
   {
-   "when": "Today, 5:06 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "A wind advisory covers Fort Worth until 3 p.m. today, with gusts around 35 mph. Tonight drops to near 27, below freezing. Cover pipes and plants and bring pets inside. Christmas Day looks sunny, near 64.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
-  },
-  {
    "when": "Today, 5:34 a.m.",
    "place": "texas",
    "status": "Forecast",
    "text": "KSAT forecasts a light freeze in San Antonio inside Loop 1604 by Thursday morning, with lows at or just below freezing. Areas outside the loop could drop into the 20s, with a hard freeze in the Hill Country. Christmas Day is forecast to be the coldest morning yet, with widespread 20s.",
    "source": "KSAT",
    "url": "https://ksat.com/weather/2026/12/23/prepare-for-a-freeze-tonight-tomorrow-night"
-  },
-  {
-   "when": "This morning",
-   "place": "world",
-   "status": "Developing",
-   "text": "Russian attacks killed at least 10 people across Ukraine, The Guardian reports; another report said at least eight. Parts of Kyiv lost power, heat and water. A 48-hour truce both sides agreed to is set to begin at 3 p.m. Central today.",
-   "source": "The Guardian, via AOL",
-   "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-105006000.html"
-  },
-  {
-   "when": "Today",
-   "place": "us",
-   "status": "Developing",
-   "text": "President Trump plans to sign a five-year farm bill at 4 p.m. Eastern (3 p.m. Central) today, CBS News reports. It passed the House 376–43 and the Senate 88–9, and gives states two more years before they must pay part of food stamp costs. It is not law until he signs it.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
   },
   {
    "when": "Today",
