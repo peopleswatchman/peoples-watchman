@@ -2,12 +2,12 @@
  "checked": "2026-12-23T07:19:13-06:00",
  "items": [
   {
-   "when": "Tuesday, 5:24 p.m.",
+   "when": "Today, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "As of 5:24 p.m. Tuesday, Dallas and Fort Worth were not in the tornado watch, their storm risk was level 1 of 5, and the chance of rain Tuesday night was 40%. The forecast then also called for a wind advisory starting at 3 a.m. Wednesday, with gusts up to 40 mph. We could not confirm a newer forecast, so check the National Weather Service for the latest.",
+   "text": "A wind advisory covers Fort Worth until 3 p.m. today, with gusts around 35 mph. Tonight drops to near 27, below freezing. Cover pipes and plants and bring pets inside. Christmas Day looks sunny, near 64.",
    "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-96.8"
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
   },
   {
    "when": "Tuesday",
