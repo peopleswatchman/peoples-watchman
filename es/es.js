@@ -33,10 +33,14 @@ Same story, two sides|La misma noticia, dos lados
 How the left told it, how the right told it, and what the evidence supports in the middle. You decide.|Cómo la contó la izquierda, cómo la contó la derecha y, en medio, lo que apoya la evidencia. Usted decide.
 People who report on their own, outside the big news companies. We add them from different sides. Being here does not mean we agree with everything they say. For each one, we show what they say and what we could back up.|Personas que informan por su cuenta, fuera de las grandes empresas de noticias. Los agregamos de distintos lados. Estar aquí no significa que estemos de acuerdo con todo lo que dicen. De cada uno mostramos lo que dice y lo que pudimos comprobar.
 We checked the main claims against other reports and records. We did not check every word of every video. Left and right labels are our rough estimates.|Comparamos las afirmaciones principales con otros reportes y registros. No revisamos cada palabra de cada video. Las etiquetas de izquierda y derecha son cálculos aproximados nuestros. Los títulos de sus videos y artículos están en inglés.
-Loading the sign-up box…|Cargando el formulario…
+Your email address|Su correo electrónico
+Sign me up|Suscribirme
+One moment…|Un momento…
+Almost done. We sent you an email. Open it and press the button to confirm. If you do not see it, look in your spam folder.|Ya casi. Le enviamos un correo. Ábralo y presione el botón para confirmar. Si no lo ve, busque en la carpeta de spam.
+That did not work. Check your email address and try again.|No funcionó. Revise su correo electrónico e inténtelo otra vez.
 Get the news by email|Reciba las noticias por correo
-The top stories and one bill in plain words. It is free, and you can stop any time. The first email is coming soon.|Las noticias principales y un proyecto de ley en palabras sencillas. Es gratis y puede dejarlo cuando quiera. El primer correo saldrá pronto.
-We only use your email for this. A company called beehiiv keeps the list for us.|Solo usamos su correo para esto. Una empresa llamada beehiiv guarda la lista por nosotros.
+The top stories and one bill in plain words. It is free, and you can stop any time.|Las noticias principales y un proyecto de ley en palabras sencillas. Es gratis y puede dejarlo cuando quiera.
+We only use your email for this. A company called MailerLite keeps the list for us.|Solo usamos su correo para esto. Una empresa llamada MailerLite guarda la lista por nosotros.
 All stories, bills and investigations|Todas las noticias, proyectos e investigaciones
 See a mistake? Tell us|¿Ve un error? Díganos
 Email|Escriba a
