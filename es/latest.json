@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-23T07:19:13-06:00",
- "h0": "78dda4ab",
+ "checked": "2026-12-23T09:19:16-06:00",
+ "h0": "e961c630",
  "items": [
+  {
+   "when": "Hoy, 7:48 a.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Las nuevas solicitudes de beneficios por desempleo se mantuvieron en 181,000 la semana pasada, dijo el Departamento de Trabajo. Reuters informa que los economistas esperan que suban cuando se arreglen los problemas causados por ciberataques a los sistemas estatales de desempleo.",
+   "source": "Reuters, via KFGO",
+   "url": "https://kfgo.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels",
+   "h": "d4c6863f"
+  },
   {
    "when": "Hoy, 5:06 a.m.",
    "place": "local",
@@ -12,13 +21,67 @@
    "h": "63929125"
   },
   {
+   "when": "Hoy, 5:34 a.m.",
+   "place": "texas",
+   "status": "Forecast",
+   "text": "KSAT pronostica una helada ligera en San Antonio, dentro del Loop 1604, para la mañana del jueves, con mínimas en el punto de congelación o apenas por debajo. Las zonas fuera del Loop podrían bajar a menos de 30 °F, con una helada fuerte en el Hill Country. Se pronostica que la mañana de Navidad será la más fría hasta ahora, con menos de 30 °F en muchas zonas.",
+   "source": "KSAT",
+   "url": "https://ksat.com/weather/2026/12/23/prepare-for-a-freeze-tonight-tomorrow-night",
+   "h": "f7bcb6f"
+  },
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Developing",
+   "text": "Ataques rusos mataron al menos a 10 personas en toda Ucrania, informa The Guardian; otro reporte dijo que al menos a ocho. Partes de Kiev se quedaron sin luz, calefacción ni agua. Una tregua de 48 horas que aceptaron los dos lados debe empezar hoy a las 3 p.m., hora del Centro.",
+   "source": "The Guardian, via AOL",
+   "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-105006000.html",
+   "h": "c4949745"
+  },
+  {
+   "when": "Hoy",
+   "place": "us",
+   "status": "Developing",
+   "text": "El presidente Trump planea firmar hoy a las 4 p.m., hora del Este (3 p.m., hora del Centro), un proyecto de ley agrícola de cinco años, informa CBS News. Pasó 376–43 en la Cámara y 88–9 en el Senado, y les da a los estados dos años más antes de tener que pagar parte del costo de las estampillas de comida. No es ley hasta que él lo firme.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+   "h": "3309d1b5"
+  },
+  {
+   "when": "Hoy",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El presidente Trump dijo que “no hay un plan inmediato” de atacar otra vez a Irán después de reunirse el martes con el primer ministro israelí Gadi Eisenkot. Dijo que decidiría qué hacer si Irán no “prácticamente se rinde”, y que podría haber una decisión en enero.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+   "h": "5fa2027d"
+  },
+  {
+   "when": "Martes por la noche",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "La policía de Dallas dice que unos ladrones entraron a una bodega de Dallas International Church, en 2nd Avenue, y se llevaron una gran donación de juguetes de Navidad para unos 1,700 niños. Llamaron a la policía poco antes de las 7 p.m. del martes, y la policía pide información.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/grinches-steal-toys-meant-for-1700-kids-dallas-police-say-suspects-wanted/",
+   "h": "d92650e3"
+  },
+  {
+   "when": "Martes",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Clint Eastwood, actor y director ganador del Oscar, murió a los 96 años. Un portavoz de la familia le dijo a CBS News que murió por causas naturales en su rancho de Carmel, California.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/texas/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+   "h": "5a70849e"
+  },
+  {
    "when": "Martes",
    "place": "world",
    "status": "Confirmed",
-   "text": "Después de reunirse el martes con el primer ministro israelí Gadi Eisenkot, le preguntaron al presidente Trump sobre un plan para atacar a Irán. Dijo: “Creo que vamos a tomar una decisión si no se rinden prácticamente”. Trump también dijo que apoyaría que Israel actúe contra Hamás si el grupo no se desarma. Eisenkot hizo una declaración corta y no aceptó preguntas.",
-   "source": "The Times of Israel",
-   "url": "https://timesofisrael.com/liveblog-december-22-2026",
-   "h": "29f44b6c"
+   "text": "Un tribunal de Argentina condenó a seis trabajadores de la salud por la muerte en 2020 de la estrella de futbol Diego Maradona. Su neurocirujano fue sentenciado a 10 años, pero nadie irá a la cárcel hasta que el fallo sea definitivo. Los abogados de tres de los seis dicen que apelarán.",
+   "source": "Infobae (in Spanish)",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
+   "h": "6c0845b3"
   },
   {
    "when": "Martes, 9:43 a.m.",
@@ -28,51 +91,6 @@
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight",
    "h": "edb05c42"
-  },
-  {
-   "when": "Martes, 9:00 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "La confianza de los consumidores en Estados Unidos bajó en diciembre, según la encuesta mensual de The Conference Board. Su índice cayó 10.2 puntos a 92.2, desde 102.4 en noviembre.",
-   "source": "The Conference Board via PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-   "h": "a49a58e0"
-  },
-  {
-   "when": "Martes por la mañana",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "La Comisión Europea le envió a Ucrania el martes casi €10,000 millones en préstamos. Por separado, Rusia y Ucrania acordaron tres treguas de 48 horas por las fiestas entre el 24 de diciembre y el 8 de enero.",
-   "source": "Eunews",
-   "url": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/",
-   "h": "85771d7b"
-  },
-  {
-   "when": "Martes, 7:00 a.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "FOX 4 informa que la policía de Lake Dallas investiga lo que parecen ser restos humanos hallados cerca del Denton Katy Trail. La policía pide evitar la zona.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/apparent-human-remains-found-near-denton-katy-trail",
-   "h": "6176add7"
-  },
-  {
-   "when": "Martes por la mañana",
-   "place": "world",
-   "status": "Developing",
-   "text": "Funcionarios iraquíes dijeron que se hallaron cuatro cuerpos en un vehículo alcanzado el lunes en el sur de Irak. Irán dice que tres eran ciudadanos suyos. Un funcionario de Estados Unidos no identificado le dijo a NBC News que fue un ataque aéreo estadounidense.",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "h": "f9a18ace"
-  },
-  {
-   "when": "Martes por la mañana",
-   "place": "world",
-   "status": "Claim only",
-   "text": "La Guardia Revolucionaria de Irán dijo que disparó misiles contra un sistema de defensa aérea Patriot de Estados Unidos en la base aérea Ali Al Salem, en Kuwait. El ejército de Kuwait dijo que respondía a amenazas de drones y misiles.",
-   "source": "Just Security, citing Reuters",
-   "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/",
-   "h": "3d9618ac"
   }
  ]
 }
