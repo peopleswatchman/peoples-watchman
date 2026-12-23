@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-23T15:19:31-06:00",
- "h0": "66c2b244",
+ "checked": "2026-12-23T17:15:40-06:00",
+ "h0": "5bb7f368",
  "items": [
+  {
+   "when": "Hoy",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El presidente Trump firmó hoy una ley agrícola de cinco años, informó la Casa Blanca.",
+   "source": "The White House",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+   "h": "59c2a8bc"
+  },
   {
    "when": "Hoy, 3:01 p.m.",
    "place": "world",
@@ -28,15 +37,6 @@
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
    "h": "485451ed"
-  },
-  {
-   "when": "Hoy",
-   "place": "us",
-   "status": "Developing",
-   "text": "El presidente Trump tenía previsto firmar hoy a las 3 p.m., hora del Centro, un proyecto de ley agrícola de cinco años, informa CBS News. Fue aprobado 376–43 en la Cámara de Representantes y 88–9 en el Senado, y da a los estados dos años más antes de que deban pagar parte del costo de los cupones de alimentos. Hasta las 3:15 p.m., no habíamos encontrado ningún informe que confirmara que lo firmó.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-   "h": "e11049fa"
   },
   {
    "when": "Hoy, 7:48 a.m.",
@@ -73,33 +73,6 @@
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/grinches-steal-toys-meant-for-1700-kids-dallas-police-say-suspects-wanted/",
    "h": "d92650e3"
-  },
-  {
-   "when": "Martes",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El presidente Trump no quiso decir si firmará un proyecto de ley que limita la venta de chips avanzados de IA a China. “Ya veremos, lo estoy revisando ahora”, dijo el martes. La Cámara de Representantes y el Senado lo aprobaron por unanimidad. Todavía no es ley.",
-   "source": "ABC News",
-   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-   "h": "7beef43"
-  },
-  {
-   "when": "Martes",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Clint Eastwood, actor y director ganador del Oscar, murió a los 96 años. Un portavoz de la familia le dijo a CBS News que murió por causas naturales en su rancho de Carmel, California.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/texas/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-   "h": "5a70849e"
-  },
-  {
-   "when": "Martes",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Un tribunal de Argentina condenó a seis trabajadores de la salud por la muerte en 2020 de la estrella de futbol Diego Maradona. Su neurocirujano fue sentenciado a 10 años, pero nadie irá a la cárcel hasta que el fallo sea definitivo. Los abogados de tres de los seis dicen que apelarán.",
-   "source": "Infobae (in Spanish)",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
-   "h": "6c0845b3"
   }
  ]
 }
