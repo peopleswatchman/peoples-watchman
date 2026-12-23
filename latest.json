@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-22T17:27:00-06:00",
+ "checked": "2026-12-22T19:19:00-06:00",
  "items": [
   {
    "when": "Today, until 9:00 p.m.",
    "place": "texas",
    "status": "Confirmed",
-   "text": "A tornado watch covers Houston, Southeast Texas and the Wichita Falls area until 9 p.m. It also covers Cooke and Montague counties, northwest of Dallas–Fort Worth. A watch means tornadoes are possible, so keep your phone alerts on.",
+   "text": "As of our 5:27 p.m. update, a tornado watch covered Houston, Southeast Texas and the Wichita Falls area until 9 p.m. It also covered Cooke and Montague counties, northwest of Dallas–Fort Worth. A watch means tornadoes are possible, so keep your phone alerts on.",
    "source": "National Weather Service",
    "url": "https://www.spc.noaa.gov/products/watch/"
   },
@@ -21,9 +21,9 @@
    "when": "Today",
    "place": "world",
    "status": "Confirmed",
-   "text": "President Trump and Israeli Prime Minister Gadi Eisenkot met today at Mar-a-Lago in Florida, their first face-to-face meeting. Iran, Gaza and Syria were on the agenda.",
-   "source": "Local 10 (WPLG)",
-   "url": "https://www.local10.com/news/world/2026/12/22/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+   "text": "After meeting Israeli Prime Minister Gadi Eisenkot today, President Trump was asked about a plan to attack Iran. He said, “I think we’re going to make a decision if they don’t virtually surrender.” Trump also said he would support Israel acting against Hamas if the group does not disarm. Eisenkot made a short statement and did not take questions.",
+   "source": "The Times of Israel",
+   "url": "https://timesofisrael.com/liveblog-december-22-2026"
   },
   {
    "when": "Today, 9:43 a.m.",
@@ -74,14 +74,6 @@
    "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/"
   },
   {
-   "when": "Monday, 4:54 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Attorney General Ken Paxton’s office has asked the Texas Supreme Court to dismiss his lawsuit against Harris County’s legal aid fund for immigrants facing deportation. The motion was filed Friday, days after the state’s lead lawyers on the case withdrew.",
-   "source": "Houston Public Media via TPR",
-   "url": "https://www.tpr.org/government-politics/2026-12-21/texas-ag-ken-paxton-dismisses-lawsuit-targeting-harris-countys-immigrant-legal-aid-program"
-  },
-  {
    "when": "Monday",
    "place": "us",
    "status": "Confirmed",
@@ -96,14 +88,6 @@
    "text": "Congress passed a bill tightening export rules on advanced computer chips. The House approved it 331–0, and it now goes to President Trump.",
    "source": "DrydenWire",
    "url": "https://drydenwire.com/news/morning-headlines-tuesday-dec-22-2026"
-  },
-  {
-   "when": "Monday",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Gov. Abbott called a special election for Texas House District 93 in Tarrant County for Feb. 2. The November winner, Democrat Ericka Lomick, was ruled ineligible over a 2011 federal fraud conviction.",
-   "source": "Governor’s press office",
-   "url": "https://x.com/GovAbbottPress/status/2135133846181990658"
   }
  ]
 }
