@@ -37,6 +37,7 @@ Loading the sign-up box…|Cargando el formulario…
 Get the news by email|Reciba las noticias por correo
 The top stories and one bill in plain words. It is free, and you can stop any time. The first email is coming soon.|Las noticias principales y un proyecto de ley en palabras sencillas. Es gratis y puede dejarlo cuando quiera. El primer correo saldrá pronto.
 We only use your email for this. A company called beehiiv keeps the list for us.|Solo usamos su correo para esto. Una empresa llamada beehiiv guarda la lista por nosotros.
+All stories, bills and investigations|Todas las noticias, proyectos e investigaciones
 See a mistake? Tell us|¿Ve un error? Díganos
 Email|Escriba a
 . Tell us which story and what is wrong, and send a link that shows it if you have one. When we get something wrong, we fix it and say so.|. Díganos qué noticia es y qué está mal, y mande un enlace que lo muestre si lo tiene. Cuando nos equivocamos, lo corregimos y lo decimos.

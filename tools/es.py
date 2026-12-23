@@ -54,4 +54,7 @@ def main():
     for a,b in used.items():
         if nums(a)!=nums(b) and not re.search(r'[bt]illion',a): print('CHECK NUMBERS |',a,'|',b)
     print('built;',left,'pieces still English')
+    try:
+        import pages;pages.build()
+    except Exception as x: print('PAGES NOT REBUILT:',repr(x),'(the main site is fine; report this)')
 if __name__=='__main__': main()

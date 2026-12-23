@@ -11,7 +11,7 @@ Do this after changing any English file (editions, latest.json, bills, calendar,
 3. A separate checker compares every new Spanish piece with its English for meaning, names, numbers, legal status and attribution. Fix what it finds.
 4. `python3 tools/es.py build /tmp/done.json`. Fix anything it prints as CHECK NUMBERS.
 5. If nothing needed translating, still run `python3 tools/es.py build`. Without it, changed entries show in English.
-6. Commit the es/ folder with the English files. Copy the same es/ files to the app copy.
+6. The build also makes one page per story, bill and investigation for search engines. Commit everything it changed: es/, story/, bill/, investigation/, all/, sitemap.xml and robots.txt (`git add -A` is fine). Copy only the es/ data files to the app copy, not the pages (es/noticia, es/proyecto, es/investigacion, es/todo).
 
 If the Spanish cannot be checked in time, leave it out. The page then shows that story in English with a short note.
 New topic, verdict or status words go in es/es.js as one "English|Spanish" line.
