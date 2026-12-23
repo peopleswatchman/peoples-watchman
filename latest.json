@@ -1,24 +1,24 @@
 {
- "checked": "2026-12-22T21:19:10-06:00",
+ "checked": "2026-12-23T07:19:13-06:00",
  "items": [
   {
-   "when": "Tonight",
+   "when": "Tuesday, 5:24 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "As of 5:24 p.m., Dallas and Fort Worth were not in the tornado watch, their storm risk was level 1 of 5, and the chance of rain tonight was 40%. The forecast then also called for a wind advisory starting at 3 a.m. Wednesday, with gusts up to 40 mph. We could not confirm a newer forecast, so check the National Weather Service for the latest.",
+   "text": "As of 5:24 p.m. Tuesday, Dallas and Fort Worth were not in the tornado watch, their storm risk was level 1 of 5, and the chance of rain Tuesday night was 40%. The forecast then also called for a wind advisory starting at 3 a.m. Wednesday, with gusts up to 40 mph. We could not confirm a newer forecast, so check the National Weather Service for the latest.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-96.8"
   },
   {
-   "when": "Today",
+   "when": "Tuesday",
    "place": "world",
    "status": "Confirmed",
-   "text": "After meeting Israeli Prime Minister Gadi Eisenkot today, President Trump was asked about a plan to attack Iran. He said, “I think we’re going to make a decision if they don’t virtually surrender.” Trump also said he would support Israel acting against Hamas if the group does not disarm. Eisenkot made a short statement and did not take questions.",
+   "text": "After meeting Israeli Prime Minister Gadi Eisenkot on Tuesday, President Trump was asked about a plan to attack Iran. He said, “I think we’re going to make a decision if they don’t virtually surrender.” Trump also said he would support Israel acting against Hamas if the group does not disarm. Eisenkot made a short statement and did not take questions.",
    "source": "The Times of Israel",
    "url": "https://timesofisrael.com/liveblog-december-22-2026"
   },
   {
-   "when": "Today, 9:43 a.m.",
+   "when": "Tuesday, 9:43 a.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Fort Worth police charged a 39-year-old man with murder after a Dec. 17 fight and shooting on Hatcher Street that killed a 36-year-old man. Police believe it was an isolated incident.",
@@ -26,7 +26,7 @@
    "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight"
   },
   {
-   "when": "Today, 9:00 a.m.",
+   "when": "Tuesday, 9:00 a.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "U.S. consumer confidence fell in December, according to the Conference Board’s monthly survey. Its index dropped 10.2 points to 92.2, from 102.4 in November.",
@@ -34,15 +34,15 @@
    "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
   },
   {
-   "when": "This morning",
+   "when": "Tuesday morning",
    "place": "world",
    "status": "Confirmed",
-   "text": "The European Commission sent Ukraine almost €10 billion in loan money today. Separately, Russia and Ukraine have agreed to three 48-hour holiday ceasefires between Dec. 24 and Jan. 8.",
+   "text": "The European Commission sent Ukraine almost €10 billion in loan money on Tuesday. Separately, Russia and Ukraine have agreed to three 48-hour holiday ceasefires between Dec. 24 and Jan. 8.",
    "source": "Eunews",
    "url": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/"
   },
   {
-   "when": "Today, 7:00 a.m.",
+   "when": "Tuesday, 7:00 a.m.",
    "place": "local",
    "status": "Developing",
    "text": "FOX 4 reports Lake Dallas police are investigating apparent human remains found near the Denton Katy Trail. Police ask people to avoid the area.",
@@ -50,7 +50,7 @@
    "url": "https://www.fox4news.com/news/apparent-human-remains-found-near-denton-katy-trail"
   },
   {
-   "when": "This morning",
+   "when": "Tuesday morning",
    "place": "world",
    "status": "Developing",
    "text": "Iraqi officials said four bodies were found in a vehicle hit in southern Iraq on Monday. Iran says three were its citizens. An unnamed U.S. official told NBC News that it was a U.S. airstrike.",
@@ -58,28 +58,12 @@
    "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
   },
   {
-   "when": "This morning",
+   "when": "Tuesday morning",
    "place": "world",
    "status": "Claim only",
    "text": "Iran’s Revolutionary Guard said it fired missiles at a U.S. Patriot air defense system at Ali Al Salem air base in Kuwait. Kuwait’s army said it was responding to drone and missile threats.",
    "source": "Just Security, citing Reuters",
    "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/"
-  },
-  {
-   "when": "Monday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Rep. Lauren Boebert, a Colorado Republican who lost her November election, resigned from the House about two weeks early. She said it would save taxpayer money and had nothing to do with a House ethics review. The committee closed that review this month and said it found no evidence of misconduct.",
-   "source": "UPI and Fox News",
-   "url": "https://www.upi.com/Top_News/US/2026/12/21/lauren-boebert-resigns-from-house-of-representatives/3041797896382/"
-  },
-  {
-   "when": "Monday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Congress passed a bill tightening export rules on advanced computer chips. The House approved it 331–0, and it now goes to President Trump.",
-   "source": "DrydenWire",
-   "url": "https://drydenwire.com/news/morning-headlines-tuesday-dec-22-2026"
   }
  ]
 }
