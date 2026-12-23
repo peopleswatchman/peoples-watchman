@@ -1,0 +1,589 @@
+{
+ "date": "2026-12-23",
+ "updated": "5:54 a.m. Central",
+ "stories": [
+  {
+   "id": "farm-bill-signing",
+   "place": "us",
+   "topic": "Politics",
+   "lead": true,
+   "headline": "Trump plans to sign the first full farm bill since 2018 today",
+   "summary": "The bill sets rules for farm help and food stamps for five years. It is not law until he signs it.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "West front of the U.S. Capitol",
+    "credit": "File photo: Architect of the Capitol, public domain"
+   },
+   "facts": [
+    "CBS News reports the signing is planned for 4 p.m. Eastern today at Mar-a-Lago in Florida.",
+    "The House passed the bill 376–43. The Senate passed it 88–9.",
+    "CBS puts the cost near $1.4 trillion over 10 years. About 72% of that is food aid.",
+    "States get two more years before they must pay part of food stamp (SNAP) costs.",
+    "Gas with 15% ethanol, called E15, could be sold all year."
+   ],
+   "claims": [
+    {
+     "claim": "The bill cancels the 2025 food stamp cost shift to states",
+     "verdict": "False",
+     "why": "It delays the change by two years. The change is still set to happen unless Congress acts again."
+    },
+    {
+     "claim": "The bill bans China from buying U.S. farmland",
+     "verdict": "False",
+     "why": "The House version had a ban on buyers from hostile countries. Just the News reports the Senate took it out."
+    }
+   ],
+   "left": "Truthout ran a States Newsroom report that stressed the vote by both parties and the delay in food stamp costs. It also said E15 pollutes the air more than regular gas.",
+   "right": "Just the News stressed Republican complaints: a later deadline for pesticide reviews, the dropped farmland ban and the food stamp delay.",
+   "bottom": "Both parties backed this bill by wide margins. Farmers get rules they can plan around. States get extra time, not a permanent break, on food stamp costs. All nine senators who voted no are Republicans. Republican critics have different complaints, including food stamp costs, pesticide reviews and E15.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "States Newsroom, via Truthout",
+     "url": "https://truthout.org/articles/senate-sends-farm-bill-with-delay-to-snap-funding-changes-to-trumps-desk/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/politics-policy/health/trump-praises-bipartisan-farm-bill-maha-republicans-pull-it-apart",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "kyiv-attack-truce",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Russian attacks kill at least 10 in Ukraine before Christmas truce, Guardian reports",
+   "summary": "Parts of Kyiv lost power, heat and water after Russian strikes. A 48-hour pause in fighting is due to start this afternoon, Texas time.",
+   "photo": {
+    "file": "photos/crimean-bridge.jpg",
+    "alt": "Crimean Bridge arch with collapsed sections beside it",
+    "credit": "Older photo of the Crimean Bridge, not Kyiv. Released by Ukraine’s Ministry of Defence, a party to the war. Date not confirmed. CC BY 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Guardian reports at least 10 people were killed across Ukraine. Another report, from Anadolu Agency, said at least eight. Counts can change.",
+    "Ukrainian authorities say seven died in Zaporizhzhia, including a mother and her two daughters.",
+    "Ukrainian officials say two people were killed and 18 hurt in Kyiv.",
+    "The truce is set to begin at 3 p.m. Central today. It is the first of three 48-hour pauses both sides agreed to.",
+    "President Zelensky says air defense missiles from the U.S. will arrive soon."
+   ],
+   "claims": [
+    {
+     "claim": "Ukraine is getting a big new supply of U.S. air defense missiles",
+     "verdict": "Not supported",
+     "why": "CNN, citing one unnamed European official, reported that President Trump offered “one small package.” Zelensky has not given a number."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "The deaths are reported by Ukrainian officials. We found no Russian statement on them in the reports we read. Both sides have said they agree to the truce, so the next two days will show if it holds.",
+   "sources": [
+    {
+     "name": "The Guardian, via AOL",
+     "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-105006000.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/general/1256697.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/trump-promised-zelenskyy-one-small-package-of-interceptors-50670406.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "fort-worth-freeze",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Windy today, then a freeze tonight in Fort Worth; Christmas looks sunny and mild",
+   "summary": "A wind advisory runs until 3 p.m. today. Protect pipes, pets and plants tonight.",
+   "photo": {
+    "file": "photos/texas-supercell.jpg",
+    "alt": "Dark storm clouds over a plowed Texas field",
+    "credit": "File photo of a 2019 storm near Needmore, Texas, not today’s weather: Raychel Sanner, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The wind advisory covers Tarrant County from 3 a.m. to 3 p.m. Gusts could reach 35 mph.",
+    "Today’s high is near 45. Tonight’s low is near 27.",
+    "Thursday, Christmas Eve: high near 51, low near 31.",
+    "Friday, Christmas Day: sunny, high near 64, with gusts up to 35 mph.",
+    "Saturday: sunny, high near 69."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This is the National Weather Service forecast as of 1:01 a.m. today for a spot just northwest of downtown Fort Worth. Forecasts can change, and your neighborhood may be a few degrees different.",
+   "note": "Tuesday’s edition gave a low of about 30 for Fort Worth. The newer forecast is colder, near 27.",
+   "links": [
+    {
+     "t": "Latest forecast",
+     "u": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service, Fort Worth forecast",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+     "lean": "official",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "streaming-tax-lawsuit",
+   "place": "texas",
+   "topic": "Money",
+   "headline": "Austin sues to stop Texas from ending the tax on Netflix and other streaming",
+   "summary": "The state’s tax chief wants to drop it. The city says he does not have the power to do that.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Austin sued Comptroller Don Huffines on Monday in Travis County. The comptroller collects state taxes.",
+    "His rule would end sales tax on streaming services. It could start as soon as Jan. 10.",
+    "His office says you could save up to $82.16 a year on YouTube TV’s base plan and $14.84 on Amazon Prime.",
+    "It also says the state would lose about $290 million this budget year, and local governments about $84 million.",
+    "Huffines, a Republican, leaves office in January. Democrat Sarah Eckhardt beat him in November. She told the Texas Tribune she plans to undo some of his changes."
+   ],
+   "claims": [
+    {
+     "claim": "The comptroller has no power to end this tax",
+     "verdict": "Not settled",
+     "why": "Austin says he is going against state law. He calls the lawsuit frivolous and says lawmakers never voted to tax streaming. A court may have to decide."
+    }
+   ],
+   "left": "The Texas Tribune, which some readers place left of center, stressed the money Austin and other cities would lose.",
+   "right": "Texas Scorecard stressed Huffines’ view that the tax grew from a 1984 cable TV law, long before streaming existed.",
+   "bottom": "Families would save a little each month. Cities and the state would lose real money. The legal question is who gets to decide: the comptroller or the Legislature.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/21/texas-comptroller-don-huffines-austin-lawsuit-streaming-tax/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/city-of-austin-sues-comptroller-over-plan-to-end-streaming-tax/",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "iran-no-immediate-plan",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Trump says there is “no immediate plan” to strike Iran again",
+   "summary": "He spoke after meeting Israel’s new prime minister. He said a decision could come in January.",
+   "photo": {
+    "file": "photos/mar-a-lago.jpg",
+    "alt": "Black and white view of the Mar-a-Lago estate",
+    "credit": "Historic photo: Jack Boucher, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "President Trump met Prime Minister Gadi Eisenkot for about two hours Tuesday at Mar-a-Lago.",
+    "Trump said he would decide what to do if Iran does not “virtually surrender.”",
+    "Axios reports Eisenkot does not see a threat right now that calls for new strikes. Former Prime Minister Benjamin Netanyahu says he ordered the military to prepare a strike before he left office and that the new government canceled it. Eisenkot denies that.",
+    "On U.S. military aid, Trump said Israel does not need the money anymore, Breitbart reports.",
+    "Anadolu Agency reports an oil tanker was hit by an unidentified projectile at Iraq’s port of Basra."
+   ],
+   "claims": [
+    {
+     "claim": "Iran has one more week of oil left",
+     "verdict": "Not supported",
+     "why": "Trump said this. The reports we read did not give any proof or say what he based it on."
+    }
+   ],
+   "left": "We did not find a left-leaning report we could open this morning.",
+   "right": "Breitbart stressed Iran’s money troubles, the U.S. naval blockade and Trump’s plan to end aid to Israel.",
+   "bottom": "New U.S. strikes do not look close, by the president’s own words. But the war is not over, the blockade goes on, and a tanker was just hit in Iraq. We do not know who did it. Trump also warned he could still act.",
+   "note": "This follows Tuesday’s story, which was written before any result of the meeting was known.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/podcast/2026/12/22/trump-no-immediate-plan-strike-iran-tehran-must-virtually-surrender/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "trump-chip-bill-decision",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump won’t say if he will sign the bill limiting AI chip sales to China",
+   "summary": "Congress passed it with no votes against. He says he is worried about stock prices.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "West front of the U.S. Capitol",
+    "credit": "File photo: Architect of the Capitol, public domain"
+   },
+   "facts": [
+    "Asked Tuesday if he would sign, Trump said, “We’ll see, I’m looking at it now.”",
+    "He told the Wall Street Journal the bill could push chip company stocks down.",
+    "The most advanced chips, such as Nvidia’s Blackwell, could not be sold to companies in China.",
+    "The government could allow sales of some older chips after Congress gets 15 days’ notice.",
+    "The House and the Senate both passed it unanimously."
+   ],
+   "claims": [
+    {
+     "claim": "The new chip limits are already law",
+     "verdict": "False",
+     "why": "Congress passed the bill, but the president has not acted on it as of the reports we read."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Both parties in Congress agree on this one. The open question is the president. If he vetoes it, two-thirds of each chamber could still make it law.",
+   "note": "Update to Tuesday’s story on the vote.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-flock-grants",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "Texas cities and counties are owed $19 million for license plate cameras after Abbott paused the grants",
+   "summary": "About 130 cities and counties bought the cameras expecting the state to pay them back.",
+   "photo": {
+    "file": "photos/tarrant-courthouse.jpg",
+    "alt": "Tarrant County Courthouse in Fort Worth under a blue sky",
+    "credit": "File photo, shown as an example of local government: Jruizalvarez, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Texas Tribune reports Gov. Greg Abbott paused $19.1 million in promised payments in August.",
+    "The cameras, made by a company called Flock, read license plates to help police find cars.",
+    "Dallas and Laredo are each owed more than $1 million, the Tribune reports.",
+    "Most of the money comes from a $1 fee on car insurance.",
+    "The head of the state grant agency asked Abbott in November to lift the pause."
+   ],
+   "claims": [
+    {
+     "claim": "State law requires Texas to pay the cities back",
+     "verdict": "Not settled",
+     "why": "The grant agency’s director says so. The governor’s office did not answer the Tribune’s questions. We found no court ruling."
+    }
+   ],
+   "left": "The Texas Tribune, which some readers place left of center, stressed the strain on city and county budgets.",
+   "right": "We did not find a right-leaning report on the unpaid grants this morning.",
+   "bottom": "There are two separate questions. One is whether the state should keep its promise to pay. The other is whether police should track license plates at all. People in both parties have raised privacy worries about the cameras.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/21/texas-flock-grant-reimbursements-abbott-grant-pause/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, on Flock’s response",
+     "url": "https://www.texastribune.org/2026/12/22/texas-flock-law-enforcement-payment-extension-grant-freeze/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "El Paso Matters",
+     "url": "https://elpasomatters.org/2026/12/21/city-el-paso-owed-thousands-from-texas-flock-grants-greg-abbott",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "dallas-toy-theft",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Thieves steal Christmas toys meant for about 1,700 Dallas children",
+   "summary": "Police are asking for tips after a break-in at a church warehouse Tuesday evening.",
+   "photo": {
+    "file": "photos/lewisville-lake.jpg",
+    "alt": "Aerial view of Lewisville Lake and its dam",
+    "credit": "File photo of Lewisville Lake in North Texas, not the scene. We have no photo of the church. U.S. Army Corps of Engineers, public domain"
+   },
+   "facts": [
+    "Police were called just before 7 p.m. Tuesday to Dallas International Church on 2nd Avenue.",
+    "They say thieves broke into a warehouse and took a large donation of toys.",
+    "The CBS Texas report does not name any suspects or give a dollar value.",
+    "If you know something, contact the Dallas Police Department."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This comes from Dallas police, as reported by CBS Texas. If you want to give, call the church or a charity you know first. Fake fundraisers can follow stories like this.",
+   "sources": [
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/grinches-steal-toys-meant-for-1700-kids-dallas-police-say-suspects-wanted/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "title-x-ruling",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Judge blocks new Trump administration rules for family planning clinics",
+   "summary": "The rules favored clinics that promote abstinence and marriage and recognize only two genders.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Stethoscope on a gray table",
+    "credit": "File photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "U.S. District Judge Deborah Boardman ruled Monday in Maryland. President Biden appointed her.",
+    "The case is about Title X, a federal program that helps pay for birth control and health checks. It serves about 2.8 million people.",
+    "A group of states sued over the health department’s new grant priorities for 2027.",
+    "The judge found the rules unlawfully punish clinics and push them to discriminate.",
+    "The health department had not answered the AP’s request for comment."
+   ],
+   "claims": [
+    {
+     "claim": "The ruling ends the fight over these rules",
+     "verdict": "False",
+     "why": "A separate lawsuit is still open in Washington, D.C. The government can also appeal."
+    }
+   ],
+   "left": "Raw Story’s headline called the rules an “unlawful” birth control push. We saw only an excerpt.",
+   "right": "We did not find a clearly right-leaning report on the ruling this morning.",
+   "bottom": "For now, the government cannot use these priorities to decide who gets the money. An administration can set goals for grants, but the judge found these went against the law. The reports we read did not include the government’s side.",
+   "sources": [
+    {
+     "name": "AP, via ABC News",
+     "url": "https://abcnews.com/Health/wireStory/federal-judge-blocks-trump-administration-conditions-title-grant-139132909",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Tampa Free Press",
+     "url": "https://www.tampafp.com/federal-judge-strikes-down-trump-administrations-family-planning-funding-restrictions/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/?tbref=hp",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Raw Story",
+     "url": "https://www.rawstory.com/trump-birth-control-crackdown/",
+     "lean": "left",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "texas-rape-kits",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "Texas finishes testing its backlog of old rape kits",
+   "summary": "The state says every kit found in a 2019 count has now been tested. Advocates say cases still need follow-through.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A rape kit holds evidence collected after a sexual assault.",
+    "Gov. Greg Abbott announced Monday that the last 715 tests were done in October.",
+    "Texas once had as many as 20,000 untested kits, the Texas Tribune reports.",
+    "About 10 states, including Texas, have no known backlog, according to the group End the Backlog.",
+    "New kits have been tested in 90 days or less since 2024, End the Backlog says."
+   ],
+   "claims": [
+    {
+     "claim": "Every rape kit in Texas has been tested",
+     "verdict": "Needs context",
+     "why": "The announcement covers kits found in the 2019 audit. New kits still come in and take time."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "This is real progress that took years and money from both the state and federal governments. A tested kit is not a solved case. Police and prosecutors still have to use the results.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/21/texas-rape-kit-backlog-cleared/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "FOX 4",
+     "url": "https://www.fox4news.com/news/texas-eliminates-backlog-untested-sexual-assault-evidence-kits-from-2019-audit-gov-abbott-says",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "clint-eastwood-dies",
+   "place": "us",
+   "topic": "Culture",
+   "headline": "Clint Eastwood, star of Westerns and Oscar-winning director, dies at 96",
+   "summary": "A family spokesperson told CBS News he died of natural causes at his ranch in Carmel, California.",
+   "photo": {
+    "file": "photos/sunland-park.jpg",
+    "alt": "Desert hills near the border at Sunland Park, New Mexico",
+    "credit": "File photo of desert hills at Sunland Park, N.M., shown for mood, not one of his film locations that we know of: Dugan Meyer, CC BY 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The spokesperson confirmed his death Tuesday.",
+    "He won four Academy Awards, for “Unforgiven” and “Million Dollar Baby.”",
+    "His last film as a director was “Juror #2” in 2024.",
+    "He was elected mayor of Carmel in 1986."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "His death is confirmed by the family’s spokesperson. Be careful with other details that spread online in the first days.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/texas/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "maradona-verdict",
+   "place": "world",
+   "topic": "Sports",
+   "headline": "Court in Argentina convicts six health workers over soccer star Diego Maradona’s death",
+   "summary": "His brain surgeon was sentenced to 10 years, but no one will be jailed until the ruling is final. Maradona died in 2020 at age 60.",
+   "photo": {
+    "file": "photos/sofi-stadium.jpg",
+    "alt": "SoFi Stadium at sunset beside its lake",
+    "credit": "File photo of SoFi Stadium in California, not connected to this case: Troutfarm27, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Three judges in San Isidro ruled on Tuesday. Infobae reports they agreed he was left to die.",
+    "Brain surgeon Leopoldo Luque got 10 years. Psychiatrist Agustina Cosachov got 9.",
+    "Nancy Forlini, a coordinator for his health insurer, got 8 years. Psychologist Carlos Díaz got 4.",
+    "Nurse Ricardo Almirón and nurses’ coordinator Mariano Perroni got three-year sentences they will not have to serve in prison unless they break the rules.",
+    "Luque, Cosachov and Forlini were convicted of homicide for accepting the risk that he could die. The other three were convicted of a lesser crime, negligent homicide."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The court found his care was so poor that it was a crime. Lawyers for Luque, Cosachov and Forlini say they will appeal. No one will be held until the ruling is final.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Infobae (in Spanish)",
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "irving-cold-case",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Neighbor convicted in 1994 killing of Irving woman after new DNA test",
+   "summary": "Megan Johns was 29 when she was stabbed to death in her apartment. The case went unsolved for more than 30 years.",
+   "photo": {
+    "file": "photos/minneapolis-courthouse.jpg",
+    "alt": "Federal courthouse in downtown Minneapolis",
+    "credit": "File photo of a courthouse in Minneapolis, not the one in this case: Tony Webster, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A Dallas County jury found Darryl Goggans guilty of murder, the district attorney’s office says. He was sentenced Dec. 10 to life in prison and a $10,000 fine. He lived next door to Johns.",
+    "DNA was saved from the scene in 1994, but it did not lead to a suspect then.",
+    "Investigators tested it again in 2025 with newer methods. Irving police say it matched Goggans.",
+    "Her sister spoke in court about 32 years of loss."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Evidence kept safe for decades made this possible. The reports we read did not include a comment from Goggans or his lawyer, or say if he will appeal.",
+   "sources": [
+    {
+     "name": "Dallas County District Attorney",
+     "url": "https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2026/Darryl%20Patrick%20Goggins%20Conviction.pdf",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/megan-johns-family-man-convicted-30-year-old-irving-cold-case-12-22-26/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CNN, via CTV News",
+     "url": "https://www.ctvnews.ca/world/article/man-gets-life-for-1994-murder-of-his-neighbour-after-dna-breakthrough-prosecutors-say/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  }
+ ]
+}

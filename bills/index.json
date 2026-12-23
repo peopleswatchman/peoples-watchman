@@ -1,5 +1,5 @@
 {
- "updated": "December 22, 2026",
+ "updated": "December 23, 2026",
  "dates": [
   [
    "Jan. 12",
@@ -393,7 +393,7 @@
      "why": "No law does that by name. People often point to a 2017 law about foreign laws in family court, or the 2025 housing law. Neither one names Sharia."
     }
    ],
-   "note": "Checked Dec. 22, 2026. Lawmakers can file bills until March 12, 2027, so this can change.",
+   "note": "Checked Dec. 23, 2026. Lawmakers can file bills until March 12, 2027, so this can change.",
    "vote": "Not yet. If a bill is filed, it will be listed here.",
    "track": [
     {
@@ -1112,6 +1112,12 @@
    "no": "Some say it leaves too many food stamp cuts in place. A few Republican senators voted no.",
    "sources": [
     {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "lean": "center",
+     "read": true
+    },
+    {
      "name": "National Association of Counties",
      "url": "https://www.naco.org/news/congress-passes-bipartisan-farm-bill-key-county-wins-heads-presidents-desk",
      "lean": "center",
@@ -1137,7 +1143,7 @@
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "",
+   "note": "The president was scheduled to sign it at 4 p.m. Eastern on Dec. 23, according to CBS News. It is not law until he does.",
    "vote": "No. Congress has voted. The House vote was 376–43 and the Senate vote was 88–9.",
    "track": [
     {
@@ -1361,6 +1367,12 @@
    "no": "Chip makers have fought limits like these, saying they cost American companies sales.",
    "sources": [
     {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+     "lean": "center",
+     "read": true
+    },
+    {
      "name": "Digital Trends",
      "url": "https://www.digitaltrends.com/computing/congress-just-voted-331-0-to-track-exported-ai-chips/",
      "lean": "center",
@@ -1379,14 +1391,14 @@
      "read": false
     }
    ],
-   "by": "Sen. Tom Cotton, Republican",
+   "by": "",
    "eff": "Different dates, once signed",
    "stage": 4,
    "status": "Passed. Waiting for the president to sign.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "",
+   "note": "ABC News reports the president would not say on Dec. 22 if he will sign it. He said it could push chip company stocks down.",
    "vote": "No. Congress has voted. The House vote was 331–0, and no senator objected.",
    "track": [
     {
