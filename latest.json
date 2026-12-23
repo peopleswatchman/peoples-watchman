@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-23T07:19:13-06:00",
+ "checked": "2026-12-23T09:19:16-06:00",
  "items": [
+  {
+   "when": "Today, 7:48 a.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "New claims for unemployment benefits held steady at 181,000 last week, the Labor Department said. Reuters reports economists expect claims to rise once problems from cyberattacks on state unemployment systems are fixed.",
+   "source": "Reuters, via KFGO",
+   "url": "https://kfgo.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels"
+  },
   {
    "when": "Today, 5:06 a.m.",
    "place": "local",
@@ -10,12 +18,60 @@
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
   },
   {
+   "when": "Today, 5:34 a.m.",
+   "place": "texas",
+   "status": "Forecast",
+   "text": "KSAT forecasts a light freeze in San Antonio inside Loop 1604 by Thursday morning, with lows at or just below freezing. Areas outside the loop could drop into the 20s, with a hard freeze in the Hill Country. Christmas Day is forecast to be the coldest morning yet, with widespread 20s.",
+   "source": "KSAT",
+   "url": "https://ksat.com/weather/2026/12/23/prepare-for-a-freeze-tonight-tomorrow-night"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Developing",
+   "text": "Russian attacks killed at least 10 people across Ukraine, The Guardian reports; another report said at least eight. Parts of Kyiv lost power, heat and water. A 48-hour truce both sides agreed to is set to begin at 3 p.m. Central today.",
+   "source": "The Guardian, via AOL",
+   "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-105006000.html"
+  },
+  {
+   "when": "Today",
+   "place": "us",
+   "status": "Developing",
+   "text": "President Trump plans to sign a five-year farm bill at 4 p.m. Eastern (3 p.m. Central) today, CBS News reports. It passed the House 376–43 and the Senate 88–9, and gives states two more years before they must pay part of food stamp costs. It is not law until he signs it.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+  },
+  {
+   "when": "Today",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "President Trump said there is “no immediate plan” to strike Iran again after meeting Israeli Prime Minister Gadi Eisenkot on Tuesday. He said he would decide what to do if Iran does not “virtually surrender,” and that a decision could come in January.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+  },
+  {
+   "when": "Tuesday evening",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Dallas police say thieves broke into a warehouse at Dallas International Church on 2nd Avenue and took a large donation of Christmas toys meant for about 1,700 children. Police were called just before 7 p.m. Tuesday and are asking for tips.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/grinches-steal-toys-meant-for-1700-kids-dallas-police-say-suspects-wanted/"
+  },
+  {
+   "when": "Tuesday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Clint Eastwood, the actor and Oscar-winning director, has died at 96. A family spokesperson told CBS News he died of natural causes at his ranch in Carmel, California.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/texas/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+  },
+  {
    "when": "Tuesday",
    "place": "world",
    "status": "Confirmed",
-   "text": "After meeting Israeli Prime Minister Gadi Eisenkot on Tuesday, President Trump was asked about a plan to attack Iran. He said, “I think we’re going to make a decision if they don’t virtually surrender.” Trump also said he would support Israel acting against Hamas if the group does not disarm. Eisenkot made a short statement and did not take questions.",
-   "source": "The Times of Israel",
-   "url": "https://timesofisrael.com/liveblog-december-22-2026"
+   "text": "A court in Argentina convicted six health workers over the 2020 death of soccer star Diego Maradona. His brain surgeon was sentenced to 10 years, but no one will be jailed until the ruling is final. Lawyers for three of the six say they will appeal.",
+   "source": "Infobae (in Spanish)",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/"
   },
   {
    "when": "Tuesday, 9:43 a.m.",
@@ -24,46 +80,6 @@
    "text": "Fort Worth police charged a 39-year-old man with murder after a Dec. 17 fight and shooting on Hatcher Street that killed a 36-year-old man. Police believe it was an isolated incident.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight"
-  },
-  {
-   "when": "Tuesday, 9:00 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "U.S. consumer confidence fell in December, according to the Conference Board’s monthly survey. Its index dropped 10.2 points to 92.2, from 102.4 in November.",
-   "source": "The Conference Board via PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
-  },
-  {
-   "when": "Tuesday morning",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "The European Commission sent Ukraine almost €10 billion in loan money on Tuesday. Separately, Russia and Ukraine have agreed to three 48-hour holiday ceasefires between Dec. 24 and Jan. 8.",
-   "source": "Eunews",
-   "url": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/"
-  },
-  {
-   "when": "Tuesday, 7:00 a.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "FOX 4 reports Lake Dallas police are investigating apparent human remains found near the Denton Katy Trail. Police ask people to avoid the area.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/apparent-human-remains-found-near-denton-katy-trail"
-  },
-  {
-   "when": "Tuesday morning",
-   "place": "world",
-   "status": "Developing",
-   "text": "Iraqi officials said four bodies were found in a vehicle hit in southern Iraq on Monday. Iran says three were its citizens. An unnamed U.S. official told NBC News that it was a U.S. airstrike.",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
-  },
-  {
-   "when": "Tuesday morning",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Iran’s Revolutionary Guard said it fired missiles at a U.S. Patriot air defense system at Ali Al Salem air base in Kuwait. Kuwait’s army said it was responding to drone and missile threats.",
-   "source": "Just Security, citing Reuters",
-   "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/"
   }
  ]
 }
