@@ -1,6 +1,6 @@
 {
- "updated": "December 22, 2026",
- "h0": "f78d6656",
+ "updated": "December 23, 2026",
+ "h0": "8bd1d557",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -246,6 +246,42 @@
    "h": "1c2c101f"
   },
   {
+   "id": "rep-ken-klippenstein",
+   "name": "Ken Klippenstein",
+   "side": "Tendencia de izquierda",
+   "who": "Un reportero de investigación que publica documentos filtrados del gobierno en su propio boletín. Antes escribía para The Nation, una revista de tendencia de izquierda.",
+   "channel": "https://www.kenklippenstein.com/",
+   "title": "LEAK: Trump’s Secret Army Mobilizes",
+   "kind": "Article",
+   "date": "Dec. 14, 2026",
+   "u": "https://www.kenklippenstein.com/p/leak-trumps-secret-army-mobilizes",
+   "says": "Dice que un aviso filtrado muestra que el Servicio Secreto les pide a agentes de la Patrulla Fronteriza que se ofrezcan como voluntarios para trabajo de seguridad vestidos de civil. Él lo llama un ejército secreto.",
+   "items": [
+    {
+     "claim": "El Servicio Secreto está reclutando a agentes de la Patrulla Fronteriza para trabajar vestidos de civil.",
+     "verdict": "Not proven yet",
+     "why": "Publicó fotos de partes del aviso. El sitio de verificación Snopes no pudo confirmar que sea real y no le dio calificación. Las dos agencias no le habían respondido a Snopes cuando salió su artículo, el 16 de diciembre."
+    },
+    {
+     "claim": "El grupo se podría usar para vigilar protestas.",
+     "verdict": "Not proven yet",
+     "why": "Eso viene de un funcionario de Seguridad Nacional cuyo nombre no se da. Las partes del aviso que él cita hablan de proteger a personas, de grandes eventos nacionales y de experiencia en vigilancia. No mencionan protestas."
+    }
+   ],
+   "other": "Su artículo no incluye ninguna declaración pública del Servicio Secreto ni de la Patrulla Fronteriza sobre este plan. La seguridad en eventos grandes es parte normal del trabajo del Servicio Secreto.",
+   "sources": [
+    {
+     "name": "Snopes",
+     "url": "https://www.snopes.com/news/2026/12/16/operation-greenskeeper-border-patrol/"
+    },
+    {
+     "name": "Ken Klippenstein’s article",
+     "url": "https://www.kenklippenstein.com/p/leak-trumps-secret-army-mobilizes"
+    }
+   ],
+   "h": "d39ca9b5"
+  },
+  {
    "id": "rep-isaac-saul",
    "name": "Isaac Saul",
    "side": "Centro",
@@ -312,6 +348,99 @@
     }
    ],
    "h": "36b1e0a5"
+  },
+  {
+   "id": "rep-nate-friedman",
+   "name": "Nate Friedman",
+   "side": "Tendencia de derecha",
+   "who": "Un youtuber de Nueva York que entrevista a gente en protestas e investiga quién les paga a los organizadores. Uno de sus reportajes dijo que a un organizador de protestas le pagaban unos $75,000 al año. Una declaración de impuestos de 2023 muestra unos $73,600 en sueldo y otras compensaciones por su trabajo como gerente general de una organización sin fines de lucro.",
+   "channel": "https://www.youtube.com/@NateFriedman",
+   "title": "I Exposed Mamdani's Paid Protesting Machine",
+   "kind": "Video, 22 minutes",
+   "date": "Dec. 19, 2026",
+   "u": "https://www.youtube.com/watch?v=ylAPFezMM4E",
+   "says": "Va al mitin del 8 de diciembre del alcalde de Nueva York, Zohran Mamdani, para subirles los impuestos a los ricos. Habla con quienes lo apoyan y pregunta cuánto dinero de impuestos hubo detrás.",
+   "items": [
+    {
+     "claim": "A unas personas afuera del mitin les pagaron por sostener carteles de protesta.",
+     "verdict": "Needs context",
+     "why": "The Daily Wire, un medio conservador, publicó detalles de un correo de una empresa de mercadotecnia que ofrecía $28 la hora por sostener carteles afuera del mitin, para una aplicación de inversiones que no nombró. Los carteles que la gente sostenía pedían cobrar impuestos a los mercados de predicción, donde se apuesta sobre lo que va a pasar. La empresa no le respondió a The Daily Wire, y el artículo no cita a nadie que dijera que le pagaron por sostener un cartel."
+    },
+    {
+     "claim": "Era la máquina de protestas pagadas de Mamdani, como dice el título.",
+     "verdict": "Not supported",
+     "why": "El video liga a quienes sostenían los carteles con una empresa privada de mercadotecnia, no con el alcalde. The Daily Wire dice que no está claro quién estaba detrás. No encontramos ningún reportaje que muestre que el alcalde o su oficina los haya contratado."
+    },
+    {
+     "claim": "La Oficina de Participación Masiva del alcalde (Office of Mass Engagement) tiene un presupuesto de unos $50 millones al año.",
+     "verdict": "True",
+     "why": "El director de presupuesto de la ciudad le dijo al Concejo Municipal en junio que eran $53 millones. Friedman dice que la mayor parte va a oficinas más antiguas que ahora dependen de ella. También la llama un brazo de propaganda. Esa es su opinión."
+    },
+    {
+     "claim": "El 1% más rico paga casi el 50% de los impuestos de la ciudad.",
+     "verdict": "Not supported",
+     "why": "Lo dice un invitado. El contralor de la ciudad encontró que los residentes que ganan $1 millón o más, cerca del 0.9% de quienes declaran, pagaron el 37.6% del impuesto municipal sobre la renta en 2023. Ese impuesto es solo una parte de lo que cobra la ciudad, y no encontramos ninguna cifra que muestre que pagan la mitad de todos los impuestos de la ciudad."
+    },
+    {
+     "claim": "El alcalde les pagó a influencers entre $5,000 y $20,000 para promover sus políticas.",
+     "verdict": "Needs context",
+     "why": "La Columbia Journalism Review reportó que, según empleados de la ciudad, los creadores recibían entre $5,000 y $20,000 por campaña. El dinero llegó por medio de empresas de publicidad contratadas por agencias de la ciudad. El informe dice que a los creadores no les pagan por estar en el chat de grupo del alcalde ni por lo que publican sobre él."
+    }
+   ],
+   "other": "La descripción del video tiene un enlace a una página de Kalshi, un mercado de predicción. Los carteles pedían cobrarle impuestos a ese tipo de negocio. No sabemos si a él le pagan por el enlace. En enero, PolitiFact revisó otra afirmación, del presidente Trump, de que a los manifestantes de Minnesota les pagaban. No encontró pruebas de eso. Dijo que participaron organizadores, algo que una experta consideró normal.",
+   "sources": [
+    {
+     "name": "Daily Wire: paid sign holders",
+     "url": "https://www.dailywire.com/news/exclusive-anti-prediction-market-protesters-at-mamdanis-tax-the-rich-rally-were-paid-actors"
+    },
+    {
+     "name": "amNewYork: the office’s budget",
+     "url": "https://www.amny.com/politics/mamdani-mass-engagement-office-city-council-questions/"
+    },
+    {
+     "name": "KLIF: who pays city income tax",
+     "url": "https://www.klif.com/2026/12/09/mamdanis-8-billion-tax-plan-who-pays/"
+    },
+    {
+     "name": "PolitiFact: income tax is part of city taxes",
+     "url": "https://www.politifact.com/factchecks/2023/jan/24/eric-adams/claim-about-wealthy-residents-and-taxes-new-york-c"
+    },
+    {
+     "name": "Columbia Journalism Review: payments to influencers",
+     "url": "https://www.cjr.org/tow_center/mayor-mamdanis-friendly-influencers-and-the-funding-of-public-messaging-in-new-york-city.php"
+    },
+    {
+     "name": "PolitiFact at PBS: paid protesters",
+     "url": "https://www.pbs.org/newshour/politics/fact-checking-trumps-claim-that-anti-ice-protesters-are-paid-agitators-and-insurrectionists"
+    },
+    {
+     "name": "ProPublica: the nonprofit’s tax filings",
+     "url": "https://projects.propublica.org/nonprofits/organizations/611844780"
+    }
+   ],
+   "more": [
+    {
+     "t": "Venezuelan Exposes Socialism at Mamdani's Rally",
+     "d": "Dec. 19, 15 minutes",
+     "u": "https://www.youtube.com/watch?v=pEfHaywiMCo"
+    },
+    {
+     "t": "She was a Hostage in Gaza for 57 Days.. Now she's speaking out.",
+     "d": "Nov. 25, 47 minutes",
+     "u": "https://www.youtube.com/watch?v=Cre09FhTR5s"
+    },
+    {
+     "t": "I Asked College Kids in Michigan Who They're Voting For",
+     "d": "Oct. 30, 27 minutes",
+     "u": "https://www.youtube.com/watch?v=6dWLhjTkfpw"
+    },
+    {
+     "t": "I Asked People in Paris If They Support the Riots",
+     "d": "Oct. 22, 29 minutes",
+     "u": "https://www.youtube.com/watch?v=t3qqw2VOsFs"
+    }
+   ],
+   "h": "c8581ed1"
   }
  ]
 }

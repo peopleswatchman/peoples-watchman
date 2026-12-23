@@ -1,5 +1,5 @@
 {
- "updated": "December 22, 2026",
+ "updated": "December 23, 2026",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -244,6 +244,41 @@
    ]
   },
   {
+   "id": "rep-ken-klippenstein",
+   "name": "Ken Klippenstein",
+   "side": "Leans left",
+   "who": "An investigative reporter who publishes leaked government papers in his own newsletter. He used to write for The Nation, a left-leaning magazine.",
+   "channel": "https://www.kenklippenstein.com/",
+   "title": "LEAK: Trump’s Secret Army Mobilizes",
+   "kind": "Article",
+   "date": "Dec. 14, 2026",
+   "u": "https://www.kenklippenstein.com/p/leak-trumps-secret-army-mobilizes",
+   "says": "He says a leaked notice shows the Secret Service asking Border Patrol agents to volunteer for security work in plain clothes. He calls it a secret army.",
+   "items": [
+    {
+     "claim": "The Secret Service is recruiting Border Patrol agents to work in plain clothes.",
+     "verdict": "Not proven yet",
+     "why": "He posted pictures of parts of the notice. The fact-checking site Snopes could not confirm it is real and gave no rating. The two agencies had not answered Snopes when its story came out Dec. 16."
+    },
+    {
+     "claim": "The group could be used to watch protests.",
+     "verdict": "Not proven yet",
+     "why": "That comes from one unnamed Homeland Security official. The parts of the notice he quotes talk about protecting people, big national events and surveillance skills. They do not mention protests."
+    }
+   ],
+   "other": "His story has no on-the-record answer from the Secret Service or Border Patrol about this plan. Security work at big events is a normal part of what the Secret Service does.",
+   "sources": [
+    {
+     "name": "Snopes",
+     "url": "https://www.snopes.com/news/2026/12/16/operation-greenskeeper-border-patrol/"
+    },
+    {
+     "name": "Ken Klippenstein’s article",
+     "url": "https://www.kenklippenstein.com/p/leak-trumps-secret-army-mobilizes"
+    }
+   ]
+  },
+  {
    "id": "rep-isaac-saul",
    "name": "Isaac Saul",
    "side": "Middle",
@@ -307,6 +342,98 @@
      "t": "Federal hemp restrictions go into effect.",
      "d": "Dec. 16",
      "u": "https://www.readtangle.com/federal-hemp-restrictions-go-into-effect/"
+    }
+   ]
+  },
+  {
+   "id": "rep-nate-friedman",
+   "name": "Nate Friedman",
+   "side": "Leans right",
+   "who": "A New York YouTuber who interviews people at protests and looks into who pays the organizers. One of his reports said a protest organizer was paid about $75,000 a year. A 2023 tax filing shows about $73,600 in pay and other compensation for his job as general manager of a nonprofit.",
+   "channel": "https://www.youtube.com/@NateFriedman",
+   "title": "I Exposed Mamdani's Paid Protesting Machine",
+   "kind": "Video, 22 minutes",
+   "date": "Dec. 19, 2026",
+   "u": "https://www.youtube.com/watch?v=ylAPFezMM4E",
+   "says": "He goes to New York Mayor Zohran Mamdani’s Dec. 8 rally for higher taxes on the rich. He talks with supporters and asks how much tax money was behind it.",
+   "items": [
+    {
+     "claim": "People outside the rally were paid to hold protest signs.",
+     "verdict": "Needs context",
+     "why": "The Daily Wire, a conservative outlet, published details of a marketing company’s email offering $28 an hour to hold signs outside the rally, for a trading app it did not name. The signs people held called for taxing prediction markets, which let people bet on events. The company did not answer the Daily Wire, and the story does not quote any sign holder saying they were paid."
+    },
+    {
+     "claim": "It was Mamdani’s paid protesting machine, as the title says.",
+     "verdict": "Not supported",
+     "why": "The video ties the paid sign holders to a private marketing company, not to the mayor. The Daily Wire says it is unclear who was behind it. We found no report showing that the mayor or his office hired them."
+    },
+    {
+     "claim": "The mayor’s Office of Mass Engagement has a budget of about $50 million a year.",
+     "verdict": "True",
+     "why": "The city’s budget director told the City Council in June that it was $53 million. Friedman says most of that goes to older offices now placed under it. He also calls it a propaganda arm. That is his opinion."
+    },
+    {
+     "claim": "The top 1% pay almost 50% of the city’s taxes.",
+     "verdict": "Not supported",
+     "why": "A guest says this. The city comptroller found that residents making $1 million or more, about 0.9% of filers, paid 37.6% of city income tax in 2023. Income tax is only part of what the city collects, and we found no figure showing they pay half of all city taxes."
+    },
+    {
+     "claim": "The mayor paid influencers $5,000 to $20,000 to promote his policies.",
+     "verdict": "Needs context",
+     "why": "The Columbia Journalism Review reported that city employees said creators got $5,000 to $20,000 per campaign. The money came through ad firms hired by city agencies. The report says creators are not paid for being in the mayor’s group chat or for their coverage."
+    }
+   ],
+   "other": "The video’s description links to a page at Kalshi, a prediction market. The signs called for taxing that kind of business. We do not know if he is paid for the link. In January, PolitiFact checked a different claim, by President Trump, that protesters in Minnesota were paid. It found no evidence for that. It said organizers were involved, which an expert called normal.",
+   "sources": [
+    {
+     "name": "Daily Wire: paid sign holders",
+     "url": "https://www.dailywire.com/news/exclusive-anti-prediction-market-protesters-at-mamdanis-tax-the-rich-rally-were-paid-actors"
+    },
+    {
+     "name": "amNewYork: the office’s budget",
+     "url": "https://www.amny.com/politics/mamdani-mass-engagement-office-city-council-questions/"
+    },
+    {
+     "name": "KLIF: who pays city income tax",
+     "url": "https://www.klif.com/2026/12/09/mamdanis-8-billion-tax-plan-who-pays/"
+    },
+    {
+     "name": "PolitiFact: income tax is part of city taxes",
+     "url": "https://www.politifact.com/factchecks/2023/jan/24/eric-adams/claim-about-wealthy-residents-and-taxes-new-york-c"
+    },
+    {
+     "name": "Columbia Journalism Review: payments to influencers",
+     "url": "https://www.cjr.org/tow_center/mayor-mamdanis-friendly-influencers-and-the-funding-of-public-messaging-in-new-york-city.php"
+    },
+    {
+     "name": "PolitiFact at PBS: paid protesters",
+     "url": "https://www.pbs.org/newshour/politics/fact-checking-trumps-claim-that-anti-ice-protesters-are-paid-agitators-and-insurrectionists"
+    },
+    {
+     "name": "ProPublica: the nonprofit’s tax filings",
+     "url": "https://projects.propublica.org/nonprofits/organizations/611844780"
+    }
+   ],
+   "more": [
+    {
+     "t": "Venezuelan Exposes Socialism at Mamdani's Rally",
+     "d": "Dec. 19, 15 minutes",
+     "u": "https://www.youtube.com/watch?v=pEfHaywiMCo"
+    },
+    {
+     "t": "She was a Hostage in Gaza for 57 Days.. Now she's speaking out.",
+     "d": "Nov. 25, 47 minutes",
+     "u": "https://www.youtube.com/watch?v=Cre09FhTR5s"
+    },
+    {
+     "t": "I Asked College Kids in Michigan Who They're Voting For",
+     "d": "Oct. 30, 27 minutes",
+     "u": "https://www.youtube.com/watch?v=6dWLhjTkfpw"
+    },
+    {
+     "t": "I Asked People in Paris If They Support the Riots",
+     "d": "Oct. 22, 29 minutes",
+     "u": "https://www.youtube.com/watch?v=t3qqw2VOsFs"
     }
    ]
   }
