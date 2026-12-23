@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T09:19:16-06:00",
+ "checked": "2026-12-23T11:18:49-06:00",
  "items": [
   {
    "when": "Today, 7:48 a.m.",
@@ -61,6 +61,14 @@
    "when": "Tuesday",
    "place": "us",
    "status": "Confirmed",
+   "text": "President Trump would not say if he will sign a bill limiting sales of advanced AI chips to China. “We’ll see, I’m looking at it now,” he said Tuesday. The House and Senate both passed it unanimously. It is not law yet.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+  },
+  {
+   "when": "Tuesday",
+   "place": "us",
+   "status": "Confirmed",
    "text": "Clint Eastwood, the actor and Oscar-winning director, has died at 96. A family spokesperson told CBS News he died of natural causes at his ranch in Carmel, California.",
    "source": "CBS News",
    "url": "https://www.cbsnews.com/texas/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
@@ -72,14 +80,6 @@
    "text": "A court in Argentina convicted six health workers over the 2020 death of soccer star Diego Maradona. His brain surgeon was sentenced to 10 years, but no one will be jailed until the ruling is final. Lawyers for three of the six say they will appeal.",
    "source": "Infobae (in Spanish)",
    "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/"
-  },
-  {
-   "when": "Tuesday, 9:43 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Fort Worth police charged a 39-year-old man with murder after a Dec. 17 fight and shooting on Hatcher Street that killed a 36-year-old man. Police believe it was an isolated incident.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight"
   }
  ]
 }

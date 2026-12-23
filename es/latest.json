@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-23T09:19:16-06:00",
- "h0": "e961c630",
+ "checked": "2026-12-23T11:18:49-06:00",
+ "h0": "8e104d08",
  "items": [
   {
    "when": "Hoy, 7:48 a.m.",
@@ -69,6 +69,15 @@
    "when": "Martes",
    "place": "us",
    "status": "Confirmed",
+   "text": "El presidente Trump no quiso decir si firmará un proyecto de ley que limita la venta de chips avanzados de IA a China. “Ya veremos, lo estoy revisando ahora”, dijo el martes. La Cámara de Representantes y el Senado lo aprobaron por unanimidad. Todavía no es ley.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+   "h": "7beef43"
+  },
+  {
+   "when": "Martes",
+   "place": "us",
+   "status": "Confirmed",
    "text": "Clint Eastwood, actor y director ganador del Oscar, murió a los 96 años. Un portavoz de la familia le dijo a CBS News que murió por causas naturales en su rancho de Carmel, California.",
    "source": "CBS News",
    "url": "https://www.cbsnews.com/texas/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
@@ -82,15 +91,6 @@
    "source": "Infobae (in Spanish)",
    "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
    "h": "6c0845b3"
-  },
-  {
-   "when": "Martes, 9:43 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "La policía de Fort Worth acusó de asesinato a un hombre de 39 años tras una pelea y un tiroteo el 17 de diciembre en Hatcher Street que mató a un hombre de 36 años. La policía cree que fue un hecho aislado.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight",
-   "h": "edb05c42"
   }
  ]
 }
