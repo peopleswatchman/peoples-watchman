@@ -1,0 +1,317 @@
+{
+ "updated": "December 22, 2026",
+ "h0": "f78d6656",
+ "people": [
+  {
+   "id": "rep-nick-shirley",
+   "name": "Nick Shirley",
+   "side": "Tendencia de derecha",
+   "who": "Un youtuber que llega a un lugar con una cámara y hace preguntas. Su video de 2025 sobre guarderías de Minnesota llamó la atención en todo el país. Inspectores del estado visitaron nueve de ellas y encontraron niños en ocho. En mayo, el dueño de una fue acusado de fraude.",
+   "channel": "https://www.youtube.com/@NickShirley",
+   "title": "Inside Canada’s Deadly Billion Dollar Addiction Industry",
+   "kind": "Video, 37 minutes",
+   "date": "Dec. 18, 2026",
+   "u": "https://www.youtube.com/watch?v=1-XqAypPQVw",
+   "says": "Recorre un barrio de Vancouver muy golpeado por las drogas. Dice que 194 organizaciones sin fines de lucro de ahí recibieron $797 millones de dinero público mientras la gente seguía muriendo.",
+   "items": [
+    {
+     "claim": "Uno puede acercarse a una ventana en un callejón y recibir agujas y pipas gratis.",
+     "verdict": "True",
+     "why": "The Western Standard, un medio conservador canadiense, lo revisó y dice que es correcto."
+    },
+    {
+     "claim": "194 organizaciones en un área de 1.5 millas recibieron $797 millones.",
+     "verdict": "Needs context",
+     "why": "Las cifras se acercan a una lista de la ciudad. Pero solo unos $66.5 millones fueron a grupos que trabajan únicamente en ese barrio. El resto cubre a grupos que trabajan en toda la ciudad, la provincia o Canadá."
+    },
+    {
+     "claim": "Canadá quitó la página web que él usó.",
+     "verdict": "Not supported",
+     "why": "La página de préstamos que al parecer usó seguía en línea el 21 de diciembre, y él no ha dicho qué dirección falló."
+    },
+    {
+     "claim": "Más de 650,000 personas de la India se hicieron residentes permanentes desde 2020.",
+     "verdict": "True",
+     "why": "El conteo de Canadá es de 655,065 de 2020 a 2025."
+    }
+   ],
+   "other": "Algunos legisladores canadienses compartieron el video y culparon a la política de drogas del gobierno. Guy Felicella, que trabaja para ayudar a personas que usan drogas, dice que el video gana dinero con el sufrimiento de la gente. Las muertes por drogas en la provincia siguen altas, con 1,826 en 2025, pero bajaron 21% frente al año anterior.",
+   "sources": [
+    {
+     "name": "Western Standard fact check",
+     "url": "https://www.westernstandard.news/bc/fact-checking-nick-shirleys-vancouver-video-what-he-got-right-and-what-he-got-wrong/79726"
+    },
+    {
+     "name": "Castanet: supporters and critics",
+     "url": "https://www.castanet.net/news/Metro-Vancouver/641867/U-S-YouTuber-sparks-debate-over-Vancouver-s-Downtown-Eastside"
+    },
+    {
+     "name": "B.C. government: 2025 drug deaths",
+     "url": "https://news.gov.bc.ca/releases/2026PSSG0011-000138"
+    },
+    {
+     "name": "CBS Minnesota: day care visits",
+     "url": "https://www.cbsnews.com/amp/minnesota/news/minneapolis-day-care-quality-learning-center-closed-after-nick-shirley-video"
+    },
+    {
+     "name": "FOX 9: day care owner charged",
+     "url": "https://www.fox9.com/news/minneapolis-day-care-owner-featured-nick-shirley-video-charged"
+    }
+   ],
+   "more": [
+    {
+     "t": "Inside the Gen Z Protest Taking Over Europe | Paris",
+     "d": "Dec. 3, 37 minutes",
+     "u": "https://www.youtube.com/watch?v=EbeDmFEaDwA"
+    },
+    {
+     "t": "The Dangerous Cost of Taking Down The Somali Fraud Empire | David Hoch Interview",
+     "d": "Nov. 24, 1 hour 8 minutes",
+     "u": "https://www.youtube.com/watch?v=Rnd6ycB6xMU",
+     "c": "chk-minnesota"
+    },
+    {
+     "t": "Inside San Francisco's Deadly Fentanyl Crisis",
+     "d": "Nov. 13, 25 minutes",
+     "u": "https://www.youtube.com/watch?v=6xwVr2R5vCo"
+    },
+    {
+     "t": "Inside the Largest Government Funded Human Trafficking Ring in History",
+     "d": "Nov. 2, 43 minutes",
+     "u": "https://www.youtube.com/watch?v=H7v7vdBp0kA",
+     "c": "chk-children"
+    },
+    {
+     "t": "Brazil Erupts… Lula Wins a Controversial Election",
+     "d": "Oct. 26, 21 minutes",
+     "u": "https://www.youtube.com/watch?v=PSTcRF0GBvo"
+    }
+   ],
+   "checks": [
+    {
+     "id": "chk-minnesota",
+     "title": "The Dangerous Cost of Taking Down The Somali Fraud Empire",
+     "kind": "Video interview, 1 hour 8 minutes",
+     "date": "Nov. 24, 2026",
+     "u": "https://www.youtube.com/watch?v=Rnd6ycB6xMU",
+     "short": "El fraude en Minnesota es real y muy grande. Pero varias de las cifras más grandes de esta entrevista no se sostienen.",
+     "says": "Nick habla con David Hoch, el hombre que le mostró las guarderías de Minnesota. Dicen que su video descubrió el fraude y ahorró miles de millones.",
+     "items": [
+      {
+       "claim": "El fraude en Minnesota suma $100,000 millones, y el Dr. Oz está de acuerdo.",
+       "verdict": "Not supported",
+       "why": "El Dr. Oz, que dirige Medicaid, dio $100,000 millones como su cálculo para todo el país. Un fiscal federal dijo que el de Minnesota podría ser de $9,000 millones o más. Eso sigue siendo enorme."
+      },
+      {
+       "claim": "Obligaron a cerrar a más de 400 guarderías y se ahorraron $185 millones.",
+       "verdict": "Needs context",
+       "why": "El estado dice que obligó a cerrar 44 desde diciembre de 2025. Otras 822 cerraron por decisión propia en el último año fiscal, de más de 8,000. Los $185 millones fueron congelados, pero un juez bloqueó esa medida en febrero."
+      },
+      {
+       "claim": "Un juez anuló un veredicto de culpabilidad en un caso de fraude de $7.2 millones, y luego se restableció.",
+       "verdict": "True",
+       "why": "Un tribunal de apelaciones restableció los seis veredictos de culpabilidad el 26 de octubre. Ellos dicen que pasó solo gracias a ellos. La oficina del procurador general del estado presentó el caso en 2024, antes de su video, y ganó la apelación."
+      },
+      {
+       "claim": "El 89% de los condenados por el fraude son somalíes.",
+       "verdict": "Needs context",
+       "why": "La cifra se acerca, pero es de personas acusadas, no condenadas. Funcionarios dijeron que 85 de 98 acusados eran de origen somalí. Es una parte pequeña de una comunidad de más de 80,000. La mujer que dirigió el fraude más grande es blanca."
+      },
+      {
+       "claim": "El teléfono del Quality Learning Center sonaba en la oficina del gobernador.",
+       "verdict": "Not supported",
+       "why": "Esa historia era sobre otra guardería. Su ficha en Google mostró por un tiempo el número del gobernador. Su página de licencia estatal mostraba otro número."
+      }
+     ],
+     "other": "El dueño de una guardería de su primer video fue acusado de fraude en mayo. Una acusación no es prueba de culpa. La entrevista también hace afirmaciones duras sobre los musulmanes como grupo. Los casos de fraude contra algunas personas no prueban nada sobre toda una religión.",
+     "sources": [
+      {
+       "name": "Fox News: Dr. Oz’s $100 billion estimate",
+       "url": "https://www.foxnews.com/politics/heavily-redacted-audit-finds-minnesota-medicaid-had-widespread-vulnerabilities"
+      },
+      {
+       "name": "CBS Minnesota: $9 billion estimate",
+       "url": "https://www.cbsnews.com/minnesota/news/billions-paid-out-by-medicaid-in-minnesota-may-be-fraudulent-us-attorney/"
+      },
+      {
+       "name": "State of Minnesota: day care closings",
+       "url": "https://dcyf.mn.gov/facts-first"
+      },
+      {
+       "name": "FOX 9: judge blocks the freeze",
+       "url": "https://www.fox9.com/news/court-extends-federal-funding-freeze-block-minnesota-child-care-programs-feb-11"
+      },
+      {
+       "name": "Minnesota attorney general: verdicts put back",
+       "url": "https://www.ag.state.mn.us/Office/Communications/2026/10/26_Medicaid-Fraud.asp"
+      },
+      {
+       "name": "KSTP: verdicts put back",
+       "url": "https://kstp.com/kstp-news/top-news/court-reinstates-guilty-verdict-in-7-2-million-medicaid-fraud-case/"
+      },
+      {
+       "name": "PolitiFact: who has been charged",
+       "url": "https://politifact.com/factchecks/2026/jan/08/pam-bondi/doj-minnesota-fraud-trump-biden-somalis/"
+      },
+      {
+       "name": "PBS: leader of the largest scheme sentenced",
+       "url": "https://www.pbs.org/newshour/nation/woman-at-center-of-sprawling-minnesota-fraud-case-gets-nearly-42-year-prison-sentence"
+      },
+      {
+       "name": "Lead Stories: phone number check",
+       "url": "https://leadstories.com/hoax-alert/2025/12/fact-check-sweet-angel-child-care-phone-number-does-not-dial-minnesota-gov-walz.html"
+      },
+      {
+       "name": "FOX 9: day care owner charged",
+       "url": "https://www.fox9.com/news/minneapolis-day-care-owner-featured-nick-shirley-video-charged"
+      }
+     ]
+    },
+    {
+     "id": "chk-children",
+     "title": "Inside the Largest Government Funded Human Trafficking Ring in History",
+     "kind": "Video, 43 minutes",
+     "date": "Nov. 2, 2026",
+     "u": "https://www.youtube.com/watch?v=H7v7vdBp0kA",
+     "short": "El gobierno revisó mal a las personas que recibían a estos niños en su casa, y algunos niños sufrieron daños. Pero el video no muestra que 300,000 fueran víctimas de trata, ni que el gobierno dirigiera una red de trata.",
+     "says": "Dice que el gobierno y los grupos a los que pagó traficaron con más de 300,000 niños que cruzaron la frontera solos, y luego les perdieron la pista.",
+     "items": [
+      {
+       "claim": "300,000 niños fueron víctimas de trata y están desaparecidos.",
+       "verdict": "Not supported",
+       "why": "Esta cifra viene de un informe de 2024 de un organismo de control del gobierno. Decía que a 291,000 niños no les habían dado papeles de corte, y que otros 32,000 faltaron a la corte. No decía que estuvieran desaparecidos ni que fueran víctimas de trata. En junio, funcionarios dijeron que habían localizado a 146,000."
+      },
+      {
+       "claim": "El gobierno no revisó bien a las personas que recibían a los niños.",
+       "verdict": "True",
+       "why": "Un organismo de control del gobierno revisó casos de principios de 2021. En el 16% de los expedientes no había prueba de que se hiciera una revisión de seguridad obligatoria. En octubre, el Departamento de Salud dijo que encontró fraude de muchos patrocinadores, y niños obligados a trabajar."
+      },
+      {
+       "claim": "Los agentes fronterizos no les tomaban huellas a los menores de 14 años.",
+       "verdict": "Mostly true",
+       "why": "Esa fue la regla general hasta febrero de 2025, cuando se les dijo a los agentes que lo hicieran a cualquier edad. Hubo algunas excepciones desde 2019."
+      },
+      {
+       "claim": "Una organización sin fines de lucro recibió $895 millones para traficar con niños.",
+       "verdict": "Needs context",
+       "why": "El contrato es real, de $895.8 millones. Pero Acuity es una empresa, no una organización sin fines de lucro. El trato era transportar por tierra y aire y acompañar a niños bajo cuidado del gobierno, por hasta cinco años. No encontramos prueba de que traficara con ellos."
+      },
+      {
+       "claim": "Los grupos de Tucson ya no reciben nada ahora que la frontera está cerrada.",
+       "verdict": "False for one",
+       "why": "Registros federales muestran que a VisionQuest, el más grande que visita, le otorgaron más de $5 millones desde octubre de 2025."
+      }
+     ],
+     "other": "Las cifras del organismo de control cubren de 2019 a 2023, así que incluyen parte del primer gobierno del presidente Trump y parte del gobierno del presidente Biden. Una persona que defiende a los niños dice que los agentes suelen encontrarlos en la dirección de sus papeles. Funcionarios de Trump dicen que muchos sufrieron abusos, y que siguen buscando a otros.",
+     "sources": [
+      {
+       "name": "PolitiFact, in Minnesota Reformer: lost children claim",
+       "url": "https://minnesotareformer.com/2026/03/09/has-the-us-government-found-145000-lost-migrant-children-fact-checking-kristi-noem/"
+      },
+      {
+       "name": "CBS News: 300,000 children fact check",
+       "url": "https://www.cbsnews.com/amp/colorado/news/trump-claims-biden-lost-300000-migrant-children-fact-check"
+      },
+      {
+       "name": "Washington Times: 146,000 located",
+       "url": "https://www.washingtontimes.com/news/2026/jun/11/feds-identify-146000-unaccompanied-migrant-children-smuggled-country/"
+      },
+      {
+       "name": "Health department watchdog: sponsor checks",
+       "url": "https://oig.hhs.gov/reports/all/2024/gaps-in-sponsor-screening-and-followup-raise-safety-concerns-for-unaccompanied-children/"
+      },
+      {
+       "name": "Epoch Times: health department fraud review",
+       "url": "https://www.theepochtimes.com/us/hhs-report-finds-fraud-in-bidens-unaccompanied-minors-program-6098846"
+      },
+      {
+       "name": "Fingerprint rule for children under 14",
+       "url": "https://immpolicytracking.org/policies/reported-leaked-cbp-memo-orders-collection-of-biometric-data-of-immigrant-children/"
+      },
+      {
+       "name": "CNN: 2019 fingerprint exceptions",
+       "url": "https://www.cnn.com/2019/04/24/politics/us-border-patrol-fingerprinting-children-new-policy/index.html"
+      },
+      {
+       "name": "U.S. GAO: the $895.8 million contract",
+       "url": "https://www.gao.gov/products/b-421788.3,b-421788.4"
+      },
+      {
+       "name": "Federal grant records: VisionQuest",
+       "url": "https://taggs.hhs.gov/Detail/RecipDetail?arg_EntityId=MikdEnOMCsY5y9297w7ilA%3D%3D"
+      }
+     ]
+    }
+   ],
+   "h": "1c2c101f"
+  },
+  {
+   "id": "rep-isaac-saul",
+   "name": "Isaac Saul",
+   "side": "Centro",
+   "who": "Fundó Tangle, un boletín que toma una noticia grande al día y muestra los mejores puntos de la izquierda y de la derecha. Después da su propia opinión.",
+   "channel": "https://www.readtangle.com/",
+   "title": "A year-end economic snapshot",
+   "kind": "Article",
+   "date": "December 2026",
+   "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
+   "says": "Analiza los precios, los empleos y las tasas de interés. Dice que las señales son mixtas y duda que una sola decisión en Washington baje los precios pronto.",
+   "items": [
+    {
+     "claim": "La Reserva Federal subió las tasas de interés a entre 4% y 4.25% el 9 de diciembre.",
+     "verdict": "True",
+     "why": "Varias noticias sobre el anuncio de la Reserva Federal dan las mismas cifras. El voto fue 12 a 0."
+    },
+    {
+     "claim": "El país perdió 6,000 empleos en noviembre.",
+     "verdict": "True",
+     "why": "Las noticias sobre el informe de empleo del gobierno dan la misma cifra, con el desempleo en 4%."
+    },
+    {
+     "claim": "Ninguna decisión por sí sola bajará los precios pronto.",
+     "verdict": "His opinion",
+     "why": "Es su opinión sobre hacia dónde van las cosas, no algo que ya se pueda comprobar."
+    }
+   ],
+   "other": "Escritores de izquierda culpan a la guerra con Irán, los aranceles y el costo de la energía por los precios altos. Algunos en la derecha dicen que las alzas de tasas de la Reserva Federal frenan la economía.",
+   "sources": [
+    {
+     "name": "Forbes: rates and jobs",
+     "url": "https://forbes.com/sites/danirvine/2026/12/21/fewer-tickets-bigger-box-office-what-avengers-doomsday-tells-the-fed"
+    },
+    {
+     "name": "Tangle’s article",
+     "url": "https://www.readtangle.com/year-end-economic-snapshot-2026/"
+    }
+   ],
+   "more": [
+    {
+     "t": "Look at what you’ve built.",
+     "d": "Dec. 22",
+     "u": "https://www.readtangle.com/look-at-what-youve-built/"
+    },
+    {
+     "t": "The Epstein Files Transparency Act II becomes law.",
+     "d": "Dec. 21",
+     "u": "https://www.readtangle.com/epstein-files-transparency-act-ii-becomes-law/"
+    },
+    {
+     "t": "The best and worst takes of 2026.",
+     "d": "Dec. 18",
+     "u": "https://www.readtangle.com/best-and-worst-takes-of-2026/"
+    },
+    {
+     "t": "Benjamin Netanyahu shows his true colors (again).",
+     "d": "Dec. 16",
+     "u": "https://www.readtangle.com/benjamin-netanyahu-israel-gadi-eisenkot/"
+    },
+    {
+     "t": "Federal hemp restrictions go into effect.",
+     "d": "Dec. 16",
+     "u": "https://www.readtangle.com/federal-hemp-restrictions-go-into-effect/"
+    }
+   ],
+   "h": "36b1e0a5"
+  }
+ ]
+}

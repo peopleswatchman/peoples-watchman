@@ -1,0 +1,85 @@
+{
+ "updated": "December 22, 2026",
+ "h0": "f78d6656",
+ "items": [
+  {
+   "id": "side-defense",
+   "date": "2026-12-20",
+   "headline": "El Senado bloquea el proyecto anual de defensa",
+   "sum": "El voto fue 56–42 el 20 de diciembre, menos de los 60 que se necesitaban. Es la primera vez en 65 años que el Congreso no cumplirá la fecha límite.",
+   "left": "Common Dreams lo llamó una victoria para la gente que se opone a la guerra con Irán. Dijo que los demócratas querían añadir primero límites a la guerra. Casi no mencionó el sueldo de las tropas.",
+   "right": "Legal Insurrection empezó con que los demócratas rompieron una racha de 65 años. Destacó que las tropas podrían perder un aumento de hasta 6% y algunos bonos.",
+   "mid": "Las dos cosas son ciertas. La mayoría de los demócratas votó en contra porque quería límites a la guerra. Eso también detiene el aumento más grande. El nuevo Congreso puede retomarlo en enero.",
+   "link": "us-troop-pay",
+   "sources": [
+    [
+     "Common Dreams",
+     "https://www.commondreams.org/news/ndaa-fails-to-clear-senate"
+    ],
+    [
+     "Legal Insurrection",
+     "https://legalinsurrection.com/2026/12/senate-democrats-block-ndaa-end-65-year-streak/"
+    ],
+    [
+     "GV Wire",
+     "https://gvwire.com/2026/12/21/senate-democrats-block-1-15-trillion-defense-bill-over-iran-war/"
+    ]
+   ],
+   "h": "91a01252"
+  },
+  {
+   "id": "side-fema",
+   "date": "2026-12-16",
+   "headline": "El gobierno detiene la ayuda por desastres a Minnesota",
+   "sum": "FEMA, la agencia federal de desastres, le dijo a su personal a mediados de diciembre que detuviera toda la ayuda y los fondos al estado.",
+   "left": "Minnesota Public Radio empezó con líderes del estado que lo llamaron equivocado y peligroso. Señaló que un pueblo inundado sigue esperando ayuda.",
+   "right": "The Daily Signal puso “Fraude desenfrenado” en su titular. Empezó con los casos de fraude del estado y luego dio la respuesta del gobernador Tim Walz.",
+   "mid": "El fraude en los programas de salud y comida de Minnesota es real, con decenas de condenados. Pero la Associated Press y FOX 9 no encontraron ninguna acusación pública de fraude en su ayuda por desastres.",
+   "link": "",
+   "sources": [
+    [
+     "MPR News",
+     "https://www.mprnews.org/story/2026/12/15/federal-emergency-management-agency-halts-disaster-aid-to-minnesota"
+    ],
+    [
+     "The Daily Signal",
+     "https://www.dailysignal.com/2026/12/15/rampant-fraud-trumps-fema-strikes-disaster-funding-in-minnesota-walz-calls-it-madness/"
+    ],
+    [
+     "FOX 9",
+     "https://www.fox9.com/news/gov-walz-blasts-trump-administration-over-fema-freeze-cites-no-evidence-fraud"
+    ],
+    [
+     "CBS Minnesota / Associated Press",
+     "https://www.cbsnews.com/minnesota/news/fema-suspends-minnesota-disaster-aid-trump-administration/"
+    ]
+   ],
+   "h": "cc2ddaf3"
+  },
+  {
+   "id": "side-farm",
+   "date": "2026-12-18",
+   "headline": "El Congreso aprueba un proyecto de ley agrícola que aplaza un cambio en las estampillas de comida",
+   "sum": "Pasó 88–9 en el Senado y 376–43 en la Cámara. Ahora espera al presidente.",
+   "left": "Common Dreams dijo que no hace nada por unos 6 millones de personas que ya perdieron las estampillas después de la ley de 2025.",
+   "right": "Fox News dijo que ayuda a los agricultores, pero aplaza una reforma republicana clave de las estampillas. Dio espacio a conservadores que querían reglas más estrictas de trabajo y ciudadanía.",
+   "mid": "Los estados tienen dos años más, hasta octubre de 2029, antes de tener que pagar parte del costo. El proyecto no les devuelve las estampillas a quienes las perdieron, y las reglas de trabajo siguen.",
+   "link": "us-farm-bill",
+   "sources": [
+    [
+     "Common Dreams",
+     "https://www.commondreams.org/news/farm-bill-snap-cuts"
+    ],
+    [
+     "Fox News story, reposted by News Beep",
+     "https://www.newsbeep.com/844191/"
+    ],
+    [
+     "National Association of Counties",
+     "https://www.naco.org/news/congress-passes-bipartisan-farm-bill-key-county-wins-heads-presidents-desk"
+    ]
+   ],
+   "h": "b80a9402"
+  }
+ ]
+}

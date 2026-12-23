@@ -1,0 +1,603 @@
+{
+ "date": "2026-12-23",
+ "updated": "5:54 a.m. Central",
+ "h0": "c7608c2a",
+ "stories": [
+  {
+   "id": "farm-bill-signing",
+   "place": "us",
+   "topic": "Politics",
+   "lead": true,
+   "headline": "Trump planea firmar hoy la primera ley agrícola completa desde 2018",
+   "summary": "El proyecto fija las reglas de la ayuda al campo y de las estampillas de comida por cinco años. No es ley hasta que él la firme.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "Fachada oeste del Capitolio de Estados Unidos",
+    "credit": "Foto de archivo: Arquitecto del Capitolio, dominio público"
+   },
+   "facts": [
+    "CBS News informa que la firma está prevista para hoy a las 4 p.m., hora del Este, en Mar-a-Lago, Florida.",
+    "La Cámara de Representantes lo aprobó 376–43. El Senado lo aprobó 88–9.",
+    "CBS calcula el costo en cerca de $1.4 billones en 10 años. Alrededor del 72% es ayuda para alimentos.",
+    "Los estados tienen dos años más antes de tener que pagar parte del costo de las estampillas de comida (SNAP).",
+    "La gasolina con 15% de etanol, llamada E15, se podría vender todo el año."
+   ],
+   "claims": [
+    {
+     "claim": "El proyecto cancela el cambio de 2025 que pasa parte del costo de las estampillas a los estados",
+     "verdict": "False",
+     "why": "Aplaza el cambio dos años. El cambio sigue en pie, a menos que el Congreso vuelva a actuar."
+    },
+    {
+     "claim": "El proyecto prohíbe que China compre tierras agrícolas en Estados Unidos",
+     "verdict": "False",
+     "why": "La versión de la Cámara prohibía compradores de países hostiles. Just the News informa que el Senado lo quitó."
+    }
+   ],
+   "left": "Truthout publicó un reporte de States Newsroom que destacó el voto de los dos partidos y el aplazamiento de los costos de las estampillas. También dijo que la gasolina E15 contamina el aire más que la regular.",
+   "right": "Just the News destacó las quejas de republicanos: un plazo más largo para revisar los pesticidas, que se quitó la prohibición sobre tierras agrícolas y el aplazamiento de las estampillas.",
+   "bottom": "Los dos partidos apoyaron este proyecto por amplio margen. Los agricultores tienen reglas con las que pueden planear. Los estados reciben más tiempo, no un alivio permanente, en los costos de las estampillas. Los nueve senadores que votaron en contra son republicanos. Los críticos republicanos tienen distintas quejas, como el costo de las estampillas, la revisión de pesticidas y la E15.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "States Newsroom, via Truthout",
+     "url": "https://truthout.org/articles/senate-sends-farm-bill-with-delay-to-snap-funding-changes-to-trumps-desk/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/politics-policy/health/trump-praises-bipartisan-farm-bill-maha-republicans-pull-it-apart",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "4fdd16bd"
+  },
+  {
+   "id": "kyiv-attack-truce",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Ataques rusos matan al menos a 10 en Ucrania antes de la tregua de Navidad, según The Guardian",
+   "summary": "Partes de Kiev se quedaron sin luz, calefacción ni agua tras ataques rusos. Una pausa de 48 horas en los combates debe empezar esta tarde, hora de Texas.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo más antigua del monasterio Pechersk Lavra en Kiev, no del lugar de los ataques: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "The Guardian informa que murieron al menos 10 personas en toda Ucrania. Otro reporte, de la agencia Anadolu, dijo que al menos ocho. Las cifras pueden cambiar.",
+    "Las autoridades ucranianas dicen que siete murieron en Zaporiyia, entre ellas una madre y sus dos hijas.",
+    "Funcionarios ucranianos dicen que hubo dos muertos y 18 heridos en Kiev.",
+    "La tregua debe empezar hoy a las 3 p.m., hora del Centro. Es la primera de tres pausas de 48 horas que acordaron los dos lados.",
+    "El presidente Zelenski dice que pronto llegarán misiles de defensa aérea de Estados Unidos."
+   ],
+   "claims": [
+    {
+     "claim": "Ucrania va a recibir una gran cantidad nueva de misiles de defensa aérea de Estados Unidos",
+     "verdict": "Not supported",
+     "why": "CNN, citando a un funcionario europeo no identificado, informó que el presidente Trump ofreció “un paquete pequeño”. Zelenski no ha dado una cifra."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Las muertes las informan funcionarios ucranianos. No encontramos ninguna declaración rusa sobre ellas en los reportes que leímos. Los dos lados han dicho que aceptan la tregua, así que los próximos dos días mostrarán si se cumple.",
+   "sources": [
+    {
+     "name": "The Guardian, via AOL",
+     "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-105006000.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/general/1256697.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/trump-promised-zelenskyy-one-small-package-of-interceptors-50670406.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "46fc62c5"
+  },
+  {
+   "id": "fort-worth-freeze",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Viento hoy y helada esta noche en Fort Worth; la Navidad se ve soleada y templada",
+   "summary": "Hay un aviso de viento hasta las 3 p.m. de hoy. Proteja esta noche las tuberías, las mascotas y las plantas.",
+   "photo": {
+    "file": "photos/texas-supercell.jpg",
+    "alt": "Nubes oscuras de tormenta sobre un campo arado en Texas",
+    "credit": "Foto de archivo de una tormenta de 2019 cerca de Needmore, Texas, no del clima de hoy: Raychel Sanner, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El aviso de viento cubre el condado de Tarrant de 3 a.m. a 3 p.m. Las ráfagas podrían llegar a 35 mph.",
+    "La máxima de hoy será cerca de 45 °F. La mínima de esta noche, cerca de 27 °F.",
+    "Jueves, Nochebuena: máxima cerca de 51 °F, mínima cerca de 31 °F.",
+    "Viernes, Navidad: soleado, máxima cerca de 64 °F, con ráfagas de hasta 35 mph.",
+    "Sábado: soleado, máxima cerca de 69 °F."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Este es el pronóstico del Servicio Nacional de Meteorología de la 1:01 a.m. de hoy para un punto justo al noroeste del centro de Fort Worth. Los pronósticos pueden cambiar, y en su barrio puede haber unos grados de diferencia.",
+   "note": "La edición del martes daba una mínima de unos 30 °F para Fort Worth. El pronóstico más nuevo es más frío, cerca de 27 °F.",
+   "links": [
+    {
+     "t": "Pronóstico más reciente",
+     "u": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service, Fort Worth forecast",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+     "lean": "official",
+     "read": true
+    }
+   ],
+   "h": "6c52dc3c"
+  },
+  {
+   "id": "streaming-tax-lawsuit",
+   "place": "texas",
+   "topic": "Money",
+   "headline": "Austin demanda para impedir que Texas elimine el impuesto a Netflix y otros servicios de streaming",
+   "summary": "El jefe de impuestos del estado quiere quitarlo. La ciudad dice que él no tiene poder para hacerlo.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Austin demandó el lunes al contralor Don Huffines en el condado de Travis. El contralor cobra los impuestos del estado.",
+    "Su regla eliminaría el impuesto a las ventas en los servicios de streaming. Podría empezar tan pronto como el 10 de enero.",
+    "Su oficina dice que usted podría ahorrar hasta $82.16 al año en el plan básico de YouTube TV y $14.84 en Amazon Prime.",
+    "También dice que el estado perdería unos $290 millones este año fiscal, y los gobiernos locales unos $84 millones.",
+    "Huffines, republicano, deja el cargo en enero. La demócrata Sarah Eckhardt le ganó en noviembre. Ella le dijo al Texas Tribune que planea deshacer algunos de sus cambios."
+   ],
+   "claims": [
+    {
+     "claim": "El contralor no tiene poder para eliminar este impuesto",
+     "verdict": "Not settled",
+     "why": "Austin dice que él va en contra de la ley estatal. Él llama frívola a la demanda y dice que los legisladores nunca votaron por cobrar impuesto al streaming. Puede que un tribunal tenga que decidir."
+    }
+   ],
+   "left": "El Texas Tribune, que algunos lectores ubican a la izquierda del centro, destacó el dinero que perderían Austin y otras ciudades.",
+   "right": "Texas Scorecard destacó la opinión de Huffines de que el impuesto nació de una ley de televisión por cable de 1984, mucho antes de que existiera el streaming.",
+   "bottom": "Las familias ahorrarían un poco cada mes. Las ciudades y el estado perderían dinero de verdad. La pregunta legal es quién decide: el contralor o la Legislatura.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/21/texas-comptroller-don-huffines-austin-lawsuit-streaming-tax/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/city-of-austin-sues-comptroller-over-plan-to-end-streaming-tax/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "28deb5e4"
+  },
+  {
+   "id": "iran-no-immediate-plan",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Trump dice que “no hay un plan inmediato” de atacar otra vez a Irán",
+   "summary": "Habló después de reunirse con el nuevo primer ministro de Israel. Dijo que podría haber una decisión en enero.",
+   "photo": {
+    "file": "photos/mar-a-lago.jpg",
+    "alt": "Vista en blanco y negro de la propiedad de Mar-a-Lago",
+    "credit": "Foto histórica: Jack Boucher, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El presidente Trump se reunió con el primer ministro Gadi Eisenkot unas dos horas el martes en Mar-a-Lago.",
+    "Trump dijo que decidiría qué hacer si Irán no “prácticamente se rinde”.",
+    "Axios informa que Eisenkot no ve en este momento una amenaza que exija nuevos ataques. El ex primer ministro Benjamin Netanyahu dice que ordenó al ejército preparar un ataque antes de dejar el cargo y que el nuevo gobierno lo canceló. Eisenkot lo niega.",
+    "Sobre la ayuda militar de Estados Unidos, Trump dijo que Israel ya no necesita el dinero, según Breitbart.",
+    "La agencia Anadolu informa que un proyectil no identificado alcanzó un buque petrolero en el puerto de Basora, Irak."
+   ],
+   "claims": [
+    {
+     "claim": "A Irán le queda petróleo para una semana más",
+     "verdict": "Not supported",
+     "why": "Trump lo dijo. Los reportes que leímos no dieron pruebas ni dijeron en qué se basó."
+    }
+   ],
+   "left": "No encontramos esta mañana un reporte de tendencia de izquierda que pudiéramos abrir.",
+   "right": "Breitbart destacó los problemas de dinero de Irán, el bloqueo naval de Estados Unidos y el plan de Trump de terminar la ayuda a Israel.",
+   "bottom": "Según las propias palabras del presidente, no parece que haya nuevos ataques pronto. Pero la guerra no ha terminado, el bloqueo sigue y un buque petrolero acaba de ser alcanzado en Irak. No sabemos quién lo hizo. Trump también advirtió que todavía podría actuar.",
+   "note": "Esto da seguimiento a la noticia del martes, que se escribió antes de que se supiera algún resultado de la reunión.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/podcast/2026/12/22/trump-no-immediate-plan-strike-iran-tehran-must-virtually-surrender/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "c0d7be82"
+  },
+  {
+   "id": "trump-chip-bill-decision",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump no dice si firmará el proyecto que limita la venta de chips de IA a China",
+   "summary": "El Congreso lo aprobó sin votos en contra. Él dice que le preocupan los precios de las acciones.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "Fachada oeste del Capitolio de Estados Unidos",
+    "credit": "Foto de archivo: Arquitecto del Capitolio, dominio público"
+   },
+   "facts": [
+    "Cuando le preguntaron el martes si lo firmaría, Trump dijo: “Ya veremos, lo estoy revisando ahora”.",
+    "Le dijo al Wall Street Journal que el proyecto podría bajar las acciones de las empresas de chips.",
+    "Los chips más avanzados, como el Blackwell de Nvidia, no se podrían vender a empresas en China.",
+    "El gobierno podría permitir la venta de algunos chips más viejos, avisando al Congreso con 15 días.",
+    "La Cámara y el Senado lo aprobaron por unanimidad."
+   ],
+   "claims": [
+    {
+     "claim": "Los nuevos límites a los chips ya son ley",
+     "verdict": "False",
+     "why": "El Congreso aprobó el proyecto, pero el presidente no había actuado, según los reportes que leímos."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Los dos partidos del Congreso están de acuerdo en esto. La duda es el presidente. Si lo veta, dos tercios de cada cámara todavía podrían convertirlo en ley.",
+   "note": "Actualización de la noticia del martes sobre el voto.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "167f0d70"
+  },
+  {
+   "id": "texas-flock-grants",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "Texas les debe $19 millones a ciudades y condados por cámaras de placas después de que Abbott puso en pausa los fondos",
+   "summary": "Unas 130 ciudades y condados compraron las cámaras esperando que el estado les devolviera el dinero.",
+   "photo": {
+    "file": "photos/license-plate-camera.jpg",
+    "alt": "Cámara de placas en un poste de metal bajo un panel solar",
+    "credit": "Foto de archivo de una cámara Flock en Colorado, no en Texas: Tony Webster, CC BY 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El Texas Tribune informa que el gobernador Greg Abbott puso en pausa en agosto $19.1 millones en pagos prometidos.",
+    "Las cámaras, hechas por una empresa llamada Flock, leen las placas para ayudar a la policía a encontrar autos.",
+    "A Dallas y a Laredo se les debe más de $1 millón a cada una, según el Tribune.",
+    "La mayor parte del dinero viene de un cargo de $1 en el seguro de auto.",
+    "El jefe de la agencia estatal que da los fondos le pidió a Abbott en noviembre que levantara la pausa."
+   ],
+   "claims": [
+    {
+     "claim": "La ley estatal obliga a Texas a devolverles el dinero a las ciudades",
+     "verdict": "Not settled",
+     "why": "Eso dice el director de la agencia. La oficina del gobernador no respondió las preguntas del Tribune. No encontramos ningún fallo judicial."
+    }
+   ],
+   "left": "El Texas Tribune, que algunos lectores ubican a la izquierda del centro, destacó la presión sobre los presupuestos de ciudades y condados.",
+   "right": "No encontramos esta mañana un reporte de tendencia de derecha sobre los fondos sin pagar.",
+   "bottom": "Hay dos preguntas distintas. Una es si el estado debe cumplir su promesa de pagar. La otra es si la policía debe seguir las placas de los autos. Gente de los dos partidos ha expresado preocupación por la privacidad con estas cámaras.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/21/texas-flock-grant-reimbursements-abbott-grant-pause/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, on Flock’s response",
+     "url": "https://www.texastribune.org/2026/12/22/texas-flock-law-enforcement-payment-extension-grant-freeze/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "El Paso Matters",
+     "url": "https://elpasomatters.org/2026/12/21/city-el-paso-owed-thousands-from-texas-flock-grants-greg-abbott",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "14180862"
+  },
+  {
+   "id": "dallas-toy-theft",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Ladrones se llevan juguetes de Navidad para unos 1,700 niños de Dallas",
+   "summary": "La policía pide información tras un robo en la bodega de una iglesia el martes por la noche.",
+   "photo": {
+    "file": "photos/christmas-gifts.jpg",
+    "alt": "Regalos de Navidad envueltos bajo un árbol decorado",
+    "credit": "Foto de archivo de regalos envueltos, no de los juguetes robados: Bim24, CC0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Llamaron a la policía poco antes de las 7 p.m. del martes a Dallas International Church, en 2nd Avenue.",
+    "Dicen que los ladrones entraron a una bodega y se llevaron una gran donación de juguetes.",
+    "El reporte de CBS Texas no nombra sospechosos ni da un valor en dólares.",
+    "Si sabe algo, comuníquese con el Departamento de Policía de Dallas."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Esto viene de la policía de Dallas, según CBS Texas. Si quiere donar, llame primero a la iglesia o a una organización que conozca. Después de noticias así pueden aparecer colectas falsas.",
+   "sources": [
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/grinches-steal-toys-meant-for-1700-kids-dallas-police-say-suspects-wanted/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "704fa747"
+  },
+  {
+   "id": "title-x-ruling",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Juez bloquea nuevas reglas del gobierno de Trump para clínicas de planificación familiar",
+   "summary": "Las reglas favorecían a clínicas que promueven la abstinencia y el matrimonio y que reconocen solo dos géneros.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Estetoscopio sobre una mesa gris",
+    "credit": "Foto de archivo: Jacek Halicki, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La jueza federal de distrito Deborah Boardman dio el fallo el lunes en Maryland. La nombró el presidente Biden.",
+    "El caso es sobre el Título X, un programa federal que ayuda a pagar anticonceptivos y chequeos médicos. Atiende a unos 2.8 millones de personas.",
+    "Un grupo de estados demandó por las nuevas prioridades del Departamento de Salud para los fondos de 2027.",
+    "La jueza concluyó que las reglas castigan a las clínicas de forma ilegal y las empujan a discriminar.",
+    "El Departamento de Salud no había respondido a la solicitud de comentarios de la AP."
+   ],
+   "claims": [
+    {
+     "claim": "El fallo termina la pelea por estas reglas",
+     "verdict": "False",
+     "why": "Otra demanda sigue abierta en Washington, D.C. El gobierno también puede apelar."
+    }
+   ],
+   "left": "El titular de Raw Story llamó a las reglas una campaña “ilegal” sobre los anticonceptivos. Solo vimos un fragmento.",
+   "right": "No encontramos esta mañana un reporte claramente de tendencia de derecha sobre el fallo.",
+   "bottom": "Por ahora, el gobierno no puede usar estas prioridades para decidir quién recibe el dinero. Un gobierno puede fijar metas para los fondos, pero la jueza concluyó que estas iban en contra de la ley. Los reportes que leímos no incluían la versión del gobierno.",
+   "sources": [
+    {
+     "name": "AP, via ABC News",
+     "url": "https://abcnews.com/Health/wireStory/federal-judge-blocks-trump-administration-conditions-title-grant-139132909",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Tampa Free Press",
+     "url": "https://www.tampafp.com/federal-judge-strikes-down-trump-administrations-family-planning-funding-restrictions/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/?tbref=hp",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Raw Story",
+     "url": "https://www.rawstory.com/trump-birth-control-crackdown/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "h": "f8f3d5ae"
+  },
+  {
+   "id": "texas-rape-kits",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "Texas termina de analizar sus viejos kits de evidencia de violación que estaban atrasados",
+   "summary": "El estado dice que ya se analizaron todos los kits hallados en un conteo de 2019. Defensores dicen que todavía hay que dar seguimiento a los casos.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Un kit de violación guarda la evidencia que se recoge después de una agresión sexual.",
+    "El gobernador Greg Abbott anunció el lunes que los últimos 715 análisis se hicieron en octubre.",
+    "Texas llegó a tener hasta 20,000 kits sin analizar, según el Texas Tribune.",
+    "Unos 10 estados, incluido Texas, no tienen atrasos conocidos, según el grupo End the Backlog.",
+    "Desde 2024, los kits nuevos se analizan en 90 días o menos, dice End the Backlog."
+   ],
+   "claims": [
+    {
+     "claim": "Ya se analizaron todos los kits de violación de Texas",
+     "verdict": "Needs context",
+     "why": "El anuncio cubre los kits hallados en la auditoría de 2019. Siguen llegando kits nuevos, y toman tiempo."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Es un avance real que tomó años y dinero del estado y del gobierno federal. Un kit analizado no es un caso resuelto. La policía y los fiscales todavía tienen que usar los resultados.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/21/texas-rape-kit-backlog-cleared/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "FOX 4",
+     "url": "https://www.fox4news.com/news/texas-eliminates-backlog-untested-sexual-assault-evidence-kits-from-2019-audit-gov-abbott-says",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "9b12b4ad"
+  },
+  {
+   "id": "clint-eastwood-dies",
+   "place": "us",
+   "topic": "Culture",
+   "headline": "Muere a los 96 años Clint Eastwood, estrella de películas del oeste y director ganador del Oscar",
+   "summary": "Un portavoz de la familia le dijo a CBS News que murió por causas naturales en su rancho de Carmel, California.",
+   "photo": {
+    "file": "photos/carmel-beach.jpg",
+    "alt": "Playa con neblina en Carmel, California",
+    "credit": "Foto de archivo de la playa de Carmel, California, donde fue alcalde: Jelson25, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El portavoz confirmó su muerte el martes.",
+    "Ganó cuatro premios Oscar, por “Unforgiven” y “Million Dollar Baby”.",
+    "Su última película como director fue “Juror #2”, en 2024.",
+    "Fue elegido alcalde de Carmel en 1986."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El portavoz de la familia confirmó su muerte. Tenga cuidado con otros detalles que circulan en internet en los primeros días.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/texas/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "9314a0bb"
+  },
+  {
+   "id": "maradona-verdict",
+   "place": "world",
+   "topic": "Sports",
+   "headline": "Tribunal argentino condena a seis trabajadores de la salud por la muerte de la estrella de futbol Diego Maradona",
+   "summary": "Su neurocirujano recibió 10 años de sentencia, pero nadie irá a la cárcel hasta que el fallo sea definitivo. Maradona murió en 2020 a los 60 años.",
+   "photo": {
+    "file": "photos/soccer-ball.jpg",
+    "alt": "Balón de futbol blanco y negro sobre pasto verde",
+    "credit": "Foto de archivo: Speedrunz, CC BY 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Tres jueces en San Isidro dieron el fallo el martes. Infobae informa que coincidieron en que lo dejaron morir.",
+    "El neurocirujano Leopoldo Luque recibió 10 años. La psiquiatra Agustina Cosachov, 9.",
+    "Nancy Forlini, coordinadora de su seguro médico, recibió 8 años. El psicólogo Carlos Díaz, 4.",
+    "El enfermero Ricardo Almirón y el coordinador de enfermeros Mariano Perroni recibieron sentencias de tres años que no tendrán que cumplir en prisión, a menos que rompan las reglas.",
+    "Luque, Cosachov y Forlini fueron condenados por homicidio por aceptar el riesgo de que él muriera. Los otros tres fueron condenados por un delito menos grave, homicidio culposo."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El tribunal concluyó que su atención fue tan mala que constituyó un delito. Los abogados de Luque, Cosachov y Forlini dicen que apelarán. Nadie será detenido hasta que el fallo sea definitivo.",
+   "sources": [
+    {
+     "name": "Anadolu Agency morning briefing",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Infobae (in Spanish)",
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "6cc90391"
+  },
+  {
+   "id": "irving-cold-case",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Condenan a un vecino por el asesinato de una mujer de Irving en 1994 tras una nueva prueba de ADN",
+   "summary": "Megan Johns tenía 29 años cuando la mataron a puñaladas en su apartamento. El caso quedó sin resolver más de 30 años.",
+   "photo": {
+    "file": "photos/dallas-criminal-courts.jpg",
+    "alt": "Edificio de tribunales de ladrillo café en Dallas, visto desde arriba",
+    "credit": "Foto de archivo del edificio de tribunales penales Frank Crowley del condado de Dallas: Michael Barera, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Un jurado del condado de Dallas declaró a Darryl Goggans culpable de asesinato, dice la fiscalía. El 10 de diciembre fue sentenciado a cadena perpetua y a una multa de $10,000. Vivía al lado de Johns.",
+    "En 1994 se guardó ADN de la escena, pero entonces no llevó a ningún sospechoso.",
+    "Los investigadores lo analizaron otra vez en 2025 con métodos más nuevos. La policía de Irving dice que coincidió con Goggans.",
+    "Su hermana habló en el tribunal sobre 32 años de pérdida."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La evidencia guardada por décadas hizo esto posible. Los reportes que leímos no incluían comentarios de Goggans ni de su abogado, ni decían si apelará.",
+   "sources": [
+    {
+     "name": "Dallas County District Attorney",
+     "url": "https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2026/Darryl%20Patrick%20Goggins%20Conviction.pdf",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/megan-johns-family-man-convicted-30-year-old-irving-cold-case-12-22-26/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CNN, via CTV News",
+     "url": "https://www.ctvnews.ca/world/article/man-gets-life-for-1994-murder-of-his-neighbour-after-dna-breakthrough-prosecutors-say/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "2ac16b7d"
+  }
+ ]
+}

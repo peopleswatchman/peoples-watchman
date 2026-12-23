@@ -1,0 +1,610 @@
+{
+ "updated": "December 22, 2026",
+ "intro": {
+  "n": "$186,000 millones",
+  "t": "en pagos federales en el año fiscal 2025 que no se debieron hacer o que fueron por la cantidad equivocada, según cálculos de las propias agencias. Eso incluye errores honestos; no todo es fraude.",
+  "src": "Oficina de Rendición de Cuentas del Gobierno (GAO)",
+  "u": "https://www.gao.gov/products/gao-26-108694"
+ },
+ "h0": "41f2e412",
+ "cases": [
+  {
+   "id": "usaid",
+   "sector": "Foreign aid",
+   "status": "Bribery proven; agency closed",
+   "headline": "USAID: trabajo real que salvó vidas, una década de sobornos y un cierre",
+   "summary": "Un funcionario de contratos vendió acceso a contratos por más de $550 millones. Eso está probado. La afirmación más grande, que toda la agencia era solo un negocio para sacar dinero, no lo está.",
+   "photo": {
+    "file": "photos/reagan-building.jpg",
+    "alt": "Edificio Ronald Reagan en Washington, D.C.",
+    "credit": "Foto de archivo del edificio Reagan, antigua sede de USAID: CBP Photography, dominio público, vía Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "Más de $550 millones",
+     "t": "valor de los contratos ligados a los sobornos, no la cantidad robada"
+    },
+    {
+     "n": "Más de $1 millón",
+     "t": "en sobornos que, según los fiscales, recibió el funcionario"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "1961",
+     "what": "El presidente Kennedy crea USAID para manejar la ayuda al extranjero."
+    },
+    {
+     "when": "2013",
+     "what": "Un funcionario de contratos empieza a recibir sobornos de un contratista, dicen los fiscales. Hay al menos 14 contratos involucrados."
+    },
+    {
+     "when": "Junio de 2025",
+     "what": "Se anuncia que el funcionario y tres ejecutivos se declararon culpables. Dos empresas admiten culpa."
+    },
+    {
+     "when": "1 de julio de 2025",
+     "what": "USAID cierra. Lo que queda pasa al Departamento de Estado."
+    },
+    {
+     "when": "Marzo de 2026",
+     "what": "La GAO, el organismo de control del Congreso, dice que 29 de sus 51 recomendaciones sobre el riesgo de fraude desde 2016 siguen sin cumplirse."
+    },
+    {
+     "when": "Diciembre de 2026",
+     "what": "Hasta el 6 de diciembre, los registros del tribunal no mostraban sentencia para el funcionario."
+    }
+   ],
+   "facts": [
+    "El soborno quedó establecido con declaraciones de culpabilidad en un tribunal federal.",
+    "También se probaron robos más pequeños, como sobornos en Pakistán y suministros médicos robados en Kenia.",
+    "Los programas hicieron un trabajo real. Un estudio en The Lancet calculó que ayudaron a evitar unos 91 millones de muertes en 20 años. El gobierno dijo que la agencia tenía poco que mostrar por lo que gastó."
+   ],
+   "claims": [
+    {
+     "claim": "USAID era solo un negocio para sacar dinero",
+     "verdict": "Not supported",
+     "why": "Ninguna auditoría ni tribunal ha concluido eso. Ningún documento que encontramos da un total de fraude para toda la agencia."
+    },
+    {
+     "claim": "La agencia tuvo que cerrar por el fraude",
+     "verdict": "Disputed",
+     "why": "El gobierno citó desperdicio, fraude y alejamiento de su misión. El inspector general, a quien el gobierno despidió, dijo que el fraude no era desenfrenado."
+    }
+   ],
+   "left": "NPR destacó que los funcionarios ofrecieron pocas pruebas de sus afirmaciones de fraude y desperdicio.",
+   "right": "Fox News destacó el caso de sobornos y que los demócratas habían peleado por proteger la agencia.",
+   "bottom": "Hubo corrupción grave y probada dentro de una agencia que también salvó vidas. Los auditores también encontraron controles débiles. La evidencia apoya “mal vigilada”, no “falsa desde el principio”.",
+   "watch": [
+    {
+     "t": "C-SPAN: audiencia de la Cámara sobre los recortes a la ayuda extranjera, 2025",
+     "u": "https://c-span.org/program/house-committee/hearing-on-government-efficiency-and-foreign-aid-hearing/656269"
+    },
+    {
+     "t": "Audiencia de Asuntos Exteriores de la Cámara sobre el fraude tras el cierre de USAID, marzo de 2026",
+     "u": "https://www.firstbranch.ai/hearing/118979"
+    }
+   ],
+   "sources": [
+    {
+     "name": "USAID Inspector General",
+     "url": "https://oig.usaid.gov/taxonomy/term/39",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "The True Daily, records review",
+     "url": "https://thetruedaily.com/stories/usaid-records-fraud-waste/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/four-plead-guilty-massive-bribery-scheme-agency-democrats-fought-protect-from-doge",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "NPR, via OPB",
+     "url": "https://www.opb.org/article/2025/07/16/rescission-of-foreign-aid-linked-to-fraud-waste-and-abuse-is-there-proof/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "AP, via MyNorthwest",
+     "url": "https://mynorthwest.com/?p=4105765",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "UCLA, on the Lancet study",
+     "url": "https://newsroom.ucla.edu/stories/USAID-cuts-global-impact-14-million-deaths",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "4f40fe30"
+  },
+  {
+   "id": "cair",
+   "sector": "Nonprofits",
+   "status": "Under federal review; no finding yet",
+   "headline": "CAIR: lo que han dicho los tribunales, lo que se alega y lo que sigue abierto",
+   "summary": "CAIR es un grupo musulmán privado de derechos civiles, no una agencia del gobierno. Su sección de California recibió dinero federal para refugiados, y se revisa cómo se gastó.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "Más de $27 millones",
+     "t": "dinero para refugiados que, según funcionarios federales, California le pasó a CAIR-California"
+    },
+    {
+     "n": "$3.6 millones",
+     "t": "cantidad que, según los críticos, se dio indebidamente a sí mismo y a sus secciones; no está probado"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "1994",
+     "what": "Se funda CAIR para defender los derechos civiles de los musulmanes."
+    },
+    {
+     "when": "2007",
+     "what": "En un caso en Dallas por financiar el terrorismo contra la Holy Land Foundation, los fiscales ponen a CAIR en una lista de vinculados al plan, pero no lo acusan."
+    },
+    {
+     "when": "2008",
+     "what": "Un jurado condena a la fundación y a cinco líderes por apoyar a Hamás. Uno era miembro fundador de la junta de la sección de CAIR en Texas."
+    },
+    {
+     "when": "2009",
+     "what": "Un juez federal encuentra “amplia evidencia” de asociaciones entre CAIR y grupos ligados a Hamás. También dice que nombrar en público a grupos no acusados violó sus derechos."
+    },
+    {
+     "when": "Noviembre de 2025",
+     "what": "El gobernador Abbott califica a CAIR de grupo terrorista según la ley de Texas. CAIR demanda."
+    },
+    {
+     "when": "Junio de 2026",
+     "what": "El gobierno federal empieza a revisar los fondos para refugiados de las secciones de CAIR en California y Washington."
+    },
+    {
+     "when": "Noviembre de 2026",
+     "what": "Un juez deja que entre en vigor una calificación parecida en Florida, pero no decide si es cierta. Otro juez había bloqueado una versión anterior. CAIR apeló. Texas retira otra demanda contra CAIR."
+    }
+   ],
+   "facts": [
+    "CAIR nunca fue acusado de un delito en el caso Holy Land.",
+    "No encontramos ninguna calificación federal de CAIR como grupo terrorista, ni un resultado todavía de la revisión de fondos."
+   ],
+   "claims": [
+    {
+     "claim": "CAIR se robó dinero destinado a refugiados",
+     "verdict": "Not proven yet",
+     "why": "Una queja y miembros del Congreso dicen que se rompieron las reglas de los fondos. Todavía no encontramos un fallo sobre eso. CAIR-California dice que el estado eligió qué grupos recibían el dinero."
+    },
+    {
+     "claim": "Un tribunal falló que CAIR es un grupo terrorista",
+     "verdict": "False",
+     "why": "El juez de Florida dejó esa pregunta sin decidir."
+    }
+   ],
+   "left": "Al Jazeera empezó con el argumento de CAIR de que la calificación de Texas es inconstitucional y falsa.",
+   "right": "Townhall y el Middle East Forum destacan el caso Holy Land y el dinero de los fondos. El Forum hace campaña contra CAIR.",
+   "bottom": "Un juez citó asociaciones del pasado. CAIR niega apoyar el terrorismo. Nadie ha probado fraude con los fondos. Actualizaremos esto en cualquiera de los dos casos.",
+   "sources": [
+    {
+     "name": "Dallas Morning News, 2010 ruling",
+     "url": "https://www.dallasnews.com/news/2010/11/06/judge-ruled-prosecutors-should-not-have-publicly-released-holy-land-unindicted-co-conspirators-list/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Jewish Telegraphic Agency",
+     "url": "https://www.jta.org/2010/11/26/culture/the-holy-land-foundation-trial-and-the-three-muslim-groups",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Dallas Express, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/florida-cair-terrorist-designation-takes-164805173.html",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "WBAP",
+     "url": "https://www.wbap.com/2026/11/16/paxton-drops-texas-lawsuit-seeking-to-shut-down-cair-muslim-brotherhood/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Center Square",
+     "url": "https://www.thecentersquare.com/national/article_9f6fac80-a1ea-4b3f-8316-1f5c2844fafe.amp.html",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2025/11/21/cair-sues-texas-governor-over-unconstitutional-terror-designation",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Just the News, HHS letter",
+     "url": "https://justthenews.com/nation/states/center-square/hhs-investigating-cair-response-texas-led-congressional-delegation",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "ACLU case page (represents CAIR)",
+     "url": "https://www.aclu.org/cases/cair-foundation-inc-and-cair-florida-inc-v-desantis-et-al",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "h": "7ceef611"
+  },
+  {
+   "id": "feeding-our-future",
+   "sector": "Child nutrition",
+   "status": "Proven in court",
+   "headline": "Feeding Our Future: unos $250 millones destinados a niños con hambre",
+   "summary": "Una organización de Minnesota decía dar de comer a niños durante la pandemia. Muchas de las comidas nunca existieron. Su fundadora cumple una condena de más de 41 años de prisión.",
+   "photo": {
+    "file": "photos/minneapolis-courthouse.jpg",
+    "alt": "Tribunal federal en el centro de Minneapolis",
+    "credit": "Foto de archivo: Tony Webster, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$242–250 millones",
+     "t": "fraude ligado al grupo; algunos reportes calculan el caso más amplio en cerca de $400 millones"
+    },
+    {
+     "n": "41 años y 8 meses",
+     "t": "sentencia de la fundadora"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2016",
+     "what": "Aimee Bock funda la organización para ayudar a centros a cobrar dinero federal para comidas."
+    },
+    {
+     "when": "2020",
+     "what": "Con la pandemia, el dinero se entrega con menos control. Las solicitudes de pago se disparan desde unos $3.4 millones antes de la pandemia."
+    },
+    {
+     "when": "2020–2021",
+     "what": "Funcionarios del estado expresan dudas. El grupo los enfrenta en los tribunales, y los pagos siguen."
+    },
+    {
+     "when": "2022",
+     "what": "Empiezan las acusaciones federales. Al final acusan a unas 80 personas."
+    },
+    {
+     "when": "Marzo de 2025",
+     "what": "Un jurado condena a Bock por siete cargos."
+    },
+    {
+     "when": "Mayo de 2026",
+     "what": "Recibe 500 meses de prisión, y luego apela."
+    },
+    {
+     "when": "Diciembre de 2026",
+     "what": "Ya han sido sentenciadas 37 personas."
+    }
+   ],
+   "facts": [
+    "Más de 60 personas se han declarado culpables o han sido condenadas.",
+    "Un proveedor recibió $10.1 millones por 4.8 millones de comidas que decía dar y gastó unos $475,000 en comida."
+   ],
+   "claims": [
+    {
+     "claim": "Este era dinero de USAID",
+     "verdict": "False",
+     "why": "Venía de programas de nutrición infantil del Departamento de Agricultura de Estados Unidos. USAID maneja la ayuda al extranjero."
+    }
+   ],
+   "left": "Sahan Journal, un medio de Minnesota que cubre comunidades de inmigrantes, siguió a cada acusado y señaló la presión sobre la comunidad somalí.",
+   "right": "Fox News y Just the News lo ligaron a un fraude más amplio en programas de Minnesota.",
+   "bottom": "Aquí, un jurado concluyó que la fundadora de una organización de caridad dirigió un fraude. El programa de comida es real; falló la supervisión.",
+   "watch": [
+    {
+     "t": "Twin Cities PBS: cómo se desarrolló el caso",
+     "u": "https://www.pbs.org/video/feeding-our-future-attorney-general-race-opioid-crisis-39730"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Minnesota Star Tribune",
+     "url": "https://www.startribune.com/aimee-bock-sentenced-to-more-than-41-years-in-prison-for-feeding-our-future-fraud/601843327",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Sahan Journal",
+     "url": "https://sahanjournal.com/public-safety/who-has-been-sentenced-feeding-our-future/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/nation/crime/four-more-sentenced-250-million-feeding-our-future-fraud-ordered-repay-102-million",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "AMAC",
+     "url": "https://amac.us/newsline/four-more-sentenced-in-250-million-feeding-our-future-fraud-ordered-to-repay-10-2-million",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "h": "25b7bfb1"
+  },
+  {
+   "id": "mississippi-welfare",
+   "sector": "Welfare",
+   "status": "Guilty pleas; civil suit filed",
+   "headline": "Ayuda social en Mississippi: $77 millones malgastados, dice el auditor",
+   "summary": "El jefe de ayuda social del estado desvió dinero a amigos, proyectos personales y figuras del deporte en uno de los estados más pobres del país.",
+   "photo": {
+    "file": "photos/mississippi-capitol.jpg",
+    "alt": "Capitolio del Estado de Mississippi en Jackson",
+    "credit": "Foto de archivo: formulanone, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "Más de $77 millones",
+     "t": "dinero de ayuda social que, según el auditor del estado, se gastó mal"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2016",
+     "what": "John Davis asume la dirección de la agencia estatal de ayuda social."
+    },
+    {
+     "when": "2017–2019",
+     "what": "Dinero para familias necesitadas pasa por organizaciones sin fines de lucro a personas y proyectos con poca relación con la pobreza."
+    },
+    {
+     "when": "2019",
+     "what": "El auditor del estado empieza a investigar."
+    },
+    {
+     "when": "Mayo de 2022",
+     "what": "El estado demanda para recuperar dinero."
+    },
+    {
+     "when": "2022",
+     "what": "Davis se declara culpable de cargos estatales y federales."
+    },
+    {
+     "when": "Marzo de 2026",
+     "what": "Un jurado federal declara no culpable al ex luchador Ted DiBiase Jr. de los 13 cargos."
+    },
+    {
+     "when": "Mayo de 2026",
+     "what": "La contadora Anne McGrew recibe un año de prisión. Otras seis personas esperan sentencia."
+    }
+   ],
+   "facts": [
+    "Siete personas se han declarado culpables, según el auditor del estado.",
+    "El mariscal de campo retirado Brett Favre es uno de los demandados en el caso civil. No lo han acusado de un delito y niega haber hecho algo malo."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "note": "Los reportes sobre la sentencia final de Davis no coinciden, así que no damos ninguna.",
+   "bottom": "El mal uso está probado. Ser demandado o acusado no es ser culpable. Un jurado absolvió a un hombre.",
+   "watch": [
+    {
+     "t": "C-SPAN: Brett Favre responde preguntas en el Congreso",
+     "u": "https://www.c-span.org/clip/public-affairs-event/brett-favre-defends-himself-against-charges-he-misused-mississippi-welfare-funds/5133764"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Magnolia Tribune",
+     "url": "https://magnoliatribune.com/2026/03/20/dibiase-found-not-guilty-on-all-13-counts-for-his-alleged-role-in-mississippis-largest-ever-public-welfare-scandal/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "WJTV, via NewsNation",
+     "url": "https://www.newsnationnow.com/us-news/mid-south/ted-dibiase-jr-mississippi-welfare-fraud-case/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "AP, via Yahoo",
+     "url": "https://news.yahoo.com/federal-sentencing-delayed-mississippi-welfare-191604595.html?fr=sycsrp_catchall",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Mississippi Free Press",
+     "url": "https://www.mississippifreepress.org/accountant-anne-mcgrew-is-first-person-sentenced-in-mississippi-welfare-scandal-but-6-remain-unsentenced/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "68a85abc"
+  },
+  {
+   "id": "fat-leonard",
+   "sector": "Military",
+   "status": "Proven in court",
+   "headline": "“Fat Leonard”: el contratista que sobornó a la Marina de Estados Unidos",
+   "summary": "Un proveedor sobornó a oficiales, logró que mandaran barcos a puertos donde él daba servicio y luego les cobró de más a los contribuyentes por más de $35 millones.",
+   "photo": {
+    "file": "photos/uss-blue-ridge.jpg",
+    "alt": "El USS Blue Ridge en el mar con otro barco y un helicóptero",
+    "credit": "Foto de archivo del buque de mando de la 7.ª Flota: Marina de EE. UU. / Mel Orr, dominio público, vía Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "Más de $35 millones",
+     "t": "cobrados de más por servicios de comida, agua y basura"
+    },
+    {
+     "n": "$20 millones",
+     "t": "que le ordenaron devolver a la Marina"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "Década de 2000",
+     "what": "La empresa de Leonard Francis da servicio a barcos de la Marina en puertos de Asia y les paga a oficiales por ayuda desde adentro."
+    },
+    {
+     "when": "2013",
+     "what": "Lo arrestan en San Diego."
+    },
+    {
+     "when": "2015",
+     "what": "Se declara culpable de soborno y fraude."
+    },
+    {
+     "when": "2022",
+     "what": "Semanas antes de la sentencia, se corta el monitor del tobillo y huye a Venezuela."
+    },
+    {
+     "when": "Noviembre de 2024",
+     "what": "De nuevo bajo custodia, recibe 15 años. Un tribunal de apelaciones lo confirma en 2025."
+    }
+   ],
+   "facts": [
+    "La investigación alcanzó a decenas de oficiales de la Marina. Algunos casos por delitos graves se retiraron después.",
+    "También debe entregar $35 millones en ganancias."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La corrupción no es solo un problema de las organizaciones de caridad o la ayuda social. Aquí llegó hasta el mando militar.",
+   "sources": [
+    {
+     "name": "U.S. Naval Institute News",
+     "url": "https://news.usni.org/2024/11/05/fat-leonard-sentenced-to-15-years-in-prison-for-masterminding-navy-corruption-case",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/navy-briber-fat-leonard-sentenced-to-15-years-in-prison/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "AP, via PBS",
+     "url": "https://www.pbs.org/newshour/nation/ex-military-defense-contractor-behind-navy-bribery-scandal-sentenced-to-15-years",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/usao-sdca/pr/leonard-glenn-francis-sentenced-15-years-prison-massive-bribery-fraud-and",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "USNI News, 2026 appeal",
+     "url": "https://news.usni.org/2026/01/15/appeals-court-denies-fat-leonard-request-to-shorten-15-year-sentence",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "adb74473"
+  },
+  {
+   "id": "we-build-the-wall",
+   "sector": "Nonprofits",
+   "status": "Proven in court",
+   "headline": "We Build the Wall: los donantes dieron $25 millones, y una parte acabó en bolsillos",
+   "summary": "Gente común donó para construir un muro fronterizo privado. Cuatro líderes fueron condenados o se declararon culpables después. Era dinero donado, no dinero de impuestos.",
+   "photo": {
+    "file": "photos/sunland-park.jpg",
+    "alt": "Cerros del desierto cerca de la frontera en Sunland Park, Nuevo México",
+    "credit": "Foto de archivo de la zona fronteriza en Sunland Park, Nuevo México: Dugan Meyer, CC BY 4.0, vía Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "Más de $25 millones",
+     "t": "recaudados de donantes"
+    },
+    {
+     "n": "$350,000",
+     "t": "que, según los fiscales, el fundador gastó en sí mismo"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2018",
+     "what": "El veterano de la Fuerza Aérea Brian Kolfage empieza la colecta en internet."
+    },
+    {
+     "when": "2020",
+     "what": "Fiscales federales acusan a Kolfage, Steve Bannon y otros dos."
+    },
+    {
+     "when": "Enero de 2021",
+     "what": "El presidente Trump indulta a Bannon por los cargos federales."
+    },
+    {
+     "when": "Abril de 2023",
+     "what": "Kolfage recibe 4 años y 3 meses. Andrew Badolato recibe 3 años."
+    },
+    {
+     "when": "Febrero de 2025",
+     "what": "Bannon se declara culpable en un tribunal estatal de Nueva York y evita la cárcel."
+    }
+   ],
+   "facts": [
+    "Un cuarto hombre, Timothy Shea, fue condenado y enviado a prisión.",
+    "A Kolfage le ordenaron entregar más de $17.8 millones."
+   ],
+   "claims": [
+    {
+     "claim": "El indulto dejó a Bannon libre de culpa",
+     "verdict": "Needs context",
+     "why": "El indulto cubrió solo los cargos federales. Después se declaró culpable de un delito grave estatal. Su abogado dijo que lo hizo en parte por dudar de tener un jurado justo en Manhattan."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Gente buena dio dinero a una causa en la que creía y le mintieron. Puede pasar en cualquier lado de la política.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/brian-kolfage-andrew-badolato-sentenced-prison-we-build-the-wall-steve-bannon/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "AP, via U.S. News",
+     "url": "https://www.usnews.com/news/best-states/new-york/articles/2025-02-11/trump-ally-steve-bannon-pleads-guilty-and-avoids-jail-time-in-border-wall-fraud-case",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/bannon-allies-sentenced-prison-build-wall-scheme-rcna81620",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/two-sentenced-prison-we-build-wall-online-fundraising-fraud-scheme",
+     "lean": "official",
+     "read": false
+    }
+   ],
+   "h": "b07dcd3"
+  }
+ ]
+}

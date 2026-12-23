@@ -1,0 +1,78 @@
+{
+ "checked": "2026-12-23T07:19:13-06:00",
+ "h0": "78dda4ab",
+ "items": [
+  {
+   "when": "Hoy, 5:06 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "Un aviso de viento cubre Fort Worth hasta las 3 p.m. de hoy, con ráfagas de unas 35 mph. Esta noche baja a cerca de 27 °F, bajo cero grados centígrados. Cubra tuberías y plantas y meta a las mascotas a la casa. La Navidad se ve soleada, cerca de 64 °F.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+   "h": "63929125"
+  },
+  {
+   "when": "Martes",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Después de reunirse el martes con el primer ministro israelí Gadi Eisenkot, le preguntaron al presidente Trump sobre un plan para atacar a Irán. Dijo: “Creo que vamos a tomar una decisión si no se rinden prácticamente”. Trump también dijo que apoyaría que Israel actúe contra Hamás si el grupo no se desarma. Eisenkot hizo una declaración corta y no aceptó preguntas.",
+   "source": "The Times of Israel",
+   "url": "https://timesofisrael.com/liveblog-december-22-2026",
+   "h": "29f44b6c"
+  },
+  {
+   "when": "Martes, 9:43 a.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "La policía de Fort Worth acusó de asesinato a un hombre de 39 años tras una pelea y un tiroteo el 17 de diciembre en Hatcher Street que mató a un hombre de 36 años. La policía cree que fue un hecho aislado.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/fort-worth-shooting-suspect-charged-murder-after-deadly-hatcher-street-fight",
+   "h": "edb05c42"
+  },
+  {
+   "when": "Martes, 9:00 a.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "La confianza de los consumidores en Estados Unidos bajó en diciembre, según la encuesta mensual de The Conference Board. Su índice cayó 10.2 puntos a 92.2, desde 102.4 en noviembre.",
+   "source": "The Conference Board via PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+   "h": "a49a58e0"
+  },
+  {
+   "when": "Martes por la mañana",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "La Comisión Europea le envió a Ucrania el martes casi €10,000 millones en préstamos. Por separado, Rusia y Ucrania acordaron tres treguas de 48 horas por las fiestas entre el 24 de diciembre y el 8 de enero.",
+   "source": "Eunews",
+   "url": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/",
+   "h": "85771d7b"
+  },
+  {
+   "when": "Martes, 7:00 a.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "FOX 4 informa que la policía de Lake Dallas investiga lo que parecen ser restos humanos hallados cerca del Denton Katy Trail. La policía pide evitar la zona.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/apparent-human-remains-found-near-denton-katy-trail",
+   "h": "6176add7"
+  },
+  {
+   "when": "Martes por la mañana",
+   "place": "world",
+   "status": "Developing",
+   "text": "Funcionarios iraquíes dijeron que se hallaron cuatro cuerpos en un vehículo alcanzado el lunes en el sur de Irak. Irán dice que tres eran ciudadanos suyos. Un funcionario de Estados Unidos no identificado le dijo a NBC News que fue un ataque aéreo estadounidense.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "h": "f9a18ace"
+  },
+  {
+   "when": "Martes por la mañana",
+   "place": "world",
+   "status": "Claim only",
+   "text": "La Guardia Revolucionaria de Irán dijo que disparó misiles contra un sistema de defensa aérea Patriot de Estados Unidos en la base aérea Ali Al Salem, en Kuwait. El ejército de Kuwait dijo que respondía a amenazas de drones y misiles.",
+   "source": "Just Security, citing Reuters",
+   "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/",
+   "h": "3d9618ac"
+  }
+ ]
+}

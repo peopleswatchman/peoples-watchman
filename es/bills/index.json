@@ -1,0 +1,2003 @@
+{
+ "updated": "December 23, 2026",
+ "dates": [
+  [
+   "12 de enero",
+   "Los legisladores de Texas empiezan a trabajar"
+  ],
+  [
+   "12 de marzo",
+   "Último día para presentar la mayoría de los proyectos nuevos"
+  ],
+  [
+   "2 de nov. de 2027",
+   "Día en que usted podría votar sobre algunos de estos"
+  ]
+ ],
+ "power": "Un proyecto de ley es una idea para una ley. Tiene que pasar la Cámara y el Senado, y luego lo firma el gobernador o el presidente. El próximo año en Texas, los demócratas controlan la Cámara y los republicanos el Senado, así que los dos tienen que estar de acuerdo. Los cambios a la Constitución de Texas van a los votantes en lugar del gobernador.",
+ "fed": "Estos son proyectos federales, así que cubren todo el país. Este Congreso termina el 3 de enero de 2027. Todo proyecto que no se haya aprobado para entonces tiene que empezar de nuevo. Los demócratas controlarán la Cámara y el Senado en el nuevo Congreso.",
+ "feddates": [
+  [
+   "3 de enero",
+   "Empieza un nuevo Congreso"
+  ],
+  [
+   "7 de enero",
+   "Empieza la nueva ley de vivienda"
+  ],
+  [
+   "19 de marzo",
+   "Se acaba el dinero del gobierno"
+  ]
+ ],
+ "h0": "4c5b61dd",
+ "bills": [
+  {
+   "id": "bill-under-21-rifles",
+   "num": "SB 80",
+   "topic": "Guns",
+   "title": "¿Debería tener que cumplir 21 años para tener un arma tipo AR-15?",
+   "short": "Los adultos de 21 años o más todavía podrían tenerlas. Sería un delito que alguien menor de 21 compre o tenga armas que el proyecto llama armas de asalto.",
+   "does": [
+    "Hace que sea delito que alguien menor de 21 años compre o tenga, a sabiendas, un “arma de asalto”, según la define el proyecto.",
+    "La definición cubre muchos rifles semiautomáticos que usan un cargador desmontable y tienen algo como empuñadura de pistola, culata plegable o supresor de fogonazo. También cubre algunas escopetas y pistolas.",
+    "Vender o dar una a alguien menor de 21 sería un delito grave. Comprar o tener una sería un delito menor."
+   ],
+   "who": "Los texanos de 18 a 20 años, y quien les venda o dé estas armas. Hay excepciones para policías y militares en servicio.",
+   "now": "Texas prohíbe vender armas a menores de 18 años sin permiso de los padres. Las reglas federales fijan 21 años para pistolas compradas a un vendedor con licencia y 18 para rifles.",
+   "yes": "Quienes lo apoyan dicen que trataría estas armas como las reglas federales ya tratan las pistolas que venden los comerciantes, con una edad mínima de 21 años.",
+   "no": "Quienes se oponen dicen que les quita un derecho constitucional a adultos que pueden votar y servir en el ejército, y que no han hecho nada malo.",
+   "sources": [
+    {
+     "name": "SB 80, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00080I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Western Sport gun bill tracker (a gun retailer)",
+     "url": "https://www.westernsport.com/gun-law-watch/texas-gun-bills-2027/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/2nd-amendment/2026/11/11/blue-wave-results-democrats-file-red-flag-bill-other-gun-controls-in-texas-legislature/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Sen. Judith Zaffirini, demócrata",
+   "eff": "1 de septiembre de 2027, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No prohíbe estas armas a los adultos de 21 años o más.",
+    "No le quita el arma a alguien menor de 21 que la tenía legalmente el 31 de agosto de 2027. El proyecto le da a esa persona una defensa legal."
+   ],
+   "claims": [
+    {
+     "claim": "“Texas está por prohibir los AR-15”",
+     "verdict": "Needs context",
+     "why": "El proyecto es solo sobre menores de 21 años. No se ha aprobado."
+    }
+   ],
+   "note": "Hay proyectos parecidos con detalles distintos: HB 173, HB 806 y HB 857.",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el SB 80",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB80"
+    }
+   ],
+   "easy": {
+    "what": "Tendría que cumplir 21 años para comprar o tener ciertas armas semiautomáticas, como muchos AR-15.",
+    "points": [
+     "¿Tiene 21 o más? Puede tener una, pero no venderla ni darla a alguien menor de 21.",
+     "¿Tiene menos de 21? Comprar o tener una pasa a ser delito.",
+     "¿Tiene menos de 21 y ya tiene una legalmente? Tiene protección legal."
+    ],
+    "yes": "Usa la edad que las reglas federales fijan para comprarle una pistola a un comerciante.",
+    "no": "Si puede votar y entrar al ejército a los 18, debería conservar este derecho.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "43bbf37a"
+  },
+  {
+   "id": "bill-red-flag",
+   "num": "HB 218",
+   "topic": "Guns",
+   "title": "¿Debería un juez poder quitarle las armas a alguien por un tiempo?",
+   "short": "Es un proyecto de “bandera roja”. La familia o la policía podría pedirle a un juez que actúe cuando una enfermedad mental grave hace que alguien sea un peligro inmediato.",
+   "does": [
+    "Un familiar, alguien de la casa o un policía podría pedir una orden al tribunal.",
+    "Un juez podría ordenar que se entreguen las armas en un plazo de no más de 24 horas, antes de que la persona tenga una audiencia.",
+    "Debe haber una audiencia en un plazo de no más de 14 días. Para mantener la orden, el juez debe encontrar pruebas claras y convincentes de peligro.",
+    "La orden dura un año y se puede renovar. La persona puede pedir una revisión después de 90 días.",
+    "Las armas se deben guardar y se pueden devolver después de una revisión de antecedentes. Mentirle a la policía para conseguir una orden sería delito."
+   ],
+   "who": "Personas de quienes se dice que son un peligro inmediato por una enfermedad mental grave, y sus familias.",
+   "now": "Texas aprobó en 2025 una ley que bloquea las órdenes de bandera roja. Este proyecto la anularía.",
+   "yes": "Les da a las familias y a la policía una forma legal de actuar antes de un suicidio o un tiroteo, y un juez toma la decisión.",
+   "no": "Alguien podría perder sus armas antes de poder hablar en el tribunal, por lo que dice otra persona, sin que le presenten cargos por un delito.",
+   "sources": [
+    {
+     "name": "HB 218, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00218I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Pew Pew Tactical",
+     "url": "https://www.pewpewtactical.com/texas-lawmakers-file-gun-bills/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/11/12/texas-gun-control-bills-explained/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Ann Johnson, demócrata",
+   "eff": "1 de septiembre de 2027, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No se aplica a todas las personas con una enfermedad mental. La persona debe ser un peligro inmediato."
+   ],
+   "claims": [],
+   "note": "Un segundo proyecto sobre el mismo tema, el HB 1601, se presentó el 21 de diciembre. Todavía no pudimos abrir su texto.",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 218",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB218"
+    }
+   ],
+   "easy": {
+    "what": "La familia o la policía podría pedirle a un juez que le quite las armas a alguien que es un peligro por una enfermedad mental grave.",
+    "points": [
+     "El juez puede actuar de inmediato, antes de que la persona tenga una audiencia.",
+     "Debe haber una audiencia en un plazo de no más de 14 días.",
+     "La orden dura un año. Las armas se pueden devolver después de una revisión de antecedentes."
+    ],
+    "yes": "Podría evitar un suicidio o un tiroteo antes de que ocurra.",
+    "no": "Podría perder sus armas antes de poder contar su versión.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "5b7ca255"
+  },
+  {
+   "id": "bill-private-gun-sales",
+   "num": "HB 613",
+   "topic": "Guns",
+   "title": "¿Deberían las ventas privadas de armas exigir una revisión de antecedentes?",
+   "short": "Quien no es comerciante tendría que pasar por un vendedor con licencia antes de vender o entregar un arma.",
+   "does": [
+    "Antes de la entrega, un vendedor con licencia haría la revisión nacional de antecedentes de la persona que recibe el arma.",
+    "El vendedor podría cobrar una cuota razonable.",
+    "No cumplir la regla sería un delito menor."
+   ],
+   "who": "Quien venda o transfiera un arma en privado, también por internet y en ferias de armas.",
+   "now": "Los vendedores con licencia deben hacer las revisiones. Los vendedores privados en Texas generalmente no tienen que hacerlo.",
+   "yes": "Cierra un hueco que permite que personas que no pueden tener un arma legalmente se la compren a un vendedor privado.",
+   "no": "Agrega costo y molestias a los dueños que cumplen la ley, y los críticos dicen que podría llevar a un registro de armas.",
+   "sources": [
+    {
+     "name": "HB 613, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00613I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Gun Rights bill tracker (opposes the bill)",
+     "url": "https://texasgunrights.org/90th-bill-tracker/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Suleman Lalani, demócrata",
+   "eff": "1 de septiembre de 2027, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "El texto del proyecto no crea una lista de dueños de armas.",
+    "Tampoco señala una excepción para regalos o herencias dentro de una familia."
+   ],
+   "claims": [],
+   "note": "",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 613",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB613"
+    }
+   ],
+   "easy": {
+    "what": "Si le vende o le da un arma a alguien, un vendedor con licencia tendría que revisar primero a esa persona.",
+    "points": [
+     "Cubre los tratos entre personas, no solo las tiendas.",
+     "El vendedor puede cobrar una cuota.",
+     "Saltarse la revisión es delito."
+    ],
+    "yes": "Hace más difícil que consigan un arma las personas que no pueden tenerla legalmente.",
+    "no": "Agrega costo y molestias para los dueños de armas honestos.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "9e291d03"
+  },
+  {
+   "id": "bill-under-21-all-guns",
+   "num": "HB 606",
+   "topic": "Guns",
+   "title": "¿Debería tener que cumplir 21 años para tener cualquier arma?",
+   "short": "Este va más lejos que los otros proyectos. Prohibiría que cualquier menor de 21 años compre o tenga un arma de fuego.",
+   "does": [
+    "Hace que sea un delito menor que alguien con menos de 21 compre o tenga, a sabiendas, cualquier arma de fuego.",
+    "Hace que sea delito vender o dar cualquier arma de fuego a alguien menor de 21."
+   ],
+   "who": "Todos los texanos menores de 21 años, incluidos los cazadores jóvenes.",
+   "now": "Los texanos de 18 años o más pueden tener rifles y escopetas, y los más jóvenes pueden usarlos con permiso de los padres.",
+   "yes": "Fija una sola edad clara para todas las armas, igual que la edad para el alcohol.",
+   "no": "Alcanzaría a los rifles y escopetas de caza y deja a los adultos de 18 a 20 sin un arma para defenderse.",
+   "sources": [
+    {
+     "name": "HB 606, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00606I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Western Sport gun bill tracker (a gun retailer)",
+     "url": "https://www.westernsport.com/gun-law-watch/texas-gun-bills-2027/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "by": "Rep. Suleman Lalani, demócrata",
+   "eff": "1 de septiembre de 2027, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No encontramos en el texto una excepción para la caza, el ejército o la policía."
+   ],
+   "claims": [],
+   "note": "",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 606",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB606"
+    }
+   ],
+   "easy": {
+    "what": "Nadie menor de 21 años podría comprar ni tener ningún arma.",
+    "points": [
+     "Incluye rifles y escopetas de caza.",
+     "Vender o dar un arma a alguien menor de 21 pasa a ser delito.",
+     "No encontramos excepción para la caza ni para el ejército."
+    ],
+    "yes": "Un solo límite de edad para todas las armas.",
+    "no": "Deja fuera a los cazadores jóvenes y a los adultos de 18 a 20 que quieren protección.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "e2ab7068"
+  },
+  {
+   "id": "bill-handguns-at-schools",
+   "num": "SB 497",
+   "topic": "Guns",
+   "title": "¿Deberían las personas con licencia poder llevar un arma en la escuela?",
+   "short": "Este amplía el derecho a portar armas. Las personas con licencia podrían portar armas en las escuelas, y los distritos escolares no podrían prohibirlo.",
+   "does": [
+    "Permite que quien tiene licencia de pistola lleve una pistola oculta en escuelas públicas y escuelas charter.",
+    "Permite que los empleados escolares con licencia porten un arma en el trabajo.",
+    "Los distritos escolares no podrían aprobar reglas en contra."
+   ],
+   "who": "Padres, visitantes, maestros y personal con licencia de pistola, y todas las escuelas públicas.",
+   "now": "Las armas generalmente están prohibidas en las escuelas, a menos que la escuela dé permiso por escrito.",
+   "yes": "Adultos con licencia y ya revisados podrían responder a un atacante antes de que llegue la policía.",
+   "no": "Más armas cerca de los niños aumentan el riesgo de accidentes y robos, y las juntas escolares locales perderían su voz.",
+   "sources": [
+    {
+     "name": "SB 497, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00497I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Western Sport gun bill tracker (a gun retailer)",
+     "url": "https://www.westernsport.com/gun-law-watch/texas-gun-bills-2027/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "by": "Sen. Bob Hall, republicano",
+   "eff": "1 de septiembre de 2027, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No permite mostrar un arma a la vista en la escuela."
+   ],
+   "claims": [],
+   "note": "El senador Hall también presentó el SB 504, que crearía una licencia de pistola de por vida por $100.",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el SB 497",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB497"
+    }
+   ],
+   "easy": {
+    "what": "Las personas con licencia de pistola podrían llevar una pistola oculta en las escuelas públicas.",
+    "points": [
+     "Cubre a padres, visitantes y trabajadores escolares con licencia.",
+     "Los distritos escolares no podrían decir que no.",
+     "El arma debe ir oculta."
+    ],
+    "yes": "Un adulto entrenado podría detener a un atacante antes de que llegue la policía.",
+    "no": "Más armas cerca de los niños significan más riesgo de un accidente.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "6825516"
+  },
+  {
+   "id": "bill-mosques-sharia",
+   "num": "No bill found yet",
+   "topic": "Religion",
+   "title": "¿Texas está prohibiendo la ley sharía o las mezquitas?",
+   "short": "No en este momento. Líderes republicanos han hecho de la sharía una prioridad para 2027, pero no encontramos ningún proyecto estatal presentado que prohíba mezquitas o escuelas musulmanas.",
+   "does": [
+    "El Partido Republicano de Texas hizo de “Don’t Sharia Our Texas” (No a la sharía en nuestra Texas) una prioridad para la sesión de 2027.",
+    "El vicegobernador Dan Patrick les dijo a los senadores en enero que estudiaran cómo “impedir la ley sharía”. Patrick deja ese cargo en enero, y lo asume la demócrata Vikki Goodwin.",
+    "En agosto, el Texas Tribune informó que algunos líderes republicanos quieren límites al hiyab y cerrar escuelas charter islámicas. No encontramos proyectos presentados."
+   ],
+   "who": "Los musulmanes de Texas, y quienes se interesan por la libertad religiosa o por mantener la ley religiosa fuera de los tribunales.",
+   "now": "La ley estatal y federal ya gobierna todos los tribunales de Texas. La Constitución protege el libre ejercicio de todas las religiones. Una ley de Texas de 2017, la HB 45, limita el uso de leyes extranjeras en algunos casos de familia.",
+   "yes": "Quienes lo apoyan dicen que nuevas leyes dejarían claro que ningún código religioso ni tribunal privado puede estar por encima de la ley de Texas.",
+   "no": "Quienes se oponen dicen que la sharía no tiene fuerza hoy en los tribunales de Texas, y que estos planes señalan a una sola religión.",
+   "sources": [
+    {
+     "name": "Texas Tribune, via Denton Record-Chronicle",
+     "url": "https://dentonrc.com/news/state/dan-patrick-lists-property-tax-cuts-preventing-sharia-law-among-priorities-for-2027-session/article_d96b0c57-7f5e-45f2-a34b-c4548ee1b083.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/texas-gop-priority-dont-sharia-our-texas/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Dallas Morning News",
+     "url": "https://www.dallasnews.com/news/faith/article/texas-republicans-offer-blueprint-plan-ban-islam-22373511.php",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Snopes, via Yahoo",
+     "url": "https://www.yahoo.com/news/fact-check-texas-banned-shariah-023000776.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, August 2026",
+     "url": "https://www.texastribune.org/2026/08/31/texas-sharia-muslims-islam-republican-party/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": -1,
+   "status": "Aún no se ha encontrado un proyecto.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [
+    {
+     "claim": "“Texas ya prohibió la ley sharía”",
+     "verdict": "False",
+     "why": "Ninguna ley hace eso por nombre. La gente suele mencionar una ley de 2017 sobre leyes extranjeras en casos de familia, o la ley de vivienda de 2025. Ninguna nombra la sharía."
+    }
+   ],
+   "note": "Revisado el 23 de diciembre de 2026. Los legisladores pueden presentar proyectos hasta el 12 de marzo de 2027, así que esto puede cambiar.",
+   "vote": "Todavía no. Si se presenta un proyecto, aparecerá aquí.",
+   "track": [
+    {
+     "t": "Buscar todos los proyectos de ley de Texas",
+     "u": "https://capitol.texas.gov/Home.aspx"
+    }
+   ],
+   "easy": {
+    "what": "No. No encontramos ningún proyecto en Texas que prohíba mezquitas, escuelas musulmanas o la ley sharía.",
+    "points": [
+     "Líderes republicanos dicen que frenar la sharía es una meta para 2027.",
+     "Todavía se podría presentar un proyecto hasta el 12 de marzo.",
+     "Una ley de 2017 ya limita las leyes extranjeras en algunos casos de familia."
+    ],
+    "yes": "Una nueva ley dejaría claro que ninguna regla religiosa va antes que la ley de Texas.",
+    "no": "La ley de Texas ya va primero, y esto señala a una sola religión.",
+    "vote": "Ahora no. No encontramos ningún proyecto para votar."
+   },
+   "h": "8e7de920"
+  },
+  {
+   "id": "bill-halal-meals",
+   "num": "HB 401, HB 426",
+   "topic": "Religion",
+   "title": "¿Deberían las escuelas tener que ofrecer comida halal si se la piden?",
+   "short": "Si un estudiante o un padre lo pide, una escuela pública tendría que ofrecer una opción halal en el desayuno o el almuerzo.",
+   "does": [
+    "El HB 401 cubre todos los distritos escolares públicos y escuelas charter de Texas.",
+    "El HB 426 cubre solo los condados más grandes, incluidos Tarrant y Dallas, y los condados vecinos.",
+    "Primero lo tiene que pedir un estudiante o un padre."
+   ],
+   "who": "Las escuelas públicas, sus cafeterías y los estudiantes musulmanes.",
+   "now": "Las escuelas pueden ofrecer comidas halal si quieren. La ley estatal no lo exige.",
+   "yes": "El autor dice que algunos estudiantes pasan hambre sin una comida que puedan comer, y que hay opciones sencillas y económicas.",
+   "no": "Un grupo de nutrición escolar dice que primero hace falta dinero y que es difícil para los distritos pequeños. Un legislador republicano lo llama un doble estándar sobre religión en las escuelas.",
+   "sources": [
+    {
+     "name": "HB 401, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00401I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "HB 426, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00426I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Newsweek, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-beef-halal-school-meals-004510312.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/state/texas-democrat-who-voted-against-ten-commandments-mandate-wants-schools-to-offer-halal-meals/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Suleman Lalani, demócrata",
+   "eff": "Año escolar 2027–28, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No obliga a ningún estudiante a comer comida halal.",
+    "No incluye dinero para pagar las comidas."
+   ],
+   "claims": [],
+   "note": "Otro proyecto, el HB 236, nombraría el 4 de febrero Día de la Herencia Musulmana. No crearía un día libre.",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 401",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB401"
+    },
+    {
+     "t": "Seguir el HB 426",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB426"
+    }
+   ],
+   "easy": {
+    "what": "Si un estudiante o un padre lo pide, una escuela pública tendría que ofrecer una comida halal. Halal es la comida que sigue las reglas musulmanas.",
+    "points": [
+     "Solo si alguien lo pide.",
+     "Ningún niño tiene que comerla.",
+     "El proyecto no les da a las escuelas dinero extra para esto."
+    ],
+    "yes": "Algunos niños pasan hambre cuando no pueden comer lo que sirven.",
+    "no": "Les cuesta más a las escuelas, y los críticos lo llaman un doble estándar sobre religión.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "8276897d"
+  },
+  {
+   "id": "law-hb4211",
+   "num": "HB 4211 (2025)",
+   "topic": "Religion",
+   "title": "¿Qué hace la ley del “complejo sharía”?",
+   "short": "Esto ya es ley. Fija reglas para proyectos de vivienda donde los compradores adquieren una parte de una empresa en lugar de un terreno.",
+   "does": [
+    "Los vendedores deben decirles a los compradores que reciben una parte de un negocio, no la propiedad misma.",
+    "Los pleitos deben poder ir a un tribunal estatal o federal, no a un tribunal privado.",
+    "Los vendedores no pueden discriminar en formas que prohíbe la ley de vivienda justa, y los dueños pueden vender su parte sin pedir aprobación.",
+    "Un tribunal puede detener un proyecto que rompe las reglas.",
+    "Los grupos religiosos de cualquier fe pierden una exención de vivienda justa para casas en terrenos de 25 acres o más."
+   ],
+   "who": "Los desarrolladores que venden vivienda así, y sus compradores. Se escribió en respuesta a un proyecto de 402 acres cerca de Josephine, llamado primero EPIC City y ahora The Meadow.",
+   "now": "En vigor desde 2025.",
+   "yes": "El gobernador Abbott dijo que detiene desarrollos que excluyen a personas de otras religiones y protege a los compradores.",
+   "no": "El lado del desarrollador dice que el proyecto nunca iba a ser solo para musulmanes, y que lo están señalando.",
+   "sources": [
+    {
+     "name": "HB 4211, official final text",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB04211F.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Governor’s office",
+     "url": "https://gov.texas.gov/news/post/governor-abbott-signs-law-banning-sharia-compounds-in-texas",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "Dallas Morning News",
+     "url": "https://www.dallasnews.com/news/faith/2025/09/12/texas-lawmakers-cheer-new-law-to-ban-sharia-compounds-epic-city-says-it-isnt-one/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "KERA News",
+     "url": "https://www.keranews.org/government/2025-09-13/muslim-community-east-plano-islamic-center-mosque",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "NBC 5",
+     "url": "https://www.nbcdfw.com/news/local/meadow-muslim-centric-development-project-legal-roadblock/4003442/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "2025",
+   "stage": 5,
+   "status": "Esta es la ley actual.",
+   "scope": "Texas",
+   "nott": [
+    "El texto no menciona el islam ni la sharía.",
+    "No prohíbe las mezquitas."
+   ],
+   "claims": [],
+   "note": "Un juicio sobre el distrito de servicios públicos ligado a The Meadow estaba previsto para el 16 de noviembre de 2026. No pudimos encontrar el resultado.",
+   "vote": "No. Ya se aprobó. Los legisladores podrían cambiarla en 2027.",
+   "track": [
+    {
+     "t": "Seguir la HB 4211",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4211"
+    }
+   ],
+   "easy": {
+    "what": "Fija reglas para proyectos de vivienda donde usted compra una parte de una empresa en lugar de la casa misma.",
+    "points": [
+     "El texto de la ley no menciona el islam ni la sharía.",
+     "No lo pueden rechazar por su religión.",
+     "No lo pueden obligar a resolver un pleito fuera de un tribunal de verdad."
+    ],
+    "yes": "Protege a los compradores y frena los vecindarios que excluyen a la gente.",
+    "no": "El constructor dice que el proyecto estaba abierto a todos y que lo señalaron injustamente.",
+    "vote": "No. Ya es la ley."
+   },
+   "h": "daebacd8"
+  },
+  {
+   "id": "bill-voucher-repeal",
+   "num": "SB 106",
+   "topic": "Schools",
+   "title": "¿Debería Texas eliminar los vales escolares?",
+   "short": "El estado les da a familias dinero público para escuela privada o educación en casa. Este proyecto cerraría el programa.",
+   "does": [
+    "Anula el programa de cuentas de ahorro para educación que los legisladores aprobaron en 2025.",
+    "El dinero sobrante volvería al fondo general del estado.",
+    "El dinero ya entregado para el año escolar 2026–27 seguiría con las mismas reglas."
+   ],
+   "who": "Las familias en el programa o en espera, y las escuelas públicas.",
+   "now": "El programa está en su primer año escolar, con $1,000 millones reservados.",
+   "yes": "Quienes quieren anularlo dicen que el dinero público debe ir a las escuelas públicas, que atienden a todos los niños.",
+   "no": "Quienes apoyan el programa dicen que los padres merecen elegir, y que la demanda muestra que las familias lo quieren.",
+   "sources": [
+    {
+     "name": "SB 106, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00106I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Standard, via Denton Record-Chronicle",
+     "url": "https://dentonrc.com/news/texas_legislature/texas-democrats-set-sights-on-2027-legislative-session-as-bill-filing-begins/article_d134ffe0-0221-4c65-a867-90b29b93aaa4.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/education/who-pays-for-texas-schools-90-of-funding-is-state-and-local/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "RealClearPolitics",
+     "url": "https://www.realclearpolitics.com/democratic-party/articles/texas-is-test-case-for-democrats-crusade-against-school-choice-2026-12-20",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Sen. José Menéndez, demócrata",
+   "eff": "1 de septiembre de 2027, a más tardar, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "El HB 164 es un proyecto parecido en la Cámara. Los republicanos controlan el Senado, así que es poco probable que se anule ahí.",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el SB 106",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB106"
+    }
+   ],
+   "easy": {
+    "what": "Texas les da a algunas familias dinero público para escuela privada o educación en casa. Esto lo terminaría.",
+    "points": [
+     "El programa está en su primer año escolar.",
+     "El dinero ya entregado para este año escolar sigue con las mismas reglas.",
+     "El dinero sobrante vuelve al estado."
+    ],
+    "yes": "El dinero público debe ir a las escuelas públicas.",
+    "no": "Los padres deben poder escoger la escuela que le conviene a su hijo.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "2b62f8fa"
+  },
+  {
+   "id": "case-muslim-schools",
+   "num": "Federal lawsuits",
+   "topic": "Schools",
+   "title": "¿Pueden las escuelas musulmanas recibir dinero de los vales?",
+   "short": "Sí, ya están en el programa. El estado primero las dejó fuera, y entraron después de una demanda. El caso no ha terminado.",
+   "does": [
+    "Cuando se abrieron las solicitudes en febrero de 2026, no se sabía de ninguna escuela islámica en la lista aprobada.",
+    "El contralor había preguntado si podía excluir a escuelas ligadas a ciertos grupos. El procurador general dijo que sí.",
+    "Padres y escuelas musulmanas demandaron. El 17 de marzo un juez federal ordenó al estado que permitiera a las escuelas que demandaron presentar su solicitud.",
+    "Para el 31 de marzo el estado dijo que había aprobado a todas las escuelas islámicas elegibles que solicitaron."
+   ],
+   "who": "Las escuelas privadas islámicas, sus familias y los contribuyentes que pagan el programa.",
+   "now": "Las escuelas privadas religiosas de cualquier fe pueden participar si cumplen las reglas del estado.",
+   "yes": "Las escuelas dicen que el estado las juzgó por su religión, sin concluir que alguna escuela hiciera algo malo.",
+   "no": "El estado dice que no las señaló. Estaba revisando unas 700 escuelas y había expresado preocupación por vínculos con el terrorismo.",
+   "sources": [
+    {
+     "name": "Houston Public Media",
+     "url": "https://www.houstonpublicmedia.org/articles/education/2026/03/18/546507/islamic-private-schools-that-sued-state-officials-have-now-been-accepted-to-texas-voucher-program/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/07/17/texas-vouchers-islamic-private-schools-sam-westrop/",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "News 4 San Antonio",
+     "url": "https://news4sanantonio.com/news/local/texas-school-voucher-award-notices-sent-to-first-group-of-families-san-antonio-schools-parents-children-private-applications-disabilities",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Center Square",
+     "url": "https://www.thecentersquare.com/texas/article_522fd150-9ab2-46b8-8887-9010dfeae5a6.html",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": -1,
+   "status": "En los tribunales.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "Según un reporte de julio, las escuelas seguían pidiéndole al juez una orden que cubra a todas las escuelas islámicas. No encontramos un fallo posterior.",
+   "vote": "No. Esto lo decide un juez.",
+   "track": [],
+   "easy": {
+    "what": "Sí. El estado las dejó fuera al principio. Demandaron, y ahora están dentro.",
+    "points": [
+     "Un juez federal intervino en marzo de 2026.",
+     "El estado dice que después aprobó a todas las escuelas musulmanas que calificaban.",
+     "No hemos encontrado un fallo final en el caso."
+    ],
+    "yes": "Las escuelas dicen que las dejaron fuera por su religión.",
+    "no": "El estado dice que no señaló a las escuelas musulmanas y que estaba revisando cientos de escuelas.",
+    "vote": "No. Esto lo decide un juez."
+   },
+   "h": "4370f2b"
+  },
+  {
+   "id": "bill-property-tax-end",
+   "num": "HB 731",
+   "topic": "Taxes",
+   "title": "¿Debería Texas eliminar los impuestos a la propiedad?",
+   "short": "Terminaría los impuestos a la propiedad en 2033, pero solo si los votantes aceptan primero. Los legisladores estudiarían reemplazar el dinero con impuestos locales a las ventas.",
+   "does": [
+    "Termina todos los impuestos estatales y locales a la propiedad el 1 de enero de 2033.",
+    "Crea un comité para estudiar cómo reemplazar el dinero, sobre todo con impuestos locales a las ventas más altos o más amplios.",
+    "Entra en vigor solo si los votantes aprueban una enmienda constitucional."
+   ],
+   "who": "Todos los dueños de casa, quienes rentan propiedades a otros, inquilinos y negocios, además de las escuelas, ciudades y condados que funcionan con este impuesto.",
+   "now": "Los impuestos a la propiedad son una fuente principal de dinero para las escuelas, ciudades y condados locales.",
+   "yes": "Los dueños serían de verdad dueños de su casa y no la podrían perder por una cuenta de impuestos.",
+   "no": "El dinero tiene que salir de algún lado. Los impuestos más altos a las ventas golpean más a la gente con menos ingresos.",
+   "sources": [
+    {
+     "name": "HB 731, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00731I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Brian Harrison, republicano",
+   "eff": "2033, si lo aprueban los legisladores y los votantes",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No define qué impuesto reemplazaría el dinero."
+   ],
+   "claims": [],
+   "note": "El Texas Tribune dice que tiene pocas probabilidades.",
+   "vote": "Tal vez. Si los legisladores aprueban la enmienda que lo acompaña, los texanos votarían.",
+   "track": [
+    {
+     "t": "Seguir el HB 731",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB731"
+    }
+   ],
+   "easy": {
+    "what": "Los impuestos a la propiedad terminarían en 2033, pero solo si los votantes dicen que sí.",
+    "points": [
+     "Los votantes lo deben aprobar primero.",
+     "El estado estudiaría usar impuestos más altos a las ventas en su lugar.",
+     "Los impuestos a la propiedad ayudan a pagar escuelas, policía y calles."
+    ],
+    "yes": "Nunca perdería su casa por una cuenta de impuestos.",
+    "no": "Podría pagar más en la tienda para compensarlo.",
+    "vote": "Tal vez. Si los legisladores lo aprueban, los votantes tienen la última palabra."
+   },
+   "h": "d11437ba"
+  },
+  {
+   "id": "bill-appraisal-cap",
+   "num": "HB 563",
+   "topic": "Taxes",
+   "title": "¿Debería subir más despacio el valor de su casa para impuestos?",
+   "short": "El límite anual a cuánto puede subir el valor gravable de una vivienda principal bajaría de 10% a 3%.",
+   "does": [
+    "Baja el tope anual para la vivienda principal de 10% a 3%.",
+    "Las ampliaciones nuevas de una casa todavía pagarían impuesto a valor de mercado.",
+    "Entra en vigor solo si los votantes aprueban una enmienda constitucional."
+   ],
+   "who": "Las personas que son dueñas de su casa y viven en ella. No incluye casas de renta ni negocios.",
+   "now": "El valor gravable de una vivienda principal puede subir hasta 10% al año.",
+   "yes": "Protege a los dueños, sobre todo a los jubilados, de grandes saltos en su cuenta de impuestos.",
+   "no": "Puede pasar más del impuesto a los compradores nuevos, los inquilinos y los negocios, y frenar el dinero de escuelas y ciudades.",
+   "sources": [
+    {
+     "name": "HB 563, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00563I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Jared Patterson, republicano",
+   "eff": "1 de enero de 2028, si lo aprueban los legisladores y los votantes",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No pone tope a la tasa del impuesto, así que la cuenta todavía puede subir."
+   ],
+   "claims": [],
+   "note": "",
+   "vote": "Tal vez. Si los legisladores aprueban la enmienda que lo acompaña, los texanos votarían.",
+   "track": [
+    {
+     "t": "Seguir el HB 563",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB563"
+    }
+   ],
+   "easy": {
+    "what": "El valor sobre el que paga impuestos podría subir solo 3% al año. Hoy puede subir 10%.",
+    "points": [
+     "Solo para la casa donde vive.",
+     "No para casas de renta ni negocios.",
+     "Su tasa de impuesto todavía podría cambiar."
+    ],
+    "yes": "Lo protege de grandes saltos en su cuenta de impuestos.",
+    "no": "Los compradores nuevos, los inquilinos y los negocios podrían acabar pagando más.",
+    "vote": "Tal vez. Si los legisladores lo aprueban, los votantes tienen la última palabra."
+   },
+   "h": "df8be756"
+  },
+  {
+   "id": "bill-casinos",
+   "num": "HJR 52",
+   "topic": "Gambling",
+   "title": "¿Debería Texas permitir casinos y apuestas deportivas?",
+   "short": "Esto pondría la pregunta en la boleta. No legalizaría nada por sí solo.",
+   "does": [
+    "Les pide a los votantes que dejen a los legisladores legalizar y regular los casinos y las apuestas deportivas.",
+    "Permite no más de 10 casinos.",
+    "Limita a 15% el impuesto especial sobre los ingresos de casinos y apuestas deportivas."
+   ],
+   "who": "Todos los votantes de Texas, las empresas de casinos y las tres tribus del estado con reconocimiento federal.",
+   "now": "La Constitución de Texas prohíbe la mayoría de los juegos de casino y las apuestas deportivas.",
+   "yes": "Los texanos ya gastan este dinero en otros estados, y los votantes deben poder elegir.",
+   "no": "El juego puede llevar a la adicción y a las deudas, y el límite de 15% le ataría las manos al estado.",
+   "sources": [
+    {
+     "name": "HJR 52, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00052I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Charlie Geren, republicano",
+   "eff": "Después de que los votantes lo aprueben y los legisladores escriban las reglas",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "No abre ningún casino sin otra ley."
+   ],
+   "claims": [],
+   "note": "Necesita dos tercios de los votos en la Cámara y también dos tercios en el Senado para llegar a los votantes.",
+   "vote": "Sí, si se aprueba. El proyecto fija el voto público para el 2 de noviembre de 2027.",
+   "track": [
+    {
+     "t": "Seguir el HJR 52",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR52"
+    }
+   ],
+   "easy": {
+    "what": "Usted podría votar sobre si Texas puede permitir casinos y apuestas deportivas.",
+    "points": [
+     "No más de 10 casinos.",
+     "Un voto a favor no abre casinos de inmediato. Los legisladores todavía tienen que escribir las reglas."
+    ],
+    "yes": "Los texanos ya gastan este dinero en otros estados.",
+    "no": "El juego puede llevar a la adicción y a las deudas.",
+    "vote": "Sí, si los legisladores lo aprueban. El voto sería el 2 de noviembre de 2027."
+   },
+   "h": "f570356e"
+  },
+  {
+   "id": "bill-marijuana",
+   "num": "HB 362",
+   "topic": "Drugs",
+   "title": "¿Debería ser legal la marihuana para los adultos?",
+   "short": "Los adultos de 21 años o más podrían comprar, llevar y cultivar cantidades limitadas. El estado daría licencias a las tiendas y les cobraría impuestos.",
+   "does": [
+    "Permite que los adultos de 21 o más lleven hasta 2 onzas y cultiven hasta 12 plantas en casa, bajo llave y fuera de la vista.",
+    "Agrega un impuesto de 20% en la tienda, además del impuesto a las ventas.",
+    "Divide el dinero del impuesto: 10% para supervisión local, 15% para prevención de drogas, 25% para ayuda a veteranos y el resto para el fondo escolar permanente."
+   ],
+   "who": "Los adultos de 21 o más, la policía, los empleadores y las ciudades.",
+   "now": "La marihuana recreativa es ilegal en Texas. Existe un programa médico limitado.",
+   "yes": "Pararía los arrestos por cantidades pequeñas y juntaría dinero para escuelas y veteranos.",
+   "no": "A los críticos les preocupa que se maneje bajo sus efectos, el uso entre adolescentes y los daños a la salud.",
+   "sources": [
+    {
+     "name": "HB 362, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00362I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Standard",
+     "url": "https://texasstandard.org/stories/texas-legislature-2027-bill-filing-begins/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "Rep. John Bucy, demócrata",
+   "eff": "1 de septiembre de 2027, si se aprueba. Licencias para noviembre de 2028.",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [
+    "Las ciudades no podrían prohibirla del todo, aunque podrían limitar horarios y lugares."
+   ],
+   "claims": [],
+   "note": "El HB 369 es un proyecto parecido.",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 362",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB362"
+    }
+   ],
+   "easy": {
+    "what": "Los adultos de 21 años o más podrían comprar, llevar y cultivar una pequeña cantidad de marihuana.",
+    "points": [
+     "Podría llevar hasta 2 onzas.",
+     "Podría cultivar hasta 12 plantas en casa, bajo llave.",
+     "Pagaría impuestos. El dinero ayuda a escuelas y veteranos."
+    ],
+    "yes": "Evita arrestos por cantidades pequeñas y trae dinero.",
+    "no": "Más gente podría manejar bajo los efectos de la marihuana, y los adolescentes podrían usarla más.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "dddd7727"
+  },
+  {
+   "id": "bill-social-media",
+   "num": "HB 212",
+   "topic": "Kids",
+   "title": "¿Se debería impedir que los menores de 16 usen redes sociales?",
+   "short": "Las plataformas tendrían que revisar la edad e impedir que los menores de 16 años tengan una cuenta.",
+   "does": [
+    "Prohíbe que los texanos menores de 16 usen redes sociales, hasta donde lo permita la ley federal.",
+    "Las plataformas deben verificar la edad antes de abrir una cuenta.",
+    "Los padres podrían hacer que se borre la cuenta de un hijo en un plazo de no más de 10 días.",
+    "Los datos que se piden para revisar la edad se deben borrar de inmediato."
+   ],
+   "who": "Los menores de 16 años, los padres y todos los usuarios que tendrían que demostrar su edad.",
+   "now": "No encontramos que Texas tenga una prohibición total de redes sociales para esta edad.",
+   "yes": "Podría proteger a los niños del acoso, los depredadores y los daños a la salud mental.",
+   "no": "Puede que todos tengan que dar datos personales para demostrar su edad, y los tribunales han cuestionado leyes parecidas por la libertad de expresión.",
+   "sources": [
+    {
+     "name": "HB 212, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00212I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Jared Patterson, republicano",
+   "eff": "1 de enero de 2028, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 212",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB212"
+    }
+   ],
+   "easy": {
+    "what": "Los menores de 16 años no podrían tener cuentas en redes sociales.",
+    "points": [
+     "Las aplicaciones tendrían que revisar la edad de todos.",
+     "Los padres podrían hacer que se borre la cuenta de un hijo.",
+     "Las aplicaciones deben borrar de inmediato la información usada para revisar la edad."
+    ],
+    "yes": "Protege a los niños del acoso y de los depredadores.",
+    "no": "Puede que todos tengan que demostrar su edad para entrar a internet.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "2529512d"
+  },
+  {
+   "id": "bill-minimum-wage",
+   "num": "HB 110",
+   "topic": "Work",
+   "title": "¿Debería subir el sueldo mínimo a $15 la hora?",
+   "short": "El mínimo estatal subiría a $15 la hora, o al mínimo federal si es más alto.",
+   "does": [
+    "Fija el salario mínimo en $15 la hora."
+   ],
+   "who": "Los trabajadores que ganan menos de $15 y los negocios que los emplean.",
+   "now": "Texas usa el mínimo federal, $7.25 la hora.",
+   "yes": "Ayudaría a que a los trabajadores les alcance el sueldo ante el costo de la vida.",
+   "no": "Los negocios pequeños podrían subir precios, recortar horas o contratar a menos gente.",
+   "sources": [
+    {
+     "name": "HB 110, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00110I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune, first day of bill filing",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "by": "Rep. Ana-María Rodríguez Ramos, demócrata",
+   "eff": "1 de septiembre de 2027, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "El HB 132 también fija $15. El HB 246 fijaría $17.",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 110",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB110"
+    }
+   ],
+   "easy": {
+    "what": "El sueldo más bajo permitido en Texas pasaría de $7.25 a $15 la hora.",
+    "points": [
+     "Empezaría el 1 de septiembre de 2027."
+    ],
+    "yes": "Los trabajadores necesitan ganar más para que les alcance ante el costo de la vida.",
+    "no": "Los negocios pequeños podrían subir precios o recortar empleos.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "22512f5a"
+  },
+  {
+   "id": "bill-sick-leave",
+   "num": "HB 1497",
+   "topic": "Work",
+   "title": "¿Debería su jefe tener que darle días de enfermedad pagados?",
+   "short": "Los trabajadores ganarían una hora de licencia pagada por enfermedad por cada 30 horas de trabajo.",
+   "does": [
+    "Los empleadores con 15 trabajadores o más podrían limitarla a 64 horas al año. Los más pequeños podrían limitarla a 48.",
+    "El tiempo sin usar pasa al año siguiente hasta esas cantidades.",
+    "No cumplir las reglas podría costarle al empleador hasta $100 por falta, o $500 por castigar a un trabajador que use la licencia."
+   ],
+   "who": "Los empleadores privados de todos los tamaños, incluidos los contratistas pequeños, y sus trabajadores.",
+   "now": "Texas no obliga a los empleadores privados a ofrecer licencia pagada por enfermedad.",
+   "yes": "Los trabajadores podrían quedarse en casa enfermos sin perder sueldo.",
+   "no": "Los grupos empresariales dicen que agrega costo y papeleo, sobre todo para las empresas pequeñas.",
+   "sources": [
+    {
+     "name": "HB 1497, official bill text",
+     "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01497I.htm",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "KPRC 2 Houston",
+     "url": "https://www.click2houston.com/news/texas/2026/12/22/could-texas-finally-require-employers-to-provide-paid-sick-leave/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "Rep. Lauren Ashley Simmons, demócrata",
+   "eff": "1 de enero de 2029, si se aprueba",
+   "stage": 0,
+   "status": "Recién presentado. Aún no hay voto.",
+   "scope": "Texas",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Los legisladores votan esto. Usted puede opinar con su representante y su senador estatal.",
+   "track": [
+    {
+     "t": "Seguir el HB 1497",
+     "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1497"
+    }
+   ],
+   "easy": {
+    "what": "Ganaría 1 hora de tiempo pagado por enfermedad por cada 30 horas que trabaje.",
+    "points": [
+     "Los negocios con 15 trabajadores o más podrían limitarlo a 64 horas al año.",
+     "Los más pequeños podrían limitarlo a 48.",
+     "Empezaría en 2029."
+    ],
+    "yes": "Podría quedarse en casa enfermo y aun así cobrar.",
+    "no": "Les cuesta más a los negocios pequeños.",
+    "vote": "No. Votan sus legisladores estatales. Puede llamarlos y decirles lo que piensa."
+   },
+   "h": "d0f2c7d6"
+  },
+  {
+   "id": "us-farm-bill",
+   "num": "H.R. 11270",
+   "topic": "Farms and food",
+   "title": "¿Qué trae el nuevo proyecto de ley agrícola?",
+   "short": "Fija las reglas de la ayuda al campo y de las estampillas de comida (SNAP) por cinco años.",
+   "does": [
+    "Los estados tienen dos años más, hasta octubre de 2029, antes de tener que pagar parte del costo de las estampillas.",
+    "La gasolina con más etanol, llamada E15, se podría vender todo el año.",
+    "No deshace las reglas de trabajo más estrictas para las estampillas que se aprobaron en 2025."
+   ],
+   "who": "Agricultores, ganaderos, personas que usan estampillas de comida y los estados.",
+   "now": "La última ley agrícola completa se aprobó en 2018 y se ha extendido desde entonces.",
+   "yes": "Los agricultores pueden planear, y los estados ganan tiempo antes de que lleguen los nuevos costos de las estampillas.",
+   "no": "Algunos dicen que mantiene demasiados recortes a las estampillas. Unos pocos senadores republicanos votaron en contra.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "National Association of Counties",
+     "url": "https://www.naco.org/news/congress-passes-bipartisan-farm-bill-key-county-wins-heads-presidents-desk",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Mid-West Farm Report",
+     "url": "https://www.midwestfarmreport.com/2026/12/18/farm-bill-awaits-trumps-signature/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Legis1",
+     "url": "https://legis1.com/news/farm-bill-senate-passes-delays-snap-cuts-two",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Distintas fechas, una vez firmado",
+   "stage": 4,
+   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "El presidente tenía previsto firmarlo a las 4 p.m., hora del Este, el 23 de diciembre, según CBS News. No es ley hasta que lo haga.",
+   "vote": "No. El Congreso ya votó. El voto de la Cámara fue 376–43 y el del Senado 88–9.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Fija las reglas de la ayuda al campo y de las estampillas de comida (SNAP) por cinco años.",
+    "points": [
+     "Los estados tienen dos años más, hasta octubre de 2029, antes de tener que pagar parte del costo de las estampillas.",
+     "La gasolina con más etanol, llamada E15, se podría vender todo el año.",
+     "No deshace las reglas de trabajo más estrictas para las estampillas que se aprobaron en 2025."
+    ],
+    "yes": "Los agricultores pueden planear, y los estados ganan tiempo antes de que lleguen los nuevos costos de las estampillas.",
+    "no": "Algunos dicen que mantiene demasiados recortes a las estampillas. Unos pocos senadores republicanos votaron en contra.",
+    "vote": "No. El Congreso ya votó que sí."
+   },
+   "h": "2ab0ee30"
+  },
+  {
+   "id": "us-health-bill",
+   "num": "Health Care Extenders and Improvement Act",
+   "topic": "Health",
+   "title": "¿Qué trae el nuevo proyecto de salud?",
+   "short": "El Congreso lo aprobó. Mantiene varios programas de Medicare y Medicaid y agrega reglas sobre precios de hospitales y planes de medicinas.",
+   "does": [
+    "Extiende los programas de pago de Medicare hasta el final de 2027, incluida la ayuda para hospitales rurales.",
+    "Pone en la ley las reglas para mostrar precios de hospitales, desde 2028.",
+    "Prohíbe en Medicaid que los intermediarios de planes de medicinas cobren más de lo que pagan a la farmacia y se queden con la diferencia.",
+    "Da $4,600 millones para centros de salud comunitarios."
+   ],
+   "who": "Personas con Medicare o Medicaid, hospitales rurales, clínicas y farmacias.",
+   "now": "Algunos de estos programas funcionan solo con extensiones cortas.",
+   "yes": "Miembros de los dos partidos dijeron que mantiene la atención disponible y hace más fácil ver los precios.",
+   "no": "Algunos querían más, como un tope de $35 a la insulina en seguros privados, que quedó fuera.",
+   "sources": [
+    {
+     "name": "Becker’s",
+     "url": "https://www.beckerspayer.com/leadership/senate-passes-healthcare-package-7-things-to-know/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Hill, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/senate-passes-bipartisan-health-care-081938822.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/20/senate-passes-bipartisan-health-care-measure/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Distintas fechas, una vez firmado",
+   "stage": 4,
+   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. El Congreso ya votó. El voto de la Cámara fue 358–6.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Mantiene algunos programas de Medicare y Medicaid y obliga a los hospitales a mostrar sus precios.",
+    "points": [
+     "Extiende el dinero para hospitales rurales y clínicas locales.",
+     "Las reglas de precios de hospitales empiezan en 2028.",
+     "Deja fuera un límite de $35 a la insulina para personas con seguro privado."
+    ],
+    "yes": "Mantiene la atención y le ayuda a ver los precios.",
+    "no": "Algunos dicen que debería hacer más para bajar el costo de las medicinas.",
+    "vote": "No. El Congreso ya votó que sí."
+   },
+   "h": "50c3a2d9"
+  },
+  {
+   "id": "us-fisa",
+   "num": "Spying program extension (FISA)",
+   "topic": "Privacy",
+   "title": "¿Puede el gobierno buscar en sus mensajes sin una orden judicial?",
+   "short": "Mantiene un programa de espionaje hasta el 17 de junio de 2027. El programa apunta a extranjeros en otros países, pero también puede captar mensajes de estadounidenses que hablan con ellos.",
+   "does": [
+    "El FBI seguiría sin necesitar una orden judicial para buscar mensajes de estadounidenses en lo que se recogió.",
+    "El gobierno tendría que publicar un fallo judicial secreto sobre el programa.",
+    "El próximo Congreso tendrá que decidir qué hacer a más tardar en junio."
+   ],
+   "who": "Cualquiera que llame o mande textos o correos a gente en otros países.",
+   "now": "La ley detrás del programa venció en junio, pero el espionaje siguió con órdenes judiciales que ya existían.",
+   "yes": "Quienes lo apoyan dicen que ha evitado ataques terroristas.",
+   "no": "Críticos de los dos partidos dicen que buscar mensajes de estadounidenses debería exigir una orden judicial.",
+   "sources": [
+    {
+     "name": "Military.com",
+     "url": "https://www.military.com/senate-passes-fisa-extension-without-new-warrant-requirements",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/12/20/senate-passes-extension-of-warrantless-spying-tool/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Hasta el 17 de junio de 2027, una vez firmado",
+   "stage": 4,
+   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. El Congreso ya votó. El voto de la Cámara fue 333–88 y el del Senado 73–25.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Mantiene un programa de espionaje hasta el 17 de junio de 2027. El programa apunta a extranjeros en otros países, pero también puede captar mensajes de estadounidenses que hablan con ellos.",
+    "points": [
+     "El FBI seguiría sin necesitar una orden judicial para buscar mensajes de estadounidenses en lo que se recogió.",
+     "El gobierno tendría que publicar un fallo judicial secreto sobre el programa.",
+     "El próximo Congreso tendrá que decidir qué hacer a más tardar en junio."
+    ],
+    "yes": "Quienes lo apoyan dicen que ha evitado ataques terroristas.",
+    "no": "Críticos de los dos partidos dicen que buscar mensajes de estadounidenses debería exigir una orden judicial.",
+    "vote": "No. El Congreso ya votó que sí."
+   },
+   "h": "dc9f06d1"
+  },
+  {
+   "id": "us-college-sports",
+   "num": "S. 4668",
+   "topic": "Sports",
+   "title": "¿Qué cambiaría en los deportes universitarios?",
+   "short": "Fijaría un solo conjunto de reglas nacionales para los atletas universitarios sobre pago, cambios de escuela y cuánto tiempo pueden jugar.",
+   "does": [
+    "Los atletas podrían cambiar de escuela una vez sin tener que dejar de jugar. Después, la mayoría tendría que pasar un año sin jugar.",
+    "Limita cuánto pueden pagar las escuelas a los atletas.",
+    "Protege a la NCAA de muchas demandas por sus reglas."
+   ],
+   "who": "Atletas universitarios, escuelas, entrenadores y aficionados.",
+   "now": "Hoy las reglas cambian de un estado a otro, y muchas se pelean en los tribunales.",
+   "yes": "Quienes lo apoyan dicen que pone orden y protege a los deportes más pequeños.",
+   "no": "Los críticos dicen que limita lo que pueden ganar los jugadores, pero no el sueldo de los entrenadores.",
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/senate/4840697/senate-protect-college-sports-act/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-sports/articles/protect-college-sports-act-explained-015001787.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Algunas partes en cuanto se firme",
+   "stage": 4,
+   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. El Congreso ya votó. El voto de la Cámara fue 218–205 y el del Senado 71–27.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Fijaría un solo conjunto de reglas nacionales para los atletas universitarios sobre pago, cambios de escuela y cuánto tiempo pueden jugar.",
+    "points": [
+     "Los atletas podrían cambiar de escuela una vez sin tener que dejar de jugar. Después, la mayoría tendría que pasar un año sin jugar.",
+     "Limita cuánto pueden pagar las escuelas a los atletas.",
+     "Protege a la NCAA de muchas demandas por sus reglas."
+    ],
+    "yes": "Quienes lo apoyan dicen que pone orden y protege a los deportes más pequeños.",
+    "no": "Los críticos dicen que limita lo que pueden ganar los jugadores, pero no el sueldo de los entrenadores.",
+    "vote": "No. El Congreso ya votó que sí."
+   },
+   "h": "dc9736c"
+  },
+  {
+   "id": "us-ai-chips",
+   "num": "S. 6088",
+   "topic": "Technology",
+   "title": "¿Debería Estados Unidos limitar la venta de chips de IA a China?",
+   "short": "Pondría en la ley límites estrictos a la venta de los chips de computadora estadounidenses más potentes a China y a algunos otros países.",
+   "does": [
+    "Los chips de IA más avanzados no se podrían vender a empresas en China.",
+    "Algunos chips menos avanzados se podrían vender avisando al Congreso con 15 días.",
+    "Las multas por romper las reglas subirían hasta $1.2 millones, o cuatro veces el precio al que se vendieron los chips."
+   ],
+   "who": "Fabricantes de chips como Nvidia, y empresas que usan chips de IA.",
+   "now": "Hoy el gobierno fija estos límites y puede cambiarlos sin el Congreso.",
+   "yes": "Quienes lo apoyan dicen que mantiene tecnología potente lejos del ejército de China.",
+   "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/congress-just-voted-331-0-to-track-exported-ai-chips/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "CloudNews",
+     "url": "https://cloudnews.tech/us-senate-passes-s6088-chip-export-control-package-nvidia-asml/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Capitol Wire",
+     "url": "https://www.thecapitolwire.com/bills/s-6088-export-controls-modernization-act.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "Distintas fechas, una vez firmado",
+   "stage": 4,
+   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "ABC News informa que el presidente no quiso decir el 22 de diciembre si lo firmará. Dijo que podría hacer bajar las acciones de las empresas de chips.",
+   "vote": "No. El Congreso ya votó. El voto de la Cámara fue 331–0, y ningún senador se opuso.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Pondría en la ley límites estrictos a la venta de los chips de computadora estadounidenses más potentes a China y a algunos otros países.",
+    "points": [
+     "Los chips de IA más avanzados no se podrían vender a empresas en China.",
+     "Algunos chips menos avanzados se podrían vender avisando al Congreso con 15 días.",
+     "Las multas por romper las reglas subirían hasta $1.2 millones, o cuatro veces el precio al que se vendieron los chips."
+    ],
+    "yes": "Quienes lo apoyan dicen que mantiene tecnología potente lejos del ejército de China.",
+    "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
+    "vote": "No. El Congreso ya votó que sí."
+   },
+   "h": "c1f6022d"
+  },
+  {
+   "id": "us-funding",
+   "num": "H.R. 1520",
+   "topic": "Government money",
+   "title": "¿Va a cerrar el gobierno?",
+   "short": "No en este momento. Esta ley paga la mayor parte del gobierno hasta el 19 de marzo de 2027.",
+   "does": [
+    "El Congreso tiene que aprobar más dinero a más tardar el 19 de marzo, o partes del gobierno podrían cerrar.",
+    "Los programas de veteranos y la construcción militar están pagados hasta septiembre.",
+    "La mayoría de las otras agencias sigue con casi el mismo dinero que el año pasado."
+   ],
+   "who": "Empleados federales, tropas, veteranos y quien use servicios federales.",
+   "now": "El Congreso ha aprobado solo 2 de sus 12 proyectos anuales de gastos.",
+   "yes": "Mantuvo abierto el gobierno y le dio más tiempo al Congreso.",
+   "no": "Los críticos dicen que el Congreso sigue dejando para después las decisiones difíciles sobre gastos.",
+   "sources": [
+    {
+     "name": "Committee for a Responsible Federal Budget",
+     "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "12 de diciembre de 2026",
+   "stage": 5,
+   "status": "Esta es la ley actual.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Pasó 344–74 en la Cámara y 82–14 en el Senado.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "No en este momento. Esta ley paga la mayor parte del gobierno hasta el 19 de marzo de 2027.",
+    "points": [
+     "El Congreso tiene que aprobar más dinero a más tardar el 19 de marzo, o partes del gobierno podrían cerrar.",
+     "Los programas de veteranos y la construcción militar están pagados hasta septiembre.",
+     "La mayoría de las otras agencias sigue con casi el mismo dinero que el año pasado."
+    ],
+    "yes": "Mantuvo abierto el gobierno y le dio más tiempo al Congreso.",
+    "no": "Los críticos dicen que el Congreso sigue dejando para después las decisiones difíciles sobre gastos.",
+    "vote": "No. Ya es la ley."
+   },
+   "h": "18130d88"
+  },
+  {
+   "id": "us-housing",
+   "num": "H.R. 6644",
+   "topic": "Housing",
+   "title": "¿Todavía pueden los grandes inversionistas comprar casas?",
+   "short": "Los más grandes, casi no. Desde enero, las empresas que tienen 350 casas o más no pueden comprar la mayoría de las casas unifamiliares.",
+   "does": [
+    "No tienen que vender las casas que ya tienen.",
+    "Hay excepciones, como construir casas nuevas para rentar.",
+    "También hace más fácil construir y financiar casas prefabricadas."
+   ],
+   "who": "Compradores de casa, inquilinos y grandes empresas que tienen casas.",
+   "now": "Hasta esta ley, no había límite federal a cuántas casas podía comprar una empresa.",
+   "yes": "Quienes la apoyan dicen que las familias no deberían tener que ofrecer más dinero que las grandes empresas para comprar una casa.",
+   "no": "Algunos expertos dicen que no arreglará los precios altos, porque todavía hay muy pocas casas.",
+   "sources": [
+    {
+     "name": "Latham & Watkins, law firm",
+     "url": "https://www.lw.com/en/insights/21st-century-road-to-housing-act-becomes-law",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/issue-brief/inside-the-deal-whats-in-the-final-21st-century-road-to-housing-act/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/a-rare-bipartisan-housing-bill-just-became-law-but-americans-will-still-struggle-with-affordability-287286",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "7 de enero de 2027",
+   "stage": 5,
+   "status": "Esta es la ley actual. Empieza el 7 de enero de 2027.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Pasó 358–32 en la Cámara y 85–5 en el Senado. El presidente no la firmó, pero se convirtió en ley sin su firma.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Los más grandes, casi no. Desde enero, las empresas que tienen 350 casas o más no pueden comprar la mayoría de las casas unifamiliares.",
+    "points": [
+     "No tienen que vender las casas que ya tienen.",
+     "Hay excepciones, como construir casas nuevas para rentar.",
+     "También hace más fácil construir y financiar casas prefabricadas."
+    ],
+    "yes": "Quienes la apoyan dicen que las familias no deberían tener que ofrecer más dinero que las grandes empresas para comprar una casa.",
+    "no": "Algunos expertos dicen que no arreglará los precios altos, porque todavía hay muy pocas casas.",
+    "vote": "No. Ya es la ley."
+   },
+   "h": "39132d65"
+  },
+  {
+   "id": "us-ice-money",
+   "num": "Secure America Act",
+   "topic": "Immigration",
+   "title": "¿Cuánto dinero recibieron ICE y la Patrulla Fronteriza?",
+   "short": "Esta ley les da a las agencias de inmigración unos $70,000 millones para gastar hasta septiembre de 2029.",
+   "does": [
+    "Unos $38,500 millones van a ICE, la agencia que arresta y deporta a personas.",
+    "Más de $22,000 millones van a agencias de la frontera.",
+    "No agregó los nuevos límites a ICE que querían los demócratas."
+   ],
+   "who": "Inmigrantes, comunidades de la frontera y policías locales que trabajan con ICE.",
+   "now": "El dinero se aprobó por adelantado, así que el próximo Congreso no lo puede cortar fácilmente.",
+   "yes": "Quienes la apoyan dicen que paga la seguridad fronteriza y sacar a personas que están aquí ilegalmente.",
+   "no": "Los críticos dicen que le da a ICE demasiado dinero con muy pocas reglas.",
+   "sources": [
+    {
+     "name": "The Epoch Times",
+     "url": "https://www.theepochtimes.com/us/trump-signs-70-billion-bill-to-fund-ice-border-patrol-for-3-years-6045913",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-70-billion-secure-181750461.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Polialert",
+     "url": "https://www.polialert.com/political-news/trump-signs-70-billion-immigration-funding-bill-boosting-ice-and-border-patrol-through-2029/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "10 de junio de 2026",
+   "stage": 5,
+   "status": "Esta es la ley actual.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Pasó 214–212 en la Cámara y 52–47 en el Senado.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Esta ley les da a las agencias de inmigración unos $70,000 millones para gastar hasta septiembre de 2029.",
+    "points": [
+     "Unos $38,500 millones van a ICE, la agencia que arresta y deporta a personas.",
+     "Más de $22,000 millones van a agencias de la frontera.",
+     "No agregó los nuevos límites a ICE que querían los demócratas."
+    ],
+    "yes": "Quienes la apoyan dicen que paga la seguridad fronteriza y sacar a personas que están aquí ilegalmente.",
+    "no": "Los críticos dicen que le da a ICE demasiado dinero con muy pocas reglas.",
+    "vote": "No. Ya es la ley."
+   },
+   "h": "faa8f89b"
+  },
+  {
+   "id": "us-permits",
+   "num": "H.R. 2347",
+   "topic": "Energy",
+   "title": "¿Qué es la nueva ley sobre líneas eléctricas, ductos y proyectos de energía?",
+   "short": "Acelera la aprobación federal de grandes obras como líneas eléctricas, ductos y parques eólicos y solares.",
+   "does": [
+    "Fija plazos para cuánto pueden tardar las revisiones ambientales.",
+    "Algunas mejoras a líneas de luz y gas que ya existen se pueden saltar una revisión completa.",
+    "Cubre la energía limpia y también el petróleo y el gas."
+   ],
+   "who": "Personas que viven cerca de grandes proyectos, empresas de energía y quien paga la cuenta de la luz.",
+   "now": "Antes de esta ley, las revisiones podían tardar años.",
+   "yes": "Quienes la apoyan dicen que construir más rápido significa más electricidad y cuentas más bajas.",
+   "no": "Los críticos dicen que debilita las protecciones de la tierra, los animales y las tribus, y les da menos voz a los vecinos.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "3 de diciembre de 2026",
+   "stage": 5,
+   "status": "Esta es la ley actual.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "Su nombre completo es Bipartisan American Affordability and Jobs Act.",
+   "vote": "No. El voto de la Cámara fue 249–176. El presidente la firmó el 3 de diciembre.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Acelera la aprobación federal de grandes obras como líneas eléctricas, ductos y parques eólicos y solares.",
+    "points": [
+     "Fija plazos para cuánto pueden tardar las revisiones ambientales.",
+     "Algunas mejoras a líneas de luz y gas que ya existen se pueden saltar una revisión completa.",
+     "Cubre la energía limpia y también el petróleo y el gas."
+    ],
+    "yes": "Quienes la apoyan dicen que construir más rápido significa más electricidad y cuentas más bajas.",
+    "no": "Los críticos dicen que debilita las protecciones de la tierra, los animales y las tribus, y les da menos voz a los vecinos.",
+    "vote": "No. Ya es la ley."
+   },
+   "h": "24e45e52"
+  },
+  {
+   "id": "us-epstein",
+   "num": "H.R. 185",
+   "topic": "Open records",
+   "title": "¿Qué hace la nueva ley de los archivos de Epstein?",
+   "short": "Permite que las víctimas, los procuradores generales de los estados y los miembros del Congreso demanden al gobierno si retiene archivos de Epstein.",
+   "does": [
+    "Se suma a una ley de 2025 que le ordenó al Departamento de Justicia publicar los archivos.",
+    "El presidente la vetó el 16 de diciembre.",
+    "El Congreso la convirtió en ley de todos modos al día siguiente."
+   ],
+   "who": "Las víctimas de Jeffrey Epstein, y quien quiera que los registros sean públicos.",
+   "now": "El Departamento de Justicia no cumplió el plazo de la primera ley para publicarlo todo.",
+   "yes": "Quienes la apoyan dicen que la primera ley no se estaba cumpliendo y necesitaba más fuerza.",
+   "no": "El presidente Trump la llamó inconstitucional y una pérdida de tiempo para el Departamento de Justicia.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Daily Caller",
+     "url": "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act/",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/17/Trump-vetos-Jeffrey-Epstein-bill/3151797485893",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "17 de diciembre de 2026",
+   "stage": 5,
+   "status": "Esta es la ley actual.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "Su nombre es Epstein Files Transparency Act II.",
+   "vote": "No. Para superar el veto, la Cámara votó 415–5 y el Senado 98–1.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Permite que las víctimas, los procuradores generales de los estados y los miembros del Congreso demanden al gobierno si retiene archivos de Epstein.",
+    "points": [
+     "Se suma a una ley de 2025 que le ordenó al Departamento de Justicia publicar los archivos.",
+     "El presidente la vetó el 16 de diciembre.",
+     "El Congreso la convirtió en ley de todos modos al día siguiente."
+    ],
+    "yes": "Quienes la apoyan dicen que la primera ley no se estaba cumpliendo y necesitaba más fuerza.",
+    "no": "El presidente Trump la llamó inconstitucional y una pérdida de tiempo para el Departamento de Justicia.",
+    "vote": "No. Ya es la ley."
+   },
+   "h": "1e7182c6"
+  },
+  {
+   "id": "us-troop-pay",
+   "num": "S. 4784",
+   "topic": "Military",
+   "title": "¿Recibirán las tropas un aumento más grande?",
+   "short": "Por ahora, no con este proyecto. El proyecto anual de defensa fue bloqueado en el Senado el 20 de diciembre.",
+   "does": [
+    "Habría permitido aumentos de hasta 6% para la mayoría de las tropas y 5% para oficiales de mayor rango.",
+    "Sin él, las tropas podrían recibir el aumento regular de 3.6% en enero, a menos que siga adelante el plan del propio presidente.",
+    "Es la primera vez en 65 años que el Congreso no termina este proyecto a tiempo."
+   ],
+   "who": "Los militares y sus familias.",
+   "now": "El proyecto de defensa fija cada año las reglas y el sueldo de los militares.",
+   "yes": "Quienes lo apoyan dicen que las tropas y el ejército lo necesitan ahora.",
+   "no": "Muchos demócratas votaron en contra porque querían límites a la guerra con Irán.",
+   "sources": [
+    {
+     "name": "Military.com, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/2027-military-pay-raises-defense-192430952.html",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Fiscal Times",
+     "url": "https://www.thefiscaltimes.com/2026/12/21/119th-Congress-Closes-Out-Messy-Lame-Duck-Session",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Military.com pay charts",
+     "url": "https://www.military.com/benefits/military-pay/charts/proposed-pay-charts.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": 2,
+   "status": "Bloqueado en el Senado. Pasa al nuevo Congreso.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. El voto del Senado fue 56–42, y necesitaba 60.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Por ahora, no con este proyecto. El proyecto anual de defensa fue bloqueado en el Senado el 20 de diciembre.",
+    "points": [
+     "Habría permitido aumentos de hasta 6% para la mayoría de las tropas y 5% para oficiales de mayor rango.",
+     "Sin él, las tropas podrían recibir el aumento regular de 3.6% en enero, a menos que siga adelante el plan del propio presidente.",
+     "Es la primera vez en 65 años que el Congreso no termina este proyecto a tiempo."
+    ],
+    "yes": "Quienes lo apoyan dicen que las tropas y el ejército lo necesitan ahora.",
+    "no": "Muchos demócratas votaron en contra porque querían límites a la guerra con Irán.",
+    "vote": "No, pero un nuevo Congreso empieza el 3 de enero. Puede decirles a su representante y a sus senadores federales lo que piensa."
+   },
+   "h": "bb5b477f"
+  },
+  {
+   "id": "us-save-act",
+   "num": "S. 1383",
+   "topic": "Voting",
+   "title": "¿Debería tener que demostrar que es ciudadano para registrarse para votar?",
+   "short": "La SAVE America Act haría que la gente muestre papeles que demuestren que es ciudadana para registrarse, y una identificación para votar.",
+   "does": [
+    "La Cámara lo aprobó en febrero.",
+    "Fracasó en el Senado en junio.",
+    "Ya es ilegal que voten en elecciones federales quienes no son ciudadanos."
+   ],
+   "who": "Quien se registre para votar o se mude y tenga que registrarse otra vez.",
+   "now": "Hoy usted jura, bajo pena de ley, que es ciudadano cuando se registra.",
+   "yes": "Quienes lo apoyan dicen que asegura que solo voten los ciudadanos.",
+   "no": "Los críticos dicen que muchos ciudadanos no tienen a la mano un pasaporte o acta de nacimiento y podrían quedar bloqueados.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/06/04/nx-s1-5751145/save-act-senate-vote-trump",
+     "lean": "left",
+     "read": false
+    },
+    {
+     "name": "Rep. Chip Roy, the sponsor",
+     "url": "https://roy.house.gov/sites/evo-subsites/roy.house.gov/files/evo-media-document/save-america-senate.pdf",
+     "lean": "right",
+     "read": false
+    },
+    {
+     "name": "Vote.org",
+     "url": "https://www.vote.org/save-act/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "by": "Rep. Chip Roy de Texas, republicano",
+   "eff": "",
+   "stage": 2,
+   "status": "No se aprobó. Tiene que empezar de nuevo en enero.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Esto lo votan los miembros del Congreso.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "La SAVE America Act haría que la gente muestre papeles que demuestren que es ciudadana para registrarse, y una identificación para votar.",
+    "points": [
+     "La Cámara lo aprobó en febrero.",
+     "Fracasó en el Senado en junio.",
+     "Ya es ilegal que voten en elecciones federales quienes no son ciudadanos."
+    ],
+    "yes": "Quienes lo apoyan dicen que asegura que solo voten los ciudadanos.",
+    "no": "Los críticos dicen que muchos ciudadanos no tienen a la mano un pasaporte o acta de nacimiento y podrían quedar bloqueados.",
+    "vote": "No, pero un nuevo Congreso empieza el 3 de enero. Puede decirles a su representante y a sus senadores federales lo que piensa."
+   },
+   "h": "f02114f6"
+  },
+  {
+   "id": "us-carry",
+   "num": "H.R. 38",
+   "topic": "Guns",
+   "title": "¿Debería valer su permiso de armas en todos los estados?",
+   "short": "Haría que todos los estados que permiten portar armas ocultas acepten el permiso de otro estado.",
+   "does": [
+    "Si puede portar legalmente en Texas, también podría portar en otros estados.",
+    "Todavía tendría que seguir las reglas de cada estado sobre dónde se permiten las armas.",
+    "Pasó un comité de la Cámara en 2025, pero nunca tuvo un voto de toda la Cámara."
+   ],
+   "who": "Dueños de armas que viajan, y estados con reglas de permisos más estrictas.",
+   "now": "Cada estado decide qué permisos de otros estados acepta.",
+   "yes": "Quienes lo apoyan dicen que un derecho no debería terminar en la frontera del estado, igual que una licencia de manejar vale en todos los estados.",
+   "no": "Los críticos dicen que obligaría a los estados a aceptar reglas más débiles de otros estados.",
+   "sources": [
+    {
+     "name": "Congress.gov",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/38",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "Minuteman University",
+     "url": "https://minutemanuniversity.com/resources/carrying-guns/concealed-carry-reciprocity/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "by": "Rep. Richard Hudson, republicano",
+   "eff": "",
+   "stage": 1,
+   "status": "No se aprobó. Tiene que empezar de nuevo en enero.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "",
+   "vote": "No. Esto lo votan los miembros del Congreso.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Haría que todos los estados que permiten portar armas ocultas acepten el permiso de otro estado.",
+    "points": [
+     "Si puede portar legalmente en Texas, también podría portar en otros estados.",
+     "Todavía tendría que seguir las reglas de cada estado sobre dónde se permiten las armas.",
+     "Pasó un comité de la Cámara en 2025, pero nunca tuvo un voto de toda la Cámara."
+    ],
+    "yes": "Quienes lo apoyan dicen que un derecho no debería terminar en la frontera del estado, igual que una licencia de manejar vale en todos los estados.",
+    "no": "Los críticos dicen que obligaría a los estados a aceptar reglas más débiles de otros estados.",
+    "vote": "No, pero un nuevo Congreso empieza el 3 de enero. Puede decirles a su representante y a sus senadores federales lo que piensa."
+   },
+   "h": "820b2a52"
+  },
+  {
+   "id": "us-dreamers",
+   "num": "H.R. 1589",
+   "topic": "Immigration",
+   "title": "¿Deberían poder quedarse las personas a quienes trajeron aquí cuando eran niños?",
+   "short": "Les daría a las personas a quienes trajeron aquí ilegalmente cuando eran niños, a menudo llamadas Dreamers, una forma de quedarse y hacerse ciudadanas.",
+   "does": [
+    "Nunca tuvo un voto en este Congreso.",
+    "A un intento de forzar el voto le faltó una firma, con 217 de las 218 necesarias.",
+    "Los demócratas, que controlarán la Cámara en enero, dicen que lo traerán de vuelta pronto."
+   ],
+   "who": "Personas que llegaron aquí de niños sin papeles, y sus familias y empleadores.",
+   "now": "Algunas tienen protección temporal con un programa llamado DACA, pero no una forma de hacerse ciudadanas.",
+   "yes": "Quienes lo apoyan dicen que crecieron aquí y no eligieron romper la ley.",
+   "no": "Los críticos dicen que premia romper la ley y podría atraer a más gente.",
+   "sources": [
+    {
+     "name": "Immigration Analytics",
+     "url": "https://immigration-analytics.com/2026/12/22/119th-congress-immigration-bills-expire/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "by": "",
+   "eff": "",
+   "stage": 0,
+   "status": "No se aprobó. Tiene que empezar de nuevo en enero.",
+   "scope": "U.S.",
+   "nott": [],
+   "claims": [],
+   "note": "Su nombre es Dream and Promise Act.",
+   "vote": "No. Esto lo votan los miembros del Congreso.",
+   "track": [
+    {
+     "t": "Buscar proyectos federales en Congress.gov",
+     "u": "https://www.congress.gov/"
+    }
+   ],
+   "easy": {
+    "what": "Les daría a las personas a quienes trajeron aquí ilegalmente cuando eran niños, a menudo llamadas Dreamers, una forma de quedarse y hacerse ciudadanas.",
+    "points": [
+     "Nunca tuvo un voto en este Congreso.",
+     "A un intento de forzar el voto le faltó una firma, con 217 de las 218 necesarias.",
+     "Los demócratas, que controlarán la Cámara en enero, dicen que lo traerán de vuelta pronto."
+    ],
+    "yes": "Quienes lo apoyan dicen que crecieron aquí y no eligieron romper la ley.",
+    "no": "Los críticos dicen que premia romper la ley y podría atraer a más gente.",
+    "vote": "No, pero un nuevo Congreso empieza el 3 de enero. Puede decirles a su representante y a sus senadores federales lo que piensa."
+   },
+   "h": "88a73833"
+  }
+ ]
+}

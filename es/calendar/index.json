@@ -1,0 +1,135 @@
+{
+ "updated": "December 22, 2026",
+ "note": "Los legisladores pueden cambiar sus propias reglas y calendarios, así que las fechas pueden moverse.",
+ "links": [
+  {
+   "t": "Próximas audiencias de la Cámara de Texas",
+   "u": "https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=H"
+  },
+  {
+   "t": "Próximas audiencias del Senado de Texas",
+   "u": "https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=S"
+  },
+  {
+   "t": "Información oficial para votar en Texas",
+   "u": "https://www.votetexas.gov/"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Texas Policy Research: session calendar",
+   "url": "https://www.texaspolicyresearch.com/legislative-calendar-89th-legislative-session/"
+  },
+  {
+   "name": "Texas Policy Research: key dates, including the veto deadline",
+   "url": "https://www.texaspolicyresearch.com/legislative-directory/#texas-house"
+  },
+  {
+   "name": "Texas Roundtable (txroundtable.com): 90th Legislature dates",
+   "url": "https://txroundtable.com/90th-legislature-dates-of-interest/"
+  },
+  {
+   "name": "City of Horseshoe Bay: Texas Legislature 101",
+   "url": "https://www.horseshoe-bay-tx.gov/978/Texas-Legislature-101"
+  },
+  {
+   "name": "Roll Call: House 2027 calendar",
+   "url": "https://rollcall.com/2026/11/20/house-unveils-2027-calendar"
+  },
+  {
+   "name": "Banner Public Affairs: 2027 congressional calendar",
+   "url": "https://www.bannerpublicaffairs.com/congressional-calendar"
+  },
+  {
+   "name": "Polling Desk: Congress in 2027, with the funding deadline",
+   "url": "https://polling-desk.com/explainers/congress-2027-calendar"
+  }
+ ],
+ "h0": "3fcf9230",
+ "items": [
+  {
+   "d": "2026-11-09",
+   "who": "Texas",
+   "t": "Los legisladores pudieron empezar a presentar proyectos de ley",
+   "x": "Por eso ya ve proyectos en este sitio antes de que alguien haya votado.",
+   "h": "57e41ba4"
+  },
+  {
+   "d": "2027-01-03",
+   "who": "U.S.",
+   "t": "Empieza el nuevo Congreso",
+   "x": "Juran el cargo los nuevos miembros. La Cámara elige a su presidente y fija sus reglas.",
+   "h": "5e5fc50f"
+  },
+  {
+   "d": "2027-01-12",
+   "who": "Texas",
+   "t": "Los legisladores de Texas empiezan a trabajar",
+   "x": "Se reúnen al mediodía en Austin. Tienen 140 días, una vez cada dos años.",
+   "h": "d7ca4ca2"
+  },
+  {
+   "d": "2027-03-12",
+   "who": "Texas",
+   "t": "Último día para presentar la mayoría de los proyectos nuevos",
+   "x": "Después de esto, una idea nueva casi siempre necesita permiso especial para presentarse.",
+   "h": "2ea7cf54"
+  },
+  {
+   "d": "2027-03-19",
+   "who": "U.S.",
+   "t": "Se acaba el dinero de la mayoría de las agencias federales",
+   "x": "El Congreso debe aprobar nuevos gastos para esa fecha, o parte del gobierno podría cerrar.",
+   "h": "460c998a"
+  },
+  {
+   "d": "2027-05-14",
+   "who": "Texas",
+   "t": "Fecha límite de la Cámara de Texas para sus propios proyectos",
+   "x": "Último día para que la Cámara de Texas vote de forma final los proyectos que empezaron en la Cámara.",
+   "h": "ad406e4e"
+  },
+  {
+   "d": "2027-05-26",
+   "who": "Texas",
+   "t": "Fecha límite de la Cámara para proyectos del Senado",
+   "x": "Último día para que la Cámara de Texas vote de forma final los proyectos que llegaron del Senado.",
+   "h": "62bbfcc5"
+  },
+  {
+   "d": "2027-05-30",
+   "who": "Texas",
+   "t": "Último día para aprobar acuerdos",
+   "x": "Cuando la Cámara y el Senado aprueban versiones distintas de un proyecto, deben acordar una sola para este día.",
+   "h": "1213ce72"
+  },
+  {
+   "d": "2027-05-31",
+   "who": "Texas",
+   "t": "Terminan los legisladores de Texas",
+   "x": "Los proyectos que no pasaron quedan muertos. El gobernador puede llamar a los legisladores a una sesión especial.",
+   "h": "19d11ad4"
+  },
+  {
+   "d": "2027-06-20",
+   "who": "Texas",
+   "t": "Último día del gobernador para firmar o vetar",
+   "x": "Un veto significa que el gobernador dice que no. Un proyecto que no se firma ni se veta antes de la fecha límite se convierte en ley de todos modos.",
+   "h": "a11031a6"
+  },
+  {
+   "d": "2027-08-02",
+   "who": "U.S.",
+   "t": "El Congreso toma su descanso de verano",
+   "x": "La Cámara debe volver el 7 de septiembre y el Senado el 13 de septiembre.",
+   "h": "36198bcc"
+  },
+  {
+   "d": "2027-11-02",
+   "who": "Texas",
+   "t": "Día en que usted podría votar",
+   "x": "Si los legisladores aprueban cambios a la Constitución de Texas, los votantes deciden. Consulte VoteTexas.gov para la fecha oficial y dónde votar.",
+   "h": "99b2277"
+  }
+ ]
+}
