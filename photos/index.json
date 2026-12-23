@@ -1,0 +1,293 @@
+{
+ "about": "Photos stored with this site. A photo must match the story: the same place, the same kind of place, or a thing the story is about.",
+ "photos": [
+  {
+   "file": "photos/baghdad.jpg",
+   "alt": "Wide view over Baghdad and the Tigris River",
+   "credit": "File photo of Baghdad, not the strike site: Mohammed Qays, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: U.S. officials say American forces struck in Iraq; Iran says it fired at a base in Kuwait"
+  },
+  {
+   "file": "photos/capitol.jpg",
+   "alt": "West front of the U.S. Capitol",
+   "credit": "File photo: Architect of the Capitol, public domain",
+   "use": "Used before with: Trump plans to sign the first full farm bill since 2018 today"
+  },
+  {
+   "file": "photos/carmel-beach.jpg",
+   "alt": "Foggy beach at Carmel, California",
+   "credit": "File photo of the beach at Carmel, Calif., where he was once mayor: Jelson25, public domain, via Wikimedia Commons",
+   "use": "Used before with: Clint Eastwood, star of Westerns and Oscar-winning director, dies at 96"
+  },
+  {
+   "file": "photos/christmas-gifts.jpg",
+   "alt": "Wrapped Christmas gifts stacked under a decorated tree",
+   "credit": "File photo of wrapped gifts, not the stolen toys: Bim24, CC0, via Wikimedia Commons",
+   "use": "Used before with: Thieves steal Christmas toys meant for about 1,700 Dallas children"
+  },
+  {
+   "file": "photos/circuit-board.jpg",
+   "alt": "Close-up of a computer circuit board",
+   "credit": "File photo: quapan, CC BY 2.0, via Wikimedia Commons",
+   "use": "Computer chips and technology"
+  },
+  {
+   "file": "photos/crimean-bridge.jpg",
+   "alt": "Crimean Bridge arch with collapsed sections beside it",
+   "credit": "Photo released by Ukraine’s Ministry of Defence, which is a party to the war. Date not confirmed. CC BY 4.0, via Wikimedia Commons",
+   "use": "Used before with: Ukraine says its own ballistic missile hit a Russian target for the first time"
+  },
+  {
+   "file": "photos/dallas-criminal-courts.jpg",
+   "alt": "Brown brick courts building in Dallas seen from above",
+   "credit": "File photo of Dallas County’s Frank Crowley criminal courts building: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: Neighbor convicted in 1994 killing of Irving woman after new DNA test"
+  },
+  {
+   "file": "photos/dallas-skyline.jpg",
+   "alt": "Downtown Dallas skyline on a clear day",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Dallas city news"
+  },
+  {
+   "file": "photos/dfw-airport-plane.jpg",
+   "alt": "Airliner on the ground at DFW Airport",
+   "credit": "File photo: Alan Wilson, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "Flights and DFW Airport. Shows American Airlines, so do not use for another airline"
+  },
+  {
+   "file": "photos/dollar-bills.jpg",
+   "alt": "Pile of U.S. dollar bills",
+   "credit": "File photo: Tracy O, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "Money, taxes and spending"
+  },
+  {
+   "file": "photos/farm-tractor.jpg",
+   "alt": "Tractor planting a farm field in Iowa",
+   "credit": "File photo: Gene Alexander, USDA, public domain, via Wikimedia Commons",
+   "use": "Farming and farm bills"
+  },
+  {
+   "file": "photos/federal-reserve.jpg",
+   "alt": "Federal Reserve building in Washington",
+   "credit": "File photo: Federal Reserve, public domain, via Wikimedia Commons",
+   "use": "Interest rates, prices and the economy"
+  },
+  {
+   "file": "photos/fire-truck.jpg",
+   "alt": "Red and white fire engine in Waxahachie, Texas",
+   "credit": "File photo: Paul O’Rear, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "Fires and rescues. Say it is not the scene"
+  },
+  {
+   "file": "photos/fort-worth-skyline.jpg",
+   "alt": "Downtown Fort Worth buildings under a gray sky",
+   "credit": "File photo: Nicolas Henderson, CC BY 2.0, via Wikimedia Commons",
+   "use": "Fort Worth city news"
+  },
+  {
+   "file": "photos/gas-pump.jpg",
+   "alt": "Gas pump with several fuel choices",
+   "credit": "File photo: The Bushranger, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Gas prices, fuel and E15. Prices on it are old"
+  },
+  {
+   "file": "photos/gavel.jpg",
+   "alt": "Wooden judge’s gavel on its stand",
+   "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons",
+   "use": "Court rulings and lawsuits"
+  },
+  {
+   "file": "photos/grocery-store.jpg",
+   "alt": "Fruit and vegetable section of a grocery store",
+   "credit": "File photo: Alabama Extension, CC0, via Wikimedia Commons",
+   "use": "Food prices, food stamps and groceries"
+  },
+  {
+   "file": "photos/hospital-emergency.jpg",
+   "alt": "Emergency entrance at a hospital",
+   "credit": "File photo: Jeffrey Beall, CC BY 4.0, via Wikimedia Commons",
+   "use": "Hospitals and health care. It is in Colorado, so say so"
+  },
+  {
+   "file": "photos/houston-city-hall.jpg",
+   "alt": "Houston City Hall under a blue sky",
+   "credit": "File photo: Another Believer, CC BY-SA 3.0, via Wikimedia Commons",
+   "use": "Used before with: Houston mayor keeps police limits on ICE calls as the Justice Department sues"
+  },
+  {
+   "file": "photos/kremlin.jpg",
+   "alt": "Kremlin walls and towers beside the Moscow River",
+   "credit": "File photo: Alexxx1979, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Russia"
+  },
+  {
+   "file": "photos/kyiv-lavra.jpg",
+   "alt": "White church with green and gold domes in Kyiv",
+   "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of the strikes: Jorge Láscar, CC BY 2.0, via Wikimedia Commons",
+   "use": "Used before with: Russian attacks kill at least 10 in Ukraine before Christmas truce, Guardian reports"
+  },
+  {
+   "file": "photos/lewisville-lake.jpg",
+   "alt": "Aerial view of Lewisville Lake and its dam",
+   "credit": "File photo of nearby Lewisville Lake, not the scene: U.S. Army Corps of Engineers, public domain",
+   "use": "Used before with: Police investigate apparent human remains near trail in Lake Dallas"
+  },
+  {
+   "file": "photos/license-plate-camera.jpg",
+   "alt": "License plate camera on a metal pole under a solar panel",
+   "credit": "File photo of a Flock camera in Colorado, not Texas: Tony Webster, CC BY 4.0, via Wikimedia Commons",
+   "use": "Used before with: Texas cities and counties are owed $19 million for license plate cameras after Abbott paused the grants"
+  },
+  {
+   "file": "photos/mar-a-lago.jpg",
+   "alt": "Black and white view of the Mar-a-Lago estate",
+   "credit": "Historic photo: Jack Boucher, public domain, via Wikimedia Commons",
+   "use": "Used before with: Trump says there is “no immediate plan” to strike Iran again"
+  },
+  {
+   "file": "photos/minneapolis-courthouse.jpg",
+   "alt": "Federal courthouse in downtown Minneapolis",
+   "credit": "File photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "use": "Used before with: Feeding Our Future: about $250 million meant for hungry children"
+  },
+  {
+   "file": "photos/mississippi-capitol.jpg",
+   "alt": "Mississippi State Capitol in Jackson",
+   "credit": "File photo: formulanone, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "Used before with: Mississippi welfare: $77 million misspent, auditor says"
+  },
+  {
+   "file": "photos/oil-pumpjack.jpg",
+   "alt": "Oil pumpjack in Texas",
+   "credit": "File photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons",
+   "use": "Oil and energy"
+  },
+  {
+   "file": "photos/police-car.jpg",
+   "alt": "Parked Dallas police SUV",
+   "credit": "File photo: Brendenmrogers, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Dallas police news only. Say it is not the scene"
+  },
+  {
+   "file": "photos/reagan-building.jpg",
+   "alt": "Ronald Reagan Building in Washington, D.C.",
+   "credit": "File photo of the Reagan Building, USAID’s former headquarters: CBP Photography, public domain, via Wikimedia Commons",
+   "use": "Used before with: USAID: real lifesaving work, a decade-long bribery scheme, and a shutdown"
+  },
+  {
+   "file": "photos/red-cross-hq.jpg",
+   "alt": "White marble front of the American Red Cross headquarters with a red cross",
+   "credit": "File photo: Sarah Stierch, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "Used before with: Government agrees to sell Red Cross headquarters block to Trump library foundation for $25 million"
+  },
+  {
+   "file": "photos/san-antonio-skyline.jpg",
+   "alt": "San Antonio skyline at dusk",
+   "credit": "File photo: Doc Searls, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "San Antonio news. An older photo"
+  },
+  {
+   "file": "photos/sanaa.jpg",
+   "alt": "Old brick tower houses in Sanaa, Yemen",
+   "credit": "File photo of Sanaa’s old city from 2013, not the strike site: Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "Used before with: Yemen’s Houthis say a Saudi strike killed at least 17 at a camp near the capital"
+  },
+  {
+   "file": "photos/school-bus.jpg",
+   "alt": "Yellow school bus with its door open",
+   "credit": "File photo: deandisalvo, CC BY-SA 2.0, via Wikimedia Commons",
+   "use": "Schools"
+  },
+  {
+   "file": "photos/snow-plow.jpg",
+   "alt": "Snow plow clearing a highway between snowy evergreens",
+   "credit": "File photo: Oregon Department of Transportation, CC BY 2.0, via Wikimedia Commons",
+   "use": "Used before with: Christmas storm threatens travel; severe weather is possible in Texas today"
+  },
+  {
+   "file": "photos/soccer-ball.jpg",
+   "alt": "Black and white soccer ball on green grass",
+   "credit": "File photo: Speedrunz, CC BY 4.0, via Wikimedia Commons",
+   "use": "Used before with: Court in Argentina convicts six health workers over soccer star Diego Maradona’s death"
+  },
+  {
+   "file": "photos/sofi-stadium.jpg",
+   "alt": "SoFi Stadium at sunset beside its lake",
+   "credit": "File photo of SoFi Stadium: Troutfarm27, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: Cowboys fall 30–23 to the Rams and are out of the playoffs"
+  },
+  {
+   "file": "photos/st-peters.jpg",
+   "alt": "St. Peter’s Basilica in Vatican City",
+   "credit": "File photo: Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: Pope Leo presses Vatican officials to do more for abuse survivors"
+  },
+  {
+   "file": "photos/stethoscope.jpg",
+   "alt": "Stethoscope on a gray table",
+   "credit": "File photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: Judge blocks new Trump administration rules for family planning clinics"
+  },
+  {
+   "file": "photos/sunland-park.jpg",
+   "alt": "Desert hills near the border at Sunland Park, New Mexico",
+   "credit": "File photo of the border area at Sunland Park, N.M.: Dugan Meyer, CC BY 4.0, via Wikimedia Commons",
+   "use": "Used before with: We Build the Wall: donors gave $25 million, and some went into pockets"
+  },
+  {
+   "file": "photos/supreme-court.jpg",
+   "alt": "Front steps of the U.S. Supreme Court building",
+   "credit": "File photo: Jarek Tuszyński, CC BY-SA 3.0, via Wikimedia Commons",
+   "use": "U.S. Supreme Court"
+  },
+  {
+   "file": "photos/tarrant-courthouse.jpg",
+   "alt": "Tarrant County Courthouse in Fort Worth under a blue sky",
+   "credit": "File photo: Jruizalvarez, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: Tarrant County’s House District 93 will vote again after the winner was ruled ineligible"
+  },
+  {
+   "file": "photos/tehran-skyline.jpg",
+   "alt": "Black and white view of Tehran and its mountains",
+   "credit": "File photo: Julia Maudlin, CC BY 2.0, via Wikimedia Commons",
+   "use": "Iran. An older photo"
+  },
+  {
+   "file": "photos/texas-capitol.jpg",
+   "alt": "Texas State Capitol in Austin",
+   "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons",
+   "use": "Used before with: Austin sues to stop Texas from ending the tax on Netflix and other streaming"
+  },
+  {
+   "file": "photos/texas-power-lines.jpg",
+   "alt": "Electric transmission tower on Texas ranch land",
+   "credit": "File photo of power lines in Clay County, Texas: Jphill19, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: Data centers could raise Texas power demand 28% next year; attorney general says county cannot pause them"
+  },
+  {
+   "file": "photos/texas-supercell.jpg",
+   "alt": "Dark storm clouds over a plowed Texas field",
+   "credit": "File photo of a 2019 storm near Needmore, Texas, not today’s weather: Raychel Sanner, CC BY-SA 4.0, via Wikimedia Commons",
+   "use": "Used before with: Windy today, then a freeze tonight in Fort Worth; Christmas looks sunny and mild"
+  },
+  {
+   "file": "photos/uss-blue-ridge.jpg",
+   "alt": "USS Blue Ridge at sea with another ship and a helicopter",
+   "credit": "File photo of the 7th Fleet command ship: U.S. Navy / Mel Orr, public domain, via Wikimedia Commons",
+   "use": "Used before with: “Fat Leonard”: the contractor who bribed the U.S. Navy"
+  },
+  {
+   "file": "photos/vote-here-sign.jpg",
+   "alt": "Vote Here sign with an American flag",
+   "credit": "File photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "use": "Elections and voting"
+  },
+  {
+   "file": "photos/white-house.jpg",
+   "alt": "North front of the White House with a fountain",
+   "credit": "File photo: Nishkid64, public domain, via Wikimedia Commons",
+   "use": "The president and the White House"
+  }
+ ]
+}
