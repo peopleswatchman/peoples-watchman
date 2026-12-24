@@ -1,15 +1,15 @@
 {
- "checked": "2026-12-24T11:19:15-06:00",
- "h0": "2c65c525",
+ "checked": "2026-12-24T13:18:57-06:00",
+ "h0": "d21996c6",
  "items": [
   {
-   "when": "Edición de hoy, 6:01 a.m.",
+   "when": "Hoy, 6:49 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 pronostica máximas desde la parte alta de los 40 hasta cerca de 50 °F esta tarde en el norte de Texas. La mañana de Navidad podría estar a mediados de los 20 °F en los lugares más fríos y a unos 33 °F en Dallas-Fort Worth, y luego en la parte baja de los 60 °F por la tarde.",
+   "text": "FOX 4 pronostica cielos parcialmente soleados y máximas de casi 50 grados Fahrenheit hoy en el norte de Texas, con otra helada esta noche. Para la mañana de Navidad se pronostican mínimas desde alrededor de 25 hasta poco más de 30 grados en Dallas-Fort Worth. Más tarde ese día se esperan poco más de 60 grados y vientos del sur más fuertes que aumentarán el peligro de incendios.",
    "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/warming-shelters-open-north-texas-ahead-christmas-eve-freeze",
-   "h": "1180f867"
+   "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas",
+   "h": "13e94026"
   },
   {
    "when": "Hoy, 5:00 a.m.",
@@ -66,6 +66,15 @@
    "h": "1c07157b"
   },
   {
+   "when": "Miércoles, 9:28 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Un incendio de dos alarmas quemó una planta de reciclaje en la cuadra 2000 de Country Club Drive en Carrollton el miércoles; comenzó alrededor de las 4 p.m. El Departamento de Bomberos de Carrollton (Carrollton Fire Rescue) informó que no hubo heridos, los equipos se retiraron del lugar poco antes de las 8 p.m. y no se ha dado a conocer la causa.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/two-alarm-fire-engulfs-carrollton-recycling-facility",
+   "h": "4ab2bbd1"
+  },
+  {
    "when": "Miércoles",
    "place": "us",
    "status": "Confirmed",
@@ -91,15 +100,6 @@
    "source": "Votebeat, via Texas Tribune",
    "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
    "h": "c768f3b"
-  },
-  {
-   "when": "Miércoles",
-   "place": "texas",
-   "status": "Developing",
-   "text": "Un tornado azotó las zonas de Buna y Evadale, en el condado de Jasper, en el este de Texas, el martes por la noche y mató a una mujer. Los informes difieren sobre los daños: The Texas Tribune dice que fueron entre 100 y 150 casas en Buna, y KFDM dice que fueron unas 50.",
-   "source": "Texas Tribune, via KPRC",
-   "url": "https://www.click2houston.com/news/texas/2026/12/23/east-texas-town-rallies-after-tornado-rips-through-homes-ahead-of-holidays/",
-   "h": "60cddcb4"
   },
   {
    "when": "Miércoles",

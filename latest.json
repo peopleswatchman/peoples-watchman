@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-24T11:19:15-06:00",
+ "checked": "2026-12-24T13:18:57-06:00",
  "items": [
   {
-   "when": "Today’s edition, 6:01 a.m.",
+   "when": "Today, 6:49 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 forecasts highs in the upper 40s to near 50 this afternoon in North Texas. Christmas morning could be in the mid-20s in colder spots and about 33 in Dallas-Fort Worth, then low 60s in the afternoon.",
+   "text": "FOX 4 forecasts partly sunny skies and highs in the upper 40s in North Texas today, with another freeze tonight. Christmas morning lows are forecast from the mid 20s to low 30s in Dallas-Fort Worth, with low 60s later and stronger south winds raising the fire threat.",
    "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/warming-shelters-open-north-texas-ahead-christmas-eve-freeze"
+   "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas"
   },
   {
    "when": "Today, 5:00 a.m.",
@@ -58,6 +58,14 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
   },
   {
+   "when": "Wednesday, 9:28 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "A two-alarm fire burned a recycling facility in the 2000 block of Country Club Drive in Carrollton on Wednesday, starting around 4 p.m. Carrollton Fire Rescue reported no injuries, crews cleared the scene just before 8 p.m., and no cause has been released.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/two-alarm-fire-engulfs-carrollton-recycling-facility"
+  },
+  {
    "when": "Wednesday",
    "place": "us",
    "status": "Confirmed",
@@ -80,14 +88,6 @@
    "text": "The U.S. Justice Department said in a court filing that it will look at whether Texas broke federal law when about 500,000 voter registration applications were not sent to counties until shortly before the November election. It also plans to ask for the state’s full voter list.",
    "source": "Votebeat, via Texas Tribune",
    "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/"
-  },
-  {
-   "when": "Wednesday",
-   "place": "texas",
-   "status": "Developing",
-   "text": "A tornado hit the Buna and Evadale areas of Jasper County in East Texas on Tuesday evening and killed one woman. Reports differ on damage: the Texas Tribune says 100 to 150 homes in Buna, and KFDM says about 50.",
-   "source": "Texas Tribune, via KPRC",
-   "url": "https://www.click2houston.com/news/texas/2026/12/23/east-texas-town-rallies-after-tornado-rips-through-homes-ahead-of-holidays/"
   },
   {
    "when": "Wednesday",
