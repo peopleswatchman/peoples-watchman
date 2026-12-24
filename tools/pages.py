@@ -77,6 +77,7 @@ def build():
         """Spanish entries that still match their English, by position"""
         if not os.path.exists(R+'es/'+path):return {}
         m={x.get('h'):x for x in J('es/'+path)[key]};return {i:m[X.fp(x)] for i,x in enumerate(en) if X.fp(x) in m}
+    rss={0:[],1:[]}
     seen=set();days=sorted(J('editions/index.json'),reverse=True)
     for d in days:
         ed=J(f'editions/{d}.json');S=spanish(f'editions/{d}.json',ed['stories'],'stories')
@@ -95,6 +96,8 @@ def build():
                 b+=''.join(f'<p style="margin-top:18px"><a href="{e(x.get("u") or x.get("url"))}">{e(x.get("t") or x.get("name"))}</a></p>' for x in z.get('links') or [] if isinstance(x,dict))
                 it[g]=(z['headline'],z['summary'],b+src(z.get('sources'),g),z['photo']['file'] if z.get('photo') else 'share.jpg')
             emit('s',s['id'],it,d,iso)
+            for g,z in((0,s),(1,S.get(n))):
+                if z and len(rss[g])<30:rss[g].append((P['s'][g]+s['id']+'/',z,iso,g))
     bi=J('bills/index.json');S=spanish('bills/index.json',bi['bills'],'bills');today=days[0]
     def iso(t):
         m=re.match(r'(\w+) (\d+), (\d{4})',t or '');return f'{m[3]}-{MO.index(m[1])+1:02}-{int(m[2]):02}' if m and m[1] in MO else today
@@ -139,5 +142,15 @@ def build():
         a=''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{U}{q}"/>' for l,q in((('es','en')[1-g],p),(('en','es')[1-g],o))) if o else ''
         x+=f'<url><loc>{U}{p}</loc><lastmod>{d}</lastmod>{a}</url>\n'
     put('sitemap.xml',x+'</urlset>\n');put('robots.txt',f'User-agent: *\nAllow: /\n\nSitemap: {U}sitemap.xml\n')
+    from email.utils import format_datetime
+    for g in(0,1):
+        o=''
+        for path,z,iso_,_ in rss[g]:
+            ph=z.get('photo');c=(f'<img src="{U}{e(ph["file"])}" alt="{e(ph["alt"])}"><p>{e(ph["credit"])}</p>' if ph else '')+f'<p>{e(z["summary"])}</p>'+ul(z.get('facts'))+(f'<p><b>{e(tr("Please note:",g))}</b> {e(z["note"])}</p>' if z.get('note') else '')+claims(z.get('claims'),'Claims we checked',g)+sides(z,g)+src(z.get('sources'),g)+f'<p>{W["note"][g]} corrections@thepeopleswatchman.com.</p>'
+            c=re.sub(r' (class|style)=("[^"]*"|[^ >]+)','',c).replace(']]>',']]&gt;')
+            f=R+ph['file'] if ph else '';en=f'<enclosure url="{U}{e(ph["file"])}" length="{os.path.getsize(f)}" type="image/jpeg"/><media:content url="{U}{e(ph["file"])}" medium="image" type="image/jpeg"/>' if ph and os.path.exists(f) else ''
+            o+=f'<item><title>{e(z["headline"])}</title><link>{U}{path}</link><guid isPermaLink="true">{U}{path}</guid><pubDate>{format_datetime(dt.datetime.fromisoformat(iso_))}</pubDate><dc:creator>The People’s Watchman</dc:creator><category>{e(PL[z["place"]][g])}</category><category>{e(tr(z["topic"],g))}</category><description>{e(z["summary"])}</description>{en}<content:encoded><![CDATA[{c}]]></content:encoded></item>\n'
+        path=('feed.xml','es/feed.xml')[g];home=U+('?lang=es' if g else '')
+        put(path,f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>The People’s Watchman</title><link>{home}</link><atom:link href="{U}{path}" rel="self" type="application/rss+xml"/><description>{W["tag"][g]}</description><language>{"es" if g else "en-us"}</language><image><url>{U}share.jpg</url><title>The People’s Watchman</title><link>{home}</link></image>\n{o}</channel></rss>\n')
     print('pages:',len(smap),'| files changed:',changed)
 if __name__=='__main__':build()
