@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T19:14:56-06:00",
+ "checked": "2026-12-23T21:19:17-06:00",
  "items": [
   {
    "when": "Today",
@@ -32,6 +32,14 @@
    "text": "Tonight drops to near 27 in Fort Worth, below freezing. Cover pipes and plants and bring pets inside. Christmas Day looks sunny, near 64. This is the forecast from 5:06 a.m.; check the link for updates.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
+  {
+   "when": "Today, 9:19 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Two oil tankers were attacked by drones south of Iraq’s Basra port, Iraq’s state security information service said. It said one tanker was damaged and no casualties were reported.",
+   "source": "Al Arabiya English",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port"
   },
   {
    "when": "Today, 7:48 a.m.",

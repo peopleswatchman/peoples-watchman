@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-23T19:14:56-06:00",
- "h0": "75a12db0",
+ "checked": "2026-12-23T21:19:17-06:00",
+ "h0": "71ee9ee7",
  "items": [
   {
    "when": "Hoy",
@@ -37,6 +37,15 @@
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
    "h": "485451ed"
+  },
+  {
+   "when": "Hoy, 9:19 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Dos petroleros fueron atacados con drones al sur del puerto iraquí de Basora, según el servicio de información de seguridad del Estado de Irak. El servicio dijo que un petrolero sufrió daños y que no se reportaron víctimas.",
+   "source": "Al Arabiya English",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port",
+   "h": "f76fadc5"
   },
   {
    "when": "Hoy, 7:48 a.m.",
