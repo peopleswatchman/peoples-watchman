@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-24T13:18:57-06:00",
- "h0": "d21996c6",
+ "checked": "2026-12-24T15:15:04-06:00",
+ "h0": "ec7ef88d",
  "items": [
+  {
+   "when": "Hoy, 9:02 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "El ministro de transporte marítimo de la India dice que dos marineros indios están desaparecidos y tres están heridos después de que un proyectil alcanzó el buque cisterna Al Tarf frente a la costa de Omán. Por separado, una agencia marítima británica informó de varias personas muertas o heridas en un buque cisterna frente a Omán el jueves, sin nombrar el barco ni decir quién disparó.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
+   "h": "f055b0ac"
+  },
   {
    "when": "Hoy, 6:49 a.m.",
    "place": "local",
@@ -37,15 +46,6 @@
    "source": "Euromaidan Press",
    "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/",
    "h": "9f0969cf"
-  },
-  {
-   "when": "Hoy",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Una multitud llenó la plaza del Pesebre en Belén el jueves por la Navidad. La ciudad canceló sus celebraciones durante dos años por la guerra en Gaza, y el año pasado volvieron celebraciones más pequeñas.",
-   "source": "Associated Press, via WKMG",
-   "url": "https://www.clickorlando.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
-   "h": "343ad2ca"
   },
   {
    "when": "Hoy",

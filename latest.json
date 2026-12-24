@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-24T13:18:57-06:00",
+ "checked": "2026-12-24T15:15:04-06:00",
  "items": [
+  {
+   "when": "Today, 9:02 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "India’s shipping minister says two Indian sailors are missing and three are hurt after a projectile hit the tanker Al Tarf off Oman. A British maritime agency separately reported multiple casualties on a tanker off Oman on Thursday, without naming the ship or saying who fired.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+  },
   {
    "when": "Today, 6:49 a.m.",
    "place": "local",
@@ -32,14 +40,6 @@
    "text": "A 48-hour Christmas truce between Russia and Ukraine began Wednesday afternoon, Texas time. Russia’s defense ministry says Ukraine broke it 346 times, a count that is not independently confirmed. An official in the Ukrainian city of Kramatorsk says a Russian strike cut power there, but did not say when it hit.",
    "source": "Euromaidan Press",
    "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
-  },
-  {
-   "when": "Today",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Crowds filled Manger Square in Bethlehem on Thursday for Christmas. The town canceled its celebrations for two years during the Gaza war, and smaller ones came back last year.",
-   "source": "Associated Press, via WKMG",
-   "url": "https://www.clickorlando.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
   },
   {
    "when": "Today",
