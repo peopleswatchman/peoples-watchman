@@ -1,77 +1,85 @@
 {
- "checked": "2026-12-23T21:19:17-06:00",
+ "checked": "2026-12-24T07:19:36-06:00",
  "items": [
   {
-   "when": "Today",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "President Trump signed a five-year farm bill into law today, the White House said.",
-   "source": "The White House",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
-  },
-  {
-   "when": "Today, 3:01 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "A 48-hour Christmas truce between Russia and Ukraine was due to take effect at 3:01 p.m. Central today, after both sides agreed to it, Ukrainian outlet Censor.net reported. Ukrainian President Volodymyr Zelenskyy said Ukraine will respond in kind to any Russian violations.",
-   "source": "Censor.net",
-   "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
-  },
-  {
-   "when": "Today, 2:27 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "The tornado that hit the Evadale and Buna areas of Jasper County on Tuesday evening was a preliminary EF3 with peak winds estimated at 140 mph, the National Weather Service says. One person was killed and seven were hurt. The weather service’s findings could still change.",
-   "source": "KFDM",
-   "url": "https://kfdm.com/newsletter-daily/just-in-nws-rates-evadale-buna-tornado-ef3-one-person-killed-seven-injured"
-  },
-  {
-   "when": "Today, 5:06 a.m.",
+   "when": "Today’s edition, 6:01 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "Tonight drops to near 27 in Fort Worth, below freezing. Cover pipes and plants and bring pets inside. Christmas Day looks sunny, near 64. This is the forecast from 5:06 a.m.; check the link for updates.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+   "text": "FOX 4 forecasts upper 20s this morning in North Texas, with highs in the upper 40s to near 50 this afternoon. Christmas morning could be in the mid-20s in colder spots and about 33 in Dallas-Fort Worth, then low 60s in the afternoon.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/warming-shelters-open-north-texas-ahead-christmas-eve-freeze"
   },
   {
-   "when": "Today, 9:19 a.m.",
+   "when": "Today, 5:00 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Yemen’s Houthi rebels say they launched three attacks on Saudi Arabia, including on a refinery in Riyadh. The Associated Press says it could not independently verify the claims.",
+   "source": "Associated Press, via WBBM",
+   "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
+  },
+  {
+   "when": "Today",
    "place": "world",
    "status": "Developing",
-   "text": "Two oil tankers were attacked by drones south of Iraq’s Basra port, Iraq’s state security information service said. It said one tanker was damaged and no casualties were reported.",
-   "source": "Al Arabiya English",
-   "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port"
-  },
-  {
-   "when": "Today, 7:48 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "New claims for unemployment benefits held steady at 181,000 last week, the Labor Department said. Reuters reports economists expect claims to rise once problems from cyberattacks on state unemployment systems are fixed.",
-   "source": "Reuters, via KFGO",
-   "url": "https://kfgo.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels"
-  },
-  {
-   "when": "Today, 5:34 a.m.",
-   "place": "texas",
-   "status": "Forecast",
-   "text": "KSAT forecasts a light freeze in San Antonio inside Loop 1604 by Thursday morning, with lows at or just below freezing. Areas outside the loop could drop into the 20s, with a hard freeze in the Hill Country. Christmas Day is forecast to be the coldest morning yet, with widespread 20s.",
-   "source": "KSAT",
-   "url": "https://ksat.com/weather/2026/12/23/prepare-for-a-freeze-tonight-tomorrow-night"
+   "text": "A 48-hour Christmas truce between Russia and Ukraine began Wednesday afternoon, Texas time. Russia’s defense ministry says Ukraine broke it 346 times, a count that is not independently confirmed. An official in the Ukrainian city of Kramatorsk says a Russian strike cut power there, but did not say when it hit.",
+   "source": "Euromaidan Press",
+   "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
   },
   {
    "when": "Today",
    "place": "world",
    "status": "Confirmed",
-   "text": "President Trump said there is “no immediate plan” to strike Iran again after meeting Israeli Prime Minister Gadi Eisenkot on Tuesday. He said he would decide what to do if Iran does not “virtually surrender,” and that a decision could come in January.",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+   "text": "Crowds filled Manger Square in Bethlehem on Thursday for Christmas. The town canceled its celebrations for two years during the Gaza war, and smaller ones came back last year.",
+   "source": "Associated Press, via WKMG",
+   "url": "https://www.clickorlando.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
   },
   {
-   "when": "Tuesday evening",
+   "when": "Today",
+   "place": "world",
+   "status": "Developing",
+   "text": "Iran says four tankers in the Strait of Hormuz caught fire after hitting sea mines in a zone it had closed. Euronews says it could not verify Iran’s images.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+  },
+  {
+   "when": "Wednesday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "A federal judge in Boston paused until Jan. 8 a government plan to deport more than 4,400 Somalis who came legally as refugees but do not have green cards. The judge has not decided if the plan is legal.",
+   "source": "Associated Press, via WDIV",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/"
+  },
+  {
+   "when": "Wednesday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "President Trump signed the five-year farm bill into law Wednesday. A separate order calls for stricter checks on people who apply for food stamps, also called SNAP, and tells the farm department to write a rule within 90 days.",
+   "source": "AFP, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-us-farm-223547671.html"
+  },
+  {
+   "when": "Wednesday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "The Trump administration says the U.S. and China agreed to extend their trade truce until July 10. It was set to end Jan. 10. China’s embassy did not immediately answer the AP’s request for comment.",
+   "source": "Associated Press, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+  },
+  {
+   "when": "Wednesday",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "The U.S. Justice Department said in a court filing that it will look at whether Texas broke federal law when about 500,000 voter registration applications were not sent to counties until shortly before the November election. It also plans to ask for the state’s full voter list.",
+   "source": "Votebeat, via Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/"
+  },
+  {
+   "when": "Wednesday",
    "place": "local",
    "status": "Confirmed",
-   "text": "Dallas police say thieves broke into a warehouse at Dallas International Church on 2nd Avenue and took a large donation of Christmas toys meant for about 1,700 children. Police were called just before 7 p.m. Tuesday and are asking for tips.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/grinches-steal-toys-meant-for-1700-kids-dallas-police-say-suspects-wanted/"
+   "text": "State Rep. Keresa Richardson, a McKinney Republican, won Texas House District 61 by five votes after a hand recount in Collin County. Democrat Brittany Black has not conceded and says she may ask the Texas House to review the race.",
+   "source": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/texas-house-district-61-keresa-richardson-brittany-black-recount/"
   }
  ]
 }

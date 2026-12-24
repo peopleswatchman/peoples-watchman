@@ -1,87 +1,96 @@
 {
- "checked": "2026-12-23T21:19:17-06:00",
- "h0": "71ee9ee7",
+ "checked": "2026-12-24T07:19:36-06:00",
+ "h0": "e2cfb60b",
  "items": [
   {
-   "when": "Hoy",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El presidente Trump firmó hoy una ley agrícola de cinco años, informó la Casa Blanca.",
-   "source": "The White House",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
-   "h": "59c2a8bc"
-  },
-  {
-   "when": "Hoy, 3:01 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Una tregua navideña de 48 horas entre Rusia y Ucrania debía entrar en vigor hoy a las 3:01 p.m., hora del Centro, después de que ambas partes la aceptaran, informó el medio ucraniano Censor.net. El presidente de Ucrania, Volodymyr Zelenskyy, dijo que Ucrania responderá de la misma manera a cualquier violación rusa.",
-   "source": "Censor.net",
-   "url": "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25",
-   "h": "5b20dfc2"
-  },
-  {
-   "when": "Hoy, 2:27 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "El tornado que golpeó las zonas de Evadale y Buna, en el condado de Jasper, el martes por la noche fue un EF3 preliminar, con vientos máximos estimados en 140 mph, dice el Servicio Nacional de Meteorología. Una persona murió y siete resultaron heridas. Las conclusiones del servicio meteorológico todavía podrían cambiar.",
-   "source": "KFDM",
-   "url": "https://kfdm.com/newsletter-daily/just-in-nws-rates-evadale-buna-tornado-ef3-one-person-killed-seven-injured",
-   "h": "d7190ca8"
-  },
-  {
-   "when": "Hoy, 5:06 a.m.",
+   "when": "Edición de hoy, 6:01 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "Esta noche baja a cerca de 27 °F en Fort Worth, por debajo del punto de congelación. Cubra tuberías y plantas y meta a las mascotas a la casa. La Navidad se ve soleada, cerca de 64 °F. Este es el pronóstico de las 5:06 a.m.; consulte el enlace para ver actualizaciones.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "485451ed"
+   "text": "FOX 4 pronostica temperaturas en la parte alta de los 20 °F esta mañana en el norte de Texas, con máximas desde la parte alta de los 40 hasta cerca de 50 °F esta tarde. La mañana de Navidad podría estar a mediados de los 20 °F en los lugares más fríos y a unos 33 °F en Dallas-Fort Worth, y luego en la parte baja de los 60 °F por la tarde.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/warming-shelters-open-north-texas-ahead-christmas-eve-freeze",
+   "h": "2635bf74"
   },
   {
-   "when": "Hoy, 9:19 a.m.",
+   "when": "Hoy, 5:00 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Los rebeldes hutíes de Yemen dicen que lanzaron tres ataques contra Arabia Saudita, incluido uno contra una refinería en Riad. The Associated Press dice que no pudo verificar esas afirmaciones de forma independiente.",
+   "source": "Associated Press, via WBBM",
+   "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64",
+   "h": "e56e937d"
+  },
+  {
+   "when": "Hoy",
    "place": "world",
    "status": "Developing",
-   "text": "Dos petroleros fueron atacados con drones al sur del puerto iraquí de Basora, según el servicio de información de seguridad del Estado de Irak. El servicio dijo que un petrolero sufrió daños y que no se reportaron víctimas.",
-   "source": "Al Arabiya English",
-   "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port",
-   "h": "f76fadc5"
-  },
-  {
-   "when": "Hoy, 7:48 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Las nuevas solicitudes de beneficios por desempleo se mantuvieron en 181,000 la semana pasada, dijo el Departamento de Trabajo. Reuters informa que los economistas esperan que suban cuando se arreglen los problemas causados por ciberataques a los sistemas estatales de desempleo.",
-   "source": "Reuters, via KFGO",
-   "url": "https://kfgo.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels",
-   "h": "d4c6863f"
-  },
-  {
-   "when": "Hoy, 5:34 a.m.",
-   "place": "texas",
-   "status": "Forecast",
-   "text": "KSAT pronostica una helada ligera en San Antonio, dentro del Loop 1604, para la mañana del jueves, con mínimas en el punto de congelación o apenas por debajo. Las zonas fuera del Loop podrían bajar a menos de 30 °F, con una helada fuerte en el Hill Country. Se pronostica que la mañana de Navidad será la más fría hasta ahora, con menos de 30 °F en muchas zonas.",
-   "source": "KSAT",
-   "url": "https://ksat.com/weather/2026/12/23/prepare-for-a-freeze-tonight-tomorrow-night",
-   "h": "f7bcb6f"
+   "text": "Una tregua navideña de 48 horas entre Rusia y Ucrania comenzó el miércoles por la tarde, hora de Texas. El Ministerio de Defensa de Rusia dice que Ucrania la violó 346 veces, una cifra que no está confirmada de forma independiente. Un funcionario de la ciudad ucraniana de Kramatorsk dice que un ataque ruso cortó la electricidad allí, pero no dijo cuándo ocurrió.",
+   "source": "Euromaidan Press",
+   "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/",
+   "h": "9f0969cf"
   },
   {
    "when": "Hoy",
    "place": "world",
    "status": "Confirmed",
-   "text": "El presidente Trump dijo que “no hay un plan inmediato” de atacar otra vez a Irán después de reunirse el martes con el primer ministro israelí Gadi Eisenkot. Dijo que decidiría qué hacer si Irán no “prácticamente se rinde”, y que podría haber una decisión en enero.",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-   "h": "5fa2027d"
+   "text": "Una multitud llenó la plaza del Pesebre en Belén el jueves por la Navidad. La ciudad canceló sus celebraciones durante dos años por la guerra en Gaza, y el año pasado volvieron celebraciones más pequeñas.",
+   "source": "Associated Press, via WKMG",
+   "url": "https://www.clickorlando.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+   "h": "343ad2ca"
   },
   {
-   "when": "Martes por la noche",
+   "when": "Hoy",
+   "place": "world",
+   "status": "Developing",
+   "text": "Irán dice que cuatro buques petroleros en el estrecho de Ormuz se incendiaron tras chocar con minas marinas en una zona que había cerrado. Euronews dice que no pudo verificar las imágenes de Irán.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+   "h": "734f7484"
+  },
+  {
+   "when": "Miércoles",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Un juez federal en Boston suspendió hasta el 8 de enero un plan del gobierno para deportar a más de 4,400 somalíes que llegaron legalmente como refugiados pero no tienen la tarjeta de residencia (green card). El juez no ha decidido si el plan es legal.",
+   "source": "Associated Press, via WDIV",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+   "h": "b84eace5"
+  },
+  {
+   "when": "Miércoles",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El presidente Trump firmó el miércoles la ley agrícola de cinco años. Una orden aparte pide controles más estrictos para las personas que solicitan cupones de alimentos, también llamados SNAP, y le indica al Departamento de Agricultura que redacte una regla en un plazo de 90 días.",
+   "source": "AFP, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-us-farm-223547671.html",
+   "h": "e549c3d3"
+  },
+  {
+   "when": "Miércoles",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El gobierno de Trump dice que Estados Unidos y China acordaron extender su tregua comercial hasta el 10 de julio. Iba a terminar el 10 de enero. La embajada de China no respondió de inmediato a la solicitud de comentarios de la AP.",
+   "source": "Associated Press, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+   "h": "be045ff5"
+  },
+  {
+   "when": "Miércoles",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "El Departamento de Justicia de Estados Unidos dijo en un documento judicial que examinará si Texas violó la ley federal cuando unas 500,000 solicitudes de registro de votantes no se enviaron a los condados hasta poco antes de la elección de noviembre. También planea pedir la lista completa de votantes del estado.",
+   "source": "Votebeat, via Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
+   "h": "c768f3b"
+  },
+  {
+   "when": "Miércoles",
    "place": "local",
    "status": "Confirmed",
-   "text": "La policía de Dallas dice que unos ladrones entraron a una bodega de Dallas International Church, en 2nd Avenue, y se llevaron una gran donación de juguetes de Navidad para unos 1,700 niños. Llamaron a la policía poco antes de las 7 p.m. del martes, y la policía pide información.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/grinches-steal-toys-meant-for-1700-kids-dallas-police-say-suspects-wanted/",
-   "h": "d92650e3"
+   "text": "La representante estatal Keresa Richardson, republicana de McKinney, ganó el Distrito 61 de la Cámara de Representantes de Texas por cinco votos tras un recuento a mano en el condado de Collin. La demócrata Brittany Black no ha reconocido su derrota y dice que podría pedirle a la Cámara de Texas que revise la contienda.",
+   "source": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/texas-house-district-61-keresa-richardson-brittany-black-recount/",
+   "h": "68122c88"
   }
  ]
 }
