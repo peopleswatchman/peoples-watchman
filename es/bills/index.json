@@ -1,5 +1,5 @@
 {
- "updated": "December 23, 2026",
+ "updated": "December 24, 2026",
  "dates": [
   [
    "12 de enero",
@@ -30,7 +30,7 @@
    "Se acaba el dinero del gobierno"
   ]
  ],
- "h0": "4c5b61dd",
+ "h0": "1485c45e",
  "bills": [
   {
    "id": "bill-under-21-rifles",
@@ -1132,18 +1132,24 @@
    "id": "us-farm-bill",
    "num": "H.R. 11270",
    "topic": "Farms and food",
-   "title": "¿Qué trae el nuevo proyecto de ley agrícola?",
+   "title": "¿Qué hay en la nueva ley agrícola?",
    "short": "Fija las reglas de la ayuda al campo y de las estampillas de comida (SNAP) por cinco años.",
    "does": [
     "Los estados tienen dos años más, hasta octubre de 2029, antes de tener que pagar parte del costo de las estampillas.",
-    "La gasolina con más etanol, llamada E15, se podría vender todo el año.",
+    "La gasolina con más etanol, llamada E15, se puede vender todo el año.",
     "No deshace las reglas de trabajo más estrictas para las estampillas que se aprobaron en 2025."
    ],
    "who": "Agricultores, ganaderos, personas que usan estampillas de comida y los estados.",
-   "now": "La última ley agrícola completa se aprobó en 2018 y se ha extendido desde entonces.",
+   "now": "Antes de esta ley, la última ley agrícola completa era de 2018. Se extendió varias veces.",
    "yes": "Los agricultores pueden planear, y los estados ganan tiempo antes de que lleguen los nuevos costos de las estampillas.",
    "no": "Algunos dicen que mantiene demasiados recortes a las estampillas. Unos pocos senadores republicanos votaron en contra.",
    "sources": [
+    {
+     "name": "White House fact sheet",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+     "lean": "official",
+     "read": true
+    },
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
@@ -1170,14 +1176,14 @@
     }
    ],
    "by": "",
-   "eff": "Distintas fechas, una vez firmado",
-   "stage": 4,
-   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "eff": "Firmada el 23 de diciembre de 2026. Las partes comienzan en fechas distintas.",
+   "stage": 5,
+   "status": "Esta es la ley actual.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "El presidente tenía previsto firmarlo a las 4 p.m., hora del Este, el 23 de diciembre, según CBS News. No es ley hasta que lo haga.",
-   "vote": "No. El Congreso ya votó. El voto de la Cámara fue 376–43 y el del Senado 88–9.",
+   "note": "El presidente la firmó el 23 de diciembre. El mismo día firmó una orden aparte que pide revisiones más estrictas de quienes solicitan cupones de alimentos y busca que los estados devuelvan los beneficios entregados indebidamente a causa de descuido o fraude del estado. Esa orden no es parte de esta ley.",
+   "vote": "No. El voto en la Cámara fue 376–43 y el voto en el Senado fue 88–9. El presidente la firmó el 23 de diciembre.",
    "track": [
     {
      "t": "Buscar proyectos federales en Congress.gov",
@@ -1188,14 +1194,14 @@
     "what": "Fija las reglas de la ayuda al campo y de las estampillas de comida (SNAP) por cinco años.",
     "points": [
      "Los estados tienen dos años más, hasta octubre de 2029, antes de tener que pagar parte del costo de las estampillas.",
-     "La gasolina con más etanol, llamada E15, se podría vender todo el año.",
+     "La gasolina con más etanol, llamada E15, se puede vender todo el año.",
      "No deshace las reglas de trabajo más estrictas para las estampillas que se aprobaron en 2025."
     ],
     "yes": "Los agricultores pueden planear, y los estados ganan tiempo antes de que lleguen los nuevos costos de las estampillas.",
     "no": "Algunos dicen que mantiene demasiados recortes a las estampillas. Unos pocos senadores republicanos votaron en contra.",
-    "vote": "No. El Congreso ya votó que sí."
+    "vote": "No. Ya es la ley."
    },
-   "h": "2ab0ee30"
+   "h": "efcb3870"
   },
   {
    "id": "us-health-bill",

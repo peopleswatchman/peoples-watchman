@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-24",
+ "updated": "6:01 a.m. Central",
+ "stories": [
+  {
+   "id": "farm-bill-signed-snap-order",
+   "place": "us",
+   "topic": "Politics",
+   "lead": true,
+   "headline": "Trump signs the farm bill, then orders tougher checks on food stamps",
+   "summary": "The new law gives states two more years before they must help pay for food stamps. A separate order calls for stricter checks on people who apply.",
+   "photo": {
+    "file": "photos/farm-tractor.jpg",
+    "alt": "Tractor planting a farm field in Iowa",
+    "credit": "File photo: Gene Alexander, USDA, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "President Trump signed the five-year farm bill Wednesday at Mar-a-Lago in Florida. It is now law.",
+    "AFP puts the spending at about $1.374 trillion over 10 years.",
+    "Gas with 15% ethanol, called E15, can be sold all year.",
+    "His separate order covers food stamps, also called SNAP. It tells the farm department to write a rule within 90 days. The rule would stop people from vouching for facts themselves, such as how many people live in the home, unless federal law requires it.",
+    "The order also calls for yearly written tests for state workers who approve food stamps. It says Washington should make states pay back benefits wrongly given out because of state carelessness or fraud."
+   ],
+   "claims": [
+    {
+     "claim": "Most food stamp mistakes are fraud",
+     "verdict": "Not supported",
+     "why": "The Center on Budget and Policy Priorities, a left-leaning research group, says most errors are not done on purpose. The order says at least 10% of the program’s money is lost, but that is not a count of fraud alone."
+    }
+   ],
+   "left": "Common Dreams stressed critics of the order. Rep. Angie Craig, a Minnesota Democrat, called it an attack on hungry Americans.",
+   "right": "The Washington Examiner called the law a much-needed win for farming and stressed that both parties backed it. We could read only the start of its report.",
+   "bottom": "The law and the order pull in different directions. The law delays a new cost for states. The order could make states pay back more for mistakes and make applying harder for some families. Supporters say it protects taxpayers from fraud. Much of it depends on rules that are not written yet, but the order says efforts to get money back from states should start right away.",
+   "note": "Update: Wednesday’s edition said the signing was planned. It has now happened.",
+   "sources": [
+    {
+     "name": "White House fact sheet",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "White House, text of the food stamp order",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "AFP, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-us-farm-223547671.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Common Dreams",
+     "url": "https://www.commondreams.org/news/trump-snap-2678835747",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "CBS News, before the signing",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "christmas-truce-begins",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Christmas truce starts in Ukraine; Russia says Ukraine broke it, and a Ukrainian city loses power",
+   "summary": "The 48-hour pause began Wednesday afternoon, Texas time, hours after a deadly Russian attack.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of the strikes: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The truce is the first of three 48-hour pauses. The others are for New Year’s and Orthodox Christmas.",
+    "Al Jazeera reports at least 20 people were killed in Russian attacks just before it began.",
+    "Russia’s defense ministry says Ukraine broke the truce 346 times. It says its own troops are obeying it.",
+    "The head of Kramatorsk’s city military administration says a Russian strike cut power, water and gas there. He did not say when it hit.",
+    "European leaders asked for the pause to run without a break until Jan. 8. The Kremlin says that has not been discussed."
+   ],
+   "claims": [
+    {
+     "claim": "Ukraine broke the truce 346 times",
+     "verdict": "Not proven yet",
+     "why": "This is Russia’s count. Ukraine had not answered it when these reports were written, and we found no independent check."
+    },
+    {
+     "claim": "Russia is fully obeying the truce",
+     "verdict": "Disputed",
+     "why": "Soldiers in the Kharkiv region told Ukrainian broadcaster Suspilne that Russia used attack drones there. A Ukrainian marine spokesperson saw no violations along the Dnipro River."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Reports say some attacks went on after the truce began. Each side’s claims come from its own officials. During a 32-hour Easter truce in April, Ukraine counted nearly 2,300 Russian violations. Russia counted almost 2,000 by Ukraine.",
+   "note": "Wednesday’s edition reported at least 10 deaths in the attack. The count is now at least 20.",
+   "sources": [
+    {
+     "name": "Al Jazeera, with Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "christmas-eve-freeze-shelters",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Freezing Christmas Eve morning in North Texas; Christmas Day warms to the 60s",
+   "summary": "Churches and aid groups planned to open warming shelters Wednesday night. Here is the list.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Downtown Fort Worth buildings under a gray sky",
+    "credit": "File photo: Nicolas Henderson, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "FOX 4 forecasts upper 20s this morning and highs in the upper 40s to near 50 this afternoon.",
+    "Christmas morning: mid-20s in colder spots, about 33 in Dallas-Fort Worth. Christmas afternoon: low 60s.",
+    "Fort Worth shelters: Salvation Army Mabee Center, 1855 E. Lancaster Ave.; Union Gospel Mission, 1321 E. Lancaster Ave.; Presbyterian Night Shelter, 2400 Cypress St. If those fill up, the backup is Union Gospel Mission’s outreach center, 2400 N. Kentucky St.",
+    "Arlington shelters: Salvation Army, 712 W. Abram St.; First United Methodist Church, 407 N. Mesquite St.",
+    "Arlington’s animal shelter, 1000 SE Green Oaks Blvd., offered short-term pet housing if it had space."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "FOX 4 listed these shelters for Wednesday night. We could not confirm which will open tonight, so call first. Bring pets inside, cover plants and pipes, and let indoor faucets drip on freezing nights.",
+   "links": [
+    {
+     "t": "Latest forecast",
+     "u": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/warming-shelters-open-north-texas-ahead-christmas-eve-freeze",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "doj-texas-voter-applications",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Justice Department plans to investigate Texas over 500,000 delayed voter sign-ups",
+   "summary": "It also wants Texas voters’ private information. A judge has blocked the department from collecting that from states.",
+   "photo": {
+    "file": "photos/vote-here-sign.jpg",
+    "alt": "Vote Here sign with an American flag",
+    "credit": "File photo: Tony Webster, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The state’s driver’s license agency, DPS, did not send about 500,000 voter registration applications to counties until shortly before the November election.",
+    "In a court filing Wednesday, the Justice Department said it will look at whether Texas broke federal law and kept people from voting.",
+    "It plans to ask on Dec. 30 for the full voter list, including birth dates, driver’s license numbers and partial Social Security numbers.",
+    "In October, a federal judge blocked the department’s effort to collect state voter lists. Democracy Docket reports the department has appealed and the block stays in place for now.",
+    "The Texas secretary of state and DPS did not immediately answer Votebeat’s questions."
+   ],
+   "claims": [
+    {
+     "claim": "The delay kept 500,000 Texans from voting",
+     "verdict": "Not supported",
+     "why": "That is the number of delayed applications. State officials say counties cleared them by mid-October. How many people could not vote is not known."
+    }
+   ],
+   "left": "Democracy Docket stressed that the department wants private voter data even though a judge blocked its national effort.",
+   "right": "We did not find a right-leaning report on Wednesday’s filing.",
+   "bottom": "The delay was real. The dispute is over the data. The department says it wants to make sure eligible voters were not shut out. The department says its request does not conflict with the judge’s order. It is not clear if Texas will hand over the list. The current secretary of state was picked by Republican Gov. Greg Abbott. Democrat Gina Hinojosa becomes governor Jan. 19.",
+   "sources": [
+    {
+     "name": "Votebeat, via Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Democracy Docket",
+     "url": "https://www.democracydocket.com/news-alerts/doj-to-ask-texas-for-private-voter-data-despite-nationwide-crusade-blocked-by-judge/",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "gulf-tankers-hit",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "More oil and gas ships hit near Iran and Iraq; Qatar blames Iran",
+   "summary": "Drones struck three tankers off Iraq on Wednesday. Iran says other ships hit sea mines.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Black and white view of Tehran and its mountains",
+    "credit": "File photo of Tehran, Iran, not the scene of the attacks: Julia Maudlin, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Iraq’s Security Media Cell, a government office, says drones hit three tankers near Basra on Wednesday. It reported no one hurt.",
+    "The security committee of Basra’s provincial council says the drones were not launched from Iraq. Baghdad has not blamed anyone.",
+    "Qatar says Iran struck its gas ship Al Shamal on Tuesday and calls it a “dangerous escalation.” The ship’s operator says an unidentified object hit it. No crew were hurt.",
+    "Iran says four more tankers in the Strait of Hormuz caught fire after hitting sea mines in a zone it had closed.",
+    "Media close to Iran’s Revolutionary Guards, a branch of its military, say at least one person was killed and four were hurt when a tanker was hit near Oman. We found no independent check of that."
+   ],
+   "claims": [
+    {
+     "claim": "The ships in the Strait of Hormuz hit mines",
+     "verdict": "Not proven yet",
+     "why": "That is Iran’s account. Euronews says it could not verify Iran’s images. The number of ships also differs between reports."
+    },
+    {
+     "claim": "The attacks stopped Iraq’s oil exports",
+     "verdict": "Disputed",
+     "why": "An unnamed security official said Iraq could not export Wednesday. The oil ministry says shipments continue."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Ships are being hit, and that is well supported. Who did it is less clear. Qatar blames Iran directly. Iraq has not. We found no answer from Iran to Qatar’s charge in the reports we read.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "SeaNews",
+     "url": "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "somali-refugees-pause",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Judge pauses plan to deport more than 4,400 Somali refugees until Jan. 8",
+   "summary": "The pause is short. The judge has not decided if the plan is legal.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Wooden judge’s gavel on its stand",
+    "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "U.S. District Judge Myong Joun in Boston ordered the pause Wednesday. President Biden appointed him.",
+    "The plan covers Somalis who came legally as refugees but do not have green cards, which let people live here for good.",
+    "Secretary of State Marco Rubio said last Friday that they could be a security threat and may be deported.",
+    "Breitbart quotes a Tuesday post by Homeland Security Secretary Markwayne Mullin. It gives them until Feb. 15 to leave on their own, with $3,000 and a free flight.",
+    "Three refugee groups sued Tuesday. They say the plan is based only on the country people came from."
+   ],
+   "claims": [
+    {
+     "claim": "These refugees are in the country illegally",
+     "verdict": "False",
+     "why": "They were let in legally as refugees. The government now wants to remove those without green cards. Advocates say many lack them because the government stopped processing them."
+    }
+   ],
+   "left": "We did not read a clearly left-leaning outlet’s own report. The Minnesota Star Tribune stressed the refugee groups’ claim that the plan is based only on where people are from.",
+   "right": "Breitbart stressed the government’s view that Somalis cannot be properly checked.",
+   "bottom": "Both sides agree this affects more than 4,400 people. The State Department says Somalis cannot be checked properly because Somalia has no reliable passport system. The groups say judging a whole nationality is unlawful. Breitbart reports the judge told both sides to report back by Dec. 31.",
+   "sources": [
+    {
+     "name": "Associated Press, via WDIV Detroit",
+     "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Minnesota Star Tribune, via The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/23/judge-blocks-trump-administrations-push-to-deport-/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/23/biden-judge-blocks-state-department-from-deporting-4400-somali-refugees/",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "house-district-61-recount",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Collin County recount: Republican keeps Texas House seat by five votes",
+   "summary": "Workers checked more than 94,000 paper ballots by hand. The Democrat may still challenge the result.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "State Rep. Keresa Richardson of McKinney, a Republican, beat Democrat Brittany Black by five votes in House District 61.",
+    "Her lead was seven votes before the hand recount.",
+    "Collin County Judge Chris Hill, a Republican, announced the result Wednesday.",
+    "The 30 recount workers were 22 Republicans and eight Democrats. State law does not require an even split. Hill says he asked both parties for names.",
+    "Black has not conceded and says she may ask the Texas House to review the race. Her lawyer says he will contest the result after it is made official next week. Democrats will control the House in January."
+   ],
+   "claims": [
+    {
+     "claim": "The recount was unfair",
+     "verdict": "Not proven yet",
+     "why": "Black says some votes for her were thrown out by mistake over stray marks. Richardson says the recount is done and a challenge would not be justified. The reports we read do not say any official found wrongdoing."
+    }
+   ],
+   "left": "Democracy Docket stressed Black’s complaints about ballots thrown out over pen marks.",
+   "right": "Before the recount, The Texan focused on Black’s request and noted that recounts rarely change who wins. We did not find a right-leaning report on Wednesday’s result.",
+   "bottom": "Richardson won both counts. The fight is over a few ballots with extra marks. When a ballot seems to have two choices, called an overvote, it does not count. Texas law says to count a vote when the voter’s choice is clear. People can disagree on what is clear.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/23/texas-house-district-61-keresa-richardson-brittany-black-recount/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Democracy Docket",
+     "url": "https://www.democracydocket.com/news-alerts/this-was-a-win-texas-democrat-says-shes-mulling-a-challenge-after-ballots-rejected-in-recount/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "The Texan, earlier report on the recount request",
+     "url": "https://thetexan.news/elections/2026/democrat-asks-for-recount-after-texas-rep-keresa-richardson-s-7-vote-win/article_aad62a5e-5067-4a92-8b97-f6e60be5584c.html",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "east-texas-tornado",
+   "place": "texas",
+   "topic": "Weather",
+   "headline": "East Texas tornado kills one and damages dozens of homes before Christmas",
+   "summary": "Buna, a small town near Louisiana, was hit Tuesday. A school is now collecting food, clothes and toys.",
+   "photo": {
+    "file": "photos/texas-supercell.jpg",
+    "alt": "Dark storm clouds over a plowed Texas field",
+    "credit": "File photo of a 2019 storm near Needmore, Texas, not this storm: Raychel Sanner, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The tornado hit the Buna and Evadale areas of Jasper County on Tuesday evening.",
+    "One woman was killed. KFDM reports seven people were hurt, two of them critically.",
+    "Reports differ on damage. The Texas Tribune says 100 to 150 homes in Buna. KFDM says about 50.",
+    "KFDM reports the National Weather Service gave it a first rating of EF3, with top winds of about 140 mph. EF5 is the strongest.",
+    "Jasper County declared a disaster, which helps bring in aid.",
+    "The Red Cross opened a shelter at First United Methodist Church."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The storm rating and damage counts are early and could change. Buna Junior High is a donation center for clothes, food, water and toys. Call before you drive there with donations.",
+   "sources": [
+    {
+     "name": "Texas Tribune, via KPRC Houston",
+     "url": "https://www.click2houston.com/news/texas/2026/12/23/east-texas-town-rallies-after-tornado-rips-through-homes-ahead-of-holidays/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "KFDM",
+     "url": "https://kfdm.com/newsletter-daily/just-in-nws-rates-evadale-buna-tornado-ef3-one-person-killed-seven-injured",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "us-china-truce-extended",
+   "place": "us",
+   "topic": "Money",
+   "headline": "U.S. says it and China will keep their trade truce until July 10",
+   "summary": "The deal keeps tariffs lower for six more months. Tariffs are taxes on goods from other countries.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "North front of the White House with a fountain",
+    "credit": "File photo: Nishkid64, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Trump administration announced the extension Wednesday. The truce was set to end Jan. 10.",
+    "The administration says both countries agreed to hold tariffs down and ease limits on exports.",
+    "That includes rare earths, which are metals used in phones, cars and weapons.",
+    "President Trump met Chinese leader Xi Jinping in the Miami area last week.",
+    "China’s embassy did not immediately answer the AP’s request for comment."
+   ],
+   "claims": [
+    {
+     "claim": "The truce ends the trade fight",
+     "verdict": "False",
+     "why": "It is a pause. It runs out July 10, 2027, unless the two sides extend it again or make a longer deal."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "This lowers the chance of sudden price jumps on Chinese goods this winter. It does not remove the tariffs already in place. A bill to limit sales of advanced computer chips to China is still waiting for the president. He had not signed it when the AP reported this Wednesday.",
+   "sources": [
+    {
+     "name": "Associated Press, via CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "bethlehem-christmas",
+   "place": "world",
+   "topic": "Religion",
+   "headline": "Thousands gather in Bethlehem for Christmas with careful hope",
+   "summary": "The town where Christians believe Jesus was born canceled its celebrations for two years during the Gaza war.",
+   "photo": {
+    "file": "photos/card-religion.jpg",
+    "alt": "Plain dark blue card with the word Religion",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Crowds filled Manger Square, near the Church of the Nativity, on Thursday. Scout bands played drums and bagpipes.",
+    "Smaller celebrations came back last year.",
+    "Israel’s Tourism Ministry expects about 140,000 Christian tourists in Israel this month, up from about 40,000 last December.",
+    "About 80% of people in Bethlehem depend on tourism, the local government says."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Life is still hard for many there. The AP reports a wave of attacks by Israeli settlers in the West Bank, including on Christian sites. Israel’s new prime minister, Gadi Eisenkot, has promised to crack down on settler violence. Like the last prime minister, he opposes a Palestinian state. The top Catholic leader in the Holy Land, Cardinal Pierbattista Pizzaballa, said the new government’s tone encourages him.",
+   "sources": [
+    {
+     "name": "Associated Press, via WKMG Orlando",
+     "url": "https://www.clickorlando.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-agency-cyber-outages",
+   "place": "texas",
+   "topic": "Business",
+   "headline": "Texas agencies bring back some services weeks after “cyber incidents”",
+   "summary": "The Texas Tribune reports state workers can log in to their benefits again. Some food stamp and Medicaid messages are still affected.",
+   "photo": {
+    "file": "photos/circuit-board.jpg",
+    "alt": "Close-up of a computer circuit board",
+    "credit": "File photo: quapan, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The state environment agency, TCEQ, says its public comment website is working again after going down in early December. Some smaller systems are still down.",
+    "The state employee retirement system reopened its member website Wednesday. It says pension payments never stopped and member data was not accessed.",
+    "Another outage began Dec. 17. It affects some texts, emails and mail about food stamps (SNAP) and Medicaid.",
+    "The state health agency says benefits are not affected. The Texas Tribune reports the outage involves a contractor, CSG, which reported a cybersecurity problem. CSG had not answered the Tribune’s questions."
+   ],
+   "claims": [
+    {
+     "claim": "One group attacked all the Texas agencies",
+     "verdict": "Not proven yet",
+     "why": "The Texas Tribune reports that none of the outages has been publicly tied to a coordinated attack. The state’s cyber office is investigating the TCEQ case."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "If you get food stamps or Medicaid, a letter or text could be late. The state says your benefits are not affected. TCEQ also gave the public until Jan. 22 to send comments.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/23/texas-cybersecurity-attacks-disruptions-health-environment-benefits/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  }
+ ]
+}

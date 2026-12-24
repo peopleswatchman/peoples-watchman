@@ -1,5 +1,5 @@
 {
- "updated": "December 23, 2026",
+ "updated": "December 24, 2026",
  "dates": [
   [
    "Jan. 12",
@@ -1099,18 +1099,24 @@
    "id": "us-farm-bill",
    "num": "H.R. 11270",
    "topic": "Farms and food",
-   "title": "What is in the new farm bill?",
+   "title": "What is in the new farm law?",
    "short": "It sets the rules for farm help and food stamps (SNAP) for five years.",
    "does": [
     "States get two more years, until October 2029, before they must pay part of food stamp costs.",
-    "Gas with more ethanol, called E15, could be sold all year.",
+    "Gas with more ethanol, called E15, can be sold all year.",
     "It does not undo the stricter food stamp work rules passed in 2025."
    ],
    "who": "Farmers, ranchers, people who use food stamps, and states.",
-   "now": "The last full farm bill passed in 2018 and has been extended since.",
+   "now": "Before this law, the last full farm bill was from 2018. It was extended several times.",
    "yes": "Farmers can plan ahead, and states get time before the new food stamp costs hit.",
    "no": "Some say it leaves too many food stamp cuts in place. A few Republican senators voted no.",
    "sources": [
+    {
+     "name": "White House fact sheet",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+     "lean": "official",
+     "read": true
+    },
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
@@ -1137,14 +1143,14 @@
     }
    ],
    "by": "",
-   "eff": "Different dates, once signed",
-   "stage": 4,
-   "status": "Passed. Waiting for the president to sign.",
+   "eff": "Signed Dec. 23, 2026. Parts start on different dates.",
+   "stage": 5,
+   "status": "This is the law now.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "The president was scheduled to sign it at 4 p.m. Eastern on Dec. 23, according to CBS News. It is not law until he does.",
-   "vote": "No. Congress has voted. The House vote was 376–43 and the Senate vote was 88–9.",
+   "note": "The president signed it Dec. 23. The same day he signed a separate order calling for stricter checks on food stamp applicants and seeking to make states pay back benefits wrongly given out because of state carelessness or fraud. That order is not part of this law.",
+   "vote": "No. The House vote was 376–43 and the Senate vote was 88–9. The president signed it Dec. 23.",
    "track": [
     {
      "t": "Look up federal bills at Congress.gov",
@@ -1155,12 +1161,12 @@
     "what": "It sets the rules for farm help and food stamps (SNAP) for five years.",
     "points": [
      "States get two more years, until October 2029, before they must pay part of food stamp costs.",
-     "Gas with more ethanol, called E15, could be sold all year.",
+     "Gas with more ethanol, called E15, can be sold all year.",
      "It does not undo the stricter food stamp work rules passed in 2025."
     ],
     "yes": "Farmers can plan ahead, and states get time before the new food stamp costs hit.",
     "no": "Some say it leaves too many food stamp cuts in place. A few Republican senators voted no.",
-    "vote": "No. Congress already voted yes."
+    "vote": "No. It is already the law."
    }
   },
   {
