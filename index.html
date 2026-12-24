@@ -229,7 +229,7 @@ $('cs').onclick=v=>{const b=v.target.closest('[data-c]');if(b){cw=b.dataset.c;ca
 if(/(^|\.)thepeopleswatchman\.com$/.test(location.hostname))$('nl').hidden=false;
 $('nf').onsubmit=async e=>{e.preventDefault();const f=$('nf'),b=f.querySelector('button'),d=new FormData();if(f.website.value)return;d.append('fields[email]',$('ne').value.trim());d.append('ml-submit','1');d.append('anticsrf','true');b.disabled=true;$('nw').textContent='One moment…';let ok=false;
 try{const r=await fetch('https://assets.mailerlite.com/jsonp/2885146/forms/207688720171665321/subscribe',{method:'POST',body:d});ok=r.ok&&(await r.json()).success}catch{}
-b.disabled=false;if(ok)f.hidden=true;$('nw').textContent=ok?'Almost done. We sent you an email. Open it and press the button to confirm. If you do not see it, look in your spam folder.':'That did not work. Check your email address and try again.'};
+b.disabled=false;if(ok)f.hidden=true;$('nw').textContent=ok?'Almost done. Look for an email from us and press the button in it to confirm. It may take a while. Check your spam folder too.':'That did not work. Check your email address and try again.'};
 function boot(){const v=++lv;old={};document.documentElement.lang=ES?'es':'en';$('lg').textContent=ES?'English':'Español';$('lg').lang=ES?'en':'es';$('ain').hidden=!ES;$('al').href=ES?'/es/todo/':'/all/';$('bs').innerHTML='';
 G('latest.json').then(j=>{if(v!=lv)return;lt=j;ed.stories.length?list():late()}).catch(()=>{});
 G('reporters/index.json').then(j=>{if(v!=lv)return;rp=j;$('tr').hidden=$('rb').hidden=!j.people.length;if(location.hash=='#reporters')route()}).catch(()=>{});

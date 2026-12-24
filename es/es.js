@@ -36,7 +36,7 @@ We checked the main claims against other reports and records. We did not check e
 Your email address|Su correo electrónico
 Sign me up|Suscribirme
 One moment…|Un momento…
-Almost done. We sent you an email. Open it and press the button to confirm. If you do not see it, look in your spam folder.|Ya casi. Le enviamos un correo. Ábralo y presione el botón para confirmar. Si no lo ve, busque en la carpeta de spam.
+Almost done. Look for an email from us and press the button in it to confirm. It may take a while. Check your spam folder too.|Ya casi. Busque un correo nuestro y presione el botón para confirmar. Puede tardar un poco. Revise también la carpeta de spam.
 That did not work. Check your email address and try again.|No funcionó. Revise su correo electrónico e inténtelo otra vez.
 Get the news by email|Reciba las noticias por correo
 The top stories and one bill in plain words. It is free, and you can stop any time.|Las noticias principales y un proyecto de ley en palabras sencillas. Es gratis y puede dejarlo cuando quiera.
