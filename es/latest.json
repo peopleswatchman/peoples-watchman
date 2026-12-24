@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-24T15:15:04-06:00",
- "h0": "ec7ef88d",
+ "checked": "2026-12-24T17:19:56-06:00",
+ "h0": "acf47628",
  "items": [
   {
    "when": "Hoy, 9:02 a.m.",
@@ -15,10 +15,10 @@
    "when": "Hoy, 6:49 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 pronostica cielos parcialmente soleados y máximas de casi 50 grados Fahrenheit hoy en el norte de Texas, con otra helada esta noche. Para la mañana de Navidad se pronostican mínimas desde alrededor de 25 hasta poco más de 30 grados en Dallas-Fort Worth. Más tarde ese día se esperan poco más de 60 grados y vientos del sur más fuertes que aumentarán el peligro de incendios.",
+   "text": "El pronóstico de la mañana de FOX 4 anuncia otra helada esta noche en el norte de Texas. Para la mañana de Navidad se pronostican mínimas desde alrededor de 25 hasta poco más de 30 grados Fahrenheit en Dallas-Fort Worth. Más tarde ese día se esperan poco más de 60 grados y vientos del sur más fuertes que aumentarán el peligro de incendios.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas",
-   "h": "13e94026"
+   "h": "1d94f93d"
   },
   {
    "when": "Hoy, 5:00 a.m.",
@@ -78,19 +78,19 @@
    "when": "Miércoles",
    "place": "us",
    "status": "Confirmed",
-   "text": "Un juez federal en Boston suspendió hasta el 8 de enero un plan del gobierno para deportar a más de 4,400 somalíes que llegaron legalmente como refugiados pero no tienen la tarjeta de residencia (green card). El juez no ha decidido si el plan es legal.",
-   "source": "Associated Press, via WDIV",
-   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
-   "h": "b84eace5"
+   "text": "El gobierno de Trump dice que Estados Unidos y China acordaron extender su tregua comercial hasta el 10 de julio de 2027. Estaba previsto que terminara el 10 de enero. La embajada de China no respondió de inmediato a la solicitud de comentarios de Associated Press.",
+   "source": "Associated Press, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+   "h": "96f6e604"
   },
   {
    "when": "Miércoles",
    "place": "us",
    "status": "Confirmed",
-   "text": "El presidente Trump firmó el miércoles la ley agrícola de cinco años. Una orden aparte pide controles más estrictos para las personas que solicitan cupones de alimentos, también llamados SNAP, y le indica al Departamento de Agricultura que redacte una regla en un plazo de 90 días.",
-   "source": "AFP, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-us-farm-223547671.html",
-   "h": "e549c3d3"
+   "text": "Un juez federal en Boston suspendió hasta el 8 de enero un plan del gobierno para deportar a más de 4,400 somalíes que llegaron legalmente como refugiados pero no tienen la tarjeta de residencia (green card). El juez no ha decidido si el plan es legal.",
+   "source": "Associated Press, via WDIV",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+   "h": "b84eace5"
   },
   {
    "when": "Miércoles",
@@ -103,12 +103,12 @@
   },
   {
    "when": "Miércoles",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "La representante estatal Keresa Richardson, republicana de McKinney, ganó el Distrito 61 de la Cámara de Representantes de Texas por cinco votos tras un recuento a mano en el condado de Collin. La demócrata Brittany Black no ha reconocido su derrota y dice que podría pedirle a la Cámara de Texas que revise la contienda.",
+   "place": "texas",
+   "status": "Developing",
+   "text": "Una interrupción que comenzó el 17 de diciembre afecta algunos mensajes de texto, correos electrónicos y cartas sobre cupones de alimentos y Medicaid en Texas. La agencia estatal de salud dice que los beneficios no se ven afectados.",
    "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/texas-house-district-61-keresa-richardson-brittany-black-recount/",
-   "h": "68122c88"
+   "url": "https://www.texastribune.org/2026/12/23/texas-cybersecurity-attacks-disruptions-health-environment-benefits/",
+   "h": "9380f8e0"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T15:15:04-06:00",
+ "checked": "2026-12-24T17:19:56-06:00",
  "items": [
   {
    "when": "Today, 9:02 a.m.",
@@ -13,7 +13,7 @@
    "when": "Today, 6:49 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 forecasts partly sunny skies and highs in the upper 40s in North Texas today, with another freeze tonight. Christmas morning lows are forecast from the mid 20s to low 30s in Dallas-Fort Worth, with low 60s later and stronger south winds raising the fire threat.",
+   "text": "FOX 4’s morning forecast calls for another freeze in North Texas tonight. Christmas morning lows are forecast from the mid 20s to low 30s in Dallas-Fort Worth, with low 60s later and stronger south winds raising the fire threat.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas"
   },
@@ -69,17 +69,17 @@
    "when": "Wednesday",
    "place": "us",
    "status": "Confirmed",
-   "text": "A federal judge in Boston paused until Jan. 8 a government plan to deport more than 4,400 Somalis who came legally as refugees but do not have green cards. The judge has not decided if the plan is legal.",
-   "source": "Associated Press, via WDIV",
-   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/"
+   "text": "The Trump administration says the U.S. and China have agreed to extend their trade truce until July 10, 2027. It was set to end Jan. 10. China’s embassy did not immediately answer the Associated Press’s request for comment.",
+   "source": "Associated Press, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
   },
   {
    "when": "Wednesday",
    "place": "us",
    "status": "Confirmed",
-   "text": "President Trump signed the five-year farm bill into law Wednesday. A separate order calls for stricter checks on people who apply for food stamps, also called SNAP, and tells the farm department to write a rule within 90 days.",
-   "source": "AFP, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-us-farm-223547671.html"
+   "text": "A federal judge in Boston paused until Jan. 8 a government plan to deport more than 4,400 Somalis who came legally as refugees but do not have green cards. The judge has not decided if the plan is legal.",
+   "source": "Associated Press, via WDIV",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/"
   },
   {
    "when": "Wednesday",
@@ -91,11 +91,11 @@
   },
   {
    "when": "Wednesday",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "State Rep. Keresa Richardson, a McKinney Republican, won Texas House District 61 by five votes after a hand recount in Collin County. Democrat Brittany Black has not conceded and says she may ask the Texas House to review the race.",
+   "place": "texas",
+   "status": "Developing",
+   "text": "An outage that began Dec. 17 affects some texts, emails and mail about food stamps and Medicaid in Texas. The state health agency says benefits are not affected.",
    "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/texas-house-district-61-keresa-richardson-brittany-black-recount/"
+   "url": "https://www.texastribune.org/2026/12/23/texas-cybersecurity-attacks-disruptions-health-environment-benefits/"
   }
  ]
 }
