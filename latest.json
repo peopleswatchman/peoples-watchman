@@ -1,13 +1,21 @@
 {
- "checked": "2026-12-24T07:19:36-06:00",
+ "checked": "2026-12-24T09:14:41-06:00",
  "items": [
   {
    "when": "Today’s edition, 6:01 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 forecasts upper 20s this morning in North Texas, with highs in the upper 40s to near 50 this afternoon. Christmas morning could be in the mid-20s in colder spots and about 33 in Dallas-Fort Worth, then low 60s in the afternoon.",
+   "text": "FOX 4 forecasts highs in the upper 40s to near 50 this afternoon in North Texas. Christmas morning could be in the mid-20s in colder spots and about 33 in Dallas-Fort Worth, then low 60s in the afternoon.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/warming-shelters-open-north-texas-ahead-christmas-eve-freeze"
+  },
+  {
+   "when": "Today, 5:00 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "An overnight Israeli strike on a house in southern Gaza killed a husband and wife and hurt two other people, health officials at Nasser Hospital say. Israel’s military says it struck a Hamas militant. It was not clear if the target was killed.",
+   "source": "Associated Press, via WBBM",
+   "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
   },
   {
    "when": "Today, 5:00 a.m.",
@@ -42,6 +50,14 @@
    "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
   },
   {
+   "when": "Today, 2:34 a.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "U.S. prices were 3.8% higher in November than a year earlier, by a government measure called the PCE price index. That is slightly below October’s revised 3.9%.",
+   "source": "Zacks, via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+  },
+  {
    "when": "Wednesday",
    "place": "us",
    "status": "Confirmed",
@@ -59,19 +75,19 @@
   },
   {
    "when": "Wednesday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "The Trump administration says the U.S. and China agreed to extend their trade truce until July 10. It was set to end Jan. 10. China’s embassy did not immediately answer the AP’s request for comment.",
-   "source": "Associated Press, via CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
-  },
-  {
-   "when": "Wednesday",
    "place": "texas",
    "status": "Confirmed",
    "text": "The U.S. Justice Department said in a court filing that it will look at whether Texas broke federal law when about 500,000 voter registration applications were not sent to counties until shortly before the November election. It also plans to ask for the state’s full voter list.",
    "source": "Votebeat, via Texas Tribune",
    "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/"
+  },
+  {
+   "when": "Wednesday",
+   "place": "texas",
+   "status": "Developing",
+   "text": "A tornado hit the Buna and Evadale areas of Jasper County in East Texas on Tuesday evening and killed one woman. Reports differ on damage: the Texas Tribune says 100 to 150 homes in Buna, and KFDM says about 50.",
+   "source": "Texas Tribune, via KPRC",
+   "url": "https://www.click2houston.com/news/texas/2026/12/23/east-texas-town-rallies-after-tornado-rips-through-homes-ahead-of-holidays/"
   },
   {
    "when": "Wednesday",
