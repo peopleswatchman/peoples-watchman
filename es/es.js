@@ -1,6 +1,8 @@
 /* Spanish words for the page itself. The news text lives in es/*.json */
 (()=>{
-const T=`Today’s|
+const T=`For students and teachers|Para estudiantes y maestros (en inglés)
+About us|Quiénes somos (en inglés)
+Today’s|
 news|Noticias
 Both sides|Los dos lados
 Proposed bills|Proyectos de ley
