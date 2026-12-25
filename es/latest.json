@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-25T15:19:41-06:00",
- "h0": "e42fe7a1",
+ "checked": "2026-12-25T17:19:26-06:00",
+ "h0": "94aa04ea",
  "items": [
+  {
+   "when": "Esta tarde",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "La tregua de Navidad de 48 horas entre Rusia y Ucrania terminó el viernes sin la tregua más larga que Ucrania había buscado, y cada parte acusó a la otra de violar la tregua. Hay otras dos pausas previstas, para el Año Nuevo y para la Navidad ortodoxa, el 7 de enero.",
+   "source": "NewsLantern, summarizing BBC News",
+   "url": "https://newslantern.com/news/30252/2026-12-25/russia-ukraine-christmas-truce-ends-with-no-major-strikes-reported",
+   "h": "e09ca9cc"
+  },
   {
    "when": "Esta mañana",
    "place": "world",
@@ -28,15 +37,6 @@
    "source": "Clarksville Online",
    "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/",
    "h": "7ebfecc9"
-  },
-  {
-   "when": "Esta mañana",
-   "place": "world",
-   "status": "Developing",
-   "text": "La policía ucraniana dijo que ataques rusos en Nochebuena mataron a dos personas en la región de Donetsk durante una tregua de 48 horas organizada por Estados Unidos, que cada parte acusa a la otra de violar. Ucrania pidió una prórroga de dos semanas de la tregua, que debía terminar hoy, y Moscú no había respondido hasta la madrugada de hoy.",
-   "source": "Euronews (with AP)",
-   "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
-   "h": "3362a545"
   },
   {
    "when": "Hoy, 5:03 a.m.",

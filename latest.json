@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-25T15:19:41-06:00",
+ "checked": "2026-12-25T17:19:26-06:00",
  "items": [
+  {
+   "when": "This afternoon",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "The 48-hour Christmas truce between Russia and Ukraine ended Friday without the longer truce Ukraine had sought, and each side accused the other of violations. Two more pauses are planned, for New Year and Orthodox Christmas on Jan. 7.",
+   "source": "NewsLantern, summarizing BBC News",
+   "url": "https://newslantern.com/news/30252/2026-12-25/russia-ukraine-christmas-truce-ends-with-no-major-strikes-reported"
+  },
   {
    "when": "This morning",
    "place": "world",
@@ -24,14 +32,6 @@
    "text": "The White House on Thursday released a Christmas message from President Trump that thanks U.S. troops serving overseas.",
    "source": "Clarksville Online",
    "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/"
-  },
-  {
-   "when": "This morning",
-   "place": "world",
-   "status": "Developing",
-   "text": "Ukrainian police said Russian attacks on Christmas Eve killed two people in the Donetsk region during a U.S.-arranged 48-hour truce, which each side accuses the other of breaking. Ukraine asked for a two-week extension of the truce, which was due to end today, and Moscow had not responded as of early this morning.",
-   "source": "Euronews (with AP)",
-   "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
   },
   {
    "when": "Today, 5:03 a.m.",
