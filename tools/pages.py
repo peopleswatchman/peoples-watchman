@@ -141,7 +141,7 @@ def build():
     for p,d,o,g,t in smap:
         a=''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{U}{q}"/>' for l,q in((('es','en')[1-g],p),(('en','es')[1-g],o))) if o else ''
         x+=f'<url><loc>{U}{p}</loc><lastmod>{d}</lastmod>{a}</url>\n'
-    put('sitemap.xml',x+'</urlset>\n');put('robots.txt',f'User-agent: *\nAllow: /\n\nSitemap: {U}sitemap.xml\n')
+    put('sitemap.xml',x+(f'<url><loc>{U}students/</loc></url>\n' if os.path.exists(R+'students/index.html') else '')+'</urlset>\n');put('robots.txt',f'User-agent: *\nAllow: /\n\nSitemap: {U}sitemap.xml\n')
     from email.utils import format_datetime
     for g in(0,1):
         o=''
