@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-24T17:19:56-06:00",
- "h0": "acf47628",
+ "checked": "2026-12-24T19:14:48-06:00",
+ "h0": "6e727cb2",
  "items": [
   {
    "when": "Hoy, 9:02 a.m.",
@@ -96,19 +96,19 @@
    "when": "Miércoles",
    "place": "texas",
    "status": "Confirmed",
-   "text": "El Departamento de Justicia de Estados Unidos dijo en un documento judicial que examinará si Texas violó la ley federal cuando unas 500,000 solicitudes de registro de votantes no se enviaron a los condados hasta poco antes de la elección de noviembre. También planea pedir la lista completa de votantes del estado.",
-   "source": "Votebeat, via Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
-   "h": "c768f3b"
+   "text": "La oficina del fiscal general de Texas, Ken Paxton, dice que llegó a un acuerdo de $75 millones con Roblox sobre la seguridad infantil. La oficina dice que la plataforma de juegos debe hacer cambios de seguridad y dar a los padres más herramientas para supervisar la actividad de sus hijos.",
+   "source": "Texas Attorney General’s Office",
+   "url": "https://www.texasattorneygeneral.gov/news/releases",
+   "h": "bbbff842"
   },
   {
    "when": "Miércoles",
    "place": "texas",
-   "status": "Developing",
-   "text": "Una interrupción que comenzó el 17 de diciembre afecta algunos mensajes de texto, correos electrónicos y cartas sobre cupones de alimentos y Medicaid en Texas. La agencia estatal de salud dice que los beneficios no se ven afectados.",
-   "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/texas-cybersecurity-attacks-disruptions-health-environment-benefits/",
-   "h": "9380f8e0"
+   "status": "Confirmed",
+   "text": "El Departamento de Justicia de Estados Unidos dijo en un documento judicial que examinará si Texas violó la ley federal cuando unas 500,000 solicitudes de registro de votantes no se enviaron a los condados hasta poco antes de la elección de noviembre. También planea pedir la lista completa de votantes del estado.",
+   "source": "Votebeat, via Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
+   "h": "c768f3b"
   }
  ]
 }

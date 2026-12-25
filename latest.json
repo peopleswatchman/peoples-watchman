@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T17:19:56-06:00",
+ "checked": "2026-12-24T19:14:48-06:00",
  "items": [
   {
    "when": "Today, 9:02 a.m.",
@@ -85,17 +85,17 @@
    "when": "Wednesday",
    "place": "texas",
    "status": "Confirmed",
-   "text": "The U.S. Justice Department said in a court filing that it will look at whether Texas broke federal law when about 500,000 voter registration applications were not sent to counties until shortly before the November election. It also plans to ask for the state’s full voter list.",
-   "source": "Votebeat, via Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/"
+   "text": "Texas Attorney General Ken Paxton’s office says it reached a $75 million settlement with Roblox over child safety. The office says the gaming platform must make safety changes and give parents more tools to oversee their children’s activity.",
+   "source": "Texas Attorney General’s Office",
+   "url": "https://www.texasattorneygeneral.gov/news/releases"
   },
   {
    "when": "Wednesday",
    "place": "texas",
-   "status": "Developing",
-   "text": "An outage that began Dec. 17 affects some texts, emails and mail about food stamps and Medicaid in Texas. The state health agency says benefits are not affected.",
-   "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/texas-cybersecurity-attacks-disruptions-health-environment-benefits/"
+   "status": "Confirmed",
+   "text": "The U.S. Justice Department said in a court filing that it will look at whether Texas broke federal law when about 500,000 voter registration applications were not sent to counties until shortly before the November election. It also plans to ask for the state’s full voter list.",
+   "source": "Votebeat, via Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/"
   }
  ]
 }
