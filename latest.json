@@ -1,13 +1,21 @@
 {
- "checked": "2026-12-24T19:14:48-06:00",
+ "checked": "2026-12-24T21:19:43-06:00",
  "items": [
   {
-   "when": "Today, 9:02 a.m.",
+   "when": "Today",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Pope Leo XIV prayed for peace to spread around the world at Christmas Eve Mass in St. Peter’s Basilica on Thursday.",
+   "source": "Al-Monitor",
+   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world"
+  },
+  {
+   "when": "Today",
    "place": "world",
    "status": "Developing",
-   "text": "India’s shipping minister says two Indian sailors are missing and three are hurt after a projectile hit the tanker Al Tarf off Oman. A British maritime agency separately reported multiple casualties on a tanker off Oman on Thursday, without naming the ship or saying who fired.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+   "text": "A U.S.-brokered Christmas truce between Russia and Ukraine appeared to be holding Thursday, according to a report published by Al-Monitor. Ukraine’s president wants it to continue without a break between the three planned holiday truce periods; the Kremlin says there have been no discussions on an extension. Russia’s defense ministry earlier said Ukraine broke the truce 346 times, a count that is not independently confirmed.",
+   "source": "Al-Monitor; Euromaidan Press",
+   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world"
   },
   {
    "when": "Today, 6:49 a.m.",
@@ -16,6 +24,14 @@
    "text": "FOX 4’s morning forecast calls for another freeze in North Texas tonight. Christmas morning lows are forecast from the mid 20s to low 30s in Dallas-Fort Worth, with low 60s later and stronger south winds raising the fire threat.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas"
+  },
+  {
+   "when": "Today, 9:02 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "India’s shipping minister says two Indian sailors are missing and three are hurt after a projectile hit the tanker Al Tarf off Oman. A British maritime agency separately reported multiple casualties on a tanker off Oman on Thursday, without naming the ship or saying who fired.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
   },
   {
    "when": "Today, 5:00 a.m.",
@@ -32,14 +48,6 @@
    "text": "Yemen’s Houthi rebels say they launched three attacks on Saudi Arabia, including on a refinery in Riyadh. The Associated Press says it could not independently verify the claims.",
    "source": "Associated Press, via WBBM",
    "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
-  },
-  {
-   "when": "Today",
-   "place": "world",
-   "status": "Developing",
-   "text": "A 48-hour Christmas truce between Russia and Ukraine began Wednesday afternoon, Texas time. Russia’s defense ministry says Ukraine broke it 346 times, a count that is not independently confirmed. An official in the Ukrainian city of Kramatorsk says a Russian strike cut power there, but did not say when it hit.",
-   "source": "Euromaidan Press",
-   "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
   },
   {
    "when": "Today",
@@ -69,25 +77,9 @@
    "when": "Wednesday",
    "place": "us",
    "status": "Confirmed",
-   "text": "The Trump administration says the U.S. and China have agreed to extend their trade truce until July 10, 2027. It was set to end Jan. 10. China’s embassy did not immediately answer the Associated Press’s request for comment.",
-   "source": "Associated Press, via CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
-  },
-  {
-   "when": "Wednesday",
-   "place": "us",
-   "status": "Confirmed",
    "text": "A federal judge in Boston paused until Jan. 8 a government plan to deport more than 4,400 Somalis who came legally as refugees but do not have green cards. The judge has not decided if the plan is legal.",
    "source": "Associated Press, via WDIV",
    "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/"
-  },
-  {
-   "when": "Wednesday",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Texas Attorney General Ken Paxton’s office says it reached a $75 million settlement with Roblox over child safety. The office says the gaming platform must make safety changes and give parents more tools to oversee their children’s activity.",
-   "source": "Texas Attorney General’s Office",
-   "url": "https://www.texasattorneygeneral.gov/news/releases"
   },
   {
    "when": "Wednesday",

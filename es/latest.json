@@ -1,15 +1,24 @@
 {
- "checked": "2026-12-24T19:14:48-06:00",
- "h0": "6e727cb2",
+ "checked": "2026-12-24T21:19:43-06:00",
+ "h0": "c24b185f",
  "items": [
   {
-   "when": "Hoy, 9:02 a.m.",
+   "when": "Hoy",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El papa León XIV oró el jueves, en la misa de Nochebuena en la Basílica de San Pedro, para que la paz se extienda por todo el mundo.",
+   "source": "Al-Monitor",
+   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world",
+   "h": "820f3399"
+  },
+  {
+   "when": "Hoy",
    "place": "world",
    "status": "Developing",
-   "text": "El ministro de transporte marítimo de la India dice que dos marineros indios están desaparecidos y tres están heridos después de que un proyectil alcanzó el buque cisterna Al Tarf frente a la costa de Omán. Por separado, una agencia marítima británica informó de varias personas muertas o heridas en un buque cisterna frente a Omán el jueves, sin nombrar el barco ni decir quién disparó.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
-   "h": "f055b0ac"
+   "text": "Una tregua de Navidad entre Rusia y Ucrania, negociada con la mediación de Estados Unidos, parecía mantenerse el jueves, según un reportaje publicado por Al-Monitor. El presidente de Ucrania quiere que continúe sin interrupción entre los tres períodos de tregua previstos para las fiestas; el Kremlin dice que no ha habido conversaciones sobre una extensión. El Ministerio de Defensa de Rusia dijo antes que Ucrania violó la tregua 346 veces, una cifra que no ha sido confirmada de forma independiente.",
+   "source": "Al-Monitor; Euromaidan Press",
+   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world",
+   "h": "b31e3175"
   },
   {
    "when": "Hoy, 6:49 a.m.",
@@ -19,6 +28,15 @@
    "source": "FOX 4",
    "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas",
    "h": "1d94f93d"
+  },
+  {
+   "when": "Hoy, 9:02 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "El ministro de transporte marítimo de la India dice que dos marineros indios están desaparecidos y tres están heridos después de que un proyectil alcanzó el buque cisterna Al Tarf frente a la costa de Omán. Por separado, una agencia marítima británica informó de varias personas muertas o heridas en un buque cisterna frente a Omán el jueves, sin nombrar el barco ni decir quién disparó.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
+   "h": "f055b0ac"
   },
   {
    "when": "Hoy, 5:00 a.m.",
@@ -37,15 +55,6 @@
    "source": "Associated Press, via WBBM",
    "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64",
    "h": "e56e937d"
-  },
-  {
-   "when": "Hoy",
-   "place": "world",
-   "status": "Developing",
-   "text": "Una tregua navideña de 48 horas entre Rusia y Ucrania comenzó el miércoles por la tarde, hora de Texas. El Ministerio de Defensa de Rusia dice que Ucrania la violó 346 veces, una cifra que no está confirmada de forma independiente. Un funcionario de la ciudad ucraniana de Kramatorsk dice que un ataque ruso cortó la electricidad allí, pero no dijo cuándo ocurrió.",
-   "source": "Euromaidan Press",
-   "url": "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/",
-   "h": "9f0969cf"
   },
   {
    "when": "Hoy",
@@ -78,28 +87,10 @@
    "when": "Miércoles",
    "place": "us",
    "status": "Confirmed",
-   "text": "El gobierno de Trump dice que Estados Unidos y China acordaron extender su tregua comercial hasta el 10 de julio de 2027. Estaba previsto que terminara el 10 de enero. La embajada de China no respondió de inmediato a la solicitud de comentarios de Associated Press.",
-   "source": "Associated Press, via CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
-   "h": "96f6e604"
-  },
-  {
-   "when": "Miércoles",
-   "place": "us",
-   "status": "Confirmed",
    "text": "Un juez federal en Boston suspendió hasta el 8 de enero un plan del gobierno para deportar a más de 4,400 somalíes que llegaron legalmente como refugiados pero no tienen la tarjeta de residencia (green card). El juez no ha decidido si el plan es legal.",
    "source": "Associated Press, via WDIV",
    "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
    "h": "b84eace5"
-  },
-  {
-   "when": "Miércoles",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "La oficina del fiscal general de Texas, Ken Paxton, dice que llegó a un acuerdo de $75 millones con Roblox sobre la seguridad infantil. La oficina dice que la plataforma de juegos debe hacer cambios de seguridad y dar a los padres más herramientas para supervisar la actividad de sus hijos.",
-   "source": "Texas Attorney General’s Office",
-   "url": "https://www.texasattorneygeneral.gov/news/releases",
-   "h": "bbbff842"
   },
   {
    "when": "Miércoles",
