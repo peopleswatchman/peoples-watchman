@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-25T09:19:23-06:00",
+ "checked": "2026-12-25T11:16:43-06:00",
  "items": [
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "In his Christmas Day blessing at the Vatican, Pope Leo XIV spoke of people suffering in wars, including those in Gaza, Sudan and Ukraine.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
+  },
   {
    "when": "This morning",
    "place": "us",
@@ -10,20 +18,28 @@
    "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/"
   },
   {
+   "when": "Today, 5:20 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Ukraine and Russia both say their U.S.-arranged 48-hour Christmas truce is mostly holding, though each accuses the other of breaking it. It is due to end about 3 p.m. Central today, and the Kremlin says it has not discussed extending it.",
+   "source": "NBC News, via Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html"
+  },
+  {
+   "when": "Today, 5:03 a.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Parts of Texas had a freezing start to Christmas Day. MySA reports temperatures in the teens in the Panhandle and below 32 degrees in the San Antonio area.",
+   "source": "MySA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/hard-freeze-threatens-texas-cold-110300368.html"
+  },
+  {
    "when": "Thursday, 11:20 p.m.",
    "place": "local",
    "status": "Forecast",
    "text": "The National Weather Service forecasts an elevated fire threat on Christmas Day west of I-35, with gusts up to 35 mph and humidity of 15% to 20%. It expects highs in the low 60s and advises against outdoor burning.",
    "source": "National Weather Service Fort Worth",
    "url": "https://www.weather.gov/fwd/"
-  },
-  {
-   "when": "Thursday",
-   "place": "world",
-   "status": "Developing",
-   "text": "Ukraine and Russia both said Thursday that their U.S.-arranged 48-hour Christmas truce was mostly holding, though each accuses the other of breaking it. It is set to end about 3 p.m. Central today, unless they agree to extend it.",
-   "source": "AFP, via Yahoo News Singapore",
-   "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html"
   },
   {
    "when": "Thursday",
@@ -56,14 +72,6 @@
    "text": "President Trump says he will sign a bill that bars sales of the most advanced AI chips to companies in China. None of the reports we read say he has signed it. China’s foreign ministry promised “countermeasures.”",
    "source": "ABC News, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html"
-  },
-  {
-   "when": "Thursday",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Pope Leo XIV prayed for peace to spread around the world at Christmas Eve Mass in St. Peter’s Basilica on Thursday.",
-   "source": "Al-Monitor",
-   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world"
   },
   {
    "when": "Thursday",

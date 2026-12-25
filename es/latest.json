@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-25T09:19:23-06:00",
- "h0": "aa01ae8a",
+ "checked": "2026-12-25T11:16:43-06:00",
+ "h0": "8e362c82",
  "items": [
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "En su bendición del día de Navidad en el Vaticano, el papa León XIV habló de las personas que sufren en guerras, incluidas las de Gaza, Sudán y Ucrania.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+   "h": "93d0201c"
+  },
   {
    "when": "Esta mañana",
    "place": "us",
@@ -12,6 +21,24 @@
    "h": "7ebfecc9"
   },
   {
+   "when": "Hoy, 5:20 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Ucrania y Rusia dicen que su tregua navideña de 48 horas, organizada por Estados Unidos, se está respetando en su mayor parte, aunque cada una acusa a la otra de violarla. Está previsto que termine hoy alrededor de las 3 p.m., hora del Centro, y el Kremlin dice que no ha hablado de extenderla.",
+   "source": "NBC News, via Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html",
+   "h": "9af957d3"
+  },
+  {
+   "when": "Hoy, 5:03 a.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Partes de Texas tuvieron un comienzo helado del día de Navidad. MySA informa de temperaturas de más de 10 y menos de 20 grados Fahrenheit en el Panhandle y por debajo de 32 grados en la zona de San Antonio.",
+   "source": "MySA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/hard-freeze-threatens-texas-cold-110300368.html",
+   "h": "2a1bceac"
+  },
+  {
    "when": "Jueves, 11:20 p.m.",
    "place": "local",
    "status": "Forecast",
@@ -19,15 +46,6 @@
    "source": "National Weather Service Fort Worth",
    "url": "https://www.weather.gov/fwd/",
    "h": "98838b54"
-  },
-  {
-   "when": "Jueves",
-   "place": "world",
-   "status": "Developing",
-   "text": "Ucrania y Rusia dijeron el jueves que su tregua de Navidad de 48 horas, organizada por Estados Unidos, se estaba cumpliendo en su mayor parte, aunque cada una acusa a la otra de romperla. Se espera que termine hoy cerca de las 3 p.m., hora del Centro, a menos que acuerden extenderla.",
-   "source": "AFP, via Yahoo News Singapore",
-   "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
-   "h": "3882a39c"
   },
   {
    "when": "Jueves",
@@ -64,15 +82,6 @@
    "source": "ABC News, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
    "h": "854d007d"
-  },
-  {
-   "when": "Jueves",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "El papa León XIV oró el jueves, en la misa de Nochebuena en la Basílica de San Pedro, para que la paz se extienda por todo el mundo.",
-   "source": "Al-Monitor",
-   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world",
-   "h": "d2fc0aae"
   },
   {
    "when": "Jueves",
