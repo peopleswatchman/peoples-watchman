@@ -1,6 +1,6 @@
 {
- "updated": "December 23, 2026",
- "h0": "8bd1d557",
+ "updated": "December 24, 2026",
+ "h0": "20164458",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -8,7 +8,7 @@
    "side": "Tendencia de derecha",
    "who": "Un youtuber que llega a un lugar con una cámara y hace preguntas. Su video de 2025 sobre guarderías de Minnesota llamó la atención en todo el país. Inspectores del estado visitaron nueve de ellas y encontraron niños en ocho. En mayo, el dueño de una fue acusado de fraude.",
    "channel": "https://www.youtube.com/@NickShirley",
-   "title": "Inside Canada’s Deadly Billion Dollar Addiction Industry",
+   "title": "Inside Canada’s Billion Dollar Government Funded Downfall",
    "kind": "Video, 37 minutes",
    "date": "Dec. 18, 2026",
    "u": "https://www.youtube.com/watch?v=1-XqAypPQVw",
@@ -243,7 +243,7 @@
      ]
     }
    ],
-   "h": "1c2c101f"
+   "h": "36545149"
   },
   {
    "id": "rep-ken-klippenstein",
@@ -279,7 +279,34 @@
      "url": "https://www.kenklippenstein.com/p/leak-trumps-secret-army-mobilizes"
     }
    ],
-   "h": "d39ca9b5"
+   "more": [
+    {
+     "t": "Why I Disappeared",
+     "d": "Dec. 24",
+     "u": "https://www.kenklippenstein.com/p/why-i-disappeared-e50"
+    },
+    {
+     "t": "J.D. Vance Warns Top CEOs of Anti-Corporate Uprising",
+     "d": "Dec. 16",
+     "u": "https://www.kenklippenstein.com/p/jd-vance-warns-top-ceos-of-anti-corporate"
+    },
+    {
+     "t": "Space Force Shakedown",
+     "d": "Dec. 11",
+     "u": "https://www.kenklippenstein.com/p/space-force-shakedown"
+    },
+    {
+     "t": "Apocalypse Now, Now, Now",
+     "d": "Dec. 9",
+     "u": "https://www.kenklippenstein.com/p/apocalypse-now-now-now"
+    },
+    {
+     "t": "Deflocked",
+     "d": "Dec. 7",
+     "u": "https://www.kenklippenstein.com/p/deflocked"
+    }
+   ],
+   "h": "50753a62"
   },
   {
    "id": "rep-isaac-saul",
@@ -322,6 +349,16 @@
    ],
    "more": [
     {
+     "t": "Howard Lutnick testifies before Congress.",
+     "d": "Dec. 22",
+     "u": "https://www.readtangle.com/howard-lutnick-testifies-senate/"
+    },
+    {
+     "t": "Corporate America’s secret plan to make you pay more",
+     "d": "Dec. 22",
+     "u": "https://www.readtangle.com/corporate-americas-secret-plan-to-make-you-pay-more/"
+    },
+    {
      "t": "Look at what you’ve built.",
      "d": "Dec. 22",
      "u": "https://www.readtangle.com/look-at-what-youve-built/"
@@ -335,19 +372,9 @@
      "t": "The best and worst takes of 2026.",
      "d": "Dec. 18",
      "u": "https://www.readtangle.com/best-and-worst-takes-of-2026/"
-    },
-    {
-     "t": "Benjamin Netanyahu shows his true colors (again).",
-     "d": "Dec. 16",
-     "u": "https://www.readtangle.com/benjamin-netanyahu-israel-gadi-eisenkot/"
-    },
-    {
-     "t": "Federal hemp restrictions go into effect.",
-     "d": "Dec. 16",
-     "u": "https://www.readtangle.com/federal-hemp-restrictions-go-into-effect/"
     }
    ],
-   "h": "36b1e0a5"
+   "h": "5e5ede0d"
   },
   {
    "id": "rep-nate-friedman",
