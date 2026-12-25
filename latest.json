@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-25T13:18:32-06:00",
+ "checked": "2026-12-25T15:19:41-06:00",
  "items": [
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Claim only",
+   "text": "A Houthi-run TV channel said a Saudi air strike on a ship at Yemen’s Ras Isa fuel port killed two people and wounded 10; we found no independent confirmation of the casualties or of who carried it out. Saudi authorities did not immediately respond to a request for comment, Reuters reported.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+  },
   {
    "when": "This morning",
    "place": "world",
@@ -18,12 +26,12 @@
    "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/"
   },
   {
-   "when": "Today, 5:20 a.m.",
+   "when": "This morning",
    "place": "world",
    "status": "Developing",
-   "text": "Ukraine and Russia both say their U.S.-arranged 48-hour Christmas truce is mostly holding, though each accuses the other of breaking it. It is due to end about 3 p.m. Central today, and the Kremlin says it has not discussed extending it.",
-   "source": "NBC News, via Yahoo News",
-   "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html"
+   "text": "Ukrainian police said Russian attacks on Christmas Eve killed two people in the Donetsk region during a U.S.-arranged 48-hour truce, which each side accuses the other of breaking. Ukraine asked for a two-week extension of the truce, which was due to end today, and Moscow had not responded as of early this morning.",
+   "source": "Euronews (with AP)",
+   "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
   },
   {
    "when": "Today, 5:03 a.m.",
@@ -80,22 +88,6 @@
    "text": "Floods in Kinshasa, the capital of Congo, have killed at least 115 people since Monday, a government health report says. Officials say 12 people are missing.",
    "source": "Associated Press, via CP24",
    "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/"
-  },
-  {
-   "when": "Thursday",
-   "place": "world",
-   "status": "Developing",
-   "text": "Indian officials say two Indian sailors are missing and three are hurt after a projectile hit the oil tanker Al Tarf off Oman on Thursday. Who fired has not been proved.",
-   "source": "Arab News",
-   "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
-  },
-  {
-   "when": "Thursday",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "American Gateways of Austin and two other groups sued Wednesday over a Justice Department memo that cuts some immigration court deadlines to 10 days. The groups say lawyers cannot prepare a case that fast; the memo says the change will shrink the backlog.",
-   "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/"
   }
  ]
 }
