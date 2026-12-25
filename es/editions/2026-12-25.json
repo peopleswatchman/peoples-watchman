@@ -9,7 +9,7 @@
    "topic": "War & conflict",
    "lead": true,
    "headline": "Tanto Ucrania como Rusia dicen que la tregua de Navidad se mantiene en su mayor parte",
-   "summary": "Cada lado sigue acusando al otro de romperla. La pausa termina esta noche a menos que acuerden extenderla.",
+   "summary": "Cada lado sigue acusando al otro de romperla. Se espera que la pausa termine hoy cerca de las 3 p.m., hora del Centro, a menos que acuerden extenderla.",
    "photo": {
     "file": "photos/kyiv-lavra.jpg",
     "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
@@ -36,8 +36,14 @@
     }
    ],
    "bottom": "Ambos presidentes dicen que la tregua se cumple en su mayor parte. Es una buena noticia, pero es una pausa y no la paz. AFP informa que las conversaciones de paz están estancadas porque Rusia sigue exigiendo territorio y cambios políticos que Ucrania no ha aceptado.",
-   "note": "Actualización: La edición del jueves informó sobre el inicio de la tregua y la afirmación de Rusia de que hubo 346 violaciones.",
+   "note": "Actualización: la edición del jueves informó del inicio de la tregua y de la afirmación de Rusia de que hubo 346 violaciones. Corregido el viernes por la mañana: esta noticia decía que la pausa termina “esta noche”. The Defense Post informa que está previsto que termine a las 11:01 p.m. en Kiev, es decir, cerca de las 3 p.m., hora del Centro.",
    "sources": [
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/",
+     "lean": "center",
+     "read": true
+    },
     {
      "name": "AFP, via Yahoo News Singapore",
      "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
@@ -53,7 +59,7 @@
    ],
    "left": "",
    "right": "",
-   "h": "ca0937eb"
+   "h": "634fffd4"
   },
   {
    "id": "irving-police-shooting-christmas-eve",
@@ -174,7 +180,7 @@
      "why": "Un estudio de aves encontró que los chorlitos silbadores disminuyeron 54% allí de 2018 a 2021, mientras crecía la actividad de SpaceX. Uno de sus autores dice que es difícil probar que SpaceX fue la causa directa."
     }
    ],
-   "bottom": "SpaceX dice que quiere el terreno por seguridad y que el parque no tiene senderos ni zonas para acampar. The Nature Conservancy, que entregó el terreno al estado en 1994, quiere que se detenga la venta hasta que se estudien otras opciones. La gobernadora electa Gina Hinojosa asume el cargo el 19 de enero. Se opone a la venta y le pidió al departamento que no actuara durante su transición. SpaceX no respondió a la solicitud de entrevista del Tribune.",
+   "bottom": "SpaceX dice que quiere el terreno por seguridad, y que el parque no tiene senderos ni lugares para acampar. The Nature Conservancy, que transfirió el terreno al estado en 1994, quiere que la venta se detenga hasta que se estudien otras opciones. La gobernadora electa Gina Hinojosa asume el cargo el 19 de enero. Ella se opone a la venta y pidió al departamento que no actúe durante su transición. SpaceX no respondió a la solicitud de entrevista del Tribune.",
    "sources": [
     {
      "name": "Texas Tribune",
@@ -185,7 +191,7 @@
    ],
    "left": "",
    "right": "",
-   "h": "f1d21eab"
+   "h": "7866ab86"
   },
   {
    "id": "cuba-military-options",
@@ -334,7 +340,7 @@
     "Más tarde el jueves dijo que le acababan de entregar el proyecto y que lo leería esa noche. Ninguno de los reportes que leímos dice que lo haya firmado.",
     "También dijo que muchos de los detalles “dependen del presidente”.",
     "La Cámara de Representantes y el Senado lo aprobaron sin ningún voto en contra.",
-    "El proyecto prohíbe vender los chips de IA más avanzados a empresas en China. Algunos chips más antiguos se podrían vender después de avisar al Congreso con 15 días de anticipación.",
+    "El proyecto de ley prohíbe vender los chips de IA más avanzados a empresas en China. Algunos chips más antiguos todavía podrían venderse, pero solo con una licencia del gobierno y después de que el Congreso reciba un aviso de 15 días.",
     "El Ministerio de Relaciones Exteriores de China dijo que el proyecto va en contra de lo que habían acordado los líderes de los dos países. Prometió fuertes “contramedidas”."
    ],
    "claims": [
@@ -345,7 +351,7 @@
     }
    ],
    "bottom": "Ambos partidos en el Congreso apoyaron este proyecto. El proyecto busca evitar que los chips de IA más avanzados lleguen a China. Trump advirtió que podría iniciar una guerra comercial y perjudicar las acciones de las empresas de chips. Lo que hay que observar ahora es la firma y qué tan estrictamente aplica el proyecto.",
-   "note": "Actualización: La edición del miércoles informó que el presidente no quería decir si lo firmaría. Ahora dice que sí lo hará.",
+   "note": "Actualización: la edición del miércoles decía que el presidente no quiso decir si lo firmaría. Ahora dice que sí. Corregido el viernes por la mañana para agregar que los chips más antiguos también necesitan una licencia del gobierno.",
    "links": [
     {
      "t": "El proyecto de los chips en palabras sencillas",
@@ -353,6 +359,12 @@
     }
    ],
    "sources": [
+    {
+     "name": "Squire Patton Boggs, law firm",
+     "url": "https://www.squirepattonboggs.com/media/p1op1143/congress-passes-legislation-restricting-china.pdf",
+     "lean": "center",
+     "read": true
+    },
     {
      "name": "ABC News, via Yahoo News",
      "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
@@ -374,7 +386,7 @@
    ],
    "left": "",
    "right": "",
-   "h": "552f6527"
+   "h": "4ad1195d"
   },
   {
    "id": "kinshasa-floods",

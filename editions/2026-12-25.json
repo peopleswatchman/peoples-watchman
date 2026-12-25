@@ -8,7 +8,7 @@
    "topic": "War & conflict",
    "lead": true,
    "headline": "Ukraine and Russia both say the Christmas truce is mostly holding",
-   "summary": "Each side still accuses the other of breaking it. The pause ends tonight unless they agree to extend it.",
+   "summary": "Each side still accuses the other of breaking it. The pause is set to end about 3 p.m. Central today, unless they agree to extend it.",
    "photo": {
     "file": "photos/kyiv-lavra.jpg",
     "alt": "White church with green and gold domes in Kyiv",
@@ -35,8 +35,9 @@
     }
    ],
    "bottom": "Both presidents say the truce is mostly being followed. That is good news, but it is a pause and not peace. AFP reports peace talks are stuck because Russia still demands land and political changes that Ukraine has not accepted.",
-   "note": "Update: Thursday’s edition reported the start of the truce and Russia’s claim of 346 violations.",
+   "note": "Update: Thursday’s edition reported the start of the truce and Russia’s claim of 346 violations. Corrected Friday morning: this story said the pause ends “tonight.” The Defense Post reports it is set to end at 11:01 p.m. in Kyiv, which is about 3 p.m. Central.",
    "sources": [
+    {"name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/", "lean": "center", "read": true},
     {
      "name": "AFP, via Yahoo News Singapore",
      "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
@@ -170,7 +171,7 @@
      "why": "A bird study found piping plovers fell 54% there from 2018 to 2021, as SpaceX activity grew. One of its authors says it is hard to prove SpaceX was the direct cause."
     }
    ],
-   "bottom": "SpaceX says it wants the land for security, and that the park has no trails or campsites. The Nature Conservancy, which gave the land to the state in 1994, wants the sale paused until other choices are studied. Gov.-elect Gina Hinojosa takes office Jan. 19. She opposes the sale and asked the department not to act during her transition. SpaceX did not answer the Tribune’s interview request.",
+   "bottom": "SpaceX says it wants the land for security, and that the park has no trails or campsites. The Nature Conservancy, which transferred the land to the state in 1994, wants the sale paused until other choices are studied. Gov.-elect Gina Hinojosa takes office Jan. 19. She opposes the sale and asked the department not to act during her transition. SpaceX did not answer the Tribune’s interview request.",
    "sources": [
     {
      "name": "Texas Tribune",
@@ -326,7 +327,7 @@
     "Later Thursday he said the bill had just been delivered to him and he would read it that night. None of the reports we read say he has signed it.",
     "He also said many of the details are “up to the president.”",
     "The House and Senate both passed it with no one voting against it.",
-    "The bill bars sales of the most advanced AI chips to companies in China. Some older chips could be sold after Congress gets 15 days’ notice.",
+    "The bill bars sales of the most advanced AI chips to companies in China. Some older chips could still be sold, but only with a government license and after Congress gets 15 days’ notice.",
     "China’s foreign ministry said the bill goes against what the two countries’ leaders had agreed on. It promised strong “countermeasures.”"
    ],
    "claims": [
@@ -337,7 +338,7 @@
     }
    ],
    "bottom": "Both parties in Congress backed this bill. The bill is meant to keep the most advanced AI chips from reaching China. Trump warned it could start a trade war and hurt chip company stocks. What to watch next is the signing, and how strictly he carries out the bill.",
-   "note": "Update: Wednesday’s edition said the president would not say if he would sign it. Now he says he will.",
+   "note": "Update: Wednesday’s edition said the president would not say if he would sign it. Now he says he will. Corrected Friday morning to add that older chips also need a government license.",
    "links": [
     {
      "t": "The chip bill in plain words",
@@ -345,6 +346,11 @@
     }
    ],
    "sources": [
+    {"name": "Squire Patton Boggs, law firm",
+     "url": "https://www.squirepattonboggs.com/media/p1op1143/congress-passes-legislation-restricting-china.pdf",
+     "lean": "center",
+     "read": true
+    },
     {
      "name": "ABC News, via Yahoo News",
      "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",

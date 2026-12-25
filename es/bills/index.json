@@ -1407,14 +1407,20 @@
    "short": "Pondría en la ley límites estrictos a la venta de los chips de computadora estadounidenses más potentes a China y a algunos otros países.",
    "does": [
     "Los chips de IA más avanzados no se podrían vender a empresas en China.",
-    "Algunos chips menos avanzados se podrían vender avisando al Congreso con 15 días.",
-    "Las multas por romper las reglas subirían hasta $1.2 millones, o cuatro veces el precio al que se vendieron los chips."
+    "Algunos chips menos avanzados podrían venderse, pero solo con una licencia del gobierno y después de que el Congreso reciba un aviso de 15 días.",
+    "La multa civil máxima por cada violación subiría a $1.2 millones o cuatro veces el valor de la venta, lo que sea mayor."
    ],
    "who": "Fabricantes de chips como Nvidia, y empresas que usan chips de IA.",
    "now": "Hoy el gobierno fija estos límites y puede cambiarlos sin el Congreso.",
    "yes": "Quienes lo apoyan dicen que mantiene tecnología potente lejos del ejército de China.",
    "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
    "sources": [
+    {
+     "name": "Squire Patton Boggs, law firm",
+     "url": "https://www.squirepattonboggs.com/media/p1op1143/congress-passes-legislation-restricting-china.pdf",
+     "lean": "center",
+     "read": true
+    },
     {
      "name": "ABC News, via Yahoo News",
      "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
@@ -1465,14 +1471,14 @@
     "what": "Pondría en la ley límites estrictos a la venta de los chips de computadora estadounidenses más potentes a China y a algunos otros países.",
     "points": [
      "Los chips de IA más avanzados no se podrían vender a empresas en China.",
-     "Algunos chips menos avanzados se podrían vender avisando al Congreso con 15 días.",
-     "Las multas por romper las reglas subirían hasta $1.2 millones, o cuatro veces el precio al que se vendieron los chips."
+     "Algunos chips menos avanzados podrían venderse, pero solo con una licencia del gobierno y después de que el Congreso reciba un aviso de 15 días.",
+     "La multa civil máxima por cada violación subiría a $1.2 millones o cuatro veces el valor de la venta, lo que sea mayor."
     ],
     "yes": "Quienes lo apoyan dicen que mantiene tecnología potente lejos del ejército de China.",
     "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
     "vote": "No. El Congreso ya votó que sí."
    },
-   "h": "e0691e1"
+   "h": "a015670c"
   },
   {
    "id": "us-funding",
@@ -1821,7 +1827,7 @@
    "by": "",
    "eff": "",
    "stage": 2,
-   "status": "Bloqueado en el Senado. Pasa al nuevo Congreso.",
+   "status": "Bloqueado en el Senado. El nuevo Congreso necesitaría un nuevo proyecto de ley.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
@@ -1844,7 +1850,7 @@
     "no": "Muchos demócratas votaron en contra porque querían límites a la guerra con Irán.",
     "vote": "No, pero un nuevo Congreso empieza el 3 de enero. Puede decirles a su representante y a sus senadores federales lo que piensa."
    },
-   "h": "bb5b477f"
+   "h": "6e30d90c"
   },
   {
    "id": "us-save-act",

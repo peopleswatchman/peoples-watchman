@@ -32,8 +32,8 @@
    "date": "2026-12-16",
    "headline": "El gobierno detiene la ayuda por desastres a Minnesota",
    "sum": "FEMA, la agencia federal de desastres, le dijo a su personal a mediados de diciembre que detuviera toda la ayuda y los fondos al estado.",
-   "left": "Minnesota Public Radio empezó con líderes del estado que lo llamaron equivocado y peligroso. Señaló que un pueblo inundado sigue esperando ayuda.",
-   "right": "The Daily Signal puso “Fraude desenfrenado” en su titular. Empezó con los casos de fraude del estado y luego dio la respuesta del gobernador Tim Walz.",
+   "left": "Minnesota Public Radio empezó con la suspensión y las fuertes críticas de los líderes estatales. Señaló que New Richland, un pueblo que se inundó, está apelando después de que FEMA negó ayuda para sus residentes.",
+   "right": "The Daily Signal puso “Rampant Fraud” (fraude desenfrenado) en su titular. Empezó con la suspensión y los reportes de fraude en el estado, y luego dio la respuesta del gobernador Tim Walz.",
    "mid": "El fraude en los programas de salud y comida de Minnesota es real, con decenas de condenados. Pero la Associated Press y FOX 9 no encontraron ninguna acusación pública de fraude en su ayuda por desastres.",
    "link": "",
    "sources": [
@@ -54,7 +54,7 @@
      "https://www.cbsnews.com/minnesota/news/fema-suspends-minnesota-disaster-aid-trump-administration/"
     ]
    ],
-   "h": "cc2ddaf3"
+   "h": "19508f70"
   },
   {
    "id": "side-farm",

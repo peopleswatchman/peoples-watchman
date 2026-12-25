@@ -1370,14 +1370,19 @@
    "short": "It would write into law strict limits on selling the most powerful American computer chips to China and some other countries.",
    "does": [
     "The most advanced AI chips could not be sold to companies in China.",
-    "Some less advanced chips could be sold after Congress gets 15 days’ notice.",
-    "Fines for breaking the rules would go up to as much as $1.2 million, or four times what the chips sold for."
+    "Some less advanced chips could be sold, but only with a government license and after Congress gets 15 days’ notice.",
+    "The top civil fine for each violation would go up to $1.2 million or four times the value of the sale, whichever is more."
    ],
    "who": "Chip makers such as Nvidia, and companies that use AI chips.",
    "now": "The administration sets these limits now and can change them without Congress.",
    "yes": "Supporters say it keeps powerful technology away from China’s military.",
    "no": "Chip makers have fought limits like these, saying they cost American companies sales.",
    "sources": [
+    {"name": "Squire Patton Boggs, law firm",
+     "url": "https://www.squirepattonboggs.com/media/p1op1143/congress-passes-legislation-restricting-china.pdf",
+     "lean": "center",
+     "read": true
+    },
     {
      "name": "ABC News, via Yahoo News",
      "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
@@ -1428,8 +1433,8 @@
     "what": "It would write into law strict limits on selling the most powerful American computer chips to China and some other countries.",
     "points": [
      "The most advanced AI chips could not be sold to companies in China.",
-     "Some less advanced chips could be sold after Congress gets 15 days’ notice.",
-     "Fines for breaking the rules would go up to as much as $1.2 million, or four times what the chips sold for."
+     "Some less advanced chips could be sold, but only with a government license and after Congress gets 15 days’ notice.",
+     "The top civil fine for each violation would go up to $1.2 million or four times the value of the sale, whichever is more."
     ],
     "yes": "Supporters say it keeps powerful technology away from China’s military.",
     "no": "Chip makers have fought limits like these, saying they cost American companies sales.",
@@ -1778,7 +1783,7 @@
    "by": "",
    "eff": "",
    "stage": 2,
-   "status": "Blocked in the Senate. It moves to the new Congress.",
+   "status": "Blocked in the Senate. The new Congress would need a new bill.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
