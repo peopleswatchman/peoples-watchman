@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-25T07:19:27-06:00",
+ "checked": "2026-12-25T09:19:23-06:00",
  "items": [
+  {
+   "when": "This morning",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "The White House on Thursday released a Christmas message from President Trump that thanks U.S. troops serving overseas.",
+   "source": "Clarksville Online",
+   "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/"
+  },
   {
    "when": "Thursday, 11:20 p.m.",
    "place": "local",
@@ -80,14 +88,6 @@
    "text": "American Gateways of Austin and two other groups sued Wednesday over a Justice Department memo that cuts some immigration court deadlines to 10 days. The groups say lawyers cannot prepare a case that fast; the memo says the change will shrink the backlog.",
    "source": "Texas Tribune",
    "url": "https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/"
-  },
-  {
-   "when": "Thursday, 2:34 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "U.S. prices were 3.8% higher in November than a year earlier, by a government measure called the PCE price index. That is slightly below October’s revised 3.9%.",
-   "source": "Zacks, via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
   }
  ]
 }

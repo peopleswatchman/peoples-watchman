@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-25T07:19:27-06:00",
- "h0": "475c960c",
+ "checked": "2026-12-25T09:19:23-06:00",
+ "h0": "aa01ae8a",
  "items": [
+  {
+   "when": "Esta mañana",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "La Casa Blanca publicó el jueves un mensaje de Navidad del presidente Trump en el que agradece a las tropas de Estados Unidos que prestan servicio en el extranjero.",
+   "source": "Clarksville Online",
+   "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/",
+   "h": "7ebfecc9"
+  },
   {
    "when": "Jueves, 11:20 p.m.",
    "place": "local",
@@ -91,15 +100,6 @@
    "source": "Texas Tribune",
    "url": "https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/",
    "h": "4412a1a"
-  },
-  {
-   "when": "Jueves, 2:34 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Los precios en Estados Unidos fueron un 3.8% más altos en noviembre que un año antes, según una medida del gobierno llamada índice de precios PCE. Eso está un poco por debajo del 3.9% revisado de octubre.",
-   "source": "Zacks, via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html",
-   "h": "78659710"
   }
  ]
 }
