@@ -1,5 +1,5 @@
 {
- "updated": "December 24, 2026",
+ "updated": "December 25, 2026",
  "dates": [
   [
    "Jan. 12",
@@ -344,6 +344,12 @@
    "no": "Opponents say Sharia has no force in Texas courts now, and that these plans single out one faith.",
    "sources": [
     {
+     "name": "Fox News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/gop-push-keep-sharia-law-160058931.html",
+     "lean": "right",
+     "read": true
+    },
+    {
      "name": "Texas Tribune, via Denton Record-Chronicle",
      "url": "https://dentonrc.com/news/state/dan-patrick-lists-property-tax-cuts-preventing-sharia-law-among-priorities-for-2027-session/article_d96b0c57-7f5e-45f2-a34b-c4548ee1b083.html",
      "lean": "center",
@@ -393,7 +399,7 @@
      "why": "No law does that by name. People often point to a 2017 law about foreign laws in family court, or the 2025 housing law. Neither one names Sharia."
     }
    ],
-   "note": "Checked Dec. 23, 2026. Lawmakers can file bills until March 12, 2027, so this can change.",
+   "note": "Checked Dec. 25, 2026. U.S. Rep. Keith Self, a Texas Republican, told Fox News he is working with state Rep. Brent Money, a Republican, on anti-Sharia legislation. The report names no bill and gives no bill number. Lawmakers can file bills until March 12, 2027, so this can change.",
    "vote": "Not yet. If a bill is filed, it will be listed here.",
    "track": [
     {
@@ -1373,6 +1379,12 @@
    "no": "Chip makers have fought limits like these, saying they cost American companies sales.",
    "sources": [
     {
+     "name": "ABC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
+     "lean": "center",
+     "read": true
+    },
+    {
      "name": "ABC News",
      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
      "lean": "center",
@@ -1404,7 +1416,7 @@
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "ABC News reports the president would not say on Dec. 22 if he will sign it. He said it could push chip company stocks down.",
+   "note": "ABC News reports the president said on Dec. 24 that the bill had just reached him and that he will sign it. He also said many details are up to him.",
    "vote": "No. Congress has voted. The House vote was 331–0, and no senator objected.",
    "track": [
     {

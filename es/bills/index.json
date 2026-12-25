@@ -1,5 +1,5 @@
 {
- "updated": "December 24, 2026",
+ "updated": "December 25, 2026",
  "dates": [
   [
    "12 de enero",
@@ -30,7 +30,7 @@
    "Se acaba el dinero del gobierno"
   ]
  ],
- "h0": "1485c45e",
+ "h0": "dcb026df",
  "bills": [
   {
    "id": "bill-under-21-rifles",
@@ -365,6 +365,12 @@
    "no": "Quienes se oponen dicen que la sharía no tiene fuerza hoy en los tribunales de Texas, y que estos planes señalan a una sola religión.",
    "sources": [
     {
+     "name": "Fox News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/gop-push-keep-sharia-law-160058931.html",
+     "lean": "right",
+     "read": true
+    },
+    {
      "name": "Texas Tribune, via Denton Record-Chronicle",
      "url": "https://dentonrc.com/news/state/dan-patrick-lists-property-tax-cuts-preventing-sharia-law-among-priorities-for-2027-session/article_d96b0c57-7f5e-45f2-a34b-c4548ee1b083.html",
      "lean": "center",
@@ -414,7 +420,7 @@
      "why": "Ninguna ley hace eso por nombre. La gente suele mencionar una ley de 2017 sobre leyes extranjeras en casos de familia, o la ley de vivienda de 2025. Ninguna nombra la sharía."
     }
    ],
-   "note": "Revisado el 23 de diciembre de 2026. Los legisladores pueden presentar proyectos hasta el 12 de marzo de 2027, así que esto puede cambiar.",
+   "note": "Revisado el 25 de diciembre de 2026. El representante federal Keith Self, republicano de Texas, le dijo a Fox News que trabaja con el representante estatal Brent Money, republicano, en legislación contra la sharía. El reporte no nombra ningún proyecto ni da un número de proyecto. Los legisladores pueden presentar proyectos hasta el 12 de marzo de 2027, así que esto puede cambiar.",
    "vote": "Todavía no. Si se presenta un proyecto, aparecerá aquí.",
    "track": [
     {
@@ -433,7 +439,7 @@
     "no": "La ley de Texas ya va primero, y esto señala a una sola religión.",
     "vote": "Ahora no. No encontramos ningún proyecto para votar."
    },
-   "h": "8e7de920"
+   "h": "40b43062"
   },
   {
    "id": "bill-halal-meals",
@@ -1410,6 +1416,12 @@
    "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
    "sources": [
     {
+     "name": "ABC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
+     "lean": "center",
+     "read": true
+    },
+    {
      "name": "ABC News",
      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
      "lean": "center",
@@ -1441,7 +1453,7 @@
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "ABC News informa que el presidente no quiso decir el 22 de diciembre si lo firmará. Dijo que podría hacer bajar las acciones de las empresas de chips.",
+   "note": "ABC News informa que el presidente dijo el 24 de diciembre que el proyecto de ley acababa de llegarle y que lo firmará. También dijo que muchos detalles dependen de él.",
    "vote": "No. El Congreso ya votó. El voto de la Cámara fue 331–0, y ningún senador se opuso.",
    "track": [
     {
@@ -1460,7 +1472,7 @@
     "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
     "vote": "No. El Congreso ya votó que sí."
    },
-   "h": "c1f6022d"
+   "h": "e0691e1"
   },
   {
    "id": "us-funding",

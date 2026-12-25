@@ -1,0 +1,481 @@
+{
+ "date": "2026-12-25",
+ "updated": "5:57 a.m. Central",
+ "h0": "67c59dc9",
+ "stories": [
+  {
+   "id": "ukraine-truce-christmas-day",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Tanto Ucrania como Rusia dicen que la tregua de Navidad se mantiene en su mayor parte",
+   "summary": "Cada lado sigue acusando al otro de romperla. La pausa termina esta noche a menos que acuerden extenderla.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo antigua del monasterio Pechersk Lavra en Kyiv: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El presidente de Ucrania, Volodymyr Zelensky, dijo el jueves que había calma en la mayor parte del frente. Dijo que desde el comienzo del día no se habían registrado misiles rusos, grandes ataques con drones ni bombas lanzadas desde aviones. También dijo que Rusia seguía rompiendo la tregua en algunos lugares.",
+    "El presidente de Rusia, Vladimir Putin, dijo que ambos lados estaban cumpliendo la tregua. Dijo que algunas violaciones no eran graves.",
+    "Estados Unidos gestionó la pausa de 48 horas. Es la primera de tres. Las otras son para el Año Nuevo y la Navidad ortodoxa en enero.",
+    "Los líderes de Gran Bretaña, Francia, Alemania, Italia, Polonia y la Unión Europea quieren que la pausa siga sin interrupción. Rusia no ha aceptado. Putin dijo que él y el presidente Trump habían acordado tres treguas separadas.",
+    "Radio Free Europe/Radio Liberty informa que funcionarios locales dijeron que dos personas murieron y seis resultaron heridas el jueves en la región ucraniana de Donetsk.",
+    "Funcionarios de la ciudad de Kyiv dicen que más de 2,000 edificios residenciales pasaron la Navidad sin calefacción por ataques anteriores con misiles rusos. Las reparaciones tardarán al menos cinco días."
+   ],
+   "claims": [
+    {
+     "claim": "Ucrania rompió la tregua 3,556 veces",
+     "verdict": "Not proven yet",
+     "why": "Esta es la cifra del Ministerio de Defensa de Rusia. Una cifra rusa anterior era de 346. Radio Free Europe/Radio Liberty dice que el número no se pudo comprobar de forma independiente."
+    },
+    {
+     "claim": "Rusia rompió la tregua más de 100 veces",
+     "verdict": "Not proven yet",
+     "why": "Esta es la cifra del ejército ucraniano. AFP tampoco menciona ninguna comprobación independiente de ella."
+    }
+   ],
+   "bottom": "Ambos presidentes dicen que la tregua se cumple en su mayor parte. Es una buena noticia, pero es una pausa y no la paz. AFP informa que las conversaciones de paz están estancadas porque Rusia sigue exigiendo territorio y cambios políticos que Ucrania no ha aceptado.",
+   "note": "Actualización: La edición del jueves informó sobre el inicio de la tregua y la afirmación de Rusia de que hubo 346 violaciones.",
+   "sources": [
+    {
+     "name": "AFP, via Yahoo News Singapore",
+     "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Radio Free Europe/Radio Liberty",
+     "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": "",
+   "h": "ca0937eb"
+  },
+  {
+   "id": "irving-police-shooting-christmas-eve",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "La policía de Irving mata a tiros a un hombre durante una llamada por salud mental; dice que tenía un cuchillo",
+   "summary": "Ocurrió en Nochebuena. Dos agencias revisarán lo que hicieron los agentes.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Crime",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "La policía de Irving dice que los agentes fueron a la cuadra 4500 de North O’Connor Road alrededor de las 3:05 p.m. del jueves. La llamada era por un disturbio relacionado con un problema de salud mental.",
+    "Un agente de la Unidad de Respuesta a Crisis del departamento fue con los agentes de patrulla.",
+    "La policía dice que un hombre dentro de una casa tenía un cuchillo, no lo soltó cuando se lo ordenaron y siguió avanzando hacia los agentes.",
+    "La policía dice que un agente usó primero un arma “menos letal”, que está hecha para detener a una persona sin matarla. Dice que no lo detuvo y que los agentes dispararon entonces sus armas de fuego.",
+    "El hombre murió en un hospital. No se ha dado a conocer su nombre."
+   ],
+   "bottom": "Hasta ahora, esta versión viene solo de la policía. Los reportes de NBC 5 y CBS Texas no mencionan video de cámaras corporales ni dicen cuántos agentes dispararon. La policía de Irving investigará, y también lo hará la Unidad de Integridad Pública del Condado de Dallas, que es independiente del departamento de Irving.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/irving-police-fatal-shooting-mental-health-call-christmas-eve-2026/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "h": "7b03a14"
+  },
+  {
+   "id": "pentagon-ice-flights-memo",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "El Pentágono aprueba vuelos militares para ICE en 2027, incluso desde Harlingen, Texas",
+   "summary": "Un memorando de tres páginas permite hasta 800 horas de vuelo para trasladar a inmigrantes detenidos o que están siendo deportados.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Politics",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "The Hill obtuvo el memorando, con fecha del 21 de diciembre. Dice que el secretario de Defensa, Pete Hegseth, aprobó el plan para el año presupuestario 2027.",
+    "Permite hasta seis vuelos por semana dentro del territorio continental de Estados Unidos. A las fuerzas armadas no se les reembolsarían esos vuelos.",
+    "También permite hasta tres vuelos por semana desde Harlingen, en el sur de Texas, hasta San Pedro Sula, Honduras. Seguridad Nacional reembolsaría esos vuelos a las fuerzas armadas.",
+    "El memorando excluye a los menores y a las mujeres embarazadas. Dice que los militares no vigilarán a las personas a bordo.",
+    "Un funcionario del Pentágono no quiso comentar sobre el memorando, pero le dijo a The Hill que el departamento “sigue comprometido a apoyar a nuestros socios de otras agencias”."
+   ],
+   "claims": [
+    {
+     "claim": "Las fuerzas armadas nunca han hecho esto antes",
+     "verdict": "False",
+     "why": "The Hill informa que aviones militares C-17 ya han llevado a personas deportadas a Honduras, Perú y Guatemala."
+    }
+   ],
+   "left": "Raw Story destacó que el memorando fue filtrado y que se espera que los demócratas, que toman el control del Congreso en enero, se opongan.",
+   "right": "Newsmax lo describió como el paso más reciente del gobierno de Trump para hacer cumplir las leyes de inmigración. También enumeró los límites del memorando, como la regla de que los vuelos vayan al 80% de su capacidad.",
+   "bottom": "Los medios de izquierda y de derecha coinciden en lo que dice el memorando. Todos estos reportes se basan en la copia de The Hill. Se diferencian en lo que destacan. Dos demócratas, la senadora Elizabeth Warren y el representante John Garamendi, dijeron en un informe de 2025 que al menos $2,000 millones de dinero militar ya se habían destinado a labores de inmigración.",
+   "sources": [
+    {
+     "name": "The Hill, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hegseth-approves-pentagon-assistance-ice-172813144.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Raw Story",
+     "url": "https://www.rawstory.com/hegseth-leak-ice-new-report/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Newsmax, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hegseth-approves-pentagon-support-ice-182111759.html",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "e7fc4db0"
+  },
+  {
+   "id": "boca-chica-spacex-sale",
+   "place": "texas",
+   "topic": "Business",
+   "headline": "El personal de parques estatales apoya vender el parque estatal Boca Chica a SpaceX",
+   "summary": "No se ha tomado una decisión final. El público podrá hablar en una reunión en Brownsville el 23 de enero.",
+   "photo": {
+    "file": "photos/card-business.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Business",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Boca Chica tiene unos 1,300 acres en la costa del Golfo, cerca de Brownsville. SpaceX, la empresa de cohetes de Elon Musk, tiene allí su sede.",
+    "SpaceX le pidió al estado que le venda el terreno. El precio no se ha hecho público.",
+    "La Comisión de Parques y Vida Silvestre de Texas tratará la venta el 27 y 28 de enero. Dice que no actuará antes del 28 de enero.",
+    "SpaceX dice que unos 600 acres quedarían protegidos para siempre. No ha dicho qué planea para el resto.",
+    "La ley estatal dice que si el estado vende un parque, debe comprar terreno para uno nuevo. El dinero de la venta se usaría para eso.",
+    "Un funcionario de parques les dijo a los comisionados que la actividad de SpaceX ha dañado zonas de vida silvestre allí y que la capacidad del estado para proteger la propiedad está “gravemente comprometida”."
+   ],
+   "claims": [
+    {
+     "claim": "El parque ya se vendió",
+     "verdict": "False",
+     "why": "Un portavoz del departamento de parques le dijo al Texas Tribune que no se ha tomado ninguna decisión."
+    },
+    {
+     "claim": "SpaceX hizo que bajara el número de aves playeras",
+     "verdict": "Not proven yet",
+     "why": "Un estudio de aves encontró que los chorlitos silbadores disminuyeron 54% allí de 2018 a 2021, mientras crecía la actividad de SpaceX. Uno de sus autores dice que es difícil probar que SpaceX fue la causa directa."
+    }
+   ],
+   "bottom": "SpaceX dice que quiere el terreno por seguridad y que el parque no tiene senderos ni zonas para acampar. The Nature Conservancy, que entregó el terreno al estado en 1994, quiere que se detenga la venta hasta que se estudien otras opciones. La gobernadora electa Gina Hinojosa asume el cargo el 19 de enero. Se opone a la venta y le pidió al departamento que no actuara durante su transición. SpaceX no respondió a la solicitud de entrevista del Tribune.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/23/texas-boca-chica-state-park-spacex-sale-debate/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": "",
+   "h": "f1d21eab"
+  },
+  {
+   "id": "cuba-military-options",
+   "place": "us",
+   "topic": "War & conflict",
+   "headline": "Trump considera una acción militar contra Cuba, pero no ha decidido",
+   "summary": "Legisladores de ambos partidos dicen que el Congreso debe participar antes en la decisión.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "Fachada norte de la Casa Blanca con una fuente",
+    "credit": "Foto de archivo: Nishkid64, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "The Wall Street Journal, que cita a personas sin dar sus nombres, informa que las opciones van desde destruir algunas armas hasta matar o capturar a líderes cubanos.",
+    "El martes, el presidente Trump le dijo a Politico que “no hay una situación inmediata” que requiera acción militar. Dijo que Estados Unidos probablemente actuaría si Cuba tiene armas.",
+    "El Journal informa que el secretario de Estado, Marco Rubio, ha pedido cautela. Rubio le dijo al periódico que no tenía nada que agregar.",
+    "Cientos de infantes de marina van a la base de Estados Unidos en la bahía de Guantánamo, Cuba, según dijeron a The Hill funcionarios que no dieron su nombre. El Pentágono dice que esos movimientos son entrenamiento de rutina.",
+    "El presidente de Cuba, Miguel Díaz-Canel, advirtió el sábado que un ataque de Estados Unidos traería “el infierno en la tierra”. Cuba dice que su sistema político no es negociable."
+   ],
+   "claims": [
+    {
+     "claim": "Estados Unidos ha decidido atacar a Cuba",
+     "verdict": "Not supported",
+     "why": "Los reportes describen opciones que se están estudiando. Ninguno dice que se haya tomado una decisión."
+    }
+   ],
+   "left": "Common Dreams destacó el daño a los civiles cubanos. Citó a la representante Pramila Jayapal, demócrata del estado de Washington, quien calificó los planes de imprudentes.",
+   "right": "Encontramos reportes de medios de derecha, incluido uno del New York Post, pero no pudimos abrirlos.",
+   "bottom": "Mucho de esto viene de funcionarios que no dieron su nombre, así que tome los detalles con cuidado. Lo que se ha dicho públicamente: el senador Jerry Moran, republicano de Kansas, dice que Trump no debe actuar sin el Congreso a menos que demuestre que Cuba es una amenaza para los estadounidenses. El representante Gregory Meeks, demócrata de Nueva York, planea un proyecto de ley para bloquear el dinero para un ataque.",
+   "sources": [
+    {
+     "name": "Türkiye Today, citing The Wall Street Journal, The Hill and Politico",
+     "url": "https://www.turkiyetoday.com/world/trump-weighs-cuba-strikes-from-targeting-leaders-to-destroying-weapons-3235152",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Common Dreams, via NewsBreak",
+     "url": "https://www.newsbreak.com/common-dreams-1656161/5089516072118-jayapal-warns-trump-attack-on-cuba-would-only-further-punish-millions-of-civilians",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "d821b126"
+  },
+  {
+   "id": "forney-house-fire",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "Dos hermanas mueren en un incendio en su casa en Forney en Nochebuena; una tercera está en el hospital",
+   "summary": "Las autoridades dicen que no creen que el incendio haya sido un delito. Aún no se conoce la causa.",
+   "photo": {
+    "file": "photos/fire-truck.jpg",
+    "alt": "Camión de bomberos rojo y blanco en Waxahachie, Texas",
+    "credit": "Foto de archivo de un camión de bomberos en Waxahachie, no del lugar de los hechos: Paul O’Rear, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El incendio fue el jueves en una casa de Marble Falls Drive en Forney, al este de Dallas, en el condado de Kaufman.",
+    "Los bomberos encontraron a tres niñas adentro y las sacaron. Dos murieron, según dijo su familia a FOX 4. La tercera estaba en cuidados intensivos el jueves por la noche, informa FOX 4.",
+    "El jefe de investigación de incendios del condado de Kaufman, Mike Taylor, dijo que las niñas eran las únicas personas en la casa. Dijo que los investigadores no creen que un delito haya causado el incendio.",
+    "Una tía dijo que la madre de las niñas había reportado problemas eléctricos en la casa. Los investigadores no han relacionado eso con el incendio."
+   ],
+   "bottom": "El jefe de investigación de incendios sigue buscando la causa. Los reportes dieron edades diferentes de las niñas, así que no las incluimos. Los reportes no dicen si la casa tenía detectores de humo que funcionaran. Hoy es un buen día para probar los suyos.",
+   "sources": [
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/family-says-2-young-girls-dead-1-in-icu-after-forney-house-fire",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4, earlier report",
+     "url": "https://www.fox4news.com/news/3-minors-hospitalized-after-2-alarm-fire-forney-house",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "HeyDay News, a summary of NBC 5, CBS Texas, FOX 4 and Dallas Morning News reports",
+     "url": "https://heyday.news/articles/forney-texas-christmas-eve-house-fire-two-sisters-die-b177de8c",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "h": "faef2b1e"
+  },
+  {
+   "id": "immigration-court-deadlines-suit",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Grupos legales, uno de ellos de Austin, demandan por los nuevos plazos de 10 días en los tribunales de inmigración",
+   "summary": "Los grupos dicen que los abogados no pueden preparar un caso tan rápido. El gobierno dice que el cambio reduce las demoras.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Mazo de madera de un juez sobre su base",
+    "credit": "Foto de archivo: Blogtrepreneur, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La demanda se presentó el miércoles en un tribunal federal en Washington, D.C.",
+    "Impugna un memorando del 23 de noviembre de la oficina del Departamento de Justicia que dirige los tribunales de inmigración.",
+    "El Texas Tribune informa que algunos pasos para los que antes se daban uno o dos meses ahora tienen un plazo de 10 días.",
+    "Los grupos son American Gateways, de Austin; la American Immigration Lawyers Association y el National Immigrant Justice Center.",
+    "El Departamento de Justicia y su oficina de tribunales no respondieron de inmediato al Tribune. El propio memorando dice que el cambio hará que los tribunales funcionen mejor y reducirá la cantidad de casos en espera."
+   ],
+   "claims": [
+    {
+     "claim": "Un juez ha bloqueado los nuevos plazos",
+     "verdict": "False",
+     "why": "La demanda se acaba de presentar. El Tribune no informa de ningún fallo."
+    }
+   ],
+   "bottom": "Los dos lados discuten sobre rapidez y justicia. Los grupos dicen que los plazos cortos hacen casi imposible una defensa completa. El gobierno dice que quiere reducir el atraso, es decir, los casos que aún esperan ser atendidos. Ningún juez se ha pronunciado todavía.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "National Immigrant Justice Center, one of the groups suing",
+     "url": "https://immigrantjustice.org/press-release/immigration-attorneys-sue-trump-administration-after-immigration-court-issues-orders-setting-impossible-deadlines-that-could-put-thousands-of-people-at-risk-of-unjust-deportation/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": "",
+   "h": "a3837fa0"
+  },
+  {
+   "id": "trump-will-sign-chip-bill",
+   "place": "us",
+   "topic": "Business",
+   "headline": "Trump dice que firmará el proyecto de ley que limita la venta de chips de IA a China",
+   "summary": "Dice que el proyecto podría causar problemas, pero que no lo bloqueará. China advierte que responderá.",
+   "photo": {
+    "file": "photos/circuit-board.jpg",
+    "alt": "Primer plano de una placa de circuitos de computadora",
+    "credit": "Foto de archivo: quapan, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El presidente Trump le dijo a NBC News el jueves que lo firmará y que no lo vetará. Un veto es cuando un presidente rechaza un proyecto de ley.",
+    "Más tarde el jueves dijo que le acababan de entregar el proyecto y que lo leería esa noche. Ninguno de los reportes que leímos dice que lo haya firmado.",
+    "También dijo que muchos de los detalles “dependen del presidente”.",
+    "La Cámara de Representantes y el Senado lo aprobaron sin ningún voto en contra.",
+    "El proyecto prohíbe vender los chips de IA más avanzados a empresas en China. Algunos chips más antiguos se podrían vender después de avisar al Congreso con 15 días de anticipación.",
+    "El Ministerio de Relaciones Exteriores de China dijo que el proyecto va en contra de lo que habían acordado los líderes de los dos países. Prometió fuertes “contramedidas”."
+   ],
+   "claims": [
+    {
+     "claim": "El proyecto de los chips ya es ley",
+     "verdict": "False",
+     "why": "Según los reportes que leímos, había dicho que lo firmaría, pero no lo había hecho."
+    }
+   ],
+   "bottom": "Ambos partidos en el Congreso apoyaron este proyecto. El proyecto busca evitar que los chips de IA más avanzados lleguen a China. Trump advirtió que podría iniciar una guerra comercial y perjudicar las acciones de las empresas de chips. Lo que hay que observar ahora es la firma y qué tan estrictamente aplica el proyecto.",
+   "note": "Actualización: La edición del miércoles informó que el presidente no quería decir si lo firmaría. Ahora dice que sí lo hará.",
+   "links": [
+    {
+     "t": "El proyecto de los chips en palabras sencillas",
+     "u": "https://thepeopleswatchman.com/bill/us-ai-chips/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ABC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Associated Press, via Breitbart",
+     "url": "https://www.breitbart.com/news/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Forbes, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-reportedly-sign-ai-chip-195137202.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": "",
+   "h": "552f6527"
+  },
+  {
+   "id": "kinshasa-floods",
+   "place": "world",
+   "topic": "Weather",
+   "headline": "Inundaciones matan al menos a 115 personas en la capital del Congo, dicen las autoridades",
+   "summary": "Días de fuertes lluvias hicieron que los ríos se desbordaran y que cayeran muros en Kinshasa. Las autoridades dicen que hay 12 personas desaparecidas.",
+   "photo": {
+    "file": "photos/card-weather.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Weather",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Las inundaciones comenzaron el lunes y siguieron hasta el jueves. Un informe de salud del gobierno dice que 81 de las 115 muertes ocurrieron entre el miércoles y el jueves.",
+    "El informe dice que al menos 5,600 hogares resultaron afectados.",
+    "El gobernador Daniel Bumba, que dirige Kinshasa, dice que las causas principales fueron la caída de muros, los deslizamientos de tierra y los ríos desbordados.",
+    "El gobierno ordenó poner las banderas a media asta.",
+    "La agencia del clima advierte que las lluvias fuertes podrían durar al menos hasta febrero."
+   ],
+   "bottom": "Las cifras vienen de funcionarios de salud locales y aún podrían cambiar. The Associated Press dice que el mal drenaje y el rápido crecimiento a lo largo de los ríos empeoran las inundaciones allí. Inundaciones similares mataron al menos a 120 personas en diciembre de 2022.",
+   "sources": [
+    {
+     "name": "Associated Press, via CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "h": "32e58bb5"
+  },
+  {
+   "id": "oman-tanker-al-tarf",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Dos marineros indios desaparecidos tras el impacto contra un petrolero frente a Omán",
+   "summary": "Los reportes que leímos no muestran pruebas de quién disparó. Equipos de búsqueda de Omán seguían buscando a los dos hombres.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con las palabras War & conflict",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Funcionarios de la India dicen que dos marineros indios están desaparecidos y tres están heridos después de que un proyectil impactó el petrolero Al Tarf el jueves.",
+    "Había trece marineros indios a bordo. Ocho fueron puestos a salvo. Un tripulante de Bangladesh también fue llevado a tierra, informa Arab News.",
+    "Arab News dice que el barco lleva la bandera de Nicaragua. Maritime Executive, un sitio de noticias marítimas, dice que ese dato de la bandera es falso.",
+    "La Guardia Revolucionaria de Irán, una rama de sus fuerzas armadas, dijo que tres petroleros chocaron con minas en la zona el jueves. Los reportes que leímos no dicen si el Al Tarf era uno de ellos.",
+    "Un centro de seguridad marítima dijo que ninguna autoridad oficial ha confirmado lo que Irán dice sobre las minas. AFP informa que expertos y su propia revisión apuntan más bien a drones y misiles."
+   ],
+   "bottom": "Funcionarios de la India y reportes marítimos coinciden en que el petrolero fue impactado y que dos hombres están desaparecidos. No se ha probado quién lo hizo. El titular de Maritime Executive lo relaciona con ataques iraníes, pero su artículo no muestra pruebas sobre este barco.",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Maritime Executive",
+     "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "h": "bd1c0252"
+  },
+  {
+   "id": "fort-worth-christmas-eve-shooting",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Matan a tiros a un hombre en un apartamento del este de Fort Worth en Nochebuena",
+   "summary": "La policía dice que el hombre que se cree que disparó se quedó en el lugar.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Edificios del centro de Fort Worth bajo un cielo gris",
+    "credit": "Foto de archivo: Nicolas Henderson, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La policía de Fort Worth fue a 200 Heights Lane alrededor de las 4 p.m. del jueves.",
+    "La policía dice que un hombre fue al apartamento a reunirse con otro hombre y que uno le disparó al otro.",
+    "El hombre herido salió corriendo, cayó cerca y murió allí. No se ha dado a conocer su nombre.",
+    "La policía cree que fue un incidente aislado, lo que significa que no ve un peligro mayor."
+   ],
+   "bottom": "El reporte del Star-Telegram no menciona ningún cargo. Los detectives siguen averiguando qué llevó al tiroteo. Para dar información sin decir su nombre, llame al 817-469-TIPS (8477).",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/man-killed-fort-worth-christmas-012131579.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "h": "ca01e987"
+  }
+ ]
+}

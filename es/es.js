@@ -141,6 +141,7 @@ Health|Salud
 Money|Dinero
 Politics|Política
 Religion|Religión
+Safety|Seguridad
 Sports|Deportes
 War & conflict|Guerra y conflictos
 Weather|Clima

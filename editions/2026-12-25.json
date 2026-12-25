@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-25",
+ "updated": "5:57 a.m. Central",
+ "stories": [
+  {
+   "id": "ukraine-truce-christmas-day",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Ukraine and Russia both say the Christmas truce is mostly holding",
+   "summary": "Each side still accuses the other of breaking it. The pause ends tonight unless they agree to extend it.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Ukraine’s President Volodymyr Zelensky said Thursday it was calm in most parts of the front line. He said no Russian missiles, large drone attacks or bombs from planes had been recorded since the day began. He also said Russia was still breaking the truce in some places.",
+    "Russia’s President Vladimir Putin said both sides were obeying the truce. He said some violations were not serious.",
+    "The 48-hour pause was arranged by the United States. It is the first of three. The others are for New Year’s and Orthodox Christmas in January.",
+    "Leaders of Britain, France, Germany, Italy, Poland and the European Union want the pause to continue without a break. Russia has not agreed. Putin said he and President Trump had agreed on three separate truces.",
+    "Radio Free Europe/Radio Liberty reports that local officials said two people were killed and six hurt in Ukraine’s Donetsk region on Thursday.",
+    "City officials in Kyiv say more than 2,000 residential buildings had no heat for Christmas because of earlier Russian missile attacks. Repairs will take at least five days."
+   ],
+   "claims": [
+    {
+     "claim": "Ukraine broke the truce 3,556 times",
+     "verdict": "Not proven yet",
+     "why": "This is the count from Russia’s Defense Ministry. An earlier Russian count was 346. Radio Free Europe/Radio Liberty says the number could not be independently checked."
+    },
+    {
+     "claim": "Russia broke the truce more than 100 times",
+     "verdict": "Not proven yet",
+     "why": "This is the Ukrainian army’s count. AFP does not report any independent check of it either."
+    }
+   ],
+   "bottom": "Both presidents say the truce is mostly being followed. That is good news, but it is a pause and not peace. AFP reports peace talks are stuck because Russia still demands land and political changes that Ukraine has not accepted.",
+   "note": "Update: Thursday’s edition reported the start of the truce and Russia’s claim of 346 violations.",
+   "sources": [
+    {
+     "name": "AFP, via Yahoo News Singapore",
+     "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Radio Free Europe/Radio Liberty",
+     "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "irving-police-shooting-christmas-eve",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Irving police shoot and kill man during mental health call; they say he had a knife",
+   "summary": "It happened on Christmas Eve. Two agencies will look into what the officers did.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Plain dark blue card with the word Crime",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Irving police say officers went to the 4500 block of North O’Connor Road at about 3:05 p.m. Thursday. The call was for a disturbance tied to a mental health problem.",
+    "An officer from the department’s Crisis Response Unit went with the patrol officers.",
+    "Police say a man inside a home had a knife, did not drop it when told to, and kept moving toward officers.",
+    "Police say one officer first used a “less-lethal” weapon, which is meant to stop a person without killing them. They say it did not stop him, and officers then fired their guns.",
+    "The man died at a hospital. His name has not been released."
+   ],
+   "bottom": "So far, this account comes only from the police. Reports from NBC 5 and CBS Texas do not mention body camera video, or say how many officers fired. Irving police will investigate, and so will the Dallas County Public Integrity Unit, which is separate from the Irving department.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/irving-police-fatal-shooting-mental-health-call-christmas-eve-2026/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "pentagon-ice-flights-memo",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Pentagon approves military flights for ICE in 2027, including from Harlingen, Texas",
+   "summary": "A three-page memo allows up to 800 flight hours to move immigrants being held or deported.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Plain dark blue card with the word Politics",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "The Hill obtained the memo, dated Dec. 21. It says Defense Secretary Pete Hegseth approved the plan for the 2027 budget year.",
+    "It allows up to six flights a week inside the mainland U.S. The military would not be paid back for those.",
+    "It also allows up to three flights a week from Harlingen, in South Texas, to San Pedro Sula, Honduras. Homeland Security would pay the military back for those.",
+    "The memo leaves out children and pregnant women. It says troops will not guard the people on board.",
+    "A Pentagon official would not comment on the memo itself but told The Hill the department “remains committed to supporting our interagency partners.”"
+   ],
+   "claims": [
+    {
+     "claim": "The military has never done this before",
+     "verdict": "False",
+     "why": "The Hill reports military C-17 planes have already flown deportees to Honduras, Peru and Guatemala."
+    }
+   ],
+   "left": "Raw Story stressed that the memo was leaked and that Democrats, who take over Congress in January, are expected to push back.",
+   "right": "Newsmax described it as the latest step in the Trump administration’s effort to enforce immigration laws. It also listed the memo’s limits, such as the 80% full rule for flights.",
+   "bottom": "Left and right outlets agree on what the memo says. All of these reports trace back to The Hill’s copy. They differ in what they stress. Two Democrats, Sen. Elizabeth Warren and Rep. John Garamendi, said in a 2025 report that at least $2 billion in military money had already gone to immigration work.",
+   "sources": [
+    {
+     "name": "The Hill, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hegseth-approves-pentagon-assistance-ice-172813144.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Raw Story",
+     "url": "https://www.rawstory.com/hegseth-leak-ice-new-report/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Newsmax, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hegseth-approves-pentagon-support-ice-182111759.html",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "boca-chica-spacex-sale",
+   "place": "texas",
+   "topic": "Business",
+   "headline": "State parks staff support selling Boca Chica State Park to SpaceX",
+   "summary": "No final decision has been made. The public can speak at a meeting in Brownsville on Jan. 23.",
+   "photo": {
+    "file": "photos/card-business.jpg",
+    "alt": "Plain dark blue card with the word Business",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Boca Chica is about 1,300 acres on the Gulf coast near Brownsville. SpaceX, Elon Musk’s rocket company, has its headquarters there.",
+    "SpaceX asked the state to sell it the land. The price has not been made public.",
+    "The Texas Parks and Wildlife Commission will take up the sale on Jan. 27 and 28. It says it will not act before Jan. 28.",
+    "SpaceX says about 600 acres would be protected for good. It has not said what it plans for the rest.",
+    "State law says that if the state sells a park, it must buy land for a new one. The sale money would go toward that.",
+    "A parks official told commissioners that SpaceX activity has harmed wildlife areas there and that the state’s ability to protect the property is “severely compromised.”"
+   ],
+   "claims": [
+    {
+     "claim": "The park has already been sold",
+     "verdict": "False",
+     "why": "A parks department spokesperson told the Texas Tribune that no decision has been made."
+    },
+    {
+     "claim": "SpaceX caused shorebird numbers to fall",
+     "verdict": "Not proven yet",
+     "why": "A bird study found piping plovers fell 54% there from 2018 to 2021, as SpaceX activity grew. One of its authors says it is hard to prove SpaceX was the direct cause."
+    }
+   ],
+   "bottom": "SpaceX says it wants the land for security, and that the park has no trails or campsites. The Nature Conservancy, which gave the land to the state in 1994, wants the sale paused until other choices are studied. Gov.-elect Gina Hinojosa takes office Jan. 19. She opposes the sale and asked the department not to act during her transition. SpaceX did not answer the Tribune’s interview request.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/23/texas-boca-chica-state-park-spacex-sale-debate/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "cuba-military-options",
+   "place": "us",
+   "topic": "War & conflict",
+   "headline": "Trump weighs military action against Cuba but has not decided",
+   "summary": "Lawmakers from both parties say Congress should have a say first.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "North front of the White House with a fountain",
+    "credit": "File photo: Nishkid64, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Wall Street Journal, citing unnamed people, reports the choices range from destroying some weapons to killing or capturing Cuban leaders.",
+    "On Tuesday, President Trump told Politico there is “no immediate situation” that calls for military action. He said the U.S. would probably act if Cuba has weapons.",
+    "The Journal reports Secretary of State Marco Rubio has urged caution. Rubio told the paper he had nothing to add.",
+    "Hundreds of Marines are going to the U.S. base at Guantánamo Bay, Cuba, unnamed officials told The Hill. The Pentagon calls such moves routine training.",
+    "Cuba’s president, Miguel Díaz-Canel, warned Saturday that a U.S. attack would bring “hell on earth.” Cuba says its political system is not up for negotiation."
+   ],
+   "claims": [
+    {
+     "claim": "The U.S. has decided to attack Cuba",
+     "verdict": "Not supported",
+     "why": "The reports describe choices being studied. None says a decision has been made."
+    }
+   ],
+   "left": "Common Dreams stressed the harm to Cuban civilians. It quoted Rep. Pramila Jayapal, a Democrat from Washington state, who called the plans reckless.",
+   "right": "We found right-leaning reports, including one from the New York Post, but could not open them.",
+   "bottom": "Much of this comes from unnamed officials, so treat the details with care. What is on the record: Sen. Jerry Moran, a Kansas Republican, says Trump should not act without Congress unless he shows Cuba is a threat to Americans. Rep. Gregory Meeks, a New York Democrat, plans a bill to block money for an attack.",
+   "sources": [
+    {
+     "name": "Türkiye Today, citing The Wall Street Journal, The Hill and Politico",
+     "url": "https://www.turkiyetoday.com/world/trump-weighs-cuba-strikes-from-targeting-leaders-to-destroying-weapons-3235152",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Common Dreams, via NewsBreak",
+     "url": "https://www.newsbreak.com/common-dreams-1656161/5089516072118-jayapal-warns-trump-attack-on-cuba-would-only-further-punish-millions-of-civilians",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "forney-house-fire",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "Two sisters die in Christmas Eve house fire in Forney; a third is in the hospital",
+   "summary": "Officials say they do not think the fire was a crime. The cause is not known yet.",
+   "photo": {
+    "file": "photos/fire-truck.jpg",
+    "alt": "Red and white fire engine in Waxahachie, Texas",
+    "credit": "File photo of a fire engine in Waxahachie, not the scene: Paul O’Rear, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The fire was Thursday at a home on Marble Falls Drive in Forney, east of Dallas in Kaufman County.",
+    "Firefighters found three girls inside and carried them out. Two died, their family told FOX 4. The third was in intensive care Thursday night, FOX 4 reports.",
+    "Kaufman County Fire Marshal Mike Taylor said the girls were the only people in the house. He said investigators do not believe a crime caused the fire.",
+    "An aunt said the girls’ mother had reported electrical problems at the house. Investigators have not tied that to the fire."
+   ],
+   "bottom": "The fire marshal is still looking for the cause. News reports gave different ages for the girls, so we are leaving those out. Reports do not say if the home had working smoke alarms. Today is a good day to test yours.",
+   "sources": [
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/family-says-2-young-girls-dead-1-in-icu-after-forney-house-fire",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4, earlier report",
+     "url": "https://www.fox4news.com/news/3-minors-hospitalized-after-2-alarm-fire-forney-house",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "HeyDay News, a summary of NBC 5, CBS Texas, FOX 4 and Dallas Morning News reports",
+     "url": "https://heyday.news/articles/forney-texas-christmas-eve-house-fire-two-sisters-die-b177de8c",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "immigration-court-deadlines-suit",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Legal groups, one from Austin, sue over new 10-day deadlines in immigration court",
+   "summary": "The groups say lawyers cannot prepare a case that fast. The government says the change cuts delays.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Wooden judge’s gavel on its stand",
+    "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The lawsuit was filed Wednesday in federal court in Washington, D.C.",
+    "It fights a Nov. 23 memo from the Justice Department office that runs immigration courts.",
+    "The Texas Tribune reports some steps that used to allow one or two months now allow 10 days.",
+    "The groups are American Gateways of Austin, the American Immigration Lawyers Association and the National Immigrant Justice Center.",
+    "The Justice Department and its court office did not immediately answer the Tribune. The memo itself says the change will make courts work better and shrink the pile of waiting cases."
+   ],
+   "claims": [
+    {
+     "claim": "A judge has blocked the new deadlines",
+     "verdict": "False",
+     "why": "The lawsuit was just filed. The Tribune does not report any ruling."
+    }
+   ],
+   "bottom": "The two sides are arguing about speed and fairness. The groups say the short deadlines make a full defense almost impossible. The government says it wants to shrink the backlog, which means cases still waiting to be heard. A judge has not weighed in.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "National Immigrant Justice Center, one of the groups suing",
+     "url": "https://immigrantjustice.org/press-release/immigration-attorneys-sue-trump-administration-after-immigration-court-issues-orders-setting-impossible-deadlines-that-could-put-thousands-of-people-at-risk-of-unjust-deportation/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "trump-will-sign-chip-bill",
+   "place": "us",
+   "topic": "Business",
+   "headline": "Trump says he will sign the bill limiting AI chip sales to China",
+   "summary": "He says the bill could cause problems but he will not block it. China warns it will respond.",
+   "photo": {
+    "file": "photos/circuit-board.jpg",
+    "alt": "Close-up of a computer circuit board",
+    "credit": "File photo: quapan, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "President Trump told NBC News on Thursday that he will sign it and will not veto it. A veto is when a president rejects a bill.",
+    "Later Thursday he said the bill had just been delivered to him and he would read it that night. None of the reports we read say he has signed it.",
+    "He also said many of the details are “up to the president.”",
+    "The House and Senate both passed it with no one voting against it.",
+    "The bill bars sales of the most advanced AI chips to companies in China. Some older chips could be sold after Congress gets 15 days’ notice.",
+    "China’s foreign ministry said the bill goes against what the two countries’ leaders had agreed on. It promised strong “countermeasures.”"
+   ],
+   "claims": [
+    {
+     "claim": "The chip bill is already law",
+     "verdict": "False",
+     "why": "As of the reports we read, he had said he would sign it but had not done so."
+    }
+   ],
+   "bottom": "Both parties in Congress backed this bill. The bill is meant to keep the most advanced AI chips from reaching China. Trump warned it could start a trade war and hurt chip company stocks. What to watch next is the signing, and how strictly he carries out the bill.",
+   "note": "Update: Wednesday’s edition said the president would not say if he would sign it. Now he says he will.",
+   "links": [
+    {
+     "t": "The chip bill in plain words",
+     "u": "https://thepeopleswatchman.com/bill/us-ai-chips/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ABC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Associated Press, via Breitbart",
+     "url": "https://www.breitbart.com/news/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Forbes, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-reportedly-sign-ai-chip-195137202.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "kinshasa-floods",
+   "place": "world",
+   "topic": "Weather",
+   "headline": "Floods kill at least 115 people in Congo’s capital, officials say",
+   "summary": "Days of heavy rain made rivers overflow and walls fall in Kinshasa. Officials say 12 people are missing.",
+   "photo": {
+    "file": "photos/card-weather.jpg",
+    "alt": "Plain dark blue card with the word Weather",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Flooding began Monday and went on through Thursday. A government health report says 81 of the 115 deaths came between Wednesday and Thursday.",
+    "The report says at least 5,600 households were hit.",
+    "Gov. Daniel Bumba, who leads Kinshasa, says the main causes were falling walls, landslides and rivers spilling over.",
+    "The government ordered flags lowered to half-staff.",
+    "The weather agency warns heavy rain could last until at least February."
+   ],
+   "bottom": "The numbers come from local health officials and could still change. The Associated Press says poor drainage and fast growth along the rivers make floods there worse. Similar floods killed at least 120 people in December 2022.",
+   "sources": [
+    {
+     "name": "Associated Press, via CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "oman-tanker-al-tarf",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Two Indian sailors missing after oil tanker is hit off Oman",
+   "summary": "The reports we read show no proof of who fired. Search crews from Oman were still looking for the two men.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Plain dark blue card with the words War & conflict",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Indian officials say two Indian sailors are missing and three are hurt after a projectile hit the oil tanker Al Tarf on Thursday.",
+    "Thirteen Indian sailors were on board. Eight were brought to safety. A crew member from Bangladesh was also brought ashore, Arab News reports.",
+    "Arab News says the ship flies the flag of Nicaragua. Maritime Executive, a shipping news site, says that flag claim is false.",
+    "Iran’s Revolutionary Guard, a branch of its military, said three oil tankers hit mines in the area on Thursday. The reports we read do not say if Al Tarf was one of them.",
+    "A maritime security center said no official authority has confirmed Iran’s mine claims. AFP reports that experts and its own review point to drones and missiles instead."
+   ],
+   "bottom": "Indian officials and shipping reports agree the tanker was hit and two men are missing. Who did it has not been proved. Maritime Executive’s headline ties it to Iranian attacks, but its story does not show proof for this ship.",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Maritime Executive",
+     "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": ""
+  },
+  {
+   "id": "fort-worth-christmas-eve-shooting",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Man shot and killed at east Fort Worth apartment on Christmas Eve",
+   "summary": "Police say the man believed to have fired stayed at the scene.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Downtown Fort Worth buildings under a gray sky",
+    "credit": "File photo: Nicolas Henderson, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Fort Worth police went to 200 Heights Lane at about 4 p.m. Thursday.",
+    "Police say a man came to the apartment to meet another man, and one shot the other.",
+    "The wounded man ran out, fell nearby and died there. His name has not been released.",
+    "Police think it was an isolated incident, which means they do not see a wider danger."
+   ],
+   "bottom": "The Star-Telegram’s report does not mention any charges. Detectives are still working out what led to the shooting. To share a tip without giving your name, call 817-469-TIPS (8477).",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/man-killed-fort-worth-christmas-012131579.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "claims": [],
+   "left": "",
+   "right": ""
+  }
+ ]
+}
