@@ -1,105 +1,105 @@
 {
- "checked": "2026-12-24T21:19:43-06:00",
- "h0": "c24b185f",
+ "checked": "2026-12-25T07:19:27-06:00",
+ "h0": "475c960c",
  "items": [
   {
-   "when": "Hoy",
+   "when": "Jueves, 11:20 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El Servicio Nacional de Meteorología pronostica un riesgo elevado de incendios el día de Navidad al oeste de la I-35, con ráfagas de hasta 35 mph y humedad de 15% a 20%. Espera máximas de poco más de 60 grados y aconseja no quemar nada al aire libre.",
+   "source": "National Weather Service Fort Worth",
+   "url": "https://www.weather.gov/fwd/",
+   "h": "98838b54"
+  },
+  {
+   "when": "Jueves",
+   "place": "world",
+   "status": "Developing",
+   "text": "Ucrania y Rusia dijeron el jueves que su tregua de Navidad de 48 horas, organizada por Estados Unidos, se estaba cumpliendo en su mayor parte, aunque cada lado acusa al otro de violarla. Termina esta noche a menos que acuerden extenderla.",
+   "source": "AFP, via Yahoo News Singapore",
+   "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
+   "h": "393ad8aa"
+  },
+  {
+   "when": "Jueves",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "La policía de Irving mató a tiros a un hombre el jueves durante una llamada por un problema de salud mental en North O’Connor Road. La policía dice que tenía un cuchillo y siguió avanzando hacia los agentes; la Unidad de Integridad Pública del condado de Dallas también investigará.",
+   "source": "NBC 5",
+   "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/",
+   "h": "f26c7603"
+  },
+  {
+   "when": "Jueves",
+   "place": "local",
+   "status": "Developing",
+   "text": "Dos hermanas murieron tras un incendio en una casa en Forney en Nochebuena, dijo su familia a FOX 4, y una tercera estaba en cuidados intensivos el jueves por la noche. El jefe de prevención e investigación de incendios (fire marshal) del condado de Kaufman dice que los investigadores no creen que un delito haya causado el incendio; todavía no se sabe la causa.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/family-says-2-young-girls-dead-1-in-icu-after-forney-house-fire",
+   "h": "5a61c72a"
+  },
+  {
+   "when": "Jueves",
+   "place": "local",
+   "status": "Developing",
+   "text": "Un hombre murió a tiros cerca de las 4 p.m. del jueves en un apartamento en 200 Heights Lane, en el este de Fort Worth. La policía cree que fue un incidente aislado, y los detectives todavía tratan de determinar qué lo provocó.",
+   "source": "Fort Worth Star-Telegram, via Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/man-killed-fort-worth-christmas-012131579.html",
+   "h": "85b83779"
+  },
+  {
+   "when": "Jueves",
+   "place": "us",
+   "status": "Developing",
+   "text": "El presidente Trump dice que firmará un proyecto de ley que prohíbe vender los chips de IA más avanzados a empresas en China. Ninguno de los reportes que leímos dice que ya lo haya firmado. El Ministerio de Relaciones Exteriores de China prometió “contramedidas”.",
+   "source": "ABC News, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
+   "h": "854d007d"
+  },
+  {
+   "when": "Jueves",
    "place": "world",
    "status": "Confirmed",
    "text": "El papa León XIV oró el jueves, en la misa de Nochebuena en la Basílica de San Pedro, para que la paz se extienda por todo el mundo.",
    "source": "Al-Monitor",
    "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world",
-   "h": "820f3399"
+   "h": "d2fc0aae"
   },
   {
-   "when": "Hoy",
+   "when": "Jueves",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Las inundaciones en Kinshasa, la capital del Congo, han matado al menos a 115 personas desde el lunes, según un informe de salud del gobierno. Funcionarios dicen que hay 12 personas desaparecidas.",
+   "source": "Associated Press, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/",
+   "h": "feab9e08"
+  },
+  {
+   "when": "Jueves",
    "place": "world",
    "status": "Developing",
-   "text": "Una tregua de Navidad entre Rusia y Ucrania, negociada con la mediación de Estados Unidos, parecía mantenerse el jueves, según un reportaje publicado por Al-Monitor. El presidente de Ucrania quiere que continúe sin interrupción entre los tres períodos de tregua previstos para las fiestas; el Kremlin dice que no ha habido conversaciones sobre una extensión. El Ministerio de Defensa de Rusia dijo antes que Ucrania violó la tregua 346 veces, una cifra que no ha sido confirmada de forma independiente.",
-   "source": "Al-Monitor; Euromaidan Press",
-   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world",
-   "h": "b31e3175"
+   "text": "Funcionarios de la India dicen que dos marineros indios están desaparecidos y tres están heridos después de que un proyectil impactó el petrolero Al Tarf frente a Omán el jueves. No se ha probado quién disparó.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709",
+   "h": "930063e3"
   },
   {
-   "when": "Hoy, 6:49 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El pronóstico de la mañana de FOX 4 anuncia otra helada esta noche en el norte de Texas. Para la mañana de Navidad se pronostican mínimas desde alrededor de 25 hasta poco más de 30 grados Fahrenheit en Dallas-Fort Worth. Más tarde ese día se esperan poco más de 60 grados y vientos del sur más fuertes que aumentarán el peligro de incendios.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas",
-   "h": "1d94f93d"
+   "when": "Jueves",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "American Gateways, de Austin, y otros dos grupos demandaron el miércoles por un memorando del Departamento de Justicia que reduce a 10 días algunos plazos de los tribunales de inmigración. Los grupos dicen que los abogados no pueden preparar un caso tan rápido; el memorando dice que el cambio reducirá los casos acumulados.",
+   "source": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/",
+   "h": "4412a1a"
   },
   {
-   "when": "Hoy, 9:02 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "El ministro de transporte marítimo de la India dice que dos marineros indios están desaparecidos y tres están heridos después de que un proyectil alcanzó el buque cisterna Al Tarf frente a la costa de Omán. Por separado, una agencia marítima británica informó de varias personas muertas o heridas en un buque cisterna frente a Omán el jueves, sin nombrar el barco ni decir quién disparó.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
-   "h": "f055b0ac"
-  },
-  {
-   "when": "Hoy, 5:00 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Un ataque israelí durante la noche contra una casa en el sur de Gaza mató a un hombre y a su esposa e hirió a otras dos personas, dicen funcionarios de salud del Hospital Nasser. El ejército de Israel dice que atacó a un militante de Hamás. No estaba claro si el objetivo murió.",
-   "source": "Associated Press, via WBBM",
-   "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64",
-   "h": "13fc4b01"
-  },
-  {
-   "when": "Hoy, 5:00 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Los rebeldes hutíes de Yemen dicen que lanzaron tres ataques contra Arabia Saudita, incluido uno contra una refinería en Riad. The Associated Press dice que no pudo verificar esas afirmaciones de forma independiente.",
-   "source": "Associated Press, via WBBM",
-   "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64",
-   "h": "e56e937d"
-  },
-  {
-   "when": "Hoy",
-   "place": "world",
-   "status": "Developing",
-   "text": "Irán dice que cuatro buques petroleros en el estrecho de Ormuz se incendiaron tras chocar con minas marinas en una zona que había cerrado. Euronews dice que no pudo verificar las imágenes de Irán.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
-   "h": "734f7484"
-  },
-  {
-   "when": "Hoy, 2:34 a.m.",
+   "when": "Jueves, 2:34 a.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "Los precios en Estados Unidos fueron un 3.8% más altos en noviembre que un año antes, según una medida del gobierno llamada índice de precios PCE. Eso está un poco por debajo del 3.9% revisado de octubre.",
    "source": "Zacks, via Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html",
-   "h": "1c07157b"
-  },
-  {
-   "when": "Miércoles, 9:28 p.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Un incendio de dos alarmas quemó una planta de reciclaje en la cuadra 2000 de Country Club Drive en Carrollton el miércoles; comenzó alrededor de las 4 p.m. El Departamento de Bomberos de Carrollton (Carrollton Fire Rescue) informó que no hubo heridos, los equipos se retiraron del lugar poco antes de las 8 p.m. y no se ha dado a conocer la causa.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/two-alarm-fire-engulfs-carrollton-recycling-facility",
-   "h": "4ab2bbd1"
-  },
-  {
-   "when": "Miércoles",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Un juez federal en Boston suspendió hasta el 8 de enero un plan del gobierno para deportar a más de 4,400 somalíes que llegaron legalmente como refugiados pero no tienen la tarjeta de residencia (green card). El juez no ha decidido si el plan es legal.",
-   "source": "Associated Press, via WDIV",
-   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
-   "h": "b84eace5"
-  },
-  {
-   "when": "Miércoles",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "El Departamento de Justicia de Estados Unidos dijo en un documento judicial que examinará si Texas violó la ley federal cuando unas 500,000 solicitudes de registro de votantes no se enviaron a los condados hasta poco antes de la elección de noviembre. También planea pedir la lista completa de votantes del estado.",
-   "source": "Votebeat, via Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
-   "h": "c768f3b"
+   "h": "78659710"
   }
  ]
 }

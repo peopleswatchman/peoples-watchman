@@ -1,8 +1,56 @@
 {
- "checked": "2026-12-24T21:19:43-06:00",
+ "checked": "2026-12-25T07:19:27-06:00",
  "items": [
   {
-   "when": "Today",
+   "when": "Thursday, 11:20 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service forecasts an elevated fire threat on Christmas Day west of I-35, with gusts up to 35 mph and humidity of 15% to 20%. It expects highs in the low 60s and advises against outdoor burning.",
+   "source": "National Weather Service Fort Worth",
+   "url": "https://www.weather.gov/fwd/"
+  },
+  {
+   "when": "Thursday",
+   "place": "world",
+   "status": "Developing",
+   "text": "Ukraine and Russia both said Thursday that their U.S.-arranged 48-hour Christmas truce was mostly holding, though each accuses the other of breaking it. It ends tonight unless they agree to extend it.",
+   "source": "AFP, via Yahoo News Singapore",
+   "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html"
+  },
+  {
+   "when": "Thursday",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Irving police shot and killed a man Thursday during a mental health call on North O’Connor Road. Police say he had a knife and kept moving toward officers; the Dallas County Public Integrity Unit will also investigate.",
+   "source": "NBC 5",
+   "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/"
+  },
+  {
+   "when": "Thursday",
+   "place": "local",
+   "status": "Developing",
+   "text": "Two sisters died after a house fire in Forney on Christmas Eve, their family told FOX 4, and a third was in intensive care Thursday night. The Kaufman County fire marshal says investigators do not believe a crime caused the fire; the cause is not known yet.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/family-says-2-young-girls-dead-1-in-icu-after-forney-house-fire"
+  },
+  {
+   "when": "Thursday",
+   "place": "local",
+   "status": "Developing",
+   "text": "A man was shot and killed at about 4 p.m. Thursday at an apartment at 200 Heights Lane in east Fort Worth. Police think it was an isolated incident, and detectives are still working out what led to it.",
+   "source": "Fort Worth Star-Telegram, via Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/man-killed-fort-worth-christmas-012131579.html"
+  },
+  {
+   "when": "Thursday",
+   "place": "us",
+   "status": "Developing",
+   "text": "President Trump says he will sign a bill that bars sales of the most advanced AI chips to companies in China. None of the reports we read say he has signed it. China’s foreign ministry promised “countermeasures.”",
+   "source": "ABC News, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html"
+  },
+  {
+   "when": "Thursday",
    "place": "world",
    "status": "Confirmed",
    "text": "Pope Leo XIV prayed for peace to spread around the world at Christmas Eve Mass in St. Peter’s Basilica on Thursday.",
@@ -10,84 +58,36 @@
    "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world"
   },
   {
-   "when": "Today",
+   "when": "Thursday",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Floods in Kinshasa, the capital of Congo, have killed at least 115 people since Monday, a government health report says. Officials say 12 people are missing.",
+   "source": "Associated Press, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/"
+  },
+  {
+   "when": "Thursday",
    "place": "world",
    "status": "Developing",
-   "text": "A U.S.-brokered Christmas truce between Russia and Ukraine appeared to be holding Thursday, according to a report published by Al-Monitor. Ukraine’s president wants it to continue without a break between the three planned holiday truce periods; the Kremlin says there have been no discussions on an extension. Russia’s defense ministry earlier said Ukraine broke the truce 346 times, a count that is not independently confirmed.",
-   "source": "Al-Monitor; Euromaidan Press",
-   "url": "https://www.al-monitor.com/originals/2026/12/pope-hopes-peace-christmas-will-spread-around-world"
+   "text": "Indian officials say two Indian sailors are missing and three are hurt after a projectile hit the oil tanker Al Tarf off Oman on Thursday. Who fired has not been proved.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
   },
   {
-   "when": "Today, 6:49 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "FOX 4’s morning forecast calls for another freeze in North Texas tonight. Christmas morning lows are forecast from the mid 20s to low 30s in Dallas-Fort Worth, with low 60s later and stronger south winds raising the fire threat.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/weather/dallas-weather-christmas-eve-christmas-day-forecast-north-texas"
+   "when": "Thursday",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "American Gateways of Austin and two other groups sued Wednesday over a Justice Department memo that cuts some immigration court deadlines to 10 days. The groups say lawyers cannot prepare a case that fast; the memo says the change will shrink the backlog.",
+   "source": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/"
   },
   {
-   "when": "Today, 9:02 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "India’s shipping minister says two Indian sailors are missing and three are hurt after a projectile hit the tanker Al Tarf off Oman. A British maritime agency separately reported multiple casualties on a tanker off Oman on Thursday, without naming the ship or saying who fired.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
-  },
-  {
-   "when": "Today, 5:00 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "An overnight Israeli strike on a house in southern Gaza killed a husband and wife and hurt two other people, health officials at Nasser Hospital say. Israel’s military says it struck a Hamas militant. It was not clear if the target was killed.",
-   "source": "Associated Press, via WBBM",
-   "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
-  },
-  {
-   "when": "Today, 5:00 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Yemen’s Houthi rebels say they launched three attacks on Saudi Arabia, including on a refinery in Riyadh. The Associated Press says it could not independently verify the claims.",
-   "source": "Associated Press, via WBBM",
-   "url": "https://www.audacy.com/wbbm780/news/world/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64"
-  },
-  {
-   "when": "Today",
-   "place": "world",
-   "status": "Developing",
-   "text": "Iran says four tankers in the Strait of Hormuz caught fire after hitting sea mines in a zone it had closed. Euronews says it could not verify Iran’s images.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-  },
-  {
-   "when": "Today, 2:34 a.m.",
+   "when": "Thursday, 2:34 a.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "U.S. prices were 3.8% higher in November than a year earlier, by a government measure called the PCE price index. That is slightly below October’s revised 3.9%.",
    "source": "Zacks, via Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
-  },
-  {
-   "when": "Wednesday, 9:28 p.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "A two-alarm fire burned a recycling facility in the 2000 block of Country Club Drive in Carrollton on Wednesday, starting around 4 p.m. Carrollton Fire Rescue reported no injuries, crews cleared the scene just before 8 p.m., and no cause has been released.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/two-alarm-fire-engulfs-carrollton-recycling-facility"
-  },
-  {
-   "when": "Wednesday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "A federal judge in Boston paused until Jan. 8 a government plan to deport more than 4,400 Somalis who came legally as refugees but do not have green cards. The judge has not decided if the plan is legal.",
-   "source": "Associated Press, via WDIV",
-   "url": "https://www.clickondetroit.com/news/politics/2026/12/23/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/"
-  },
-  {
-   "when": "Wednesday",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "The U.S. Justice Department said in a court filing that it will look at whether Texas broke federal law when about 500,000 voter registration applications were not sent to counties until shortly before the November election. It also plans to ask for the state’s full voter list.",
-   "source": "Votebeat, via Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/"
   }
  ]
 }
