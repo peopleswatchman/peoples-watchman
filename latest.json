@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-26T11:19:54-06:00",
+ "checked": "2026-12-26T13:15:29-06:00",
  "items": [
   {
-   "when": "This morning",
+   "when": "Today, 11:30 a.m.",
    "place": "world",
    "status": "Developing",
-   "text": "Kataeb Hezbollah, an armed group in Iraq, warned Baghdad residents to stay at least 250 meters from the U.S. Embassy from 6 p.m. Saturday local time (9 a.m. Central), Gulf News reports. It also reports that Iraq’s Counter-Terrorism Service vowed to respond with an “iron fist” to anyone threatening the country’s security.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
+   "text": "Iraq put its security and military forces on the highest alert Saturday after Kataib Hezbollah, an Iran-backed armed group, threatened business partners of Prime Minister Ali al-Zaidi, Reuters reports. The group also told people living near the U.S. Embassy in Baghdad to move at least 250 meters away; Iran’s foreign minister called for calm.",
+   "source": "Reuters, via GV Wire",
+   "url": "https://gvwire.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-threat/"
   },
   {
    "when": "This morning",
@@ -58,12 +58,28 @@
    "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
   },
   {
+   "when": "Friday, 6:16 p.m.",
+   "place": "us",
+   "status": "Claim only",
+   "text": "The families of two college students found dead in a parked Ford Bronco Sport in January sued Ford on Monday in federal court in Ohio. The suits claim that in 2023 Ford looked into an exhaust defect that can leak carbon monoxide and closed the review without a warning or fix; FOX 4’s report includes no reply from Ford to the suits.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-recall-involving-704000-vehicles"
+  },
+  {
    "when": "Friday, 5:45 p.m.",
    "place": "local",
    "status": "Developing",
    "text": "A father who called 911 for help is questioning why Irving police shot and killed his 27-year-old son during a mental health call on Christmas Eve. Police say the man had a knife and kept moving toward officers; Irving police and the Dallas County Public Integrity Unit are investigating.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call"
+  },
+  {
+   "when": "Friday, 5:13 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Camera company Flock is extending free service to Texas police agencies while state money for the cameras is on hold, NBC 5 reports. Gov. Greg Abbott halted the state funding in August, and proposed state legislation would limit how the cameras are used.",
+   "source": "NBC 5",
+   "url": "https://www.nbcdfw.com/news/local/future-of-flock-cameras-in-north-texas-could-become-clearer-in-2027/4121906/"
   },
   {
    "when": "Friday, 3:30 p.m.",
@@ -74,28 +90,12 @@
    "url": "https://www.fox4news.com/news/off-duty-police-officer-uses-stun-gun-break-up-christmas-eve-fight-dallas-mall"
   },
   {
-   "when": "Friday, 10:47 a.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Three people were arrested after a Christmas Eve shooting in Uvalde County that injured one person, the sheriff says. They face charges of aggravated assault with a deadly weapon and engaging in organized crime.",
-   "source": "KSAT",
-   "url": "https://www.ksat.com/news/local/2026/12/25/three-arrested-face-organized-crime-charges-after-christmas-eve-shooting-in-uvalde-county-sheriff-says/"
-  },
-  {
    "when": "Friday",
    "place": "us",
    "status": "Confirmed",
    "text": "Part of a dam failed at Baymeadows Lake in Coffee County, Georgia, leading to evacuations Thursday night, and the governor declared a state of emergency. FOX Weather ties five deaths to the Christmas week storms, four of them in Texas.",
    "source": "FOX Weather, via FOX 4",
    "url": "https://www.fox4news.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia"
-  },
-  {
-   "when": "Friday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "In a Christmas Day post, President Trump said crime is down in Washington, D.C., and getting worse in states led by Democrats. He said D.C. crime fell 90%; D.C. police figures through Dec. 23 show total crime down 9% from a year earlier, with violent crime up 12%.",
-   "source": "D.C. police crime data",
-   "url": "https://mpdc.dc.gov/dailycrime"
   }
  ]
 }
