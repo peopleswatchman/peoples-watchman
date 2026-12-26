@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T07:20:10-06:00",
+ "checked": "2026-12-26T09:23:50-06:00",
  "items": [
   {
    "when": "Today, 5:57 a.m.",
@@ -10,6 +10,30 @@
    "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
   },
   {
+   "when": "Today, 5:45 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects gusty winds today as a cold front moves through, with highs in the mid to upper 60s and lows tonight mostly in the 30s. It listed no weather watches, warnings or advisories.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD"
+  },
+  {
+   "when": "Today, 4:33 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Chad’s army says a Boko Haram attack on a military patrol in the Lake Chad region Thursday killed 56 soldiers and wounded 145. The army also says more than 200 Boko Haram fighters were killed.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died/"
+  },
+  {
+   "when": "Today, 4:04 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Congo’s Health Ministry says 7,021 people have died in the country’s Ebola outbreak. It reports 13,946 confirmed cases.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/"
+  },
+  {
    "when": "Today, 1:46 a.m.",
    "place": "world",
    "status": "Developing",
@@ -18,12 +42,28 @@
    "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
   },
   {
-   "when": "Today",
+   "when": "Friday, 5:45 p.m.",
    "place": "local",
-   "status": "Forecast",
-   "text": "CBS News Texas forecasts a sunny, windy Saturday in North Texas with highs in the upper 60s and a higher risk of grass fires. No rain is expected through New Year’s.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/"
+   "status": "Developing",
+   "text": "A father who called 911 for help is questioning why Irving police shot and killed his 27-year-old son during a mental health call on Christmas Eve. Police say the man had a knife and kept moving toward officers; Irving police and the Dallas County Public Integrity Unit are investigating.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call"
+  },
+  {
+   "when": "Friday, 3:30 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "An off-duty Dallas police officer used a stun gun on a man while breaking up a Christmas Eve fight at NorthPark Center. The man was detained and taken to a hospital for evaluation, and police are investigating.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/off-duty-police-officer-uses-stun-gun-break-up-christmas-eve-fight-dallas-mall"
+  },
+  {
+   "when": "Friday, 10:47 a.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Three people were arrested after a Christmas Eve shooting in Uvalde County that injured one person, the sheriff says. They face charges of aggravated assault with a deadly weapon and engaging in organized crime.",
+   "source": "KSAT",
+   "url": "https://www.ksat.com/news/local/2026/12/25/three-arrested-face-organized-crime-charges-after-christmas-eve-shooting-in-uvalde-county-sheriff-says/"
   },
   {
    "when": "Friday",
@@ -56,30 +96,6 @@
    "text": "In a Christmas Day post, President Trump said crime is down in Washington, D.C., and getting worse in states led by Democrats. He said D.C. crime fell 90%; D.C. police figures through Dec. 23 show total crime down 9% from a year earlier, with violent crime up 12%.",
    "source": "D.C. police crime data",
    "url": "https://mpdc.dc.gov/dailycrime"
-  },
-  {
-   "when": "Thursday",
-   "place": "local",
-   "status": "Developing",
-   "text": "A father told NBC 5 that the Irving police shooting that killed his 27-year-old son during a mental health call was “unnecessary.” Police say the man had a knife and kept moving toward officers; Irving police and the Dallas County Public Integrity Unit are investigating.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/"
-  },
-  {
-   "when": "Thursday",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Roblox agreed to pay Texas $75 million and add child safety rules to settle a state lawsuit. Texas Scorecard reports that the company denies the state’s claims and that a judge still has to sign the deal.",
-   "source": "Texas Scorecard",
-   "url": "https://texasscorecard.com/state/roblox-agrees-to-75-million-settlement-with-texas-child-safety-changes/"
-  },
-  {
-   "when": "Thursday",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Gov. Greg Abbott granted full pardons to four Texans for old, mostly minor crimes. The state parole board had recommended all four.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/gov-greg-abbott-grants-christmas-pardons-to-four-texans/4121870/"
   }
  ]
 }

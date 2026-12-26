@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T07:20:10-06:00",
- "h0": "b30a342f",
+ "checked": "2026-12-26T09:23:50-06:00",
+ "h0": "4efbbd4a",
  "items": [
   {
    "when": "Hoy, 5:57 a.m.",
@@ -12,6 +12,33 @@
    "h": "daa4dd4b"
   },
   {
+   "when": "Hoy, 5:45 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El Servicio Meteorológico Nacional en Fort Worth, en un pronóstico emitido el sábado a las 5:45 a.m., espera ráfagas de viento hoy por el paso de un frente frío, con máximas en la parte media y alta de los 60 grados y mínimas esta noche en su mayoría en los 30. No incluyó ninguna vigilancia, advertencia ni aviso del tiempo.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD",
+   "h": "50fde804"
+  },
+  {
+   "when": "Hoy, 4:33 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El ejército de Chad dice que un ataque de Boko Haram contra una patrulla militar en la región del lago Chad el jueves mató a 56 soldados e hirió a 145. El ejército también dice que murieron más de 200 combatientes de Boko Haram.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died/",
+   "h": "3a6a7df"
+  },
+  {
+   "when": "Hoy, 4:04 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El Ministerio de Salud del Congo dice que 7,021 personas han muerto en el brote de ébola del país. Reporta 13,946 casos confirmados.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/",
+   "h": "f08b1f7c"
+  },
+  {
    "when": "Hoy, 1:46 a.m.",
    "place": "world",
    "status": "Developing",
@@ -21,13 +48,31 @@
    "h": "62b0a679"
   },
   {
-   "when": "Hoy",
+   "when": "Viernes, 5:45 p.m.",
    "place": "local",
-   "status": "Forecast",
-   "text": "CBS News Texas pronostica un sábado soleado y con viento en el norte de Texas, con máximas en la parte alta de los 60 grados y un mayor riesgo de incendios de pasto. No se espera lluvia hasta el Año Nuevo, inclusive.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
-   "h": "fa2814cf"
+   "status": "Developing",
+   "text": "Un padre que llamó al 911 para pedir ayuda cuestiona por qué la policía de Irving mató a tiros a su hijo de 27 años durante una llamada relacionada con la salud mental en Nochebuena. La policía dice que el hombre tenía un cuchillo y siguió avanzando hacia los agentes; la policía de Irving y la Unidad de Integridad Pública del condado de Dallas están investigando.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call",
+   "h": "d4929af1"
+  },
+  {
+   "when": "Viernes, 3:30 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "Un policía de Dallas fuera de servicio usó una pistola paralizante contra un hombre al intervenir para detener una pelea en Nochebuena en NorthPark Center. El hombre fue detenido y llevado a un hospital para una evaluación, y la policía está investigando.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/off-duty-police-officer-uses-stun-gun-break-up-christmas-eve-fight-dallas-mall",
+   "h": "ad2044c3"
+  },
+  {
+   "when": "Viernes, 10:47 a.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Tres personas fueron arrestadas después de un tiroteo en Nochebuena en el condado de Uvalde que dejó una persona herida, dice el sheriff. Enfrentan cargos de agresión agravada con un arma mortal y de participación en el crimen organizado.",
+   "source": "KSAT",
+   "url": "https://www.ksat.com/news/local/2026/12/25/three-arrested-face-organized-crime-charges-after-christmas-eve-shooting-in-uvalde-county-sheriff-says/",
+   "h": "b67675f6"
   },
   {
    "when": "Viernes",
@@ -64,33 +109,6 @@
    "source": "D.C. police crime data",
    "url": "https://mpdc.dc.gov/dailycrime",
    "h": "58ec6ab0"
-  },
-  {
-   "when": "Jueves",
-   "place": "local",
-   "status": "Developing",
-   "text": "Un padre le dijo a NBC 5 que los disparos de la policía de Irving que mataron a su hijo de 27 años durante una llamada por salud mental fueron “innecesarios”. La policía dice que el hombre tenía un cuchillo y siguió avanzando hacia los agentes; la policía de Irving y la Unidad de Integridad Pública del condado de Dallas están investigando.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/",
-   "h": "b1456c63"
-  },
-  {
-   "when": "Jueves",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Roblox aceptó pagar a Texas $75 millones y agregar reglas de seguridad infantil para resolver una demanda del estado. Texas Scorecard informa que la empresa niega las acusaciones del estado y que un juez todavía tiene que firmar el acuerdo.",
-   "source": "Texas Scorecard",
-   "url": "https://texasscorecard.com/state/roblox-agrees-to-75-million-settlement-with-texas-child-safety-changes/",
-   "h": "977f5280"
-  },
-  {
-   "when": "Jueves",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "El gobernador Greg Abbott otorgó indultos totales a cuatro texanos por delitos antiguos, en su mayoría menores. La junta estatal de libertad condicional había recomendado los cuatro.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/gov-greg-abbott-grants-christmas-pardons-to-four-texans/4121870/",
-   "h": "da5b3dd8"
   }
  ]
 }
