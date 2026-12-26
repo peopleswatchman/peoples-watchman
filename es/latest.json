@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-25T19:19:48-06:00",
- "h0": "597c99ac",
+ "checked": "2026-12-25T21:19:05-06:00",
+ "h0": "de401404",
  "items": [
+  {
+   "when": "Hoy, 4:21 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Se oyeron explosiones en Kiev poco después de la medianoche del sábado, hora local, cerca de una hora después de que venciera un alto el fuego navideño de 48 horas, informó el Kyiv Independent. El alcalde advirtió que se acercaban misiles; los primeros informes no tenían datos sobre víctimas ni daños.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+   "h": "c8faa0ba"
+  },
   {
    "when": "Esta tarde",
    "place": "world",
@@ -76,30 +85,12 @@
   },
   {
    "when": "Jueves",
-   "place": "local",
-   "status": "Developing",
-   "text": "Un hombre murió a tiros cerca de las 4 p.m. del jueves en un apartamento en 200 Heights Lane, en el este de Fort Worth. La policía cree que fue un incidente aislado, y los detectives todavía tratan de determinar qué lo provocó.",
-   "source": "Fort Worth Star-Telegram, via Yahoo News",
-   "url": "https://www.yahoo.com/news/articles/man-killed-fort-worth-christmas-012131579.html",
-   "h": "85b83779"
-  },
-  {
-   "when": "Jueves",
    "place": "us",
    "status": "Developing",
    "text": "El presidente Trump dice que firmará un proyecto de ley que prohíbe vender los chips de IA más avanzados a empresas en China. Ninguno de los reportes que leímos dice que ya lo haya firmado. El Ministerio de Relaciones Exteriores de China prometió “contramedidas”.",
    "source": "ABC News, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
    "h": "854d007d"
-  },
-  {
-   "when": "Jueves",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Las inundaciones en Kinshasa, la capital del Congo, han matado al menos a 115 personas desde el lunes, según un informe de salud del gobierno. Funcionarios dicen que hay 12 personas desaparecidas.",
-   "source": "Associated Press, via CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/",
-   "h": "feab9e08"
   }
  ]
 }
