@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-26T09:23:50-06:00",
- "h0": "4efbbd4a",
+ "checked": "2026-12-26T11:19:54-06:00",
+ "h0": "f26adede",
  "items": [
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Developing",
+   "text": "Kataeb Hezbollah, un grupo armado de Irak, advirtió a los residentes de Bagdad que se mantengan al menos a 250 metros de la embajada de Estados Unidos a partir de las 6 p.m. del sábado, hora local (9 a.m., hora del centro), informa Gulf News. El medio también informa que el Servicio de Lucha contra el Terrorismo de Irak prometió responder con “puño de hierro” a cualquiera que amenace la seguridad del país.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902",
+   "h": "85e20b6a"
+  },
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Autoridades de salud locales en Gaza dicen que disparos y ataques aéreos israelíes mataron al menos a cuatro palestinos el sábado, informa Gulf News. El ejército de Israel dijo que atacó a un combatiente en Beit Lahiya y mató a otras dos personas que se acercaron a sus tropas; no hizo comentarios sobre la cuarta muerte.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902",
+   "h": "507bafc7"
+  },
   {
    "when": "Hoy, 5:57 a.m.",
    "place": "world",
@@ -73,24 +91,6 @@
    "source": "KSAT",
    "url": "https://www.ksat.com/news/local/2026/12/25/three-arrested-face-organized-crime-charges-after-christmas-eve-shooting-in-uvalde-county-sheriff-says/",
    "h": "b67675f6"
-  },
-  {
-   "when": "Viernes",
-   "place": "world",
-   "status": "Claim only",
-   "text": "La Guardia Revolucionaria de Irán dijo que cuatro buques petroleros chocaron con minas marinas el viernes cerca del estrecho de Ormuz. Gulf News dice que eso no se ha verificado de forma independiente.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502",
-   "h": "84d0435c"
-  },
-  {
-   "when": "Viernes",
-   "place": "world",
-   "status": "Claim only",
-   "text": "La televisión hutí dijo que un ataque aéreo contra un barco en el puerto de combustible de Ras Isa, en Yemen, mató a dos personas e hirió a 10, y los hutíes culpan a Arabia Saudita. El informe que leímos no muestra una confirmación independiente de las víctimas; el grupo militar liderado por Arabia Saudita negó que su objetivo fueran civiles.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-   "h": "1aa9f54c"
   },
   {
    "when": "Viernes",

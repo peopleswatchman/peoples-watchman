@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-26T09:23:50-06:00",
+ "checked": "2026-12-26T11:19:54-06:00",
  "items": [
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Developing",
+   "text": "Kataeb Hezbollah, an armed group in Iraq, warned Baghdad residents to stay at least 250 meters from the U.S. Embassy from 6 p.m. Saturday local time (9 a.m. Central), Gulf News reports. It also reports that Iraq’s Counter-Terrorism Service vowed to respond with an “iron fist” to anyone threatening the country’s security.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Local health officials in Gaza say Israeli gunfire and air strikes killed at least four Palestinians on Saturday, Gulf News reports. Israel’s military said it targeted a militant in Beit Lahiya and killed two others who approached its troops; it did not comment on the fourth death.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
+  },
   {
    "when": "Today, 5:57 a.m.",
    "place": "world",
@@ -64,22 +80,6 @@
    "text": "Three people were arrested after a Christmas Eve shooting in Uvalde County that injured one person, the sheriff says. They face charges of aggravated assault with a deadly weapon and engaging in organized crime.",
    "source": "KSAT",
    "url": "https://www.ksat.com/news/local/2026/12/25/three-arrested-face-organized-crime-charges-after-christmas-eve-shooting-in-uvalde-county-sheriff-says/"
-  },
-  {
-   "when": "Friday",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Iran’s Revolutionary Guard said four oil tankers hit sea mines Friday near the Strait of Hormuz. Gulf News says that has not been independently verified.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
-  },
-  {
-   "when": "Friday",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Houthi TV said an air strike on a ship at Yemen’s Ras Isa fuel port killed two people and hurt 10, and the Houthis blame Saudi Arabia. The report we read shows no independent confirmation of the casualties; the Saudi-led military group denied that it targeted civilians.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
   },
   {
    "when": "Friday",
