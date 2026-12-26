@@ -1,15 +1,42 @@
 {
- "checked": "2026-12-26T15:19:11-06:00",
- "h0": "cbe57663",
+ "checked": "2026-12-26T17:15:05-06:00",
+ "h0": "bd9e004e",
  "items": [
   {
-   "when": "Hoy",
+   "when": "Esta tarde",
+   "place": "texas",
+   "status": "Developing",
+   "text": "Un gran incendio de pasto se está extendiendo a lo largo de la carretera FM 1126 en el condado de Navarro, al sureste de Dallas, informa NBC 5. Las autoridades del condado dicen que la visibilidad es casi nula y piden a los conductores que eviten la zona.",
+   "source": "NBC 5",
+   "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/",
+   "h": "e0dee1fc"
+  },
+  {
+   "when": "Hoy, 2:32 p.m.",
    "place": "world",
+   "status": "Claim only",
+   "text": "Israel dice que el sábado tuvo como blanco a un funcionario de Hezbollah, en su primer ataque cerca de Beirut en meses. No hubo información inmediata sobre víctimas y Hezbollah no había hecho comentarios, informó AP.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
+   "h": "3efd65b1"
+  },
+  {
+   "when": "Hoy, 11:47 a.m.",
+   "place": "local",
    "status": "Confirmed",
-   "text": "Trinidad y Tobago dijo el jueves por la noche que retira a sus diplomáticos de La Habana, pero que no rompe las relaciones consulares, informa AP. Cuba calificó la decisión de “injustificada” y acusó al país de someterse a la política de Estados Unidos; la Embajada de Estados Unidos en Trinidad la recibió con agrado.",
-   "source": "AP, via WBRZ",
-   "url": "https://www.wbrz.com/news/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-a-us-military-intervention-heighten/",
-   "h": "bf2a31d6"
+   "text": "Un agente de la policía de Decatur disparó contra una mujer y la hirió durante una parada de tráfico la madrugada del sábado; el departamento dice que ella mostró un cuchillo y avanzó hacia el agente. Más tarde se informó que ella estaba en condición estable, y los Texas Rangers están investigando.",
+   "source": "CBS Texas",
+   "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/",
+   "h": "56990351"
+  },
+  {
+   "when": "Hoy, 11:37 a.m.",
+   "place": "us",
+   "status": "Forecast",
+   "text": "El clima severo en Estados Unidos ha disminuido este fin de semana, pero se espera que una tormenta del noreste (“nor’easter”) golpee la costa este el lunes. También podrían volver las lluvias fuertes a California.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/national/2026/12/26/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
+   "h": "a10740b3"
   },
   {
    "when": "Hoy, 11:30 a.m.",
@@ -66,15 +93,6 @@
    "h": "f08b1f7c"
   },
   {
-   "when": "Hoy, 1:46 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "El Ministerio de Defensa de Finlandia dijo que un presunto avión militar ruso violó su espacio aéreo a última hora del viernes sobre el golfo de Finlandia, cerca de Helsinki. El presidente Alexander Stubb ha dicho que un objeto que aviones finlandeses derribaron el miércoles era muy probablemente un misil de crucero ruso; el Kremlin dijo el jueves que no hará comentarios hasta que termine una investigación.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
-   "h": "62b0a679"
-  },
-  {
    "when": "Viernes, 6:16 p.m.",
    "place": "us",
    "status": "Claim only",
@@ -91,24 +109,6 @@
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call",
    "h": "d4929af1"
-  },
-  {
-   "when": "Viernes, 5:13 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "La empresa de cámaras Flock está extendiendo el servicio gratuito a las agencias de policía de Texas mientras el dinero estatal para las cámaras está en pausa, informa NBC 5. El gobernador Greg Abbott detuvo los fondos estatales en agosto, y la legislación estatal propuesta limitaría el uso de las cámaras.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/future-of-flock-cameras-in-north-texas-could-become-clearer-in-2027/4121906/",
-   "h": "fd79ff18"
-  },
-  {
-   "when": "Viernes",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Parte de una presa falló en el lago Baymeadows, en el condado de Coffee, Georgia, lo que llevó a evacuaciones el jueves por la noche, y el gobernador declaró estado de emergencia. FOX Weather relaciona cinco muertes con las tormentas de la semana de Navidad, cuatro de ellas en Texas.",
-   "source": "FOX Weather, via FOX 4",
-   "url": "https://www.fox4news.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia",
-   "h": "894a36a"
   }
  ]
 }

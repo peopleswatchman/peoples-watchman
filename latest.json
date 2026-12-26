@@ -1,13 +1,37 @@
 {
- "checked": "2026-12-26T15:19:11-06:00",
+ "checked": "2026-12-26T17:15:05-06:00",
  "items": [
   {
-   "when": "Today",
+   "when": "This afternoon",
+   "place": "texas",
+   "status": "Developing",
+   "text": "A large grass fire is spreading along FM 1126 in Navarro County, southeast of Dallas, NBC 5 reports. County officials say visibility is near zero and ask drivers to avoid the area.",
+   "source": "NBC 5",
+   "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/"
+  },
+  {
+   "when": "Today, 2:32 p.m.",
    "place": "world",
+   "status": "Claim only",
+   "text": "Israel says it targeted a Hezbollah official Saturday in its first strike near Beirut in months. There was no immediate word on casualties, and Hezbollah had not commented, AP reported.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/"
+  },
+  {
+   "when": "Today, 11:47 a.m.",
+   "place": "local",
    "status": "Confirmed",
-   "text": "Trinidad and Tobago said Thursday night it is withdrawing its diplomats from Havana but not breaking consular relations, AP reports. Cuba called the decision “unwarranted” and accused the country of submitting to U.S. policy; the U.S. Embassy in Trinidad welcomed it.",
-   "source": "AP, via WBRZ",
-   "url": "https://www.wbrz.com/news/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-a-us-military-intervention-heighten/"
+   "text": "A Decatur police officer shot and wounded a woman during a traffic stop early Saturday; the department says she showed a knife and moved toward the officer. She was later reported in stable condition, and the Texas Rangers are investigating.",
+   "source": "CBS Texas",
+   "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/"
+  },
+  {
+   "when": "Today, 11:37 a.m.",
+   "place": "us",
+   "status": "Forecast",
+   "text": "Severe weather in the U.S. has eased this weekend, but a nor’easter is expected to hit the East Coast on Monday. Heavy rain may also return to California.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/national/2026/12/26/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/"
   },
   {
    "when": "Today, 11:30 a.m.",
@@ -58,14 +82,6 @@
    "url": "https://www.ksat.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/"
   },
   {
-   "when": "Today, 1:46 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Finland’s defence ministry said a suspected Russian military plane violated its airspace late Friday over the Gulf of Finland, near Helsinki. President Alexander Stubb has said an object Finnish jets shot down Wednesday was highly likely a Russian cruise missile; the Kremlin said Thursday it would not comment until an investigation is done.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
-  },
-  {
    "when": "Friday, 6:16 p.m.",
    "place": "us",
    "status": "Claim only",
@@ -80,22 +96,6 @@
    "text": "A father who called 911 for help is questioning why Irving police shot and killed his 27-year-old son during a mental health call on Christmas Eve. Police say the man had a knife and kept moving toward officers; Irving police and the Dallas County Public Integrity Unit are investigating.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call"
-  },
-  {
-   "when": "Friday, 5:13 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Camera company Flock is extending free service to Texas police agencies while state money for the cameras is on hold, NBC 5 reports. Gov. Greg Abbott halted the state funding in August, and proposed state legislation would limit how the cameras are used.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/future-of-flock-cameras-in-north-texas-could-become-clearer-in-2027/4121906/"
-  },
-  {
-   "when": "Friday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Part of a dam failed at Baymeadows Lake in Coffee County, Georgia, leading to evacuations Thursday night, and the governor declared a state of emergency. FOX Weather ties five deaths to the Christmas week storms, four of them in Texas.",
-   "source": "FOX Weather, via FOX 4",
-   "url": "https://www.fox4news.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia"
   }
  ]
 }
