@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-25T17:19:26-06:00",
- "h0": "94aa04ea",
+ "checked": "2026-12-25T19:19:48-06:00",
+ "h0": "597c99ac",
  "items": [
   {
    "when": "Esta tarde",
@@ -10,6 +10,15 @@
    "source": "NewsLantern, summarizing BBC News",
    "url": "https://newslantern.com/news/30252/2026-12-25/russia-ukraine-christmas-truce-ends-with-no-major-strikes-reported",
    "h": "e09ca9cc"
+  },
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Claim only",
+   "text": "La policía ucraniana dijo el viernes que ataques rusos del jueves mataron a dos personas e hirieron a seis en la región de Donetsk durante la tregua de Navidad. El Ministerio de Defensa de Rusia dijo que las fuerzas ucranianas violaron la tregua 3,210 veces en 24 horas, una cifra que Associated Press no pudo verificar.",
+   "source": "Associated Press, via WSLS",
+   "url": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+   "h": "6e776af7"
   },
   {
    "when": "Esta mañana",
@@ -46,15 +55,6 @@
    "source": "MySA, via Yahoo News",
    "url": "https://www.yahoo.com/news/weather-news/articles/hard-freeze-threatens-texas-cold-110300368.html",
    "h": "2a1bceac"
-  },
-  {
-   "when": "Jueves, 11:20 p.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El Servicio Nacional de Meteorología pronostica un riesgo elevado de incendios el día de Navidad al oeste de la I-35, con ráfagas de hasta 35 mph y humedad de 15% a 20%. Espera máximas de poco más de 60 grados y aconseja no quemar nada al aire libre.",
-   "source": "National Weather Service Fort Worth",
-   "url": "https://www.weather.gov/fwd/",
-   "h": "98838b54"
   },
   {
    "when": "Jueves",

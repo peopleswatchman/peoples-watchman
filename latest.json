@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T17:19:26-06:00",
+ "checked": "2026-12-25T19:19:48-06:00",
  "items": [
   {
    "when": "This afternoon",
@@ -8,6 +8,14 @@
    "text": "The 48-hour Christmas truce between Russia and Ukraine ended Friday without the longer truce Ukraine had sought, and each side accused the other of violations. Two more pauses are planned, for New Year and Orthodox Christmas on Jan. 7.",
    "source": "NewsLantern, summarizing BBC News",
    "url": "https://newslantern.com/news/30252/2026-12-25/russia-ukraine-christmas-truce-ends-with-no-major-strikes-reported"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Ukrainian police said Friday that Russian attacks on Thursday killed two people and wounded six in the Donetsk region during the Christmas truce. Russia’s Defense Ministry said Ukrainian forces broke the truce 3,210 times in 24 hours, a count the Associated Press could not verify.",
+   "source": "Associated Press, via WSLS",
+   "url": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
   },
   {
    "when": "This morning",
@@ -40,14 +48,6 @@
    "text": "Parts of Texas had a freezing start to Christmas Day. MySA reports temperatures in the teens in the Panhandle and below 32 degrees in the San Antonio area.",
    "source": "MySA, via Yahoo News",
    "url": "https://www.yahoo.com/news/weather-news/articles/hard-freeze-threatens-texas-cold-110300368.html"
-  },
-  {
-   "when": "Thursday, 11:20 p.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service forecasts an elevated fire threat on Christmas Day west of I-35, with gusts up to 35 mph and humidity of 15% to 20%. It expects highs in the low 60s and advises against outdoor burning.",
-   "source": "National Weather Service Fort Worth",
-   "url": "https://www.weather.gov/fwd/"
   },
   {
    "when": "Thursday",
