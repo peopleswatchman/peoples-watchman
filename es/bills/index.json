@@ -1,5 +1,5 @@
 {
- "updated": "December 25, 2026",
+ "updated": "December 26, 2026",
  "dates": [
   [
    "12 de enero",
@@ -30,7 +30,7 @@
    "Se acaba el dinero del gobierno"
   ]
  ],
- "h0": "dcb026df",
+ "h0": "a4da8960",
  "bills": [
   {
    "id": "bill-under-21-rifles",
@@ -420,7 +420,7 @@
      "why": "Ninguna ley hace eso por nombre. La gente suele mencionar una ley de 2017 sobre leyes extranjeras en casos de familia, o la ley de vivienda de 2025. Ninguna nombra la sharía."
     }
    ],
-   "note": "Revisado el 25 de diciembre de 2026. El representante federal Keith Self, republicano de Texas, le dijo a Fox News que trabaja con el representante estatal Brent Money, republicano, en legislación contra la sharía. El reporte no nombra ningún proyecto ni da un número de proyecto. Los legisladores pueden presentar proyectos hasta el 12 de marzo de 2027, así que esto puede cambiar.",
+   "note": "Revisado el 26 de diciembre de 2026. El representante federal Keith Self, republicano de Texas, le dijo a Fox News que trabaja con el representante estatal Brent Money, republicano, en legislación contra la sharía. El reporte no nombra ningún proyecto de ley ni da un número de proyecto de ley. Los legisladores pueden presentar proyectos de ley hasta el 12 de marzo de 2027, así que esto puede cambiar.",
    "vote": "Todavía no. Si se presenta un proyecto, aparecerá aquí.",
    "track": [
     {
@@ -439,7 +439,7 @@
     "no": "La ley de Texas ya va primero, y esto señala a una sola religión.",
     "vote": "Ahora no. No encontramos ningún proyecto para votar."
    },
-   "h": "40b43062"
+   "h": "fe191c41"
   },
   {
    "id": "bill-halal-meals",

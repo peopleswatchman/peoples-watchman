@@ -1,0 +1,468 @@
+{
+ "date": "2026-12-26",
+ "updated": "5:51 a.m. Central",
+ "stories": [
+  {
+   "id": "kyiv-strikes-after-truce",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Russian missiles hit Kyiv about an hour after the Christmas truce ended",
+   "summary": "Ukrainian authorities say one person was killed and 13 were hurt. Parts of the city lost water and power.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of the strikes: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The 48-hour truce ended at 11:01 p.m. Friday in Kyiv, which was about 3 p.m. Central. Explosions were heard at 12:05 a.m., the Kyiv Independent reports. More came at about 2:15 a.m.",
+    "A five-story apartment building was damaged, the Kyiv Independent reports.",
+    "Mayor Vitali Klitschko said a strike cut water to the east side of the city and parts of the west side.",
+    "Ukraine’s air force said Russia also launched 73 drones overnight and that 56 were shot down.",
+    "Before the attack, the Kremlin said President Vladimir Putin had received no “concrete proposals” to make the truce longer. Ukraine and European leaders had publicly asked for that."
+   ],
+   "claims": [
+    {
+     "claim": "Ukraine broke the truce more than 3,000 times",
+     "verdict": "Not proven yet",
+     "why": "This is Russia’s count. Ukraine also accuses Russia of deadly strikes during the truce. The reports we read show no independent check of Russia’s count."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Even during the truce, people near the front line were still being hurt. Ukraine says Russian strikes killed two people in the eastern Donetsk region. Ukrainian military officials also reported at least one person killed and five hurt in two southern regions on Christmas Day. Two more pauses are planned, for Dec. 30 to Jan. 1 and Jan. 5 to 7. Russia’s Defense Ministry said it hit a heat and power plant in Kyiv. It claimed the plant supplied Ukraine’s military.",
+   "lead": true,
+   "note": "Update: Friday’s edition reported that both sides said the truce was mostly holding. It has now ended.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News and AFP",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "National Herald, India",
+     "url": "https://www.nationalheraldindia.com/international/russia-strikes-kyiv-after-christmas-truce-ends-killing-1-and-injuring-13",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "irving-father-questions-shooting",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Father questions why Irving police shot and killed his son during a mental health call",
+   "summary": "He says he called 911 to get help. Police say his son had a knife and kept moving toward officers. The son died at a hospital.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Plain dark blue card with the word Crime",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "The father told NBC 5 he called because his 27-year-old son was having a mental breakdown. He said his son was off his medicine.",
+    "He called the shooting “unnecessary.” He says about 20 minutes passed between his call and the shooting.",
+    "Police say the man had a knife inside the home, did not drop it, and kept coming after an officer used a less-lethal weapon. They say officers then fired because they feared for their safety and the safety of others.",
+    "Police say an officer from their Crisis Response Unit was there. The father said he did not know that."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The father and the police agree this was a mental health call. They do not agree that the shooting was needed. Irving police and the Dallas County Public Integrity Unit are each investigating. The reports we read do not say how many officers fired, or show any reply from police to the father. We are not using the man’s name because officials had not released it.",
+   "note": "Update: Friday’s edition had only the police account. This adds what the father says.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "roblox-texas-settlement",
+   "place": "texas",
+   "topic": "Business",
+   "headline": "Roblox agrees to pay Texas $75 million and add child safety rules",
+   "summary": "The online game company denies the state’s claims, and a judge still has to sign the deal, Texas Scorecard reports.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Wooden judge’s gavel on its stand",
+    "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Attorney General Ken Paxton sued Roblox in November 2025. The lawsuit said Roblox misled parents about safety, exposed children to sexual content and did not properly warn about predators.",
+    "Texas Scorecard read the court filing. It says Roblox will make five payments of $15 million. The first is due by Feb. 3, 2027, and the last on Sept. 1, 2030.",
+    "Under the deal, Texas Scorecard reports, users would have to pass an age check before they can chat. Typing in a birthday would not be enough.",
+    "Adults could not chat with children under 16 unless they are approved as “Trusted Friends.” Children under 13 would need a parent’s OK to add one.",
+    "An outside reviewer would check whether Roblox follows the deal."
+   ],
+   "claims": [
+    {
+     "claim": "Roblox admitted it broke the law",
+     "verdict": "False",
+     "why": "Texas Scorecard reports the filing says Roblox denies the claims and does not admit fault."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "This is a settlement, which means the two sides made a deal instead of going to trial. It does not prove the state’s claims. Some parent tools are not due until late 2027 or 2028, so parents may want to check their child’s settings now.",
+   "sources": [
+    {
+     "name": "Texas Attorney General",
+     "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/roblox-agrees-to-75-million-settlement-with-texas-child-safety-changes/",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "trump-christmas-message",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump’s Christmas message focuses on crime, immigration and the midterms",
+   "summary": "He posted it Friday on Truth Social, his social media site.",
+   "photo": {
+    "file": "photos/mar-a-lago.jpg",
+    "alt": "Black and white view of the Mar-a-Lago estate",
+    "credit": "Historic photo: Jack Boucher, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "The president first posted a short “Merry Christmas to all.” A longer post came just before 10:30 a.m. Eastern.",
+    "The longer post wished a merry Christmas to everyone, “except for those who rob, murder, and kill innocent people.”",
+    "He said crime is down in Washington, D.C., and that his administration has tackled crime in New Orleans. He said crime is getting worse in states led by Democrats.",
+    "He said Republicans would have won November’s elections if he had been on the ballot. Democrats won control of the House and Senate."
+   ],
+   "claims": [
+    {
+     "claim": "Crime in Washington, D.C., is down 90%",
+     "verdict": "Contradicted",
+     "why": "The president’s post gave this number but no source or time period. D.C. police figures through Dec. 23 show total crime down 9% from the same time last year. Killings are down 27%, but violent crime overall is up 12%. These early figures can change."
+    }
+   ],
+   "left": "The Daily Beast stressed the angry tone. It called the post a rant and noted he has posted complaints on past Christmases.",
+   "right": "Breitbart stressed his points on crime. It mostly quoted the post and added a report that violent crime fell 9.3% nationally last year, based on FBI data, and its own 2025 report that D.C. crime fell.",
+   "bottom": "Both outlets quote the same post. One judges its tone, and the other repeats its points. Neither one tested his numbers. Police data does not match his 90% figure. His claim about how he would have done on the ballot is an opinion that cannot be checked.",
+   "sources": [
+    {
+     "name": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/trump-singles-out-sickos-in-christmas-day-tirade",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/25/trump-issues-christmas-message-focused-on-crime/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "D.C. police crime data",
+     "url": "https://mpdc.dc.gov/dailycrime",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "NPR, via OPB (November election results)",
+     "url": "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "north-texas-windy-fire-danger",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Mild and very windy today in North Texas, with a higher risk of grass fires",
+   "summary": "Wind gusts could top 30 mph. No rain is expected through New Year’s.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Downtown Fort Worth buildings under a gray sky",
+    "credit": "File photo of Fort Worth, not today’s weather: Nicolas Henderson, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Today: sunny, with highs in the upper 60s and strong south winds, CBS Texas forecasts.",
+    "Sunday: a little cooler and breezy. Lows in the 30s but above freezing, and highs in the low 60s.",
+    "Early next week: chilly mornings in the 30s and afternoons in the upper 50s to low 60s.",
+    "Around New Year’s: partly cloudy and breezy, with highs back in the upper 60s."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Wind and dry grass help fires spread fast. It is a good day to skip burning trash or brush, and to put out cigarettes all the way. Forecasts can change, so check again before you travel.",
+   "sources": [
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "gulf-tanker-mines-dec26",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Iran says four more tankers hit mines; another ship is struck off Saudi Arabia",
+   "summary": "The mine reports have not been independently confirmed. The crew of the ship near Saudi Arabia is safe.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Black and white view of Tehran and its mountains",
+    "credit": "File photo of Tehran, Iran, not the scene: Julia Maudlin, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Iran’s Revolutionary Guard, a branch of its military, says four oil tankers hit sea mines Friday near the Strait of Hormuz. That is the narrow waterway many oil ships use to leave the Persian Gulf.",
+    "The Guard says two of the ships were smuggling oil.",
+    "A British navy office that tracks ship safety says an unidentified projectile hit a different tanker Friday, 66 nautical miles northeast of Al Jubail, Saudi Arabia. The fire was put out.",
+    "Kuwait says drones that attacked it Thursday came from Iraq. On Friday, Kataeb Hezbollah, an armed group in Iraq, said it had attacked a U.S. base in Kuwait. It said this was payback for a deadly strike in southern Iraq. Gulf News says that claim has not been confirmed."
+   ],
+   "claims": [
+    {
+     "claim": "Four tankers hit sea mines on Friday",
+     "verdict": "Not proven yet",
+     "why": "This comes only from Iran’s Revolutionary Guard. Gulf News says it has not been independently verified."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Ships in the area are being hit, but who is doing it is often not proven. Iran blames mines. Gulf News reports that Washington has disputed Iran’s earlier mine claims.",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ANI, via Business Standard",
+     "url": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "abbott-christmas-pardons",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Governor Abbott pardons four Texans for old, mostly minor crimes",
+   "summary": "He granted the pardons on Christmas Eve, weeks before he leaves office. The state parole board had recommended all four.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A full pardon forgives the crime. The governor’s action also restored the four people’s civil rights.",
+    "The cases are from 1998 to 2015, in Moore, Bastrop, Wichita and Harris counties.",
+    "Two were for theft, one was for carrying a weapon, and one was for getting a document signed by deceiving someone.",
+    "Three of the four were sentenced to two or three days in jail. The fourth got six months of a type of probation.",
+    "Abbott called Christmas a season of “second chances.”"
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "In Texas, a governor can grant a full pardon only if the Board of Pardons and Paroles recommends it. Abbott said the four had turned their lives around and served their communities. The reports we read do not give the board’s own reasons. We left out their names because the cases are old and small.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/gov-greg-abbott-grants-christmas-pardons-to-four-texans/4121870/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 7 Austin",
+     "url": "https://www.fox7austin.com/news/abbott-grants-four-christmas-eve-pardons-one-final-acts-texas-governor",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "christmas-storm-georgia-dam",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Christmas week storms are tied to five deaths; part of a Georgia dam fails",
+   "summary": "Four of the deaths were in Texas. People near a lake in south Georgia were told to leave.",
+   "photo": {
+    "file": "photos/snow-plow.jpg",
+    "alt": "Snow plow clearing a highway between snowy evergreens",
+    "credit": "File photo of an Oregon highway, not this storm: Oregon Department of Transportation, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "FOX Weather counts three people killed when a warehouse fell near Laredo on Wednesday, and one killed by the East Texas tornado.",
+    "A fifth person died in a crash on snowy roads in Minnesota, the State Patrol said.",
+    "Part of a dam failed at Baymeadows Lake in Coffee County, Georgia, leading to evacuations Thursday night. County officials warned that more damage could cause life-threatening flooding.",
+    "Georgia Gov. Brian Kemp declared a state of emergency, which helps send aid faster.",
+    "About 700 U.S. flights were canceled. At one point more than 250,000 homes had no power."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The count comes from FOX Weather, and it could change. Its report was last updated Friday. It does not say how many people left their homes in Georgia or whether the dam is now safe. If you are flying, check with your airline first.",
+   "sources": [
+    {
+     "name": "FOX Weather, via FOX 4",
+     "url": "https://www.fox4news.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "pope-leo-christmas-blessing",
+   "place": "world",
+   "topic": "Religion",
+   "headline": "Pope Leo speaks up for children in Ukraine, Gaza and Sudan on Christmas",
+   "summary": "About 25,000 people were in St. Peter’s Square for his Christmas blessing.",
+   "photo": {
+    "file": "photos/st-peters.jpg",
+    "alt": "St. Peter’s Basilica in Vatican City",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Pope Leo XIV spoke Friday from the balcony of St. Peter’s Basilica in Vatican City.",
+    "He said children in Ukraine face cold and darkness as more civilians are killed.",
+    "He said children in Gaza are suffering and that their situation is getting worse because there is not enough humanitarian aid.",
+    "He said children in Sudan are going hungry in a war that seems never to end.",
+    "In an earlier sermon, he warned about the dangers of artificial intelligence. He said new technology is good only when it puts people first."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This is a yearly message that popes give at Christmas and Easter. It is a moral appeal, not a peace plan. The report we read does not include any answer from the governments involved.",
+   "sources": [
+    {
+     "name": "Al Jazeera, with AFP and Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "dallas-stolen-toys-replaced",
+   "place": "local",
+   "topic": "Community",
+   "headline": "Donors replace more than 1,000 stolen Christmas gifts in one day",
+   "summary": "The Dallas church giveaway went ahead on Christmas Eve, with gifts for even more children.",
+   "photo": {
+    "file": "photos/christmas-gifts.jpg",
+    "alt": "Wrapped Christmas gifts stacked under a decorated tree",
+    "credit": "File photo of wrapped gifts, not the stolen toys: Bim24, CC0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Thieves took the gifts from Dallas International Street Church just days before Christmas.",
+    "Enough donations came in within a day for the giveaway to go ahead, NBC 5 reports.",
+    "The church had expected about 1,700 children. Organizers said they then had enough for as many as 2,500.",
+    "Members of a Richardson church raised money. One couple from that church gave eight bicycles."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The giveaway is a tradition almost 30 years old. The NBC 5 report we read does not mention any arrests. If you know something about the theft, contact the Dallas Police Department.",
+   "note": "Update: Wednesday’s edition reported the theft.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/north-texans-replace-stolen-christmas-gifts/4121717/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "north-texas-flock-cameras-2027",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "Camera company Flock offers Texas police free service while state money is on hold",
+   "summary": "Lawmakers may set new limits on the cameras in 2027.",
+   "photo": {
+    "file": "photos/license-plate-camera.jpg",
+    "alt": "License plate camera on a metal pole under a solar panel",
+    "credit": "File photo of a Flock camera in Colorado, not Texas: Tony Webster, CC BY 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Flock is the company that makes the cameras. This week it offered Texas police agencies free access while they look for money.",
+    "Gov. Greg Abbott stopped state funding for the cameras in August.",
+    "In Dallas, that put more than 320 of 680 cameras in question. Dallas police say Flock’s promise to keep them running has been extended.",
+    "Austin turned its cameras off. A Flock official says the city is now talking about turning them back on.",
+    "NBC 5 reports that ideas for new state laws include bans, limits on use, and making police get a warrant first."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Police chiefs from Dallas, Fort Worth, Irving, Grand Prairie and Allen told NBC 5 in September that their departments had no cases of misuse. They also supported rules and training. NBC 5 reports that Flock has faced scrutiny over misuse by officers, mainly in smaller Texas departments.",
+   "note": "Update: Wednesday’s edition reported that cities are waiting for $19.1 million in state money for these cameras.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/future-of-flock-cameras-in-north-texas-could-become-clearer-in-2027/4121906/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "yemen-port-strike-taiz",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Air strike hits ship at Yemen fuel port as fighting grows near Taiz",
+   "summary": "The Houthis say two people were killed and blame Saudi Arabia. The report we read shows no independent confirmation.",
+   "photo": {
+    "file": "photos/sanaa.jpg",
+    "alt": "Old brick tower houses in Sanaa, Yemen",
+    "credit": "File photo of Sanaa’s old city from 2013, not the port: Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The strike hit a ship Friday at Ras Isa, a main port for fuel going to areas the Houthis control. The Houthis are an armed group that holds much of northern Yemen.",
+    "Houthi TV says 10 people were also hurt.",
+    "The military group led by Saudi Arabia denied that it targeted civilians at the port.",
+    "The Houthis say they took a mountaintop near the city of Taiz. Government forces say they pushed back a large Houthi attack east of the city.",
+    "A local official in Taiz says more than 4,000 families fled in 24 hours. The United Nations warns that about 900,000 people there face severe drinking water shortages unless supplies reach them."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Two Yemeni military sources also told Reuters the ship was hit. The number of dead and hurt comes only from Houthi TV, which called it an early count. Each side also claims gains in the fighting that the report we read does not independently confirm.",
+   "sources": [
+    {
+     "name": "Al Jazeera and Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "date": "2026-12-26",
+ "updated": "5:51 a.m. Central",
+ "h0": "9c322690",
+ "stories": [
+  {
+   "id": "kyiv-strikes-after-truce",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Misiles rusos caen en Kiev cerca de una hora después de terminar la tregua de Navidad",
+   "summary": "Las autoridades ucranianas dicen que una persona murió y 13 resultaron heridas. Partes de la ciudad se quedaron sin agua ni luz.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo más antigua del monasterio Pechersk Lavra en Kiev, no del lugar de los ataques: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La tregua de 48 horas terminó a las 11:01 p.m. del viernes en Kiev, cerca de las 3 p.m. hora del Centro. Se oyeron explosiones a las 12:05 a.m., informa Kyiv Independent. Hubo más cerca de las 2:15 a.m.",
+    "Un edificio de apartamentos de cinco pisos resultó dañado, informa Kyiv Independent.",
+    "El alcalde Vitali Klitschko dijo que un ataque cortó el agua en el lado este de la ciudad y en partes del lado oeste.",
+    "La fuerza aérea de Ucrania dijo que Rusia también lanzó 73 drones durante la noche y que 56 fueron derribados.",
+    "Antes del ataque, el Kremlin dijo que el presidente Vladimir Putin no había recibido “propuestas concretas” para alargar la tregua. Ucrania y líderes europeos lo habían pedido públicamente."
+   ],
+   "claims": [
+    {
+     "claim": "Ucrania rompió la tregua más de 3,000 veces",
+     "verdict": "Not proven yet",
+     "why": "Este es el conteo de Rusia. Ucrania también acusa a Rusia de ataques mortales durante la tregua. Los reportes que leímos no muestran ninguna verificación independiente del conteo de Rusia."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Incluso durante la tregua, seguía habiendo heridos cerca del frente de guerra. Ucrania dice que ataques rusos mataron a dos personas en la región de Donetsk, en el este. Autoridades militares ucranianas también reportaron al menos una persona muerta y cinco heridas en dos regiones del sur el día de Navidad. Hay otras dos pausas previstas, del 30 de diciembre al 1 de enero y del 5 al 7 de enero. El Ministerio de Defensa de Rusia dijo que atacó una planta de calefacción y electricidad en Kiev. Afirmó que la planta abastecía al ejército de Ucrania.",
+   "lead": true,
+   "note": "Actualización: La edición del viernes informó que los dos lados decían que la tregua se cumplía en su mayor parte. Ya terminó.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News and AFP",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "National Herald, India",
+     "url": "https://www.nationalheraldindia.com/international/russia-strikes-kyiv-after-christmas-truce-ends-killing-1-and-injuring-13",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "48407d0d"
+  },
+  {
+   "id": "irving-father-questions-shooting",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Un padre cuestiona por qué la policía de Irving mató a tiros a su hijo durante una llamada por salud mental",
+   "summary": "Dice que llamó al 911 para pedir ayuda. La policía dice que su hijo tenía un cuchillo y seguía avanzando hacia los agentes. El hijo murió en un hospital.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Crime",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "El padre le dijo a NBC 5 que llamó porque su hijo de 27 años tenía una crisis mental. Dijo que su hijo no estaba tomando su medicina.",
+    "Dijo que disparar fue “innecesario”. Dice que pasaron unos 20 minutos entre su llamada y los disparos.",
+    "La policía dice que el hombre tenía un cuchillo dentro de la casa, no lo soltó y siguió avanzando después de que un agente usó un arma menos letal. Dice que entonces los agentes dispararon porque temían por su seguridad y la de otros.",
+    "La policía dice que estaba allí un agente de su Unidad de Respuesta a Crisis. El padre dijo que no lo sabía."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El padre y la policía coinciden en que fue una llamada por salud mental. No coinciden en que fuera necesario disparar. La policía de Irving y la Unidad de Integridad Pública del condado de Dallas investigan cada una por su lado. Los reportes que leímos no dicen cuántos agentes dispararon ni muestran una respuesta de la policía al padre. No usamos el nombre del hombre porque las autoridades no lo habían dado a conocer.",
+   "note": "Actualización: La edición del viernes solo tenía la versión de la policía. Esta nota agrega lo que dice el padre.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "77d87252"
+  },
+  {
+   "id": "roblox-texas-settlement",
+   "place": "texas",
+   "topic": "Business",
+   "headline": "Roblox acepta pagarle a Texas $75 millones y agregar reglas de seguridad para niños",
+   "summary": "La empresa de juegos en línea niega las acusaciones del estado, y un juez todavía tiene que firmar el acuerdo, informa Texas Scorecard.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Mazo de madera de un juez sobre su base",
+    "credit": "Foto de archivo: Blogtrepreneur, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El fiscal general Ken Paxton demandó a Roblox en noviembre de 2025. La demanda decía que Roblox engañó a los padres sobre la seguridad, expuso a niños a contenido sexual y no advirtió bien sobre los depredadores.",
+    "Texas Scorecard leyó el documento presentado en la corte. Dice que Roblox hará cinco pagos de $15 millones. El primero vence el 3 de febrero de 2027 y el último el 1 de septiembre de 2030.",
+    "Según el acuerdo, informa Texas Scorecard, los usuarios tendrían que pasar una verificación de edad antes de poder chatear. No bastaría con escribir una fecha de nacimiento.",
+    "Los adultos no podrían chatear con menores de 16 años, a menos que estén aprobados como “Trusted Friends” (amigos de confianza). Los menores de 13 necesitarían permiso de uno de sus padres para agregar a un amigo de confianza.",
+    "Un revisor externo comprobaría si Roblox cumple el acuerdo."
+   ],
+   "claims": [
+    {
+     "claim": "Roblox admitió que violó la ley",
+     "verdict": "False",
+     "why": "Texas Scorecard informa que el documento dice que Roblox niega las acusaciones y no admite culpa."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Esto es un acuerdo, es decir, los dos lados pactaron en vez de ir a juicio. No prueba lo que afirma el estado. Algunas herramientas para padres no tienen que estar listas hasta fines de 2027 o 2028, así que quizá los padres quieran revisar ahora la configuración de sus hijos.",
+   "sources": [
+    {
+     "name": "Texas Attorney General",
+     "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Texas Scorecard",
+     "url": "https://texasscorecard.com/state/roblox-agrees-to-75-million-settlement-with-texas-child-safety-changes/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "a8d12ef5"
+  },
+  {
+   "id": "trump-christmas-message",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "El mensaje de Navidad de Trump se centra en el crimen, la inmigración y las elecciones de medio término",
+   "summary": "Lo publicó el viernes en Truth Social, su red social.",
+   "photo": {
+    "file": "photos/mar-a-lago.jpg",
+    "alt": "Vista en blanco y negro de la propiedad de Mar-a-Lago",
+    "credit": "Foto histórica: Jack Boucher, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El presidente publicó primero un breve “Feliz Navidad a todos”. Un mensaje más largo llegó justo antes de las 10:30 a.m. hora del Este.",
+    "El mensaje más largo deseaba feliz Navidad a todos, “excepto a quienes roban, asesinan y matan a personas inocentes”.",
+    "Dijo que el crimen ha bajado en Washington, D.C., y que su gobierno ha combatido el crimen en Nueva Orleans. Dijo que el crimen está empeorando en los estados gobernados por demócratas.",
+    "Dijo que los republicanos habrían ganado las elecciones de noviembre si él hubiera estado en la boleta. Los demócratas ganaron el control de la Cámara de Representantes y del Senado."
+   ],
+   "claims": [
+    {
+     "claim": "El crimen en Washington, D.C., ha bajado 90%",
+     "verdict": "Contradicted",
+     "why": "El mensaje del presidente daba esta cifra, pero sin fuente ni período de tiempo. Las cifras de la policía de D.C. hasta el 23 de diciembre muestran que el crimen total bajó 9% frente al mismo período del año pasado. Los homicidios bajaron 27%, pero los delitos violentos en general subieron 12%. Estas cifras preliminares pueden cambiar."
+    }
+   ],
+   "left": "The Daily Beast destacó el tono de enojo. Llamó al mensaje una diatriba y señaló que ha publicado quejas en Navidades pasadas.",
+   "right": "Breitbart destacó lo que dijo sobre el crimen. Sobre todo citó el mensaje, y agregó un reporte de que los delitos violentos bajaron 9.3% en el país el año pasado, según datos del FBI, y su propio reporte de 2025 de que el crimen bajó en D.C.",
+   "bottom": "Los dos medios citan el mismo mensaje. Uno juzga su tono y el otro repite sus puntos. Ninguno puso a prueba sus cifras. Los datos de la policía no coinciden con su cifra de 90%. Lo que afirma sobre cómo le habría ido en la boleta es una opinión que no se puede comprobar.",
+   "sources": [
+    {
+     "name": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/trump-singles-out-sickos-in-christmas-day-tirade",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/25/trump-issues-christmas-message-focused-on-crime/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "D.C. police crime data",
+     "url": "https://mpdc.dc.gov/dailycrime",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "NPR, via OPB (November election results)",
+     "url": "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "a402f5b2"
+  },
+  {
+   "id": "north-texas-windy-fire-danger",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Día templado y con mucho viento hoy en el norte de Texas, con mayor riesgo de incendios de pasto",
+   "summary": "Las ráfagas de viento podrían pasar de 30 mph. No se espera lluvia hasta después de Año Nuevo.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Edificios del centro de Fort Worth bajo un cielo gris",
+    "credit": "Foto de archivo de Fort Worth, no del clima de hoy: Nicolas Henderson, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Hoy: soleado, con máximas en los 60 altos y fuertes vientos del sur, pronostica CBS Texas.",
+    "Domingo: un poco más fresco y con brisa. Mínimas en los 30, pero sobre el punto de congelación, y máximas en los 60 bajos.",
+    "A principios de la próxima semana: mañanas frías en los 30 y tardes entre los 50 altos y los 60 bajos.",
+    "Cerca de Año Nuevo: parcialmente nublado y con brisa, con máximas otra vez en los 60 altos."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El viento y el pasto seco ayudan a que el fuego se extienda rápido. Es buen día para no quemar basura ni ramas y para apagar bien los cigarrillos. Los pronósticos pueden cambiar, así que revise otra vez antes de viajar.",
+   "sources": [
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f136b163"
+  },
+  {
+   "id": "gulf-tanker-mines-dec26",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Irán dice que otros cuatro petroleros chocaron con minas; otro barco es golpeado frente a Arabia Saudita",
+   "summary": "Los reportes sobre las minas no se han confirmado de forma independiente. La tripulación del barco cerca de Arabia Saudita está a salvo.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Vista en blanco y negro de Teherán y sus montañas",
+    "credit": "Foto de archivo de Teherán, Irán, no del lugar de los hechos: Julia Maudlin, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La Guardia Revolucionaria de Irán, una rama de sus fuerzas armadas, dice que cuatro petroleros chocaron con minas marinas el viernes cerca del estrecho de Ormuz. Es el paso angosto que muchos barcos petroleros usan para salir del golfo Pérsico.",
+    "La Guardia dice que dos de los barcos llevaban petróleo de contrabando.",
+    "Una oficina naval británica que vigila la seguridad de los barcos dice que un proyectil no identificado golpeó a otro petrolero el viernes, a 66 millas náuticas al noreste de Al Jubail, Arabia Saudita. El incendio se apagó.",
+    "Kuwait dice que los drones que lo atacaron el jueves vinieron de Irak. El viernes, Kataeb Hezbollah, un grupo armado de Irak, dijo que había atacado una base de Estados Unidos en Kuwait. Dijo que fue en represalia por un ataque mortal en el sur de Irak. Gulf News dice que esa afirmación no se ha confirmado."
+   ],
+   "claims": [
+    {
+     "claim": "Cuatro petroleros chocaron con minas marinas el viernes",
+     "verdict": "Not proven yet",
+     "why": "Esto viene solo de la Guardia Revolucionaria de Irán. Gulf News dice que no se ha verificado de forma independiente."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Hay barcos atacados o dañados en la zona, pero a menudo no está probado quién lo hace. Irán culpa a las minas. Gulf News informa que Washington ha cuestionado lo que Irán dijo antes sobre las minas.",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ANI, via Business Standard",
+     "url": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "85af0f01"
+  },
+  {
+   "id": "abbott-christmas-pardons",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "El gobernador Abbott indulta a cuatro texanos por delitos antiguos, en su mayoría menores",
+   "summary": "Concedió los indultos en Nochebuena, semanas antes de dejar el cargo. La junta estatal de libertad condicional había recomendado los cuatro.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Un indulto total perdona el delito. La acción del gobernador también les devolvió a las cuatro personas sus derechos civiles.",
+    "Los casos son de 1998 a 2015, en los condados de Moore, Bastrop, Wichita y Harris.",
+    "Dos fueron por robo, uno por portar un arma y uno por conseguir con engaños que alguien firmara un documento.",
+    "Tres de los cuatro recibieron sentencias de dos o tres días de cárcel. La otra persona recibió seis meses de un tipo de libertad vigilada (“probation”).",
+    "Abbott dijo que la Navidad es una época de “segundas oportunidades”."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "En Texas, un gobernador puede dar un indulto total solo si lo recomienda la Junta de Indultos y Libertad Condicional. Abbott dijo que los cuatro habían cambiado su vida y servido a sus comunidades. Los reportes que leímos no dan las razones de la propia junta. No incluimos sus nombres porque los casos son antiguos y pequeños.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/gov-greg-abbott-grants-christmas-pardons-to-four-texans/4121870/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 7 Austin",
+     "url": "https://www.fox7austin.com/news/abbott-grants-four-christmas-eve-pardons-one-final-acts-texas-governor",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "2770b33d"
+  },
+  {
+   "id": "christmas-storm-georgia-dam",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Vinculan cinco muertes con las tormentas de la semana de Navidad; falla parte de una presa en Georgia",
+   "summary": "Cuatro de las muertes fueron en Texas. A personas cerca de un lago en el sur de Georgia se les dijo que salieran.",
+   "photo": {
+    "file": "photos/snow-plow.jpg",
+    "alt": "Quitanieves despeja una carretera entre pinos nevados",
+    "credit": "Foto de archivo de una carretera de Oregon, no de esta tormenta: Departamento de Transporte de Oregon, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "FOX Weather cuenta tres personas muertas al caer un almacén cerca de Laredo el miércoles, y una por el tornado del este de Texas.",
+    "Una quinta persona murió en un choque en carreteras con nieve en Minnesota, dijo la Patrulla Estatal.",
+    "Falló parte de una presa en Baymeadows Lake, en el condado de Coffee, Georgia, lo que llevó a evacuaciones el jueves por la noche. Autoridades del condado advirtieron que más daños podrían causar inundaciones que pongan vidas en peligro.",
+    "El gobernador de Georgia, Brian Kemp, declaró estado de emergencia, lo que ayuda a enviar ayuda más rápido.",
+    "Se cancelaron unos 700 vuelos en Estados Unidos. En un momento, más de 250,000 hogares estaban sin luz."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El conteo viene de FOX Weather y podría cambiar. Su reporte se actualizó por última vez el viernes. No dice cuántas personas dejaron sus casas en Georgia ni si la presa ya es segura. Si va a volar, consulte primero con su aerolínea.",
+   "sources": [
+    {
+     "name": "FOX Weather, via FOX 4",
+     "url": "https://www.fox4news.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "c43ecdbc"
+  },
+  {
+   "id": "pope-leo-christmas-blessing",
+   "place": "world",
+   "topic": "Religion",
+   "headline": "El papa León habla en Navidad por los niños de Ucrania, Gaza y Sudán",
+   "summary": "Unas 25,000 personas estaban en la Plaza de San Pedro para su bendición de Navidad.",
+   "photo": {
+    "file": "photos/st-peters.jpg",
+    "alt": "Basílica de San Pedro en la Ciudad del Vaticano",
+    "credit": "Foto de archivo: Alvesgaspar, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El papa León XIV habló el viernes desde el balcón de la Basílica de San Pedro, en la Ciudad del Vaticano.",
+    "Dijo que los niños de Ucrania enfrentan frío y oscuridad mientras matan a más civiles.",
+    "Dijo que los niños de Gaza sufren y que su situación empeora porque no hay suficiente ayuda humanitaria.",
+    "Dijo que los niños de Sudán pasan hambre en una guerra que parece no terminar nunca.",
+    "En un sermón anterior, advirtió sobre los peligros de la inteligencia artificial. Dijo que la nueva tecnología es buena solo cuando pone primero a las personas."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Es un mensaje que los papas dan cada año en Navidad y Pascua. Es un llamado moral, no un plan de paz. El reporte que leímos no incluye ninguna respuesta de los gobiernos involucrados.",
+   "sources": [
+    {
+     "name": "Al Jazeera, with AFP and Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "eed306ef"
+  },
+  {
+   "id": "dallas-stolen-toys-replaced",
+   "place": "local",
+   "topic": "Community",
+   "headline": "Donantes reponen en un día más de 1,000 regalos de Navidad robados",
+   "summary": "La entrega de regalos de la iglesia de Dallas se hizo en Nochebuena, con regalos para aún más niños.",
+   "photo": {
+    "file": "photos/christmas-gifts.jpg",
+    "alt": "Regalos de Navidad envueltos bajo un árbol decorado",
+    "credit": "Foto de archivo de regalos envueltos, no de los juguetes robados: Bim24, CC0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Ladrones se llevaron los regalos de Dallas International Street Church pocos días antes de Navidad.",
+    "En un día llegaron suficientes donaciones para que se hiciera la entrega, informa NBC 5.",
+    "La iglesia esperaba a unos 1,700 niños. Los organizadores dijeron que después tenían suficiente para hasta 2,500.",
+    "Miembros de una iglesia de Richardson juntaron dinero. Una pareja de esa iglesia dio ocho bicicletas."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La entrega de regalos es una tradición de casi 30 años. El reporte de NBC 5 que leímos no menciona arrestos. Si sabe algo del robo, comuníquese con el Departamento de Policía de Dallas.",
+   "note": "Actualización: La edición del miércoles informó del robo.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/north-texans-replace-stolen-christmas-gifts/4121717/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "e9df9271"
+  },
+  {
+   "id": "north-texas-flock-cameras-2027",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "La empresa de cámaras Flock ofrece servicio gratis a la policía de Texas mientras el dinero estatal está detenido",
+   "summary": "Los legisladores podrían poner nuevos límites a las cámaras en 2027.",
+   "photo": {
+    "file": "photos/license-plate-camera.jpg",
+    "alt": "Cámara de placas en un poste de metal bajo un panel solar",
+    "credit": "Foto de archivo de una cámara Flock en Colorado, no en Texas: Tony Webster, CC BY 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Flock es la empresa que hace las cámaras. Esta semana ofreció acceso gratis a las agencias policiales de Texas mientras buscan dinero.",
+    "El gobernador Greg Abbott detuvo en agosto el dinero estatal para las cámaras.",
+    "En Dallas, eso puso en duda más de 320 de 680 cámaras. La policía de Dallas dice que se extendió la promesa de Flock de mantenerlas funcionando.",
+    "Austin apagó sus cámaras. Un representante de Flock dice que la ciudad ahora habla de volver a encenderlas.",
+    "NBC 5 informa que las ideas para nuevas leyes estatales incluyen prohibiciones, límites de uso y exigir que la policía obtenga antes una orden judicial."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Los jefes de policía de Dallas, Fort Worth, Irving, Grand Prairie y Allen le dijeron a NBC 5 en septiembre que sus departamentos no tenían casos de mal uso. También apoyaron que haya reglas y capacitación. NBC 5 informa que Flock ha sido cuestionada por el mal uso de las cámaras por parte de agentes, sobre todo en departamentos más pequeños de Texas.",
+   "note": "Actualización: La edición del miércoles informó que las ciudades esperan $19.1 millones en dinero estatal para estas cámaras.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/future-of-flock-cameras-in-north-texas-could-become-clearer-in-2027/4121906/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "fe6a4457"
+  },
+  {
+   "id": "yemen-port-strike-taiz",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Un ataque aéreo golpea un barco en un puerto de combustible de Yemen mientras crecen los combates cerca de Taiz",
+   "summary": "Los hutíes dicen que murieron dos personas y culpan a Arabia Saudita. El reporte que leímos no muestra confirmación independiente.",
+   "photo": {
+    "file": "photos/sanaa.jpg",
+    "alt": "Casas torre antiguas de ladrillo en Saná, Yemen",
+    "credit": "Foto de archivo de la ciudad vieja de Saná de 2013, no del puerto: Rod Waddington, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El ataque golpeó un barco el viernes en Ras Isa, un puerto principal para el combustible que va a zonas que controlan los hutíes. Los hutíes son un grupo armado que controla gran parte del norte de Yemen.",
+    "La televisión hutí dice que otras 10 personas resultaron heridas.",
+    "El grupo militar encabezado por Arabia Saudita negó que los civiles fueran su blanco en el puerto.",
+    "Los hutíes dicen que tomaron la cima de una montaña cerca de la ciudad de Taiz. Las fuerzas del gobierno dicen que rechazaron un gran ataque hutí al este de la ciudad.",
+    "Un funcionario local de Taiz dice que más de 4,000 familias huyeron en 24 horas. Las Naciones Unidas advierten que unas 900,000 personas allí enfrentan una grave escasez de agua potable a menos que les lleguen suministros."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Dos fuentes militares yemeníes también le dijeron a Reuters que el barco fue atacado. El número de muertos y heridos viene solo de la televisión hutí, que lo llamó un conteo inicial. Cada lado también afirma avances en los combates que el reporte que leímos no confirma de forma independiente.",
+   "sources": [
+    {
+     "name": "Al Jazeera and Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "476a3354"
+  }
+ ]
+}

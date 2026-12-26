@@ -137,6 +137,7 @@ Sections|Secciones
 Latest updates|Últimas noticias
 A watchman holding up a lantern over a small town at dusk|Un vigilante levanta una linterna sobre un pueblo al anochecer
 Business|Negocios
+Community|Comunidad
 Crime|Crimen
 Culture|Cultura
 Health|Salud
