@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-26T13:15:29-06:00",
- "h0": "8fd4f58c",
+ "checked": "2026-12-26T15:19:11-06:00",
+ "h0": "cbe57663",
  "items": [
+  {
+   "when": "Hoy",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Trinidad y Tobago dijo el jueves por la noche que retira a sus diplomáticos de La Habana, pero que no rompe las relaciones consulares, informa AP. Cuba calificó la decisión de “injustificada” y acusó al país de someterse a la política de Estados Unidos; la Embajada de Estados Unidos en Trinidad la recibió con agrado.",
+   "source": "AP, via WBRZ",
+   "url": "https://www.wbrz.com/news/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-a-us-military-intervention-heighten/",
+   "h": "bf2a31d6"
+  },
   {
    "when": "Hoy, 11:30 a.m.",
    "place": "world",
@@ -91,15 +100,6 @@
    "source": "NBC 5",
    "url": "https://www.nbcdfw.com/news/local/future-of-flock-cameras-in-north-texas-could-become-clearer-in-2027/4121906/",
    "h": "fd79ff18"
-  },
-  {
-   "when": "Viernes, 3:30 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "Un policía de Dallas fuera de servicio usó una pistola paralizante contra un hombre al intervenir para detener una pelea en Nochebuena en NorthPark Center. El hombre fue detenido y llevado a un hospital para una evaluación, y la policía está investigando.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/off-duty-police-officer-uses-stun-gun-break-up-christmas-eve-fight-dallas-mall",
-   "h": "ad2044c3"
   },
   {
    "when": "Viernes",

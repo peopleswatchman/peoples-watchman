@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-26T13:15:29-06:00",
+ "checked": "2026-12-26T15:19:11-06:00",
  "items": [
+  {
+   "when": "Today",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Trinidad and Tobago said Thursday night it is withdrawing its diplomats from Havana but not breaking consular relations, AP reports. Cuba called the decision “unwarranted” and accused the country of submitting to U.S. policy; the U.S. Embassy in Trinidad welcomed it.",
+   "source": "AP, via WBRZ",
+   "url": "https://www.wbrz.com/news/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-a-us-military-intervention-heighten/"
+  },
   {
    "when": "Today, 11:30 a.m.",
    "place": "world",
@@ -80,14 +88,6 @@
    "text": "Camera company Flock is extending free service to Texas police agencies while state money for the cameras is on hold, NBC 5 reports. Gov. Greg Abbott halted the state funding in August, and proposed state legislation would limit how the cameras are used.",
    "source": "NBC 5",
    "url": "https://www.nbcdfw.com/news/local/future-of-flock-cameras-in-north-texas-could-become-clearer-in-2027/4121906/"
-  },
-  {
-   "when": "Friday, 3:30 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "An off-duty Dallas police officer used a stun gun on a man while breaking up a Christmas Eve fight at NorthPark Center. The man was detained and taken to a hospital for evaluation, and police are investigating.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/off-duty-police-officer-uses-stun-gun-break-up-christmas-eve-fight-dallas-mall"
   },
   {
    "when": "Friday",
