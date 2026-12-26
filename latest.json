@@ -1,85 +1,85 @@
 {
- "checked": "2026-12-25T21:19:05-06:00",
+ "checked": "2026-12-26T07:20:10-06:00",
  "items": [
   {
-   "when": "Today, 4:21 p.m.",
+   "when": "Today, 5:57 a.m.",
    "place": "world",
-   "status": "Confirmed",
-   "text": "Explosions were heard in Kyiv just after midnight Saturday local time, about an hour after a 48-hour Christmas ceasefire expired, the Kyiv Independent reported. The mayor warned of incoming missiles; early reports had no information on casualties or damage.",
+   "status": "Claim only",
+   "text": "Ukrainian local authorities say Russian attacks over the past day killed at least four people and injured 25, including one killed and 13 injured in an overnight missile attack on Kyiv. Energy company DTEK said crews were working to restore power in the city, mainly on its east bank.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
   },
   {
-   "when": "This afternoon",
+   "when": "Today, 1:46 a.m.",
    "place": "world",
-   "status": "Confirmed",
-   "text": "The 48-hour Christmas truce between Russia and Ukraine ended Friday without the longer truce Ukraine had sought, and each side accused the other of violations. Two more pauses are planned, for New Year and Orthodox Christmas on Jan. 7.",
-   "source": "NewsLantern, summarizing BBC News",
-   "url": "https://newslantern.com/news/30252/2026-12-25/russia-ukraine-christmas-truce-ends-with-no-major-strikes-reported"
+   "status": "Developing",
+   "text": "Finland’s defence ministry said a suspected Russian military plane violated its airspace late Friday over the Gulf of Finland, near Helsinki. President Alexander Stubb has said an object Finnish jets shot down Wednesday was highly likely a Russian cruise missile; the Kremlin said Thursday it would not comment until an investigation is done.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
   },
   {
-   "when": "This morning",
+   "when": "Today",
+   "place": "local",
+   "status": "Forecast",
+   "text": "CBS News Texas forecasts a sunny, windy Saturday in North Texas with highs in the upper 60s and a higher risk of grass fires. No rain is expected through New Year’s.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/"
+  },
+  {
+   "when": "Friday",
    "place": "world",
    "status": "Claim only",
-   "text": "Ukrainian police said Friday that Russian attacks on Thursday killed two people and wounded six in the Donetsk region during the Christmas truce. Russia’s Defense Ministry said Ukrainian forces broke the truce 3,210 times in 24 hours, a count the Associated Press could not verify.",
-   "source": "Associated Press, via WSLS",
-   "url": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+   "text": "Iran’s Revolutionary Guard said four oil tankers hit sea mines Friday near the Strait of Hormuz. Gulf News says that has not been independently verified.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
   },
   {
-   "when": "This morning",
+   "when": "Friday",
    "place": "world",
    "status": "Claim only",
-   "text": "A Houthi-run TV channel said a Saudi air strike on a ship at Yemen’s Ras Isa fuel port killed two people and wounded 10; we found no independent confirmation of the casualties or of who carried it out. Saudi authorities did not immediately respond to a request for comment, Reuters reported.",
+   "text": "Houthi TV said an air strike on a ship at Yemen’s Ras Isa fuel port killed two people and hurt 10, and the Houthis blame Saudi Arabia. The report we read shows no independent confirmation of the casualties; the Saudi-led military group denied that it targeted civilians.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
   },
   {
-   "when": "This morning",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "In his Christmas Day blessing at the Vatican, Pope Leo XIV spoke of people suffering in wars, including those in Gaza, Sudan and Ukraine.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
-  },
-  {
-   "when": "This morning",
+   "when": "Friday",
    "place": "us",
    "status": "Confirmed",
-   "text": "The White House on Thursday released a Christmas message from President Trump that thanks U.S. troops serving overseas.",
-   "source": "Clarksville Online",
-   "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/"
+   "text": "Part of a dam failed at Baymeadows Lake in Coffee County, Georgia, leading to evacuations Thursday night, and the governor declared a state of emergency. FOX Weather ties five deaths to the Christmas week storms, four of them in Texas.",
+   "source": "FOX Weather, via FOX 4",
+   "url": "https://www.fox4news.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia"
   },
   {
-   "when": "Today, 5:03 a.m.",
-   "place": "texas",
+   "when": "Friday",
+   "place": "us",
    "status": "Confirmed",
-   "text": "Parts of Texas had a freezing start to Christmas Day. MySA reports temperatures in the teens in the Panhandle and below 32 degrees in the San Antonio area.",
-   "source": "MySA, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/hard-freeze-threatens-texas-cold-110300368.html"
+   "text": "In a Christmas Day post, President Trump said crime is down in Washington, D.C., and getting worse in states led by Democrats. He said D.C. crime fell 90%; D.C. police figures through Dec. 23 show total crime down 9% from a year earlier, with violent crime up 12%.",
+   "source": "D.C. police crime data",
+   "url": "https://mpdc.dc.gov/dailycrime"
   },
   {
    "when": "Thursday",
    "place": "local",
-   "status": "Confirmed",
-   "text": "Irving police shot and killed a man Thursday during a mental health call on North O’Connor Road. Police say he had a knife and kept moving toward officers; the Dallas County Public Integrity Unit will also investigate.",
+   "status": "Developing",
+   "text": "A father told NBC 5 that the Irving police shooting that killed his 27-year-old son during a mental health call was “unnecessary.” Police say the man had a knife and kept moving toward officers; Irving police and the Dallas County Public Integrity Unit are investigating.",
    "source": "NBC 5",
    "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/"
   },
   {
    "when": "Thursday",
-   "place": "local",
-   "status": "Developing",
-   "text": "Two sisters died after a house fire in Forney on Christmas Eve, their family told FOX 4, and a third was in intensive care Thursday night. The Kaufman County fire marshal says investigators do not believe a crime caused the fire; the cause is not known yet.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/family-says-2-young-girls-dead-1-in-icu-after-forney-house-fire"
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Roblox agreed to pay Texas $75 million and add child safety rules to settle a state lawsuit. Texas Scorecard reports that the company denies the state’s claims and that a judge still has to sign the deal.",
+   "source": "Texas Scorecard",
+   "url": "https://texasscorecard.com/state/roblox-agrees-to-75-million-settlement-with-texas-child-safety-changes/"
   },
   {
    "when": "Thursday",
-   "place": "us",
-   "status": "Developing",
-   "text": "President Trump says he will sign a bill that bars sales of the most advanced AI chips to companies in China. None of the reports we read say he has signed it. China’s foreign ministry promised “countermeasures.”",
-   "source": "ABC News, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html"
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Gov. Greg Abbott granted full pardons to four Texans for old, mostly minor crimes. The state parole board had recommended all four.",
+   "source": "NBC 5",
+   "url": "https://www.nbcdfw.com/news/local/gov-greg-abbott-grants-christmas-pardons-to-four-texans/4121870/"
   }
  ]
 }

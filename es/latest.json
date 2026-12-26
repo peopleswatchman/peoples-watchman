@@ -1,96 +1,96 @@
 {
- "checked": "2026-12-25T21:19:05-06:00",
- "h0": "de401404",
+ "checked": "2026-12-26T07:20:10-06:00",
+ "h0": "b30a342f",
  "items": [
   {
-   "when": "Hoy, 4:21 p.m.",
+   "when": "Hoy, 5:57 a.m.",
    "place": "world",
-   "status": "Confirmed",
-   "text": "Se oyeron explosiones en Kiev poco después de la medianoche del sábado, hora local, cerca de una hora después de que venciera un alto el fuego navideño de 48 horas, informó el Kyiv Independent. El alcalde advirtió que se acercaban misiles; los primeros informes no tenían datos sobre víctimas ni daños.",
+   "status": "Claim only",
+   "text": "Las autoridades locales de Ucrania dicen que los ataques rusos del último día mataron al menos a cuatro personas e hirieron a 25, entre ellas una persona muerta y 13 heridas en un ataque nocturno con misiles contra Kiev. La empresa de energía DTEK dijo que los equipos trabajaban para restablecer la electricidad en la ciudad, sobre todo en la orilla este.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-   "h": "c8faa0ba"
+   "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/",
+   "h": "daa4dd4b"
   },
   {
-   "when": "Esta tarde",
+   "when": "Hoy, 1:46 a.m.",
    "place": "world",
-   "status": "Confirmed",
-   "text": "La tregua de Navidad de 48 horas entre Rusia y Ucrania terminó el viernes sin la tregua más larga que Ucrania había buscado, y cada parte acusó a la otra de violar la tregua. Hay otras dos pausas previstas, para el Año Nuevo y para la Navidad ortodoxa, el 7 de enero.",
-   "source": "NewsLantern, summarizing BBC News",
-   "url": "https://newslantern.com/news/30252/2026-12-25/russia-ukraine-christmas-truce-ends-with-no-major-strikes-reported",
-   "h": "e09ca9cc"
+   "status": "Developing",
+   "text": "El Ministerio de Defensa de Finlandia dijo que un presunto avión militar ruso violó su espacio aéreo a última hora del viernes sobre el golfo de Finlandia, cerca de Helsinki. El presidente Alexander Stubb ha dicho que un objeto que aviones finlandeses derribaron el miércoles era muy probablemente un misil de crucero ruso; el Kremlin dijo el jueves que no hará comentarios hasta que termine una investigación.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+   "h": "62b0a679"
   },
   {
-   "when": "Esta mañana",
+   "when": "Hoy",
+   "place": "local",
+   "status": "Forecast",
+   "text": "CBS News Texas pronostica un sábado soleado y con viento en el norte de Texas, con máximas en la parte alta de los 60 grados y un mayor riesgo de incendios de pasto. No se espera lluvia hasta el Año Nuevo, inclusive.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/north-texas-will-be-dry-mild-and-breezy-through-the-new-year/",
+   "h": "fa2814cf"
+  },
+  {
+   "when": "Viernes",
    "place": "world",
    "status": "Claim only",
-   "text": "La policía ucraniana dijo el viernes que ataques rusos del jueves mataron a dos personas e hirieron a seis en la región de Donetsk durante la tregua de Navidad. El Ministerio de Defensa de Rusia dijo que las fuerzas ucranianas violaron la tregua 3,210 veces en 24 horas, una cifra que Associated Press no pudo verificar.",
-   "source": "Associated Press, via WSLS",
-   "url": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
-   "h": "6e776af7"
+   "text": "La Guardia Revolucionaria de Irán dijo que cuatro buques petroleros chocaron con minas marinas el viernes cerca del estrecho de Ormuz. Gulf News dice que eso no se ha verificado de forma independiente.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502",
+   "h": "84d0435c"
   },
   {
-   "when": "Esta mañana",
+   "when": "Viernes",
    "place": "world",
    "status": "Claim only",
-   "text": "Un canal de televisión dirigido por los hutíes dijo que un ataque aéreo saudí contra un barco en el puerto de combustible de Ras Isa, en Yemen, mató a dos personas e hirió a 10; no encontramos confirmación independiente de las víctimas ni de quién lo llevó a cabo. Las autoridades saudíes no respondieron de inmediato a una solicitud de comentarios, informó Reuters.",
+   "text": "La televisión hutí dijo que un ataque aéreo contra un barco en el puerto de combustible de Ras Isa, en Yemen, mató a dos personas e hirió a 10, y los hutíes culpan a Arabia Saudita. El informe que leímos no muestra una confirmación independiente de las víctimas; el grupo militar liderado por Arabia Saudita negó que su objetivo fueran civiles.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-   "h": "5802a673"
+   "h": "1aa9f54c"
   },
   {
-   "when": "Esta mañana",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "En su bendición del día de Navidad en el Vaticano, el papa León XIV habló de las personas que sufren en guerras, incluidas las de Gaza, Sudán y Ucrania.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
-   "h": "93d0201c"
-  },
-  {
-   "when": "Esta mañana",
+   "when": "Viernes",
    "place": "us",
    "status": "Confirmed",
-   "text": "La Casa Blanca publicó el jueves un mensaje de Navidad del presidente Trump en el que agradece a las tropas de Estados Unidos que prestan servicio en el extranjero.",
-   "source": "Clarksville Online",
-   "url": "https://www.clarksvilleonline.com/2026/12/25/president-donald-trump-shares-2026-christmas-message-thanks-troops-serving-overseas/",
-   "h": "7ebfecc9"
+   "text": "Parte de una presa falló en el lago Baymeadows, en el condado de Coffee, Georgia, lo que llevó a evacuaciones el jueves por la noche, y el gobernador declaró estado de emergencia. FOX Weather relaciona cinco muertes con las tormentas de la semana de Navidad, cuatro de ellas en Texas.",
+   "source": "FOX Weather, via FOX 4",
+   "url": "https://www.fox4news.com/news/death-toll-christmas-week-winter-storm-reaches-4-dam-failure-is-latest-threat-georgia",
+   "h": "894a36a"
   },
   {
-   "when": "Hoy, 5:03 a.m.",
-   "place": "texas",
+   "when": "Viernes",
+   "place": "us",
    "status": "Confirmed",
-   "text": "Partes de Texas tuvieron un comienzo helado del día de Navidad. MySA informa de temperaturas de más de 10 y menos de 20 grados Fahrenheit en el Panhandle y por debajo de 32 grados en la zona de San Antonio.",
-   "source": "MySA, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/hard-freeze-threatens-texas-cold-110300368.html",
-   "h": "2a1bceac"
+   "text": "En un mensaje publicado el día de Navidad, el presidente Trump dijo que el crimen ha bajado en Washington, D.C., y que está empeorando en los estados gobernados por demócratas. Dijo que el crimen en D.C. bajó 90%; las cifras de la policía de D.C. hasta el 23 de diciembre muestran que el crimen total bajó 9% frente al año anterior y que el crimen violento subió 12%.",
+   "source": "D.C. police crime data",
+   "url": "https://mpdc.dc.gov/dailycrime",
+   "h": "58ec6ab0"
   },
   {
    "when": "Jueves",
    "place": "local",
-   "status": "Confirmed",
-   "text": "La policía de Irving mató a tiros a un hombre el jueves durante una llamada por un problema de salud mental en North O’Connor Road. La policía dice que tenía un cuchillo y siguió avanzando hacia los agentes; la Unidad de Integridad Pública del condado de Dallas también investigará.",
+   "status": "Developing",
+   "text": "Un padre le dijo a NBC 5 que los disparos de la policía de Irving que mataron a su hijo de 27 años durante una llamada por salud mental fueron “innecesarios”. La policía dice que el hombre tenía un cuchillo y siguió avanzando hacia los agentes; la policía de Irving y la Unidad de Integridad Pública del condado de Dallas están investigando.",
    "source": "NBC 5",
    "url": "https://www.nbcdfw.com/news/local/irving-police-fatal-shooting-mental-health-call-christmas-eve/4121775/",
-   "h": "f26c7603"
+   "h": "b1456c63"
   },
   {
    "when": "Jueves",
-   "place": "local",
-   "status": "Developing",
-   "text": "Dos hermanas murieron tras un incendio en una casa en Forney en Nochebuena, dijo su familia a FOX 4, y una tercera estaba en cuidados intensivos el jueves por la noche. El jefe de prevención e investigación de incendios (fire marshal) del condado de Kaufman dice que los investigadores no creen que un delito haya causado el incendio; todavía no se sabe la causa.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/family-says-2-young-girls-dead-1-in-icu-after-forney-house-fire",
-   "h": "5a61c72a"
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Roblox aceptó pagar a Texas $75 millones y agregar reglas de seguridad infantil para resolver una demanda del estado. Texas Scorecard informa que la empresa niega las acusaciones del estado y que un juez todavía tiene que firmar el acuerdo.",
+   "source": "Texas Scorecard",
+   "url": "https://texasscorecard.com/state/roblox-agrees-to-75-million-settlement-with-texas-child-safety-changes/",
+   "h": "977f5280"
   },
   {
    "when": "Jueves",
-   "place": "us",
-   "status": "Developing",
-   "text": "El presidente Trump dice que firmará un proyecto de ley que prohíbe vender los chips de IA más avanzados a empresas en China. Ninguno de los reportes que leímos dice que ya lo haya firmado. El Ministerio de Relaciones Exteriores de China prometió “contramedidas”.",
-   "source": "ABC News, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html",
-   "h": "854d007d"
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "El gobernador Greg Abbott otorgó indultos totales a cuatro texanos por delitos antiguos, en su mayoría menores. La junta estatal de libertad condicional había recomendado los cuatro.",
+   "source": "NBC 5",
+   "url": "https://www.nbcdfw.com/news/local/gov-greg-abbott-grants-christmas-pardons-to-four-texans/4121870/",
+   "h": "da5b3dd8"
   }
  ]
 }
