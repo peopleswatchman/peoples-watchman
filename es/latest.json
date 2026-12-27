@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T19:17:40-06:00",
- "h0": "6c87b905",
+ "checked": "2026-12-26T21:14:34-06:00",
+ "h0": "c4f19fa4",
  "items": [
   {
    "when": "Esta noche",
@@ -12,13 +12,22 @@
    "h": "b052c054"
   },
   {
-   "when": "Hoy, 1:53 p.m.",
+   "when": "Hoy, 6:16 p.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "Israel dice que atacó a un miembro de alto rango del ala militar de Hezbollah cerca de Beirut, su ataque más cercano a la capital libanesa en varios meses. AP informó que en un primer momento no estaba claro qué fue alcanzado ni si hubo heridos.",
-   "source": "AP, via Yahoo",
-   "url": "https://www.yahoo.com/news/world/articles/israel-says-targets-hezbollah-military-195354996.html",
-   "h": "a97512b1"
+   "text": "Israel dice que atacó al jefe del Estado Mayor de Hezbollah, Bilal Abu Issa, al sur de Beirut el sábado, su ataque más cercano a la capital libanesa desde un alto el fuego de junio. Un testigo dijo a AP que vio al menos dos cuerpos; no había un conteo oficial de víctimas, no se conocía de inmediato el estado de Abu Issa y Hezbollah no había hecho comentarios.",
+   "source": "The National News Desk, via CBS4",
+   "url": "https://cbs4local.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
+   "h": "fdd254de"
+  },
+  {
+   "when": "Hoy, 1:14 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Está previsto que la gobernadora electa Gina Hinojosa tome juramento al mediodía del martes 19 de enero en el Capitolio de Texas, en Austin, junto con la vicegobernadora electa Vikki Goodwin. Los organizadores aún no han dado a conocer todos los detalles sobre boletos y acceso a los eventos de la toma de posesión.",
+   "source": "KPRC 2",
+   "url": "https://www.click2houston.com/news/local/2026/12/26/gina-hinojosa-inauguration-dates-events-and-what-to-know-about-texas-2027-celebration/",
+   "h": "2fa1b709"
   },
   {
    "when": "Hoy, 11:47 a.m.",
@@ -87,28 +96,10 @@
    "when": "Hoy, 5:45 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El Servicio Meteorológico Nacional en Fort Worth, en un pronóstico emitido el sábado a las 5:45 a.m., espera ráfagas de viento hoy por el paso de un frente frío, con máximas en la parte media y alta de los 60 grados y mínimas esta noche en su mayoría en los 30. No incluyó ninguna vigilancia, advertencia ni aviso del tiempo.",
+   "text": "El Servicio Meteorológico Nacional en Fort Worth, en un pronóstico emitido el sábado a las 5:45 a.m., espera mínimas esta noche en su mayoría de 30 y tantos grados, y luego cielo despejado, vientos ligeros y máximas en la parte alta de los 50 el domingo. No incluyó ninguna vigilancia, aviso ni advertencia del tiempo.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD",
-   "h": "50fde804"
-  },
-  {
-   "when": "Viernes, 6:16 p.m.",
-   "place": "us",
-   "status": "Claim only",
-   "text": "Las familias de dos estudiantes universitarios hallados muertos en enero en una Ford Bronco Sport estacionada demandaron a Ford el lunes en un tribunal federal de Ohio. Las demandas afirman que en 2023 Ford examinó un defecto del sistema de escape que puede dejar salir monóxido de carbono y cerró la revisión sin dar una advertencia ni una reparación; el informe de FOX 4 no incluye ninguna respuesta de Ford a las demandas.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-recall-involving-704000-vehicles",
-   "h": "d9a19d7f"
-  },
-  {
-   "when": "Viernes, 5:45 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "Un padre que llamó al 911 para pedir ayuda cuestiona por qué la policía de Irving mató a tiros a su hijo de 27 años durante una llamada relacionada con la salud mental en Nochebuena. La policía dice que el hombre tenía un cuchillo y siguió avanzando hacia los agentes; la policía de Irving y la Unidad de Integridad Pública del condado de Dallas están investigando.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call",
-   "h": "d4929af1"
+   "h": "3af8567e"
   }
  ]
 }

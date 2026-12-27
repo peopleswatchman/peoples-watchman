@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T19:17:40-06:00",
+ "checked": "2026-12-26T21:14:34-06:00",
  "items": [
   {
    "when": "This evening",
@@ -10,12 +10,20 @@
    "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/"
   },
   {
-   "when": "Today, 1:53 p.m.",
+   "when": "Today, 6:16 p.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "Israel says it struck a senior member of Hezbollah’s military wing near Beirut, its closest attack to the Lebanese capital in several months. AP reported it was not immediately clear what was hit or whether anyone was hurt.",
-   "source": "AP, via Yahoo",
-   "url": "https://www.yahoo.com/news/world/articles/israel-says-targets-hezbollah-military-195354996.html"
+   "text": "Israel says it struck Hezbollah’s chief of staff, Bilal Abu Issa, south of Beirut on Saturday, its closest attack to the Lebanese capital since a June ceasefire. A witness told AP he saw at least two bodies; there was no official casualty count, Abu Issa’s condition was not immediately known, and Hezbollah had not commented.",
+   "source": "The National News Desk, via CBS4",
+   "url": "https://cbs4local.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire"
+  },
+  {
+   "when": "Today, 1:14 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Gov.-elect Gina Hinojosa is scheduled to be sworn in at noon on Tuesday, Jan. 19, at the Texas Capitol in Austin, along with Lt. Gov.-elect Vikki Goodwin. Organizers have not yet released all ticket and access details for the inaugural events.",
+   "source": "KPRC 2",
+   "url": "https://www.click2houston.com/news/local/2026/12/26/gina-hinojosa-inauguration-dates-events-and-what-to-know-about-texas-2027-celebration/"
   },
   {
    "when": "Today, 11:47 a.m.",
@@ -77,25 +85,9 @@
    "when": "Today, 5:45 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects gusty winds today as a cold front moves through, with highs in the mid to upper 60s and lows tonight mostly in the 30s. It listed no weather watches, warnings or advisories.",
+   "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects lows tonight mostly in the 30s, then clear skies, light winds and highs in the upper 50s on Sunday. It listed no weather watches, warnings or advisories.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD"
-  },
-  {
-   "when": "Friday, 6:16 p.m.",
-   "place": "us",
-   "status": "Claim only",
-   "text": "The families of two college students found dead in a parked Ford Bronco Sport in January sued Ford on Monday in federal court in Ohio. The suits claim that in 2023 Ford looked into an exhaust defect that can leak carbon monoxide and closed the review without a warning or fix; FOX 4’s report includes no reply from Ford to the suits.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-recall-involving-704000-vehicles"
-  },
-  {
-   "when": "Friday, 5:45 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "A father who called 911 for help is questioning why Irving police shot and killed his 27-year-old son during a mental health call on Christmas Eve. Police say the man had a knife and kept moving toward officers; Irving police and the Dallas County Public Integrity Unit are investigating.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/irving-police-shoot-kill-armed-man-during-christmas-eve-mental-health-call"
   }
  ]
 }
