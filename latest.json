@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T01:19:14-06:00",
+ "checked": "2026-12-27T03:19:10-06:00",
  "items": [
   {
    "when": "This morning",
@@ -88,6 +88,14 @@
    "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects clear skies, light winds and highs in the upper 50s on Sunday.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD"
+  },
+  {
+   "when": "Saturday",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Chad’s army says a Boko Haram attack on Thursday near the Niger border killed at least 56 of its soldiers and wounded 145. The army also says more than 200 Boko Haram fighters were killed.",
+   "source": "Al Jazeera, with AFP and Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
   }
  ]
 }

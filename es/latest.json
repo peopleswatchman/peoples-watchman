@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T01:19:14-06:00",
- "h0": "4451ea2",
+ "checked": "2026-12-27T03:19:10-06:00",
+ "h0": "66ea3720",
  "items": [
   {
    "when": "Esta mañana",
@@ -100,6 +100,15 @@
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD",
    "h": "d28d7036"
+  },
+  {
+   "when": "Sábado",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El ejército de Chad dice que un ataque de Boko Haram el jueves cerca de la frontera con Níger mató al menos a 56 de sus soldados e hirió a 145. El ejército también dice que murieron más de 200 combatientes de Boko Haram.",
+   "source": "Al Jazeera, with AFP and Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+   "h": "b9b58fb0"
   }
  ]
 }
