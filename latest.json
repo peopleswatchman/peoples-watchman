@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-26T17:15:05-06:00",
+ "checked": "2026-12-26T19:17:40-06:00",
  "items": [
   {
-   "when": "This afternoon",
+   "when": "This evening",
    "place": "texas",
    "status": "Developing",
-   "text": "A large grass fire is spreading along FM 1126 in Navarro County, southeast of Dallas, NBC 5 reports. County officials say visibility is near zero and ask drivers to avoid the area.",
+   "text": "A grass fire along FM 1126 in Navarro County has burned about 178 acres, NBC 5 reports. Drivers are asked to avoid FM 1126 so emergency crews have space to work.",
    "source": "NBC 5",
    "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/"
   },
   {
-   "when": "Today, 2:32 p.m.",
+   "when": "Today, 1:53 p.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "Israel says it targeted a Hezbollah official Saturday in its first strike near Beirut in months. There was no immediate word on casualties, and Hezbollah had not commented, AP reported.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/"
+   "text": "Israel says it struck a senior member of Hezbollah’s military wing near Beirut, its closest attack to the Lebanese capital in several months. AP reported it was not immediately clear what was hit or whether anyone was hurt.",
+   "source": "AP, via Yahoo",
+   "url": "https://www.yahoo.com/news/world/articles/israel-says-targets-hezbollah-military-195354996.html"
   },
   {
    "when": "Today, 11:47 a.m.",
@@ -42,6 +42,22 @@
    "url": "https://gvwire.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-threat/"
   },
   {
+   "when": "Today, 10:26 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "At least 20 women were killed Saturday in a stampede as people gathered to receive food in Bauchi state, northeastern Nigeria, the governor and police say. On Friday, 19 people died in a stampede at a Christmas charity event in the southern city of Calabar.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/"
+  },
+  {
+   "when": "Today, 10:09 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Debris from an intercepted missile killed two women in Riyadh on Saturday and hurt 24 other people, Saudi Civil Defense says. Saudi Arabia blames Yemen’s Houthis, who say they struck two power stations in the city.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/"
+  },
+  {
    "when": "This morning",
    "place": "world",
    "status": "Claim only",
@@ -64,22 +80,6 @@
    "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects gusty winds today as a cold front moves through, with highs in the mid to upper 60s and lows tonight mostly in the 30s. It listed no weather watches, warnings or advisories.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD"
-  },
-  {
-   "when": "Today, 4:33 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Chad’s army says a Boko Haram attack on a military patrol in the Lake Chad region Thursday killed 56 soldiers and wounded 145. The army also says more than 200 Boko Haram fighters were killed.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died/"
-  },
-  {
-   "when": "Today, 4:04 a.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Congo’s Health Ministry says 7,021 people have died in the country’s Ebola outbreak. It reports 13,946 confirmed cases.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/"
   },
   {
    "when": "Friday, 6:16 p.m.",

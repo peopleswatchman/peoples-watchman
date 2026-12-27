@@ -1,24 +1,24 @@
 {
- "checked": "2026-12-26T17:15:05-06:00",
- "h0": "bd9e004e",
+ "checked": "2026-12-26T19:17:40-06:00",
+ "h0": "6c87b905",
  "items": [
   {
-   "when": "Esta tarde",
+   "when": "Esta noche",
    "place": "texas",
    "status": "Developing",
-   "text": "Un gran incendio de pasto se está extendiendo a lo largo de la carretera FM 1126 en el condado de Navarro, al sureste de Dallas, informa NBC 5. Las autoridades del condado dicen que la visibilidad es casi nula y piden a los conductores que eviten la zona.",
+   "text": "Un incendio de pasto a lo largo de la FM 1126, en el condado de Navarro, ha quemado unos 178 acres, informa NBC 5. Se pide a los conductores que eviten la FM 1126 para que los equipos de emergencia tengan espacio para trabajar.",
    "source": "NBC 5",
    "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/",
-   "h": "e0dee1fc"
+   "h": "b052c054"
   },
   {
-   "when": "Hoy, 2:32 p.m.",
+   "when": "Hoy, 1:53 p.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "Israel dice que el sábado tuvo como blanco a un funcionario de Hezbollah, en su primer ataque cerca de Beirut en meses. No hubo información inmediata sobre víctimas y Hezbollah no había hecho comentarios, informó AP.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
-   "h": "3efd65b1"
+   "text": "Israel dice que atacó a un miembro de alto rango del ala militar de Hezbollah cerca de Beirut, su ataque más cercano a la capital libanesa en varios meses. AP informó que en un primer momento no estaba claro qué fue alcanzado ni si hubo heridos.",
+   "source": "AP, via Yahoo",
+   "url": "https://www.yahoo.com/news/world/articles/israel-says-targets-hezbollah-military-195354996.html",
+   "h": "a97512b1"
   },
   {
    "when": "Hoy, 11:47 a.m.",
@@ -48,6 +48,24 @@
    "h": "db8752c0"
   },
   {
+   "when": "Hoy, 10:26 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Al menos 20 mujeres murieron el sábado en una estampida cuando la gente se reunía para recibir comida en el estado de Bauchi, en el noreste de Nigeria, dicen el gobernador y la policía. El viernes, 19 personas murieron en una estampida en un evento benéfico de Navidad en la ciudad de Calabar, en el sur.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
+   "h": "6e3491f1"
+  },
+  {
+   "when": "Hoy, 10:09 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Los restos de un misil interceptado mataron a dos mujeres en Riad el sábado e hirieron a otras 24 personas, dice la Defensa Civil saudí. Arabia Saudita culpa a los hutíes de Yemen, quienes dicen que atacaron dos centrales eléctricas de la ciudad.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+   "h": "9856544e"
+  },
+  {
    "when": "Esta mañana",
    "place": "world",
    "status": "Claim only",
@@ -73,24 +91,6 @@
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD",
    "h": "50fde804"
-  },
-  {
-   "when": "Hoy, 4:33 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El ejército de Chad dice que un ataque de Boko Haram contra una patrulla militar en la región del lago Chad el jueves mató a 56 soldados e hirió a 145. El ejército también dice que murieron más de 200 combatientes de Boko Haram.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died/",
-   "h": "3a6a7df"
-  },
-  {
-   "when": "Hoy, 4:04 a.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "El Ministerio de Salud del Congo dice que 7,021 personas han muerto en el brote de ébola del país. Reporta 13,946 casos confirmados.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/",
-   "h": "f08b1f7c"
   },
   {
    "when": "Viernes, 6:16 p.m.",
