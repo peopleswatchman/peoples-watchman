@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-27T15:19:29-06:00",
+ "checked": "2026-12-27T17:15:44-06:00",
  "items": [
+  {
+   "when": "Today, 4:38 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "President Trump said in a social media post Sunday that he will issue an executive order banning money transfers from Somali immigrants to their home country, AP reports. He said the money often ends up with criminals and terrorists. The head of CAIR-Minnesota, a Muslim civil rights group, said the plan would stop Somali Americans from using their own money to help loved ones.",
+   "source": "AP, via WITN",
+   "url": "https://www.witn.com/2026/12/27/trump-targets-somali-remittances-new-national-security-move/"
+  },
+  {
+   "when": "Today, 2:05 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "President Trump is continuing a long holiday trip in Florida as questions grow about possible U.S. military action in Cuba, AP reports. He has repeated a line he has used for months: “We’ll see what happens.” Cuba’s president, Miguel Díaz-Canel, said Saturday there will be “no surrender.”",
+   "source": "AP, via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/"
+  },
   {
    "when": "Today, 12:00 p.m.",
    "place": "us",
@@ -60,14 +76,6 @@
   {
    "when": "Saturday, 11:04 p.m.",
    "place": "world",
-   "status": "Developing",
-   "text": "Police in Israel say 31 officers were hurt and 29 people were arrested as a large protest against the new government in Tel Aviv turned violent early Sunday. Prime Minister Gadi Eisenkot warned against “dangerous incitement.”",
-   "source": "AP, via WINK News",
-   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html"
-  },
-  {
-   "when": "Saturday, 11:04 p.m.",
-   "place": "world",
    "status": "Claim only",
    "text": "Israeli fire killed at least 10 people in Gaza, the Associated Press reports. Israel’s military said it struck a militant in Beit Lahiya and killed two others who crossed the “yellow line” and approached its troops.",
    "source": "AP, via WINK News",
@@ -80,14 +88,6 @@
    "text": "A Decatur police officer shot a 36-year-old Fort Worth woman early Saturday after pulling her over, and she was flown to a hospital in critical condition, FOX 4 reports. The Texas Rangers are investigating.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife"
-  },
-  {
-   "when": "Saturday evening",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "A grass fire in Navarro County, about 50 miles southeast of Dallas, burned about 178 acres and was 80% contained by 4:54 p.m. Saturday, WFAA reports. Officials said it had stopped spreading and that all 10 buildings in danger were saved.",
-   "source": "WFAA, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html"
   },
   {
    "when": "Saturday, 1:14 p.m.",

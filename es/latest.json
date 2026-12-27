@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-27T15:19:29-06:00",
- "h0": "26e441a9",
+ "checked": "2026-12-27T17:15:44-06:00",
+ "h0": "bf1137e8",
  "items": [
+  {
+   "when": "Hoy, 4:38 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "El presidente Trump dijo el domingo en una publicación en redes sociales que emitirá una orden ejecutiva para prohibir los envíos de dinero de inmigrantes somalíes a su país de origen, informa AP. Dijo que el dinero a menudo termina en manos de criminales y terroristas. El director de CAIR-Minnesota, un grupo musulmán de derechos civiles, dijo que el plan impediría que los somalíes estadounidenses usen su propio dinero para ayudar a sus seres queridos.",
+   "source": "AP, via WITN",
+   "url": "https://www.witn.com/2026/12/27/trump-targets-somali-remittances-new-national-security-move/",
+   "h": "ab3f8c58"
+  },
+  {
+   "when": "Hoy, 2:05 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "El presidente Trump continúa un largo viaje de fin de año en Florida mientras crecen las preguntas sobre una posible acción militar de Estados Unidos en Cuba, informa AP. Ha repetido una frase que usa desde hace meses: “Ya veremos qué pasa”. El presidente de Cuba, Miguel Díaz-Canel, dijo el sábado que no habrá “rendición”.",
+   "source": "AP, via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/",
+   "h": "adf80584"
+  },
   {
    "when": "Hoy, 12:00 p.m.",
    "place": "us",
@@ -68,15 +86,6 @@
   {
    "when": "Sábado, 11:04 p.m.",
    "place": "world",
-   "status": "Developing",
-   "text": "La policía de Israel dice que 31 agentes resultaron heridos y 29 personas fueron arrestadas cuando una gran protesta contra el nuevo gobierno en Tel Aviv se volvió violenta la madrugada del domingo. El primer ministro Gadi Eisenkot advirtió contra la “incitación peligrosa”.",
-   "source": "AP, via WINK News",
-   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html",
-   "h": "101840"
-  },
-  {
-   "when": "Sábado, 11:04 p.m.",
-   "place": "world",
    "status": "Claim only",
    "text": "Disparos y ataques israelíes mataron al menos a 10 personas en Gaza, informa Associated Press. El ejército de Israel dijo que atacó a un militante en Beit Lahiya y mató a otras dos personas que cruzaron la “línea amarilla” y se acercaron a sus tropas.",
    "source": "AP, via WINK News",
@@ -91,15 +100,6 @@
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife",
    "h": "336cd25a"
-  },
-  {
-   "when": "Sábado por la noche",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Un incendio de pasto en el condado de Navarro, a unas 50 millas al sureste de Dallas, quemó unos 178 acres y estaba contenido en un 80% a las 4:54 p.m. del sábado, informa WFAA. Las autoridades dijeron que había dejado de extenderse y que se salvaron los 10 edificios que estaban en peligro.",
-   "source": "WFAA, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html",
-   "h": "f8d05379"
   },
   {
    "when": "Sábado, 1:14 p.m.",
