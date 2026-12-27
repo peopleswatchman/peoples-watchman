@@ -1,8 +1,16 @@
 {
- "checked": "2026-12-26T23:18:14-06:00",
+ "checked": "2026-12-27T01:19:14-06:00",
  "items": [
   {
-   "when": "This evening",
+   "when": "This morning",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Hezbollah said Sunday that its senior military commander known as Abu Issa was killed in an Israeli strike south of Beirut. Israel’s military had said Saturday that it targeted him, describing him as the group’s chief of staff.",
+   "source": "AFP, via Daily Sun",
+   "url": "https://www.daily-sun.com/world/916900"
+  },
+  {
+   "when": "Saturday evening",
    "place": "texas",
    "status": "Developing",
    "text": "A grass fire along FM 1126 in Navarro County has burned about 178 acres, NBC 5 reports. Drivers are asked to avoid FM 1126 so emergency crews have space to work.",
@@ -10,15 +18,7 @@
    "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/"
   },
   {
-   "when": "Today, 6:16 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Israel says it struck Hezbollah’s chief of staff, Bilal Abu Issa, south of Beirut on Saturday, its closest attack to the Lebanese capital since a June ceasefire. A witness told AP he saw at least two bodies; there was no official casualty count, Abu Issa’s condition was not immediately known, and Hezbollah had not commented.",
-   "source": "The National News Desk, via CBS4",
-   "url": "https://cbs4local.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire"
-  },
-  {
-   "when": "Today, 1:14 p.m.",
+   "when": "Saturday, 1:14 p.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Gov.-elect Gina Hinojosa is scheduled to be sworn in at noon on Tuesday, Jan. 19, at the Texas Capitol in Austin, along with Lt. Gov.-elect Vikki Goodwin. Organizers have not yet released all ticket and access details for the inaugural events.",
@@ -26,7 +26,7 @@
    "url": "https://www.click2houston.com/news/local/2026/12/26/gina-hinojosa-inauguration-dates-events-and-what-to-know-about-texas-2027-celebration/"
   },
   {
-   "when": "Today, 11:47 a.m.",
+   "when": "Saturday, 11:47 a.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "A Decatur police officer shot and wounded a woman during a traffic stop early Saturday; the department says she showed a knife and moved toward the officer. She was later reported in stable condition, and the Texas Rangers are investigating.",
@@ -34,7 +34,7 @@
    "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/"
   },
   {
-   "when": "Today, 11:37 a.m.",
+   "when": "Saturday, 11:37 a.m.",
    "place": "us",
    "status": "Forecast",
    "text": "Severe weather in the U.S. has eased this weekend, but a nor’easter is expected to hit the East Coast on Monday. Heavy rain may also return to California.",
@@ -42,7 +42,7 @@
    "url": "https://www.ksat.com/news/national/2026/12/26/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/"
   },
   {
-   "when": "Today, 11:30 a.m.",
+   "when": "Saturday, 11:30 a.m.",
    "place": "world",
    "status": "Developing",
    "text": "Iraq put its security and military forces on the highest alert Saturday after Kataib Hezbollah, an Iran-backed armed group, threatened business partners of Prime Minister Ali al-Zaidi, Reuters reports. The group also told people living near the U.S. Embassy in Baghdad to move at least 250 meters away; Iran’s foreign minister called for calm.",
@@ -50,7 +50,7 @@
    "url": "https://gvwire.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-threat/"
   },
   {
-   "when": "Today, 10:26 a.m.",
+   "when": "Saturday, 10:26 a.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "At least 20 women were killed Saturday in a stampede as people gathered to receive food in Bauchi state, northeastern Nigeria, the governor and police say. On Friday, 19 people died in a stampede at a Christmas charity event in the southern city of Calabar.",
@@ -58,7 +58,7 @@
    "url": "https://www.ksat.com/news/world/2026/12/26/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/"
   },
   {
-   "when": "Today, 10:09 a.m.",
+   "when": "Saturday, 10:09 a.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Debris from an intercepted missile killed two women in Riyadh on Saturday and hurt 24 other people, Saudi Civil Defense says. Saudi Arabia blames Yemen’s Houthis, who say they struck two power stations in the city.",
@@ -66,7 +66,7 @@
    "url": "https://www.ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/"
   },
   {
-   "when": "This morning",
+   "when": "Saturday morning",
    "place": "world",
    "status": "Claim only",
    "text": "Local health officials in Gaza say Israeli gunfire and air strikes killed at least four Palestinians on Saturday, Gulf News reports. Israel’s military said it targeted a militant in Beit Lahiya and killed two others who approached its troops; it did not comment on the fourth death.",
@@ -74,7 +74,7 @@
    "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
   },
   {
-   "when": "Today, 5:57 a.m.",
+   "when": "Saturday, 5:57 a.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Ukrainian local authorities say Russian attacks over the past day killed at least four people and injured 25, including one killed and 13 injured in an overnight missile attack on Kyiv. Energy company DTEK said crews were working to restore power in the city, mainly on its east bank.",
@@ -82,10 +82,10 @@
    "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
   },
   {
-   "when": "Today, 5:45 a.m.",
+   "when": "Saturday, 5:45 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects lows tonight mostly in the 30s, then clear skies, light winds and highs in the upper 50s on Sunday. It listed no weather watches, warnings or advisories.",
+   "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects clear skies, light winds and highs in the upper 50s on Sunday.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD"
   }
