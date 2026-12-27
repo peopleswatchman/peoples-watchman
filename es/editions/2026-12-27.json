@@ -465,6 +465,93 @@
     }
    ],
    "h": "74d8240d"
+  },
+  {
+   "id": "laredo-cartel-la-barbie",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "De jugador de fútbol americano en Laredo a líder de un cartel: lo que dicen las autoridades federales",
+   "summary": "National Geographic tiene un video sobre Edgar Valdez Villareal, de Laredo, un jugador de fútbol americano de Texas que se convirtió en jefe de un cartel. Esto es lo que dicen de él las autoridades federales y lo nuevo en un caso relacionado.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Mazo de madera de un juez sobre su base",
+    "credit": "Foto de archivo: Blogtrepreneur, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Valdez Villareal, conocido como “La Barbie”, fue linebacker (jugador de defensa) en la escuela preparatoria United High School de Laredo, informó Associated Press.",
+    "La policía mexicana lo arrestó en agosto de 2010. México lo envió a Estados Unidos en septiembre de 2015.",
+    "Se declaró culpable en Atlanta en enero de 2016 de conspirar para importar y distribuir cocaína y para lavar dinero.",
+    "En junio de 2018, un juez lo sentenció a 49 años y un mes en una prisión federal. También se le ordenó entregar $192 millones.",
+    "Al recibir la sentencia, pidió perdón a sus padres y dijo que era “una buena persona que ha tomado malas decisiones”, informó WSB-TV.",
+    "A fines de 2022, el sistema federal de prisiones dijo que él no estaba bajo su custodia y no dijo por qué. Informes de prensa de febrero de 2023 dijeron que aparecía de nuevo en la lista, en una prisión de Florida.",
+    "Lo nuevo este año: Roberto Lopez, a quien la DEA llama el principal lugarteniente de la red, se declaró culpable en mayo. El 9 de septiembre, la DEA anunció su sentencia: 18 años y 10 meses."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Un cartel es un grupo criminal que trafica drogas ilegales. El Departamento de Justicia dice que Valdez Villareal fue un líder de alto nivel de uno de ellos, el cartel de los Beltrán Leyva. La DEA dice que su red distribuyó 1,500 kilogramos de cocaína, unas 3,300 libras, en Atlanta en seis meses de 2005. El caso muestra cómo una red de drogas vinculada a Laredo llegó a ciudades lejos de la frontera. El video es obra de National Geographic, no nuestra. No hemos verificado sus datos.",
+   "watch": [
+    {
+     "t": "National Geographic: How a Texas Football Player Became A Cartel Boss in Mexico",
+     "u": "https://www.youtube.com/watch?v=89VT2fQhVIw"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Video: National Geographic, on YouTube",
+     "url": "https://www.youtube.com/watch?v=89VT2fQhVIw",
+     "lean": "center"
+    },
+    {
+     "name": "U.S. Justice Department, 2018",
+     "url": "https://www.justice.gov/usao-ndga/pr/mexican-cartel-leader-edgar-valdez-villareal-aka-la-barbie-sentenced-federal-prison",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "DEA, September 2026",
+     "url": "https://www.dea.gov/press-releases/2026/09/09/lieutenant-sinaloa-and-beltran-leyva-cartels-sentenced-federal-prison",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "DEA, January 2016",
+     "url": "https://www.dea.gov/press-releases/2016/01/06/mexican-cartel-leader-edgar-valdez-villareal-aka-la-barbie-pleads-guilty",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Associated Press, via Global News",
+     "url": "https://globalnews.ca/news/2439809/former-texas-high-school-football-player-imported-truckloads-of-cocaine-for-mexican-cartel/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/515142/13-narcos-extradited-from-mexico-include-a-former-texas-high-school-football-star",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "WSB-TV",
+     "url": "https://www.wsbtv.com/news/local/atlanta/drug-kingpin-la-barbie-gets-49-year-sentence-for-despicable-crimes/767671380",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CNN, via KVIA",
+     "url": "https://kvia.com/?p=1079627",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "El Financiero (in Spanish)",
+     "url": "https://www.elfinanciero.com.mx/mundo/2023/02/17/la-barbie-reaparece-donde-esta-preso-edgar-valdez-exjefe-de-sicarios-de-los-beltran-leyva/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "c7fe919a"
   }
  ]
 }
