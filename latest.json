@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T13:19:15-06:00",
+ "checked": "2026-12-27T15:19:29-06:00",
  "items": [
   {
    "when": "Today, 12:00 p.m.",
@@ -74,20 +74,20 @@
    "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html"
   },
   {
+   "when": "Saturday, 7:55 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "A Decatur police officer shot a 36-year-old Fort Worth woman early Saturday after pulling her over, and she was flown to a hospital in critical condition, FOX 4 reports. The Texas Rangers are investigating.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife"
+  },
+  {
    "when": "Saturday evening",
    "place": "local",
    "status": "Confirmed",
    "text": "A grass fire in Navarro County, about 50 miles southeast of Dallas, burned about 178 acres and was 80% contained by 4:54 p.m. Saturday, WFAA reports. Officials said it had stopped spreading and that all 10 buildings in danger were saved.",
    "source": "WFAA, via Yahoo News",
    "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html"
-  },
-  {
-   "when": "Saturday afternoon",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "The Justice Department asked Saturday for a new judge, picked at random, in Washington, D.C.’s lawsuit over three of President Trump’s building projects in the city. The city says its case is related to one that Judge Ana Reyes already has; the department says the two have little in common.",
-   "source": "Newsmax, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html"
   },
   {
    "when": "Saturday, 1:14 p.m.",

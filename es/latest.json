@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T13:19:15-06:00",
- "h0": "2dd24004",
+ "checked": "2026-12-27T15:19:29-06:00",
+ "h0": "26e441a9",
  "items": [
   {
    "when": "Hoy, 12:00 p.m.",
@@ -84,6 +84,15 @@
    "h": "996066a7"
   },
   {
+   "when": "Sábado, 7:55 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "Un agente de la policía de Decatur le disparó a una mujer de 36 años de Fort Worth en la madrugada del sábado, después de ordenarle que detuviera su vehículo, y la llevaron por aire a un hospital en estado crítico, informa FOX 4. Los Texas Rangers están investigando.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife",
+   "h": "336cd25a"
+  },
+  {
    "when": "Sábado por la noche",
    "place": "local",
    "status": "Confirmed",
@@ -91,15 +100,6 @@
    "source": "WFAA, via Yahoo News",
    "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html",
    "h": "f8d05379"
-  },
-  {
-   "when": "Sábado por la tarde",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El Departamento de Justicia pidió el sábado un nuevo juez, elegido al azar, para la demanda de Washington, D.C., sobre tres de los proyectos de construcción del presidente Trump en la ciudad. La ciudad dice que su caso está relacionado con otro que ya tiene la jueza Ana Reyes; el departamento dice que los dos tienen poco en común.",
-   "source": "Newsmax, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html",
-   "h": "dd2563d5"
   },
   {
    "when": "Sábado, 1:14 p.m.",
