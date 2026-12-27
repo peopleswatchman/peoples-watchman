@@ -1,7 +1,34 @@
 {
- "checked": "2026-12-27T11:18:58-06:00",
- "h0": "5cd7a2",
+ "checked": "2026-12-27T13:19:15-06:00",
+ "h0": "2dd24004",
  "items": [
+  {
+   "when": "Hoy, 12:00 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El nuevo Congreso tiene previsto reunirse por primera vez el domingo 3 de enero al mediodía, hora del Este, con mayorías demócratas de 56-44 en el Senado y 260-175 en la Cámara de Representantes, informa Gray DC. Los demócratas de la Cámara han nominado al representante Hakeem Jeffries para presidente de la Cámara; aún falta el voto del pleno de la Cámara.",
+   "source": "Gray DC, via Local News Live",
+   "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/",
+   "h": "5875175c"
+  },
+  {
+   "when": "Hoy, 12:00 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Está previsto que Mike Waltz asuma el viernes como secretario de prensa de la Casa Blanca, informa Gray DC. Es excongresista por Florida y antes fue asesor de seguridad nacional del presidente Trump.",
+   "source": "Gray DC, via Local News Live",
+   "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/",
+   "h": "146818f"
+  },
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Funcionarios ucranianos dicen que ataques rusos mataron al menos a 12 personas en todo el país, entre ellas cuatro en la región de Donetsk y cuatro en la región de Járkiv, días después de que terminara un alto el fuego navideño de 48 horas. No hemos confirmado de forma independiente la cifra de muertos.",
+   "source": "Al Jazeera and AP",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "h": "e0b54658"
+  },
   {
    "when": "Hoy, 7:55 a.m.",
    "place": "local",
@@ -75,15 +102,6 @@
    "h": "dd2563d5"
   },
   {
-   "when": "Sábado",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El senador Jerry Moran, republicano de Kansas, dijo el martes que el gobierno de Trump no tiene autoridad legal propia para atacar a Cuba y que Cuba no es una amenaza inminente, informa Political.org. Algunos demócratas han propuesto una medida para bloquear una acción militar allí a menos que el Congreso la apruebe.",
-   "source": "Political.org",
-   "url": "https://political.org/2026/12/26/us-lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-troops-deploy-to-guantanamo-bay",
-   "h": "38d14b74"
-  },
-  {
    "when": "Sábado, 1:14 p.m.",
    "place": "texas",
    "status": "Confirmed",
@@ -91,24 +109,6 @@
    "source": "KPRC 2",
    "url": "https://www.click2houston.com/news/local/2026/12/26/gina-hinojosa-inauguration-dates-events-and-what-to-know-about-texas-2027-celebration/",
    "h": "a2ccf0f3"
-  },
-  {
-   "when": "Sábado, 11:47 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Un agente de la policía de Decatur disparó contra una mujer y la hirió durante una parada de tráfico la madrugada del sábado; el departamento dice que ella mostró un cuchillo y avanzó hacia el agente. Más tarde se informó que ella estaba en condición estable, y los Texas Rangers están investigando.",
-   "source": "CBS Texas",
-   "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/",
-   "h": "8da05e27"
-  },
-  {
-   "when": "Sábado, 11:30 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Irak puso a sus fuerzas militares y de seguridad en máxima alerta el sábado, después de que Kataib Hezbollah, un grupo armado respaldado por Irán, amenazara a socios comerciales del primer ministro Ali al-Zaidi, informa Reuters. El grupo también dijo a quienes viven cerca de la Embajada de EE. UU. en Bagdad que se alejen al menos 250 metros; el ministro de Relaciones Exteriores de Irán pidió calma.",
-   "source": "Reuters, via GV Wire",
-   "url": "https://gvwire.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-threat/",
-   "h": "f5b023aa"
   }
  ]
 }

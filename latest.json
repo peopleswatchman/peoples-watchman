@@ -1,6 +1,30 @@
 {
- "checked": "2026-12-27T11:18:58-06:00",
+ "checked": "2026-12-27T13:19:15-06:00",
  "items": [
+  {
+   "when": "Today, 12:00 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "The new Congress is set to meet for the first time at noon Eastern on Sunday, Jan. 3, with Democrats holding majorities of 56-44 in the Senate and 260-175 in the House, Gray DC reports. House Democrats have nominated Rep. Hakeem Jeffries for speaker; the full House still has to vote.",
+   "source": "Gray DC, via Local News Live",
+   "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/"
+  },
+  {
+   "when": "Today, 12:00 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Mike Waltz is set to become White House press secretary on Friday, Gray DC reports. He is a former Florida congressman and was previously President Trump’s national security adviser.",
+   "source": "Gray DC, via Local News Live",
+   "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Ukrainian officials say Russian attacks killed at least 12 people across the country, including four in the Donetsk region and four in the Kharkiv region, days after a 48-hour Christmas ceasefire ended. We have not independently confirmed the death toll.",
+   "source": "Al Jazeera and AP",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+  },
   {
    "when": "Today, 7:55 a.m.",
    "place": "local",
@@ -66,36 +90,12 @@
    "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html"
   },
   {
-   "when": "Saturday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Sen. Jerry Moran, a Kansas Republican, said Tuesday that the Trump administration has no legal power of its own to strike Cuba and that Cuba is not an imminent threat, Political.org reports. Some Democrats have proposed a measure to block military action there unless Congress approves it.",
-   "source": "Political.org",
-   "url": "https://political.org/2026/12/26/us-lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-troops-deploy-to-guantanamo-bay"
-  },
-  {
    "when": "Saturday, 1:14 p.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Gov.-elect Gina Hinojosa is scheduled to be sworn in at noon on Tuesday, Jan. 19, at the Texas Capitol in Austin, along with Lt. Gov.-elect Vikki Goodwin. Organizers have not yet released all ticket and access details for the inaugural events.",
    "source": "KPRC 2",
    "url": "https://www.click2houston.com/news/local/2026/12/26/gina-hinojosa-inauguration-dates-events-and-what-to-know-about-texas-2027-celebration/"
-  },
-  {
-   "when": "Saturday, 11:47 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "A Decatur police officer shot and wounded a woman during a traffic stop early Saturday; the department says she showed a knife and moved toward the officer. She was later reported in stable condition, and the Texas Rangers are investigating.",
-   "source": "CBS Texas",
-   "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/"
-  },
-  {
-   "when": "Saturday, 11:30 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Iraq put its security and military forces on the highest alert Saturday after Kataib Hezbollah, an Iran-backed armed group, threatened business partners of Prime Minister Ali al-Zaidi, Reuters reports. The group also told people living near the U.S. Embassy in Baghdad to move at least 250 meters away; Iran’s foreign minister called for calm.",
-   "source": "Reuters, via GV Wire",
-   "url": "https://gvwire.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-threat/"
   }
  ]
 }
