@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T05:19:04-06:00",
- "h0": "77695687",
+ "checked": "2026-12-27T07:20:36-06:00",
+ "h0": "d9c99292",
  "items": [
   {
    "when": "Esta mañana",
@@ -12,13 +12,58 @@
    "h": "c03bd342"
   },
   {
-   "when": "Sábado por la noche",
-   "place": "texas",
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El partido de Sheikh Hasina, la ex primera ministra de Bangladesh que fue sacada del poder, dice que ella regresará desde India por tierra el lunes, aunque un tribunal de Bangladesh la condenó en ausencia y la sentenció a muerte en 2025. El fiscal principal del país dice que será arrestada de inmediato si cruza; ella niega los cargos.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+   "h": "9ca268d4"
+  },
+  {
+   "when": "Sábado, 11:04 p.m.",
+   "place": "world",
    "status": "Developing",
-   "text": "Un incendio de pasto a lo largo de la FM 1126, en el condado de Navarro, ha quemado unos 178 acres, informa NBC 5. Se pide a los conductores que eviten la FM 1126 para que los equipos de emergencia tengan espacio para trabajar.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/",
-   "h": "9fdcaf19"
+   "text": "La policía de Israel dice que 31 agentes resultaron heridos y 29 personas fueron arrestadas cuando una gran protesta contra el nuevo gobierno en Tel Aviv se volvió violenta la madrugada del domingo. El primer ministro Gadi Eisenkot advirtió contra la “incitación peligrosa”.",
+   "source": "AP, via WINK News",
+   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html",
+   "h": "101840"
+  },
+  {
+   "when": "Sábado, 11:04 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Disparos y ataques israelíes mataron al menos a 10 personas en Gaza, informa Associated Press. El ejército de Israel dijo que atacó a un militante en Beit Lahiya y mató a otras dos personas que cruzaron la “línea amarilla” y se acercaron a sus tropas.",
+   "source": "AP, via WINK News",
+   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html",
+   "h": "996066a7"
+  },
+  {
+   "when": "Sábado por la noche",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Un incendio de pasto en el condado de Navarro, a unas 50 millas al sureste de Dallas, quemó unos 178 acres y estaba contenido en un 80% a las 4:54 p.m. del sábado, informa WFAA. Las autoridades dijeron que había dejado de extenderse y que se salvaron los 10 edificios que estaban en peligro.",
+   "source": "WFAA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html",
+   "h": "f8d05379"
+  },
+  {
+   "when": "Sábado por la tarde",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El Departamento de Justicia pidió el sábado un nuevo juez, elegido al azar, para la demanda de Washington, D.C., sobre tres de los proyectos de construcción del presidente Trump en la ciudad. La ciudad dice que su caso está relacionado con otro que ya tiene la jueza Ana Reyes; el departamento dice que los dos tienen poco en común.",
+   "source": "Newsmax, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html",
+   "h": "dd2563d5"
+  },
+  {
+   "when": "Sábado por la tarde",
+   "place": "us",
+   "status": "Forecast",
+   "text": "Se espera una fuerte tormenta costera en la costa este desde la noche del domingo hasta el martes, con lo peor el lunes, dice The Weather Channel. El sábado por la tarde, las alertas de posible inundación (flood watches) abarcaban a unos 64 millones de personas desde Carolina del Norte hasta Nueva Inglaterra, y los vuelos podrían retrasarse o cancelarse.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+   "h": "794cb23d"
   },
   {
    "when": "Sábado, 1:14 p.m.",
@@ -39,15 +84,6 @@
    "h": "8da05e27"
   },
   {
-   "when": "Sábado, 11:37 a.m.",
-   "place": "us",
-   "status": "Forecast",
-   "text": "El clima severo en Estados Unidos ha disminuido este fin de semana, pero se espera que una tormenta del noreste (“nor’easter”) golpee la costa este el lunes. También podrían volver las lluvias fuertes a California.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/national/2026/12/26/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
-   "h": "198b639d"
-  },
-  {
    "when": "Sábado, 11:30 a.m.",
    "place": "world",
    "status": "Developing",
@@ -66,33 +102,6 @@
    "h": "83fcc6db"
   },
   {
-   "when": "Sábado, 10:09 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Los restos de un misil interceptado mataron a dos mujeres en Riad el sábado e hirieron a otras 24 personas, dice la Defensa Civil saudí. Arabia Saudita culpa a los hutíes de Yemen, quienes dicen que atacaron dos centrales eléctricas de la ciudad.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
-   "h": "ee452fa4"
-  },
-  {
-   "when": "Sábado por la mañana",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Autoridades de salud locales en Gaza dicen que disparos y ataques aéreos israelíes mataron al menos a cuatro palestinos el sábado, informa Gulf News. El ejército de Israel dijo que atacó a un combatiente en Beit Lahiya y mató a otras dos personas que se acercaron a sus tropas; no hizo comentarios sobre la cuarta muerte.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902",
-   "h": "5e8eb2a2"
-  },
-  {
-   "when": "Sábado, 5:57 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Las autoridades locales de Ucrania dicen que los ataques rusos del último día mataron al menos a cuatro personas e hirieron a 25, entre ellas una persona muerta y 13 heridas en un ataque nocturno con misiles contra Kiev. La empresa de energía DTEK dijo que los equipos trabajaban para restablecer la electricidad en la ciudad, sobre todo en la orilla este.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/",
-   "h": "877f57b5"
-  },
-  {
    "when": "Sábado, 5:45 a.m.",
    "place": "local",
    "status": "Forecast",
@@ -100,15 +109,6 @@
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD",
    "h": "d28d7036"
-  },
-  {
-   "when": "Sábado",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El Departamento de Justicia ha pedido un nuevo juez en una disputa legal con Washington, D.C., por los proyectos del presidente Trump en la ciudad, informa The Washington Post.",
-   "source": "The Washington Post",
-   "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
-   "h": "82645bc1"
   }
  ]
 }

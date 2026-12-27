@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T05:19:04-06:00",
+ "checked": "2026-12-27T07:20:36-06:00",
  "items": [
   {
    "when": "This morning",
@@ -10,12 +10,52 @@
    "url": "https://www.daily-sun.com/world/916900"
   },
   {
-   "when": "Saturday evening",
-   "place": "texas",
+   "when": "This morning",
+   "place": "world",
+   "status": "Claim only",
+   "text": "The party of Bangladesh’s ousted prime minister, Sheikh Hasina, says she will cross back from India by land on Monday, though a court in Bangladesh convicted her while she was away and sentenced her to death in 2025. The country’s chief prosecutor says she faces arrest right away if she crosses; she denies the charges.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+  },
+  {
+   "when": "Saturday, 11:04 p.m.",
+   "place": "world",
    "status": "Developing",
-   "text": "A grass fire along FM 1126 in Navarro County has burned about 178 acres, NBC 5 reports. Drivers are asked to avoid FM 1126 so emergency crews have space to work.",
-   "source": "NBC 5",
-   "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/"
+   "text": "Police in Israel say 31 officers were hurt and 29 people were arrested as a large protest against the new government in Tel Aviv turned violent early Sunday. Prime Minister Gadi Eisenkot warned against “dangerous incitement.”",
+   "source": "AP, via WINK News",
+   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html"
+  },
+  {
+   "when": "Saturday, 11:04 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Israeli fire killed at least 10 people in Gaza, the Associated Press reports. Israel’s military said it struck a militant in Beit Lahiya and killed two others who crossed the “yellow line” and approached its troops.",
+   "source": "AP, via WINK News",
+   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html"
+  },
+  {
+   "when": "Saturday evening",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "A grass fire in Navarro County, about 50 miles southeast of Dallas, burned about 178 acres and was 80% contained by 4:54 p.m. Saturday, WFAA reports. Officials said it had stopped spreading and that all 10 buildings in danger were saved.",
+   "source": "WFAA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html"
+  },
+  {
+   "when": "Saturday afternoon",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "The Justice Department asked Saturday for a new judge, picked at random, in Washington, D.C.’s lawsuit over three of President Trump’s building projects in the city. The city says its case is related to one that Judge Ana Reyes already has; the department says the two have little in common.",
+   "source": "Newsmax, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html"
+  },
+  {
+   "when": "Saturday afternoon",
+   "place": "us",
+   "status": "Forecast",
+   "text": "A strong coastal storm is expected on the East Coast from late Sunday through Tuesday, with the worst on Monday, The Weather Channel says. Flood watches covered about 64 million people from North Carolina to New England as of Saturday afternoon, and flights could be delayed or canceled.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
   },
   {
    "when": "Saturday, 1:14 p.m.",
@@ -34,14 +74,6 @@
    "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/"
   },
   {
-   "when": "Saturday, 11:37 a.m.",
-   "place": "us",
-   "status": "Forecast",
-   "text": "Severe weather in the U.S. has eased this weekend, but a nor’easter is expected to hit the East Coast on Monday. Heavy rain may also return to California.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/national/2026/12/26/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/"
-  },
-  {
    "when": "Saturday, 11:30 a.m.",
    "place": "world",
    "status": "Developing",
@@ -58,44 +90,12 @@
    "url": "https://www.ksat.com/news/world/2026/12/26/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/"
   },
   {
-   "when": "Saturday, 10:09 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Debris from an intercepted missile killed two women in Riyadh on Saturday and hurt 24 other people, Saudi Civil Defense says. Saudi Arabia blames Yemen’s Houthis, who say they struck two power stations in the city.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/"
-  },
-  {
-   "when": "Saturday morning",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Local health officials in Gaza say Israeli gunfire and air strikes killed at least four Palestinians on Saturday, Gulf News reports. Israel’s military said it targeted a militant in Beit Lahiya and killed two others who approached its troops; it did not comment on the fourth death.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
-  },
-  {
-   "when": "Saturday, 5:57 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Ukrainian local authorities say Russian attacks over the past day killed at least four people and injured 25, including one killed and 13 injured in an overnight missile attack on Kyiv. Energy company DTEK said crews were working to restore power in the city, mainly on its east bank.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
-  },
-  {
    "when": "Saturday, 5:45 a.m.",
    "place": "local",
    "status": "Forecast",
    "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects clear skies, light winds and highs in the upper 50s on Sunday.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD"
-  },
-  {
-   "when": "Saturday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "The Justice Department has asked for a new judge in a legal dispute with Washington, D.C., over President Trump’s projects in the city, The Washington Post reports.",
-   "source": "The Washington Post",
-   "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/"
   }
  ]
 }
