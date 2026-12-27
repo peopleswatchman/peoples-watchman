@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T03:19:10-06:00",
- "h0": "66ea3720",
+ "checked": "2026-12-27T05:19:04-06:00",
+ "h0": "77695687",
  "items": [
   {
    "when": "Esta mañana",
@@ -103,12 +103,12 @@
   },
   {
    "when": "Sábado",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El ejército de Chad dice que un ataque de Boko Haram el jueves cerca de la frontera con Níger mató al menos a 56 de sus soldados e hirió a 145. El ejército también dice que murieron más de 200 combatientes de Boko Haram.",
-   "source": "Al Jazeera, with AFP and Reuters",
-   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-   "h": "b9b58fb0"
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El Departamento de Justicia ha pedido un nuevo juez en una disputa legal con Washington, D.C., por los proyectos del presidente Trump en la ciudad, informa The Washington Post.",
+   "source": "The Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+   "h": "82645bc1"
   }
  ]
 }

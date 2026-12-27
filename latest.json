@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T03:19:10-06:00",
+ "checked": "2026-12-27T05:19:04-06:00",
  "items": [
   {
    "when": "This morning",
@@ -91,11 +91,11 @@
   },
   {
    "when": "Saturday",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Chad’s army says a Boko Haram attack on Thursday near the Niger border killed at least 56 of its soldiers and wounded 145. The army also says more than 200 Boko Haram fighters were killed.",
-   "source": "Al Jazeera, with AFP and Reuters",
-   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   "place": "us",
+   "status": "Confirmed",
+   "text": "The Justice Department has asked for a new judge in a legal dispute with Washington, D.C., over President Trump’s projects in the city, The Washington Post reports.",
+   "source": "The Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/"
   }
  ]
 }
