@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-27",
+ "updated": "6:02 a.m. Central",
+ "stories": [
+  {
+   "id": "hezbollah-commander-killed",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Israel kills Hezbollah’s military chief of staff near Beirut",
+   "summary": "Hezbollah confirmed Sunday that Bilal Abu Issa died in Saturday’s strike, Al Jazeera reports.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Plain dark blue card with the words War & conflict",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Hezbollah is an armed group and political party in Lebanon, backed by Iran. Abu Issa was its chief of staff.",
+    "The strike hit an area south of Beirut, Lebanon’s capital.",
+    "Israel’s military said it acted to “remove an immediate threat.” Israel said he was a driving force in the group’s efforts to rebuild its military.",
+    "Hezbollah called the strike “blatant Israeli aggression.”",
+    "Hezbollah supporters had been blocking roads to the Beirut airport to protest government decisions. The group said it was pausing that sit-in for his funeral on Sunday."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Both sides agree that he was killed. We could not confirm whether anyone else was hurt. An early Reuters report said there was no immediate word of casualties. The reports we read do not show what the “immediate threat” was. Reuters says it was the closest strike to Beirut since Israel and Hezbollah agreed to a U.S.-backed ceasefire in June. One analyst told Al Jazeera this was the first Israeli strike near Beirut since Gadi Eisenkot became Israel’s prime minister.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Reuters, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/israeli-military-says-struck-senior-193702130.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "lead": true
+  },
+  {
+   "id": "texas-mosque-fires-fear",
+   "place": "texas",
+   "topic": "Religion",
+   "headline": "Weeks after two South Texas mosque fires, no arrests and worried Muslim families",
+   "summary": "The fires were Dec. 1 in Edinburg and Weslaco, near the Mexico border. No one was hurt.",
+   "photo": {
+    "file": "photos/card-religion.jpg",
+    "alt": "Plain dark blue card with the word Religion",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "One fire destroyed the Al Khair Islamic Society in Edinburg. The other badly damaged the Rio Grande Valley Islamic Center in Weslaco.",
+    "The FBI has asked for help identifying a masked person seen near both mosques, The Guardian reports.",
+    "A leader of the North Texas Islamic Council told The Guardian that local mosques recorded five credible threats in December.",
+    "CAIR, a Muslim civil rights group, offered a $10,000 reward for information leading to an arrest and conviction."
+   ],
+   "claims": [
+    {
+     "claim": "The fires were a hate crime",
+     "verdict": "Not proven yet",
+     "why": "CAIR asked for a hate crime investigation. The reports we read name no suspect and no proven motive."
+    }
+   ],
+   "left": "The Guardian stressed fear among Texas Muslims. It tied that fear to what it called anti-Muslim talk by Republican politicians during the midterm campaign.",
+   "right": "Fox News, in a Dec. 2 report, stressed the damage, the security video, and CAIR’s reward and call for a hate crime investigation.",
+   "bottom": "Two places of worship burned on the same day, and the people who used them still have no answers. The Guardian calls it suspected arson, which means a fire set on purpose. On Dec. 2, Texas Public Radio said officials had not confirmed that. CAIR says investigators confirmed the Edinburg fire was set on purpose. The Guardian reported Dec. 26 that no one had been arrested. No motive has been proven. Anyone with a tip can contact the FBI or Edinburg or Weslaco police.",
+   "sources": [
+    {
+     "name": "The Guardian, via AOL",
+     "url": "https://www.aol.co.uk/articles/spew-hate-texas-muslims-edge-130024000.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/us/texas-mosques-torched-group-calls-hate-crime-investigation",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Texas Public Radio",
+     "url": "https://www.tpr.org/news/2026-12-02/federal-investigators-probe-fires-at-two-rio-grande-valley-mosques-as-muslim-community-begins-rebuilding",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "cuba-war-powers-warning",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Lawmakers warn Trump he needs Congress before any attack on Cuba",
+   "summary": "Most of those speaking up are Democrats, but at least one Republican senator agrees. No attack has been ordered that we know of.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "North front of the White House with a fountain",
+    "credit": "File photo: Nishkid64, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "Rep. Robert Garcia, a California Democrat, said a new war with Cuba would be illegal and unconstitutional.",
+    "Sen. Jerry Moran, a Kansas Republican, said Tuesday that the administration has no legal power of its own to strike Cuba. He also said Cuba is not an imminent threat, Political.org reports.",
+    "Some Democrats have proposed a measure to block military action in Cuba unless Congress approves it.",
+    "A U.S. Navy ship was seen off Cuba on Christmas Eve, Fox News reports.",
+    "Hundreds of U.S. troops were sent to the Navy base at Guantánamo Bay, Cuba. The Pentagon calls the moves routine."
+   ],
+   "claims": [],
+   "left": "We did not read a left-leaning outlet’s report on this story.",
+   "right": "Fox News reported the Democrats’ warning. It also gave space to U.N. Ambassador Mike Waltz, who said Cuba’s government is shaky and more alone in the world than ever.",
+   "bottom": "The Constitution gives Congress the power to declare war. Presidents of both parties have used force without a vote. One key question is whether Cuba is an immediate threat. Garcia and Moran both say it is not. The president said Tuesday that there was “no immediate situation,” but that this could change if Cuba is producing weapons.",
+   "note": "Update: Friday’s edition reported that the president was weighing military action but had not decided.",
+   "sources": [
+    {
+     "name": "Fox News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/democrat-warns-war-cuba-illegal-232744487.html",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/26/us-lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-troops-deploy-to-guantanamo-bay",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "navarro-county-grass-fire",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Grass fire burns about 178 acres in Navarro County; officials say 10 buildings saved",
+   "summary": "It spread Saturday near Emhouse, about 50 miles southeast of Dallas. These numbers are from a WFAA report Saturday evening.",
+   "photo": {
+    "file": "photos/fire-truck.jpg",
+    "alt": "Red and white fire engine in Waxahachie, Texas",
+    "credit": "File photo of a fire engine in Waxahachie, not the scene: Paul O’Rear, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The fire burned along FM 1126 on a dry, windy day.",
+    "At 3:02 p.m. it was about 100 acres and none of it was contained. Contained means crews have a line around the fire.",
+    "By 4:54 p.m. it was 80% contained. Officials said it had stopped spreading.",
+    "Ten buildings were in danger, and officials said all 10 were saved.",
+    "Fire crews from Ellis County and several other departments helped."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "As of Saturday evening, officials had not said what started the fire or whether anyone was hurt. During the fire they asked drivers to stay away because of thick smoke. Dry grass and wind can make a small spark spread fast, so take care with cigarettes, grills and trash fires.",
+   "sources": [
+    {
+     "name": "WFAA, via Yahoo News",
+     "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "iraq-highest-alert",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Iraq puts its forces on highest alert after armed group’s warning near U.S. Embassy",
+   "summary": "Kataib Hezbollah told people living near the embassy in Baghdad to move away, Reuters reports.",
+   "photo": {
+    "file": "photos/baghdad.jpg",
+    "alt": "Wide view over Baghdad and the Tigris River",
+    "credit": "File photo of Baghdad, not the embassy: Mohammed Qays, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Kataib Hezbollah is an armed group in Iraq that is backed by Iran.",
+    "It told neighbors to move at least 250 meters away, about 270 yards, starting at 6 p.m. Saturday.",
+    "It also threatened business partners of Prime Minister Ali al-Zaidi and told people to take their money out of a bank it links to him within three days.",
+    "The group accuses him of arresting its members. He is trying to disarm armed groups, with U.S. support. He had set a deadline for this group to leave its stronghold, Jurf al-Sakhar, and it refused.",
+    "Security forces were sent out across the capital. Iran’s foreign minister called for calm, Iranian state media said."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The government wants armed groups to give up their weapons. This group is refusing. The standoff is also part of the wider conflict between the U.S. and Iran. The report we read came out Saturday, soon after the deadline to move away. It does not say whether the embassy was attacked, and we could not find a later update.",
+   "note": "Update: Saturday’s edition reported this group’s claim that it attacked a U.S. base in Kuwait.",
+   "sources": [
+    {
+     "name": "Reuters, via Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-medicaid-expansion-push",
+   "place": "texas",
+   "topic": "Health",
+   "headline": "Texas Democrats file 12 bills to give more adults Medicaid; Senate is the hurdle",
+   "summary": "Medicaid is government health coverage for people with low incomes.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Stethoscope on a gray table",
+    "credit": "File photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Daily Signal counts 12 bills in the House and Senate. Most are copies or matching versions of each other.",
+    "Two main bills are by Rep. John Bucy and Sen. Judith Zaffirini, both Democrats. They would tell the state health agency to expand Medicaid.",
+    "Today Texas Medicaid mostly covers low-income children, new moms and older adults, the Texas Tribune reports.",
+    "The federal government pays 90% of the cost for newly covered adults. The state pays the rest.",
+    "Starting in January 2027, a federal law adds work rules for many of these adults: 80 hours a month, with exceptions."
+   ],
+   "claims": [],
+   "left": "The Texas Tribune, in November, stressed the possible gain: up to $10 billion a year in federal money and about 1 million more Texans covered.",
+   "right": "The Daily Signal stressed the obstacles, such as a Republican Senate and new federal work rules. It also said the two main bills would need voters to change the Texas Constitution. We have not confirmed that in the bill text.",
+   "bottom": "No one gets new coverage yet. Democrats will run the House, but Republicans keep the Senate, so a bill would need some Republican votes to pass. The Daily Signal reports that KFF, a health research group, estimates about 605,000 Texas adults earn too little for help buying insurance but cannot get Medicaid. It also reports there is no official state estimate yet of what these bills would cost.",
+   "sources": [
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/12/26/texas-democrats-medicaid-expansion-bills-2027/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "omar-investigation-subpoenas",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Report: At least 80 subpoenas sent in investigation of Rep. Ilhan Omar",
+   "summary": "The Minnesota Democrat has not been charged and denies doing anything wrong.",
+   "photo": {
+    "file": "photos/minneapolis-courthouse.jpg",
+    "alt": "Federal courthouse in downtown Minneapolis",
+    "credit": "File photo: Tony Webster, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A subpoena is a legal order to testify or hand over records. The New York Times reported the number. The subpoenas came from the U.S. attorney’s office in Minnesota as part of a criminal investigation.",
+    "Federal prosecutors are looking at whether Omar or her family made false statements on immigration paperwork, and whether she properly became a citizen through her father in 2000.",
+    "They are also looking at whether a 2009 marriage was meant to get someone a green card.",
+    "Prosecutors told a court this month that the investigation is at its busiest point. They said they have not decided whether to bring charges.",
+    "Omar denies wrongdoing and says this is political persecution."
+   ],
+   "claims": [
+    {
+     "claim": "Omar’s 2009 marriage was to her brother",
+     "verdict": "Not settled",
+     "why": "Trump administration officials say this. Omar has denied it many times. The New York Post reported in October that investigators had DNA evidence that could help answer the question. We found no result or other proof that has been made public."
+    }
+   ],
+   "left": "The New York Times broke this story. We read only what other outlets said about its report, and we did not find another left-leaning report.",
+   "right": "Breitbart stressed the size of the investigation and the chance she could lose her citizenship. The New York Post stressed the marriage claim.",
+   "bottom": "An investigation is not proof of a crime. The number of subpoenas shows how wide the search is, not what it found. A lawyer for one woman who was subpoenaed says prosecutors are fishing in “a fishless pond.”",
+   "sources": [
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/26/report-feds-issue-80-subpoenas-in-ilhan-omar-citizenship-fraud-probe/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "New York Post, via AOL",
+     "url": "https://www.aol.com/articles/feds-reportedly-issue-least-80-222827000.html",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "nigeria-christmas-stampedes",
+   "place": "world",
+   "topic": "Safety",
+   "headline": "Two crowd crushes at Christmas giveaways in Nigeria kill at least 39 people",
+   "summary": "People had come for free food.",
+   "photo": {
+    "file": "photos/card-safety.jpg",
+    "alt": "Plain dark blue card with the word Safety",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "In Bauchi, in the northeast, at least 20 women died Saturday at the state government house, the governor and police say.",
+    "Gov. Bala Mohammed said the crowd was too large and that a gate broke.",
+    "Police said some people forced their way through the gate, fell and were trampled.",
+    "On Friday, 19 people died and 12 were hurt at a Christmas charity event in Calabar, a city in the south.",
+    "Similar crushes killed 10 people in Nigeria’s capital in 2024 and 31 people at a church charity event in the south in 2022."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "These deaths happened where people were trying to get help. The Associated Press connects the large crowds to hard times in Nigeria. The World Bank says 139 million Nigerians are poor or at risk of being poor. One local report says several other people were hurt in Bauchi. We could not confirm whether anyone is being investigated.",
+   "sources": [
+    {
+     "name": "Associated Press, via CBS News",
+     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Guardian, Nigeria (Calabar)",
+     "url": "https://guardian.ng/breakingnews/christmas-horror-in-calabar-as-19-die-12-injured-in-rice-distribution-stampede/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Intel Region (Bauchi)",
+     "url": "https://intelregion.com/news/20-dead-several-others-injured-in-stampede-at-bauchi-government-house",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "dc-projects-new-judge",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Justice Department asks for a new judge in fight over Trump’s D.C. building plans",
+   "summary": "It says Washington, D.C., tried to pick a friendly judge. A vote on the plans is set for Thursday.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Wooden judge’s gavel on its stand",
+    "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "D.C.’s attorney general and council chairman sued Dec. 17. They want to stop a planning commission from voting on three projects. The council chairman also sits on that commission.",
+    "The projects are a golf course makeover, changes at the Tidal Basin, and a walkway from the Lincoln Memorial to the Potomac River.",
+    "The city says the commission is skipping reviews that federal law requires.",
+    "The city told the court its case is related to a golf course case that Judge Ana Reyes already has. She blocked the golf course project in that case earlier this month.",
+    "The Justice Department said Saturday that the cases have little in common. It wants a judge picked at random. It also says the city did not mention a separate Tidal Basin case that another judge has."
+   ],
+   "claims": [],
+   "left": "The Washington Post covered this, but we could not open its report.",
+   "right": "Newsmax stressed the Justice Department’s charge of “judge shopping.” It also noted that Reyes was appointed by President Joe Biden, and that she asked why the vote was set for New Year’s Eve. The government’s lawyer said he did not know.",
+   "bottom": "This is a fight over who hears the case. It does not decide whether the projects are legal. Courts often give related cases to the same judge, so the question is how related these really are. The government’s written response is due Monday, and Reyes has said she will rule before the vote. The report we read has no answer from the city to Saturday’s request.",
+   "sources": [
+    {
+     "name": "Newsmax, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+     "lean": "left",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "texas-jan-1-changes",
+   "place": "texas",
+   "topic": "Money",
+   "headline": "Limit on tax-value increases for many Texas business and rental properties ends as 2027 begins",
+   "summary": "The rule limited how fast a property’s tax value could rise. It does not cover an owner’s main home with a homestead exemption.",
+   "photo": {
+    "file": "photos/dollar-bills.jpg",
+    "alt": "Pile of U.S. dollar bills",
+    "credit": "File photo: Tracy O, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The cap began with a 2023 law. It generally kept yearly increases in appraised value, the value used to figure taxes, to 20%, plus the value of new improvements.",
+    "It covered properties worth less than a set limit. For 2026, the limit was $5.32 million, FOX 7 Austin reports.",
+    "Certain land, such as farm land with a special tax value, was already left out.",
+    "The cap was temporary and is expiring, FOX 7 reports."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Without the cap, tax value on stores, rental houses and other property that is not the owner’s main home can rise faster in 2027. That does not mean every bill will jump. The bill also depends on local tax rates and on whether the property’s value goes up. Main homes with a homestead exemption keep their own separate limit of 10% a year.",
+   "sources": [
+    {
+     "name": "FOX 7 Austin, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-laws-taking-effect-jan-193242199.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune (10% homestead limit)",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "noreaster-east-coast",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Strong storm could flood parts of the East Coast and delay flights Monday",
+   "summary": "As of Saturday afternoon, flood watches covered about 64 million people from North Carolina to New England.",
+   "photo": {
+    "file": "photos/snow-plow.jpg",
+    "alt": "Snow plow clearing a highway between snowy evergreens",
+    "credit": "File photo of an Oregon highway, not this storm: Oregon Department of Transportation, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A nor’easter is a big coastal storm with winds from the northeast. This one is expected from late Sunday through Tuesday, with the worst on Monday.",
+    "Cities under a flood watch include Washington, Philadelphia, New York and Boston.",
+    "High winds could knock down trees and cut power from northern Virginia to Maine.",
+    "Heavy snow is possible in the mountains, including the Poconos, the Catskills and northern New England.",
+    "Some rivers are still high from last week’s storm."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This is a forecast, and storms can shift. If you are flying from North Texas to the Northeast, or connecting there, check with your airline before you leave. The Weather Channel says flights could be delayed or canceled Monday or Tuesday in New York, Boston and possibly Philadelphia.",
+   "sources": [
+    {
+     "name": "The Weather Channel",
+     "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "hasina-bangladesh-return",
+   "place": "world",
+   "topic": "Politics",
+   "headline": "Bangladesh’s ousted leader says she will return Monday despite a death sentence",
+   "summary": "Bangladesh’s chief prosecutor says Sheikh Hasina faces arrest right away if she crosses the border.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Plain dark blue card with the word Politics",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Hasina, 79, was prime minister until protests forced her out in 2024. She has been living in India.",
+    "Her party says she will cross from India by land on Monday. The party is banned in Bangladesh.",
+    "A court in Bangladesh convicted her in November 2025 while she was away. It found her guilty of crimes against humanity over the 2024 crackdown on protesters and sentenced her to death.",
+    "The United Nations estimates that about 1,400 people were killed.",
+    "Hasina denies the charges. She calls the court a “kangaroo court,” meaning an unfair one."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "No one outside her party has confirmed that she will really come. The government calls the plan political theater. Tension is high: at least 26 people have been killed in clashes between rival groups since mid-November, Al Jazeera reports.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  }
+ ]
+}

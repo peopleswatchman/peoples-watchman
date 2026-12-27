@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-27",
+ "updated": "6:02 a.m. Central",
+ "h0": "35f4cc2c",
+ "stories": [
+  {
+   "id": "hezbollah-commander-killed",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Israel mata al jefe del Estado Mayor militar de Hezbolá cerca de Beirut",
+   "summary": "Hezbolá confirmó el domingo que Bilal Abu Issa murió en el ataque del sábado, informa Al Jazeera.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con las palabras War & conflict",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Hezbolá es un grupo armado y partido político del Líbano que cuenta con el apoyo de Irán. Abu Issa era su jefe del Estado Mayor.",
+    "El ataque fue en una zona al sur de Beirut, la capital del Líbano.",
+    "El ejército de Israel dijo que actuó para “eliminar una amenaza inmediata”. Israel dijo que él era una de las fuerzas principales en los esfuerzos del grupo por reconstruir su fuerza militar.",
+    "Hezbolá llamó al ataque una “agresión israelí descarada”.",
+    "Simpatizantes de Hezbolá habían estado bloqueando caminos al aeropuerto de Beirut para protestar contra decisiones del gobierno. El grupo dijo que suspendía esa protesta por el funeral de Abu Issa el domingo."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Las dos partes coinciden en que lo mataron. No pudimos confirmar si alguien más resultó herido. Un primer informe de Reuters decía que no había noticias inmediatas de víctimas. Los informes que leímos no muestran cuál era la “amenaza inmediata”. Reuters dice que fue el ataque más cercano a Beirut desde que Israel y Hezbolá acordaron en junio un alto el fuego apoyado por Estados Unidos. Un analista dijo a Al Jazeera que este fue el primer ataque israelí cerca de Beirut desde que Gadi Eisenkot es primer ministro de Israel.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Reuters, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/israeli-military-says-struck-senior-193702130.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "lead": true,
+   "h": "a623a1b"
+  },
+  {
+   "id": "texas-mosque-fires-fear",
+   "place": "texas",
+   "topic": "Religion",
+   "headline": "Semanas después de los incendios en dos mezquitas del sur de Texas, no hay arrestos y las familias musulmanas están preocupadas",
+   "summary": "Los incendios fueron el 1 de diciembre en Edinburg y Weslaco, cerca de la frontera con México. Nadie resultó herido.",
+   "photo": {
+    "file": "photos/card-religion.jpg",
+    "alt": "Tarjeta sencilla de color azul oscuro con la palabra “Religion” (religión)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Un incendio destruyó la Al Khair Islamic Society en Edinburg. El otro causó graves daños al Rio Grande Valley Islamic Center en Weslaco.",
+    "El FBI ha pedido ayuda para identificar a una persona con máscara que fue vista cerca de las dos mezquitas, informa The Guardian.",
+    "Un líder del North Texas Islamic Council dijo a The Guardian que mezquitas locales registraron cinco amenazas creíbles en diciembre.",
+    "CAIR, un grupo musulmán de derechos civiles, ofreció una recompensa de $10,000 por información que lleve a un arresto y una condena."
+   ],
+   "claims": [
+    {
+     "claim": "Los incendios fueron un crimen de odio",
+     "verdict": "Not proven yet",
+     "why": "CAIR pidió una investigación por crimen de odio. Los informes que leímos no mencionan a ningún sospechoso ni un motivo probado."
+    }
+   ],
+   "left": "The Guardian destacó el miedo entre los musulmanes de Texas. Relacionó ese miedo con lo que describió como comentarios antimusulmanes de políticos republicanos durante la campaña de las elecciones intermedias.",
+   "right": "Fox News, en un informe del 2 de diciembre, destacó los daños, el video de seguridad, y la recompensa de CAIR y su pedido de una investigación por crimen de odio.",
+   "bottom": "Dos lugares de culto se quemaron el mismo día, y las personas que los usaban todavía no tienen respuestas. The Guardian lo llama un presunto incendio provocado, es decir, un incendio causado a propósito. El 2 de diciembre, Texas Public Radio dijo que las autoridades no habían confirmado eso. CAIR dice que los investigadores confirmaron que el incendio de Edinburg fue provocado a propósito. The Guardian informó el 26 de diciembre que nadie había sido arrestado. No se ha probado ningún motivo. Quien tenga información puede comunicarse con el FBI o con la policía de Edinburg o de Weslaco.",
+   "sources": [
+    {
+     "name": "The Guardian, via AOL",
+     "url": "https://www.aol.co.uk/articles/spew-hate-texas-muslims-edge-130024000.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/us/texas-mosques-torched-group-calls-hate-crime-investigation",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Texas Public Radio",
+     "url": "https://www.tpr.org/news/2026-12-02/federal-investigators-probe-fires-at-two-rio-grande-valley-mosques-as-muslim-community-begins-rebuilding",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "654f969b"
+  },
+  {
+   "id": "cuba-war-powers-warning",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Legisladores advierten a Trump que necesita al Congreso antes de cualquier ataque a Cuba",
+   "summary": "La mayoría de quienes se han pronunciado son demócratas, pero al menos un senador republicano está de acuerdo. Que sepamos, no se ha ordenado ningún ataque.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "Fachada norte de la Casa Blanca con una fuente",
+    "credit": "Foto de archivo: Nishkid64, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El representante Robert Garcia, demócrata de California, dijo que una nueva guerra con Cuba sería ilegal e inconstitucional.",
+    "El senador Jerry Moran, republicano de Kansas, dijo el martes que el gobierno no tiene poder legal propio para atacar a Cuba. También dijo que Cuba no es una amenaza inminente, informa Political.org.",
+    "Algunos demócratas han propuesto una medida para bloquear una acción militar en Cuba a menos que el Congreso la apruebe.",
+    "Un barco de la Marina de Estados Unidos fue visto frente a Cuba en Nochebuena, informa Fox News.",
+    "Cientos de soldados de Estados Unidos fueron enviados a la base naval en la bahía de Guantánamo, Cuba. El Pentágono dice que estos movimientos son de rutina."
+   ],
+   "claims": [],
+   "left": "No leímos ningún informe de un medio de tendencia de izquierda sobre esta noticia.",
+   "right": "Fox News informó sobre la advertencia de los demócratas. También dio espacio al embajador ante la ONU, Mike Waltz, quien dijo que el gobierno de Cuba está inestable y más solo en el mundo que nunca.",
+   "bottom": "La Constitución da al Congreso el poder de declarar la guerra. Presidentes de los dos partidos han usado la fuerza sin un voto. Una pregunta clave es si Cuba es una amenaza inmediata. Garcia y Moran dicen que no lo es. El presidente dijo el martes que no había “ninguna situación inmediata”, pero que esto podría cambiar si Cuba está produciendo armas.",
+   "note": "Actualización: La edición del viernes informó que el presidente estaba considerando una acción militar, pero no había decidido.",
+   "sources": [
+    {
+     "name": "Fox News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/democrat-warns-war-cuba-illegal-232744487.html",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/26/us-lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-troops-deploy-to-guantanamo-bay",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "b1e407a"
+  },
+  {
+   "id": "navarro-county-grass-fire",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Un incendio de pasto quema unos 178 acres en el condado de Navarro; las autoridades dicen que se salvaron 10 edificios",
+   "summary": "Se extendió el sábado cerca de Emhouse, a unas 50 millas al sureste de Dallas. Estas cifras son de un informe de WFAA del sábado por la noche.",
+   "photo": {
+    "file": "photos/fire-truck.jpg",
+    "alt": "Camión de bomberos rojo y blanco en Waxahachie, Texas",
+    "credit": "Foto de archivo de un camión de bomberos en Waxahachie, no del lugar de los hechos: Paul O’Rear, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El fuego ardió a lo largo de la carretera FM 1126 en un día seco y con viento.",
+    "A las 3:02 p.m. era de unos 100 acres y nada estaba contenido. Contenido significa que los equipos tienen una línea alrededor del fuego.",
+    "A las 4:54 p.m. estaba contenido en un 80%. Las autoridades dijeron que había dejado de extenderse.",
+    "Diez edificios estaban en peligro, y las autoridades dijeron que los 10 se salvaron.",
+    "Ayudaron equipos de bomberos del condado de Ellis y de varios otros departamentos."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Hasta el sábado por la noche, las autoridades no habían dicho qué causó el incendio ni si alguien resultó herido. Durante el incendio pidieron a los conductores que no se acercaran por el humo espeso. El pasto seco y el viento pueden hacer que una pequeña chispa se extienda rápido, así que tenga cuidado con los cigarrillos, las parrillas y la quema de basura.",
+   "sources": [
+    {
+     "name": "WFAA, via Yahoo News",
+     "url": "https://www.yahoo.com/news/weather-news/articles/grass-fire-burns-178-acres-001649638.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/grass-fire-in-navarro-county-2026/4121984/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "d46df0d"
+  },
+  {
+   "id": "iraq-highest-alert",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Irak pone a sus fuerzas en máxima alerta tras la advertencia de un grupo armado cerca de la embajada de EE. UU.",
+   "summary": "Kataib Hezbollah dijo a las personas que viven cerca de la embajada en Bagdad que se alejaran, informa Reuters.",
+   "photo": {
+    "file": "photos/baghdad.jpg",
+    "alt": "Vista amplia de Bagdad y el río Tigris",
+    "credit": "Foto de archivo de Bagdad, no de la embajada: Mohammed Qays, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Kataib Hezbollah es un grupo armado en Irak que cuenta con el apoyo de Irán.",
+    "Dijo a los vecinos que se alejaran al menos 250 metros, unas 270 yardas, a partir de las 6 p.m. del sábado.",
+    "También amenazó a socios de negocios del primer ministro Ali al-Zaidi y dijo a la gente que sacara su dinero, en un plazo de tres días, de un banco que el grupo vincula con él.",
+    "El grupo lo acusa de arrestar a sus miembros. Él está tratando de desarmar a los grupos armados, con el apoyo de Estados Unidos. Había fijado una fecha límite para que este grupo dejara su bastión, Jurf al-Sakhar, y el grupo se negó.",
+    "Se enviaron fuerzas de seguridad por toda la capital. El ministro de Relaciones Exteriores de Irán pidió calma, según medios estatales iraníes."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El gobierno quiere que los grupos armados entreguen sus armas. Este grupo se niega. El enfrentamiento también es parte del conflicto más amplio entre Estados Unidos e Irán. El informe que leímos salió el sábado, poco después de la hora límite para alejarse. No dice si la embajada fue atacada, y no pudimos encontrar información más reciente.",
+   "note": "Actualización: La edición del sábado informó que este grupo afirmó haber atacado una base de Estados Unidos en Kuwait.",
+   "sources": [
+    {
+     "name": "Reuters, via Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "44a9dfc0"
+  },
+  {
+   "id": "texas-medicaid-expansion-push",
+   "place": "texas",
+   "topic": "Health",
+   "headline": "Demócratas de Texas presentan 12 proyectos de ley para dar Medicaid a más adultos; el Senado es el obstáculo",
+   "summary": "Medicaid es la cobertura de salud del gobierno para personas con bajos ingresos.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Estetoscopio sobre una mesa gris",
+    "credit": "Foto de archivo: Jacek Halicki, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "The Daily Signal cuenta 12 proyectos de ley en la Cámara y el Senado. La mayoría son copias o versiones equivalentes entre sí.",
+    "Los dos proyectos principales son del representante John Bucy y de la senadora Judith Zaffirini, ambos demócratas. Ordenarían a la agencia de salud del estado ampliar Medicaid.",
+    "Hoy, el Medicaid de Texas cubre sobre todo a niños de bajos ingresos, madres recientes y adultos mayores, informa el Texas Tribune.",
+    "El gobierno federal paga el 90% del costo de los adultos con cobertura nueva. El estado paga el resto.",
+    "A partir de enero de 2027, una ley federal agrega reglas de trabajo para muchos de estos adultos: 80 horas al mes, con excepciones."
+   ],
+   "claims": [],
+   "left": "El Texas Tribune, en noviembre, destacó el posible beneficio: hasta $10,000 millones al año en dinero federal y cerca de 1 millón más de texanos con cobertura.",
+   "right": "The Daily Signal destacó los obstáculos, como un Senado republicano y las nuevas reglas federales de trabajo. También dijo que los dos proyectos principales necesitarían que los votantes cambien la Constitución de Texas. No hemos confirmado eso en el texto de los proyectos.",
+   "bottom": "Nadie recibe cobertura nueva todavía. Los demócratas controlarán la Cámara, pero los republicanos conservan el Senado, así que un proyecto necesitaría algunos votos republicanos para aprobarse. The Daily Signal informa que KFF, un grupo de investigación sobre salud, calcula que unos 605,000 adultos de Texas ganan muy poco para recibir ayuda para comprar un seguro, pero no pueden obtener Medicaid. También informa que todavía no hay un cálculo oficial del estado sobre cuánto costarían estos proyectos.",
+   "sources": [
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/12/26/texas-democrats-medicaid-expansion-bills-2027/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "af428ce"
+  },
+  {
+   "id": "omar-investigation-subpoenas",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Informe: Se enviaron al menos 80 citaciones en la investigación sobre la representante Ilhan Omar",
+   "summary": "La demócrata de Minnesota no ha sido acusada formalmente y niega haber hecho algo malo.",
+   "photo": {
+    "file": "photos/minneapolis-courthouse.jpg",
+    "alt": "Tribunal federal en el centro de Minneapolis",
+    "credit": "Foto de archivo: Tony Webster, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Una citación es una orden legal para declarar o entregar documentos. The New York Times informó la cifra. Las citaciones vinieron de la fiscalía federal en Minnesota como parte de una investigación penal.",
+    "Los fiscales federales están investigando si Omar o su familia hicieron declaraciones falsas en documentos de inmigración, y si ella obtuvo correctamente la ciudadanía por medio de su padre en 2000.",
+    "También están investigando si un matrimonio de 2009 tuvo como fin conseguirle a alguien una tarjeta de residente (green card).",
+    "Los fiscales dijeron a un tribunal este mes que la investigación está en su momento de mayor actividad. Dijeron que no han decidido si presentarán cargos.",
+    "Omar niega haber hecho algo malo y dice que esto es persecución política."
+   ],
+   "claims": [
+    {
+     "claim": "El matrimonio de Omar en 2009 fue con su hermano",
+     "verdict": "Not settled",
+     "why": "Funcionarios del gobierno de Trump dicen esto. Omar lo ha negado muchas veces. The New York Post informó en octubre que los investigadores tenían pruebas de ADN que podrían ayudar a responder la pregunta. No encontramos ningún resultado ni otra prueba que se haya hecho pública."
+    }
+   ],
+   "left": "The New York Times dio primero esta noticia. Solo leímos lo que otros medios dijeron sobre su informe, y no encontramos otro informe de tendencia de izquierda.",
+   "right": "Breitbart destacó el tamaño de la investigación y la posibilidad de que ella pierda la ciudadanía. The New York Post destacó la afirmación sobre el matrimonio.",
+   "bottom": "Una investigación no es prueba de un delito. El número de citaciones muestra qué tan amplia es la búsqueda, no lo que encontró. Un abogado de una mujer que recibió una citación dice que los fiscales están pescando en “un estanque sin peces”.",
+   "sources": [
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/26/report-feds-issue-80-subpoenas-in-ilhan-omar-citizenship-fraud-probe/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "New York Post, via AOL",
+     "url": "https://www.aol.com/articles/feds-reportedly-issue-least-80-222827000.html",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "a8ce467e"
+  },
+  {
+   "id": "nigeria-christmas-stampedes",
+   "place": "world",
+   "topic": "Safety",
+   "headline": "Dos aplastamientos en entregas navideñas en Nigeria dejan al menos 39 muertos",
+   "summary": "La gente había ido por comida gratis.",
+   "photo": {
+    "file": "photos/card-safety.jpg",
+    "alt": "Tarjeta sencilla azul oscuro con la palabra Safety (seguridad)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "En Bauchi, en el noreste, al menos 20 mujeres murieron el sábado en la sede del gobierno estatal, según el gobernador y la policía.",
+    "El gobernador Bala Mohammed dijo que había demasiada gente y que una puerta se rompió.",
+    "La policía dijo que algunas personas entraron por la fuerza por la puerta, se cayeron y fueron pisoteadas.",
+    "El viernes, 19 personas murieron y 12 resultaron heridas en un evento navideño de caridad en Calabar, una ciudad del sur.",
+    "Aplastamientos similares mataron a 10 personas en la capital de Nigeria en 2024 y a 31 personas en un evento de caridad de una iglesia en el sur en 2022."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Estas muertes ocurrieron donde la gente buscaba ayuda. The Associated Press relaciona las grandes multitudes con los tiempos difíciles en Nigeria. El Banco Mundial dice que 139 millones de nigerianos son pobres o corren el riesgo de serlo. Un informe local dice que varias otras personas resultaron heridas en Bauchi. No pudimos confirmar si se está investigando a alguien.",
+   "sources": [
+    {
+     "name": "Associated Press, via CBS News",
+     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Guardian, Nigeria (Calabar)",
+     "url": "https://guardian.ng/breakingnews/christmas-horror-in-calabar-as-19-die-12-injured-in-rice-distribution-stampede/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "Intel Region (Bauchi)",
+     "url": "https://intelregion.com/news/20-dead-several-others-injured-in-stampede-at-bauchi-government-house",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "993f2265"
+  },
+  {
+   "id": "dc-projects-new-judge",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "El Departamento de Justicia pide otro juez en la disputa por los planes de construcción de Trump en D.C.",
+   "summary": "Dice que Washington, D.C., trató de escoger a un juez favorable. El voto sobre los planes está previsto para el jueves.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Mazo de madera de un juez sobre su base",
+    "credit": "Foto de archivo: Blogtrepreneur, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El fiscal general de D.C. y el presidente del concejo demandaron el 17 de diciembre. Quieren impedir que una comisión de planificación vote sobre tres proyectos. El presidente del concejo también es miembro de esa comisión.",
+    "Los proyectos son la renovación de un campo de golf, cambios en el Tidal Basin y un paseo peatonal desde el Monumento a Lincoln hasta el río Potomac.",
+    "La ciudad dice que la comisión se está saltando revisiones que la ley federal exige.",
+    "La ciudad dijo al tribunal que su caso está relacionado con un caso sobre un campo de golf que ya tiene la jueza Ana Reyes. Ella bloqueó el proyecto del campo de golf en ese caso a principios de este mes.",
+    "El Departamento de Justicia dijo el sábado que los casos tienen poco en común. Quiere que se escoja a un juez al azar. También dice que la ciudad no mencionó otro caso sobre el Tidal Basin que tiene otro juez."
+   ],
+   "claims": [],
+   "left": "The Washington Post cubrió esto, pero no pudimos abrir su informe.",
+   "right": "Newsmax destacó la acusación del Departamento de Justicia de que la ciudad anda “buscando juez” a su gusto (“judge shopping”). También señaló que Reyes fue nombrada por el presidente Joe Biden, y que ella preguntó por qué el voto se fijó para la víspera de Año Nuevo. El abogado del gobierno dijo que no sabía.",
+   "bottom": "Esta es una disputa sobre quién atiende el caso. No decide si los proyectos son legales. Los tribunales suelen dar los casos relacionados al mismo juez, así que la pregunta es qué tan relacionados están en realidad. La respuesta por escrito del gobierno debe entregarse el lunes, y Reyes ha dicho que decidirá antes del voto. El informe que leímos no tiene una respuesta de la ciudad a la petición del sábado.",
+   "sources": [
+    {
+     "name": "Newsmax, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "h": "f657bb40"
+  },
+  {
+   "id": "texas-jan-1-changes",
+   "place": "texas",
+   "topic": "Money",
+   "headline": "El límite al aumento del valor fiscal de muchas propiedades comerciales y de alquiler en Texas termina al comenzar 2027",
+   "summary": "La regla limitaba qué tan rápido podía subir el valor fiscal de una propiedad. No cubre la vivienda principal de un dueño que tiene la exención de vivienda (homestead).",
+   "photo": {
+    "file": "photos/dollar-bills.jpg",
+    "alt": "Montón de billetes de dólar",
+    "credit": "Foto de archivo: Tracy O, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El límite comenzó con una ley de 2023. En general, mantenía el aumento anual del valor tasado, el valor que se usa para calcular los impuestos, en un máximo de 20%, más el valor de las mejoras nuevas.",
+    "Cubría propiedades que valían menos de una cantidad fija. Para 2026, esa cantidad era de $5.32 millones, informa FOX 7 Austin.",
+    "Ciertos terrenos, como los terrenos agrícolas con un valor fiscal especial, ya estaban excluidos.",
+    "El límite era temporal y está por vencer, informa FOX 7."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Sin el límite, el valor fiscal de tiendas, casas de alquiler y otras propiedades que no son la vivienda principal del dueño puede subir más rápido en 2027. Eso no significa que todas las facturas subirán mucho. La factura también depende de las tasas de impuestos locales y de si sube el valor de la propiedad. Las viviendas principales con exención de vivienda (homestead) conservan su propio límite aparte de 10% al año.",
+   "sources": [
+    {
+     "name": "FOX 7 Austin, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-laws-taking-effect-jan-193242199.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune (10% homestead limit)",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "49eb056"
+  },
+  {
+   "id": "noreaster-east-coast",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Una tormenta fuerte podría inundar partes de la costa este y retrasar vuelos el lunes",
+   "summary": "Hasta el sábado por la tarde, las alertas de posible inundación cubrían a unos 64 millones de personas, desde Carolina del Norte hasta Nueva Inglaterra.",
+   "photo": {
+    "file": "photos/snow-plow.jpg",
+    "alt": "Quitanieves despeja una carretera entre pinos nevados",
+    "credit": "Foto de archivo de una carretera de Oregon, no de esta tormenta: Departamento de Transporte de Oregon, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Un “nor’easter” es una gran tormenta costera con vientos del noreste. Esta se espera desde el domingo por la noche hasta el martes, con lo peor el lunes.",
+    "Las ciudades con alerta de posible inundación incluyen Washington, Filadelfia, Nueva York y Boston.",
+    "Los vientos fuertes podrían derribar árboles y cortar la electricidad desde el norte de Virginia hasta Maine.",
+    "Es posible que caiga mucha nieve en las montañas, incluidos los Poconos, los Catskills y el norte de Nueva Inglaterra.",
+    "Algunos ríos siguen altos por la tormenta de la semana pasada."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Este es un pronóstico, y las tormentas pueden cambiar de rumbo. Si va a volar del norte de Texas al noreste del país, o hace una conexión allí, consulte con su aerolínea antes de salir. The Weather Channel dice que los vuelos podrían retrasarse o cancelarse el lunes o el martes en Nueva York, Boston y posiblemente Filadelfia.",
+   "sources": [
+    {
+     "name": "The Weather Channel",
+     "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "c375bb66"
+  },
+  {
+   "id": "hasina-bangladesh-return",
+   "place": "world",
+   "topic": "Politics",
+   "headline": "La líder derrocada de Bangladesh dice que volverá el lunes a pesar de una condena a muerte",
+   "summary": "El fiscal principal de Bangladesh dice que Sheikh Hasina enfrenta un arresto inmediato si cruza la frontera.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Politics",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Hasina, de 79 años, fue primera ministra hasta que las protestas la sacaron del poder en 2024. Ha estado viviendo en la India.",
+    "Su partido dice que ella cruzará por tierra desde la India el lunes. El partido está prohibido en Bangladesh.",
+    "Un tribunal de Bangladesh la condenó en noviembre de 2025 mientras ella estaba fuera del país. La declaró culpable de crímenes de lesa humanidad por la represión de manifestantes en 2024 y la condenó a muerte.",
+    "Las Naciones Unidas calculan que murieron unas 1,400 personas.",
+    "Hasina niega los cargos. Llama al tribunal un “tribunal canguro”, es decir, un tribunal injusto."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Nadie fuera de su partido ha confirmado que ella realmente regresará. El gobierno llama al plan teatro político. Hay mucha tensión: al menos 26 personas han muerto en choques entre grupos rivales desde mediados de noviembre, informa Al Jazeera.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "74d8240d"
+  }
+ ]
+}
