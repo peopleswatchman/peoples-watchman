@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-27T07:20:36-06:00",
- "h0": "d9c99292",
+ "checked": "2026-12-27T09:17:59-06:00",
+ "h0": "7a39156d",
  "items": [
+  {
+   "when": "Hoy, 7:55 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El centro del área de Dallas-Fort Worth tiene una sequía de moderada a severa, informa FOX 4, y la lluvia en el aeropuerto DFW está más de 8 pulgadas por debajo de lo normal para el año. Su pronóstico prevé heladas en la mañana del lunes y del martes, y no se espera lluvia de aquí al día de Año Nuevo, inclusive.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027",
+   "h": "783526fe"
+  },
+  {
+   "when": "Hoy, 4:08 a.m.",
+   "place": "us",
+   "status": "Forecast",
+   "text": "Se espera que una fuerte tormenta costera lleve lluvia intensa, vientos fuertes e inundaciones a partes del noreste del país desde esta noche hasta el martes, informa The Watchers, que cita al Servicio Nacional de Meteorología. Un aviso de vientos fuertes cubre Boston y Cape Cod el lunes, con posibles ráfagas de hasta 65 mph. Se pronostican hasta 16 pulgadas de nieve en partes de los Adirondacks, y es posible que caiga más en algunos lugares.",
+   "source": "The Watchers",
+   "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/",
+   "h": "c77844"
+  },
   {
    "when": "Esta mañana",
    "place": "world",
@@ -57,13 +75,13 @@
    "h": "dd2563d5"
   },
   {
-   "when": "Sábado por la tarde",
+   "when": "Sábado",
    "place": "us",
-   "status": "Forecast",
-   "text": "Se espera una fuerte tormenta costera en la costa este desde la noche del domingo hasta el martes, con lo peor el lunes, dice The Weather Channel. El sábado por la tarde, las alertas de posible inundación (flood watches) abarcaban a unos 64 millones de personas desde Carolina del Norte hasta Nueva Inglaterra, y los vuelos podrían retrasarse o cancelarse.",
-   "source": "The Weather Channel",
-   "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
-   "h": "794cb23d"
+   "status": "Confirmed",
+   "text": "El senador Jerry Moran, republicano de Kansas, dijo el martes que el gobierno de Trump no tiene autoridad legal propia para atacar a Cuba y que Cuba no es una amenaza inminente, informa Political.org. Algunos demócratas han propuesto una medida para bloquear una acción militar allí a menos que el Congreso la apruebe.",
+   "source": "Political.org",
+   "url": "https://political.org/2026/12/26/us-lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-troops-deploy-to-guantanamo-bay",
+   "h": "38d14b74"
   },
   {
    "when": "Sábado, 1:14 p.m.",
@@ -91,24 +109,6 @@
    "source": "Reuters, via GV Wire",
    "url": "https://gvwire.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-threat/",
    "h": "f5b023aa"
-  },
-  {
-   "when": "Sábado, 10:26 a.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Al menos 20 mujeres murieron el sábado en una estampida cuando la gente se reunía para recibir comida en el estado de Bauchi, en el noreste de Nigeria, dicen el gobernador y la policía. El viernes, 19 personas murieron en una estampida en un evento benéfico de Navidad en la ciudad de Calabar, en el sur.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
-   "h": "83fcc6db"
-  },
-  {
-   "when": "Sábado, 5:45 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El Servicio Meteorológico Nacional en Fort Worth, en un pronóstico emitido el sábado a las 5:45 a.m., espera cielo despejado, vientos ligeros y máximas en la parte alta de los 50 grados el domingo.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD",
-   "h": "d28d7036"
   }
  ]
 }

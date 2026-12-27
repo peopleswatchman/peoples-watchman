@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-27T07:20:36-06:00",
+ "checked": "2026-12-27T09:17:59-06:00",
  "items": [
+  {
+   "when": "Today, 7:55 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The core of the Dallas-Fort Worth area is in moderate to severe drought, FOX 4 reports, and rainfall at DFW Airport is more than 8 inches below normal for the year. Its forecast calls for morning freezes Monday and Tuesday, with no rain expected through New Year’s Day.",
+   "source": "FOX 4",
+   "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027"
+  },
+  {
+   "when": "Today, 4:08 a.m.",
+   "place": "us",
+   "status": "Forecast",
+   "text": "A strong coastal storm is expected to bring heavy rain, high winds and flooding to parts of the Northeast from tonight through Tuesday, The Watchers reports, citing the National Weather Service. A high wind warning covers Boston and Cape Cod on Monday, with gusts up to 65 mph possible. Up to 16 inches of snow is forecast in parts of the Adirondacks, with higher totals possible in some spots.",
+   "source": "The Watchers",
+   "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
+  },
   {
    "when": "This morning",
    "place": "world",
@@ -50,12 +66,12 @@
    "url": "https://www.yahoo.com/news/politics/articles/doj-accuses-dc-judge-shopping-223736648.html"
   },
   {
-   "when": "Saturday afternoon",
+   "when": "Saturday",
    "place": "us",
-   "status": "Forecast",
-   "text": "A strong coastal storm is expected on the East Coast from late Sunday through Tuesday, with the worst on Monday, The Weather Channel says. Flood watches covered about 64 million people from North Carolina to New England as of Saturday afternoon, and flights could be delayed or canceled.",
-   "source": "The Weather Channel",
-   "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+   "status": "Confirmed",
+   "text": "Sen. Jerry Moran, a Kansas Republican, said Tuesday that the Trump administration has no legal power of its own to strike Cuba and that Cuba is not an imminent threat, Political.org reports. Some Democrats have proposed a measure to block military action there unless Congress approves it.",
+   "source": "Political.org",
+   "url": "https://political.org/2026/12/26/us-lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-troops-deploy-to-guantanamo-bay"
   },
   {
    "when": "Saturday, 1:14 p.m.",
@@ -80,22 +96,6 @@
    "text": "Iraq put its security and military forces on the highest alert Saturday after Kataib Hezbollah, an Iran-backed armed group, threatened business partners of Prime Minister Ali al-Zaidi, Reuters reports. The group also told people living near the U.S. Embassy in Baghdad to move at least 250 meters away; Iran’s foreign minister called for calm.",
    "source": "Reuters, via GV Wire",
    "url": "https://gvwire.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-threat/"
-  },
-  {
-   "when": "Saturday, 10:26 a.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "At least 20 women were killed Saturday in a stampede as people gathered to receive food in Bauchi state, northeastern Nigeria, the governor and police say. On Friday, 19 people died in a stampede at a Christmas charity event in the southern city of Calabar.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/26/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/"
-  },
-  {
-   "when": "Saturday, 5:45 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service in Fort Worth, in a forecast issued at 5:45 a.m. Saturday, expects clear skies, light winds and highs in the upper 50s on Sunday.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/product.php?site=SGF&product=AFD&issuedby=FWD"
   }
  ]
 }
