@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-28T07:18:56-06:00",
- "h0": "d5f87b66",
+ "checked": "2026-12-28T09:17:33-06:00",
+ "h0": "dc9d7b48",
  "items": [
+  {
+   "when": "Hoy, 8:44 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Las tormentas han dejado sin electricidad a más de 400,000 hogares y negocios de Estados Unidos, incluidos unos 260,000 en Virginia, informa The Independent, que cita a PowerOutage.us. Más de 800 vuelos en Estados Unidos fueron cancelados el lunes por la mañana, según FlightAware. La gobernadora de Nueva Jersey declaró el estado de emergencia. Si va a viajar en avión a la costa este o a hacer escala allí, consulte primero con su aerolínea.",
+   "source": "The Independent, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/monster-storms-hammer-us-coast-144419108.html",
+   "h": "83eefc17"
+  },
   {
    "when": "Esta mañana",
    "place": "world",
@@ -10,6 +19,15 @@
    "source": "Reuters, via Yahoo News",
    "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html",
    "h": "392e37df"
+  },
+  {
+   "when": "Hoy, 5:27 a.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Los miembros del Congreso están divididos sobre los ataques de Estados Unidos en Cuba, informa Axios. Los republicanos de Florida Carlos Giménez y María Elvira Salazar los apoyaron. El republicano de Kentucky Thomas Massie dijo que el Congreso no los autorizó, y la demócrata de Arizona Yassamin Ansari pidió una resolución de poderes de guerra y que se corte el dinero para más acciones militares contra Cuba.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
+   "h": "fe4fcd59"
   },
   {
    "when": "Hoy, 4:14 a.m.",
@@ -37,15 +55,6 @@
    "source": "Dallas Sports Journal",
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
    "h": "6a9dd059"
-  },
-  {
-   "when": "Domingo, 8:39 p.m.",
-   "place": "us",
-   "status": "Forecast",
-   "text": "Se pronostica que una tormenta del noreste (“nor’easter”) traerá lluvia fuerte, vientos fuertes e inundaciones costeras desde Carolina del Norte hasta Maine, y que seguirá hasta el martes inclusive, informa AP, que cita al Servicio Nacional de Meteorología. Unos 60 millones de personas en al menos 14 estados y Washington, D.C., están en su trayectoria prevista, y AP dice que podría trastornar los viajes del lunes. Se pronostica una acumulación máxima de 12 a 16 pulgadas de nieve en partes de las montañas Catskills y Adirondacks.",
-   "source": "AP, via WTOK",
-   "url": "https://www.wtok.com/2026/12/28/powerful-noreaster-poised-strike-14-state-region-start-years-final-week/",
-   "h": "4af11c3f"
   },
   {
    "when": "Domingo",
@@ -100,15 +109,6 @@
    "source": "FOX 7 Austin",
    "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday",
    "h": "bede48a4"
-  },
-  {
-   "when": "Domingo por la mañana",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Funcionarios ucranianos dicen que ataques rusos mataron al menos a 13 personas en todo el país, incluidas cuatro en la región de Donetsk y cuatro en la región de Járkiv, días después de que terminó un alto el fuego navideño de 48 horas. No hemos confirmado de forma independiente el número de muertos.",
-   "source": "Al Jazeera and AP",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
-   "h": "23e099c5"
   }
  ]
 }

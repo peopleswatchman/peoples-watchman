@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-28T07:18:56-06:00",
+ "checked": "2026-12-28T09:17:33-06:00",
  "items": [
+  {
+   "when": "Today, 8:44 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Storms have left more than 400,000 U.S. homes and businesses without power, including about 260,000 in Virginia, The Independent reports, citing PowerOutage.us. More than 800 U.S. flights were canceled Monday morning, according to FlightAware. New Jersey’s governor declared a state of emergency. If you are flying to or through the East Coast, check with your airline first.",
+   "source": "The Independent, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/monster-storms-hammer-us-coast-144419108.html"
+  },
   {
    "when": "This morning",
    "place": "world",
@@ -8,6 +16,14 @@
    "text": "The U.S. bombed military sites in Havana, Cuba’s capital, President Trump announced early Monday; he said attack drones were built and tested there. Cuban President Miguel Díaz-Canel said one person was hurt and that Cuba has no offensive weapons meant to strike U.S. territory. We have found no independent proof yet of what was destroyed or how many people were hurt.",
    "source": "Reuters, via Yahoo News",
    "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html"
+  },
+  {
+   "when": "Today, 5:27 a.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Members of Congress are split over the U.S. strikes in Cuba, Axios reports. Florida Republicans Carlos Giménez and María Elvira Salazar supported them. Kentucky Republican Thomas Massie said Congress did not authorize them, and Arizona Democrat Yassamin Ansari called for a War Powers Resolution and a cutoff of money for more military action against Cuba.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
   },
   {
    "when": "Today, 4:14 a.m.",
@@ -32,14 +48,6 @@
    "text": "The Jacksonville Jaguars beat the Dallas Cowboys 30-24 on Sunday night at AT&T Stadium in Arlington. Dallas had a last chance to answer after a late Jacksonville field goal, but its final drive ended on a failed fourth-down pass.",
    "source": "Dallas Sports Journal",
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/"
-  },
-  {
-   "when": "Sunday, 8:39 p.m.",
-   "place": "us",
-   "status": "Forecast",
-   "text": "A nor’easter is forecast to bring heavy rain, strong winds and coastal flooding from North Carolina to Maine through Tuesday, AP reports, citing the National Weather Service. About 60 million people in at least 14 states and Washington, D.C., are in its projected path, and AP says it could disrupt Monday travel. As much as 12 to 16 inches of snow is forecast in parts of the Catskills and Adirondacks.",
-   "source": "AP, via WTOK",
-   "url": "https://www.wtok.com/2026/12/28/powerful-noreaster-poised-strike-14-state-region-start-years-final-week/"
   },
   {
    "when": "Sunday",
@@ -88,14 +96,6 @@
    "text": "New Texas rules for two kinds of emergency alerts took effect Sunday, FOX 7 Austin reports. One warns the public when the power grid may not meet demand and rotating outages are happening or about to happen; the other lets local police ask the state to send active shooter alerts to phones up to 50 miles from the shooter’s last known location.",
    "source": "FOX 7 Austin",
    "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday"
-  },
-  {
-   "when": "Sunday morning",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Ukrainian officials say Russian attacks killed at least 13 people across the country, including four in the Donetsk region and four in the Kharkiv region, days after a 48-hour Christmas ceasefire ended. We have not independently confirmed the death toll.",
-   "source": "Al Jazeera and AP",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
   }
  ]
 }
