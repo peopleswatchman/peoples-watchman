@@ -1,13 +1,109 @@
 {
- "updated": "December 22, 2026",
+ "updated": "December 28, 2026",
  "intro": {
   "n": "$186,000 millones",
   "t": "en pagos federales en el año fiscal 2025 que no se debieron hacer o que fueron por la cantidad equivocada, según cálculos de las propias agencias. Eso incluye errores honestos; no todo es fraude.",
   "src": "Oficina de Rendición de Cuentas del Gobierno (GAO)",
   "u": "https://www.gao.gov/products/gao-26-108694"
  },
- "h0": "41f2e412",
+ "h0": "d2e188cc",
  "cases": [
+  {
+   "id": "dallas-county-schools",
+   "sector": "Texas schools",
+   "status": "Proven in court",
+   "headline": "Dallas County Schools: sobornos por cámaras de autobús y una agencia que los votantes cerraron",
+   "summary": "Esta agencia manejaba autobuses escolares, no salones de clase. Su jefe aceptó sobornos de una compañía de cámaras. Los votantes la cerraron en 2017.",
+   "photo": {
+    "file": "photos/school-bus.jpg",
+    "alt": "Autobús escolar amarillo con la puerta abierta",
+    "credit": "Foto de archivo de un autobús escolar, no de esta agencia: deandisalvo, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "Más de $3.5 millones",
+     "t": "lo que el jefe de la compañía de cámaras admitió haber pagado a funcionarios locales para ganar contratos"
+    },
+    {
+     "n": "$103 millones",
+     "t": "la deuda de la agencia cuando cerró, no la cantidad robada"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "Antes de 2017",
+     "what": "La agencia maneja unos 2,000 autobuses escolares y cobra impuestos a la propiedad. Compra cámaras que captan a conductores que rebasan autobuses detenidos."
+    },
+    {
+     "when": "2017",
+     "what": "Los votantes del condado de Dallas eliminan la agencia. El Departamento de Justicia dice que cerró en noviembre."
+    },
+    {
+     "when": "Agosto de 2018",
+     "what": "Dwaine Caraway, alcalde pro tempore de Dallas, renuncia y se declara culpable. Robert Leonard, jefe de la compañía de cámaras, Force Multiplier Solutions, también se declara culpable."
+    },
+    {
+     "when": "Abril de 2019",
+     "what": "Caraway recibe 4 años y 8 meses de prisión."
+    },
+    {
+     "when": "Mayo de 2019",
+     "what": "Leonard recibe 7 años y se le ordena devolver $125 millones."
+    },
+    {
+     "when": "Agosto de 2019",
+     "what": "Rick Sorrells, exsuperintendente de la agencia, recibe 7 años."
+    }
+   ],
+   "facts": [
+    "La mayoría de los sobornos pasó por una firma de consultoría falsa. Una parte se pagó en trajes, viajes, fichas de casino y efectivo.",
+    "Caraway admitió haber recibido unos $450,000. A cambio, votó por promover y continuar el programa de cámaras. También se declaró culpable de evasión de impuestos.",
+    "Larry Duncan, expresidente de la junta, se declaró culpable de evasión de impuestos, no de soborno. Recibió seis meses de arresto domiciliario."
+   ],
+   "claims": [
+    {
+     "claim": "Los sobornos causaron toda la deuda de $103 millones",
+     "verdict": "Needs context",
+     "why": "Los fiscales dijeron que el plan de sobornos llevó al colapso de la agencia, y un juez ordenó a Leonard devolver $125 millones. Pero los documentos que leímos no dicen qué parte de la deuda vino de ese plan."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Leonard y Caraway se declararon culpables en el plan de sobornos. Sorrells fue a prisión por aceptar sobornos. Duncan se declaró culpable de evasión de impuestos. Sorrells le dijo al juez que la codicia lo llevó a tomar “decisiones horribles”. Las páginas del Departamento de Justicia y de KERA que leímos no tienen ninguna declaración de Leonard ni de Caraway. La agencia cerró con cerca de $103 millones en deudas.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department, Leonard sentence",
+     "url": "https://www.justice.gov/usao-ndtx/pr/bribe-payer-dcs-scheme-sentenced-7-years-federal-prison-ordered-pay-125m-restitution",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "U.S. Justice Department, Caraway sentence",
+     "url": "https://www.justice.gov/usao-ndtx/pr/fmr-dallas-mayor-pro-tem-dwaine-caraway-sentenced-56-months-bribery-scheme",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "KERA News, Sorrells sentence",
+     "url": "https://www.keranews.org/post/ex-superintendent-dallas-county-school-bus-system-sentenced",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "U.S. Justice Department, Duncan plea",
+     "url": "https://www.justice.gov/usao-ndtx/pr/amid-bribery-scandal-former-dallas-city-councilman-pleads-guilty-tax-evasion",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "Dallas Morning News, Sorrells sentence",
+     "url": "https://dallasnews.com/news/crime/2019/08/07/ex-superintendent-perfect-life-will-now-spend-7-years-federal-prison-taking-bribes",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "df60cf72"
+  },
   {
    "id": "usaid",
    "sector": "Foreign aid",

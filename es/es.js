@@ -189,6 +189,7 @@ Child nutrition|Comida para niños
 Foreign aid|Ayuda al extranjero
 Nonprofits|Organizaciones sin fines de lucro
 Welfare|Ayuda social
+Texas schools|Escuelas de Texas
 Bribery proven; agency closed|Sobornos probados; agencia cerrada
 Guilty pleas; civil suit filed|Declaraciones de culpabilidad; demanda civil
 Proven in court|Probado en los tribunales

@@ -1,5 +1,5 @@
 {
- "updated": "December 27, 2026",
+ "updated": "December 28, 2026",
  "dates": [
   [
    "12 de enero",
@@ -30,7 +30,7 @@
    "Se acaba el dinero del gobierno"
   ]
  ],
- "h0": "6d04ebe1",
+ "h0": "352f4e62",
  "bills": [
   {
    "id": "bill-under-21-rifles",
@@ -1413,8 +1413,26 @@
    "who": "Fabricantes de chips como Nvidia, y empresas que usan chips de IA.",
    "now": "Hoy el gobierno fija estos límites y puede cambiarlos sin el Congreso.",
    "yes": "Quienes lo apoyan dicen que mantiene tecnología potente lejos del ejército de China.",
-   "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
+   "no": "Los fabricantes de chips han luchado contra límites como estos y dicen que les cuestan ventas a las empresas estadounidenses. El presidente dice que el proyecto de ley es equivocado y que perjudica a los agricultores y la relación con China.",
    "sources": [
+    {
+     "name": "NBC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/reversal-trump-says-not-sign-220334863.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
+     "lean": "left",
+     "read": true
+    },
     {
      "name": "Squire Patton Boggs, law firm",
      "url": "https://www.squirepattonboggs.com/media/p1op1143/congress-passes-legislation-restricting-china.pdf",
@@ -1453,13 +1471,13 @@
     }
    ],
    "by": "",
-   "eff": "Distintas fechas, una vez firmado",
+   "eff": "Todavía no está en vigor",
    "stage": 4,
-   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "status": "Aprobado. El presidente dice que no lo firmará, pero todavía puede convertirse en ley.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "ABC News informa que el presidente dijo el 24 de diciembre que el proyecto de ley acababa de llegarle y que lo firmará. También dijo que muchos detalles dependen de él.",
+   "note": "El 27 de diciembre el presidente dijo que no firmará este proyecto de ley, pero que lo dejará avanzar. El 24 de diciembre había dicho que lo firmaría. Si no lo firma ni lo veta a tiempo, se convierte en ley sin su firma. NBC News dice que su fecha límite es el 1 de enero.",
    "vote": "No. El Congreso ya votó. El voto de la Cámara fue 331–0, y ningún senador se opuso.",
    "track": [
     {
@@ -1478,7 +1496,7 @@
     "no": "Los fabricantes de chips han peleado contra límites como estos, diciendo que les cuestan ventas a las empresas estadounidenses.",
     "vote": "No. El Congreso ya votó que sí."
    },
-   "h": "a015670c"
+   "h": "20418fda"
   },
   {
    "id": "us-funding",

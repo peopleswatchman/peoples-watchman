@@ -1,0 +1,655 @@
+{
+ "date": "2026-12-28",
+ "updated": "6:14 a.m. Central",
+ "h0": "c79a21ec",
+ "stories": [
+  {
+   "id": "us-strikes-cuba",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "EE. UU. bombardea sitios militares en La Habana; Cuba rechaza el motivo dado",
+   "summary": "El presidente Trump anunció el ataque temprano el lunes. El presidente de Cuba dijo que una persona resultó herida.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con las palabras War & conflict",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Trump dijo que EE. UU. atacó una instalación militar y un astillero naval en el puerto de La Habana, la capital de Cuba. Dijo que allí se construían y probaban drones de ataque.",
+    "El secretario de Defensa, Pete Hegseth, dijo que aviones de combate F-35 llevaron a cabo el ataque.",
+    "Trump advirtió de un “ataque mucho más poderoso y severo” si Cuba hace movimientos ofensivos.",
+    "El presidente de Cuba, Miguel Díaz-Canel, dijo que Cuba no tiene armas ofensivas destinadas a atacar territorio de EE. UU. Dijo que el ataque fue limitado. Dijo que dañó un sitio de las fuerzas armadas y que se apagó un incendio pequeño.",
+    "Dijo que Cuba quiere evitar un conflicto mayor. Pero dijo que sus fuerzas están “totalmente listas para el combate” y que “responderá con fuerza a cualquier agresión”.",
+    "El Congreso está dividido. El representante Carlos Gimenez, republicano de Florida, dijo que apoya la acción “150%”. El senador Ruben Gallego, demócrata de Arizona, la llamó una “guerra estúpida”. El senador Mike Lee, republicano de Utah, quiere una sesión informativa y señaló que no se pidió la aprobación del Congreso."
+   ],
+   "claims": [
+    {
+     "claim": "Todas las armas ofensivas de Cuba fueron destruidas",
+     "verdict": "Not proven yet",
+     "why": "Trump dijo esto. Cuba dice que no tenía armas ofensivas destinadas a atacar a EE. UU."
+    }
+   ],
+   "left": "No pudimos abrir el informe completo de un medio de tendencia de izquierda. Dos demócratas de la Cámara de Representantes, Pramila Jayapal, de Washington, y Maxine Dexter, de Oregon, dijeron que el ataque fue ilegal o inconstitucional.",
+   "right": "Fox News destacó los argumentos del gobierno: la amenaza de los drones y los blancos atacados. La primera versión que leímos no tenía respuesta de Cuba.",
+   "bottom": "Ambos gobiernos dicen que el ataque ocurrió. No están de acuerdo en el porqué. EE. UU. dice que eliminó una amenaza de drones. Cuba dice que no tenía armas ofensivas destinadas a atacar a EE. UU. Todavía no encontramos pruebas independientes de qué se destruyó ni de cuántas personas resultaron heridas. Political.org, que cita a un funcionario del gobierno, informa que se avisó a un grupo pequeño de los principales líderes del Congreso poco antes del ataque. Los detalles pueden cambiar.",
+   "note": "Actualización: la edición del domingo decía que, hasta donde sabíamos, no se había ordenado ningún ataque. Eso ha cambiado.",
+   "sources": [
+    {
+     "name": "Reuters, via The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/27/trump-says-us-hit-military-targets-in-cuba/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Reuters, via Yahoo News (Cuba’s response)",
+     "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/28/trumps-cuba-strike-splits-lawmakers-as-gimenez-cheers-gallego-decries-stupid-war/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "NBC News live updates",
+     "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "lead": true,
+   "h": "3246eeea"
+  },
+  {
+   "id": "north-texas-drought-new-year",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Mañanas heladas y luego más de 70 grados para el Día de Año Nuevo, mientras empeora la sequía en el norte de Texas",
+   "summary": "Se pronostican mañanas frías el lunes y el martes. Después sube la temperatura.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Edificios del centro de Fort Worth bajo un cielo gris",
+    "credit": "Foto de archivo: Nicolas Henderson, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Las máximas deberían estar cerca de 60 grados el lunes, en unos 65 el miércoles y alrededor de 70 en la víspera de Año Nuevo, dicen los meteorólogos de FOX 4.",
+    "El Día de Año Nuevo podría llegar a unos 74 grados.",
+    "El Servicio Nacional de Meteorología espera tiempo seco hasta el fin de año.",
+    "El aeropuerto DFW ha recibido menos de 30 pulgadas de lluvia en 2026. Eso es más de 8 pulgadas por debajo de lo normal.",
+    "El centro del área de Dallas-Fort Worth tiene una sequía de moderada a severa. Es peor hacia el este."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Cubra las plantas y meta a las mascotas en las mañanas frías. El pasto seco también significa más riesgo de incendio, así que tenga cuidado con los fuegos artificiales, las parrillas y los cigarrillos esta semana. Es posible que haya lluvia y tormentas el próximo fin de semana. El servicio de meteorología dice que algunas tormentas podrían ser severas, pero todavía no está muy seguro.",
+   "sources": [
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "National Weather Service Fort Worth",
+     "url": "https://forecast.weather.gov/product.php?site=FWD&issuedby=FWD&product=AFD&format=txt&version=1&glossary=0",
+     "lean": "official",
+     "read": false
+    }
+   ],
+   "h": "1e780e71"
+  },
+  {
+   "id": "somalia-money-transfer-ban",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump dice que prohibirá enviar dinero de EE. UU. a Somalia",
+   "summary": "Dice que el dinero llega a criminales y terroristas. Axios informa que no dio pruebas. No encontramos ningún informe de que la orden se haya firmado.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "Fachada norte de la Casa Blanca con una fuente",
+    "credit": "Foto de archivo: Nishkid64, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Trump anunció el plan en una publicación el domingo. Dijo que viene una orden ejecutiva, que es una orden escrita del presidente.",
+    "Muchos inmigrantes envían dinero a su país para ayudar a su familia. Ese dinero se llama remesas.",
+    "Los cálculos de este dinero varían. Un grupo de investigación dice que son $1,700 millones al año, cerca del 15% de la economía de Somalia. El banco central de Somalia dice que son $3,100 millones, casi una cuarta parte de la economía, informa Axios.",
+    "Trump no ha dicho si todavía se permitiría enviar dinero para ayuda familiar o ayuda humanitaria, informa Axios.",
+    "Grupos defensores de derechos dicen que Trump usa algunos casos de fraude para ir en contra de comunidades enteras de inmigrantes, informa Reuters."
+   ],
+   "claims": [
+    {
+     "claim": "El dinero robado de la asistencia pública que se envía a Somalia “termina de forma rutinaria en manos de criminales, terroristas y yihadistas radicales”",
+     "verdict": "Not proven yet",
+     "why": "Axios dice que Trump no dio pruebas. Informa que un fiscal federal dijo en diciembre pasado que los investigadores no encontraron pruebas de que las personas acusadas en casos de fraude en Minnesota trataran de financiar el terrorismo. Axios también informa que parte del dinero pudo haber llegado de forma indirecta al grupo terrorista al-Shabab."
+    }
+   ],
+   "left": "Axios destacó la falta de pruebas y cuánto depende de este dinero la economía de Somalia.",
+   "right": "Just the News destacó la acusación de Trump de que se robó dinero de la asistencia pública, y su larga pelea con la representante Ilhan Omar, demócrata de Minnesota.",
+   "bottom": "Esto es un plan, todavía no es una regla. Nada cambia hasta que se firme una orden, y no sabemos qué dirá. Algunos inmigrantes somalíes han sido acusados en un gran caso de fraude en Minnesota, informa AP. Esas acusaciones no prueban que el dinero familiar enviado a Somalia financie el terrorismo. Por separado, un juez ha puesto en pausa, por ahora, una medida que podría llevar a la deportación de más de 4,400 refugiados somalíes.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/politics-policy/trump-bans-money-transfers-somalia",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Reuters, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-seeks-ban-somalis-sending-172603046.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Associated Press, via PBS News",
+     "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "c3f853ef"
+  },
+  {
+   "id": "martin-frost-dies",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Muere a los 84 años Martin Frost, congresista del norte de Texas por muchos años que ayudó a sentar las bases de las alertas AMBER",
+   "summary": "El demócrata creció en Fort Worth y representó al norte de Texas en el Congreso por casi tres décadas.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "Fachada oeste del Capitolio de Estados Unidos",
+    "credit": "Foto de archivo: Arquitecto del Capitolio, dominio público"
+   },
+   "facts": [
+    "Frost murió el domingo, según el representante federal Marc Veasey, demócrata de Fort Worth. El informe que leímos no dio la causa de muerte.",
+    "Su distrito iba desde el este de Fort Worth hasta Dallas y hacia el condado de Navarro.",
+    "Después del asesinato de una niña de 9 años de Arlington, presentó la Amber Hagerman Child Protection Act (Ley de Protección Infantil Amber Hagerman). También ayudó a escribir proyectos de ley que sentaron las bases del sistema nacional de alertas AMBER.",
+    "Dirigió el comité de campaña de los demócratas de la Cámara de Representantes en los años 90 y después el grupo de demócratas de la Cámara.",
+    "Dejó el Congreso en enero de 2005, después de perder su elección de 2004."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Las alertas AMBER son los mensajes en teléfonos y letreros de carretera que salen cuando se llevan a un niño. Veasey dijo que Texas “ha perdido a un gigante”. El Partido Demócrata del condado de Tarrant elogió a Frost por trabajar con ambos partidos.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/27/texas-former-congressman-martin-frost/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "7682c8b9"
+  },
+  {
+   "id": "trump-chip-bill-unsigned",
+   "place": "us",
+   "topic": "Technology",
+   "headline": "Trump dice que no firmará el proyecto de ley sobre chips de IA, pero de todos modos puede convertirse en ley",
+   "summary": "El jueves dijo que lo firmaría. El domingo cambió de opinión.",
+   "photo": {
+    "file": "photos/circuit-board.jpg",
+    "alt": "Primer plano de una placa de circuitos de computadora",
+    "credit": "Foto de archivo: quapan, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El proyecto de ley prohíbe vender los chips más avanzados de inteligencia artificial, o IA, a China y a varios otros países. También hace más difícil vender algunos otros chips en el extranjero.",
+    "Se aprobó por unanimidad tanto en la Cámara de Representantes como en el Senado.",
+    "Trump dijo que el proyecto de ley es “equivocado” y que “perjudica a los agricultores de Estados Unidos”. Dijo que lo dejará avanzar, pero que no lo firmará.",
+    "Si un presidente no firma ni veta un proyecto de ley a tiempo, se convierte en ley mientras el Congreso está en sesión. NBC News dice que su fecha límite es el 1 de enero.",
+    "China dice que tomará medidas en respuesta."
+   ],
+   "claims": [
+    {
+     "claim": "Trump vetó el proyecto de ley sobre chips",
+     "verdict": "False",
+     "why": "Dijo que no lo firmará, pero que lo dejará avanzar. Un veto lo devolvería al Congreso."
+    }
+   ],
+   "left": "NBC News destacó que fue un cambio repentino y que tanto la Cámara de Representantes como el Senado aprobaron el proyecto de ley por unanimidad.",
+   "right": "Fox Business destacó las razones de Trump: la relación con China y el daño a los agricultores.",
+   "bottom": "El proyecto de ley va camino a convertirse en ley sin la firma del presidente. Todavía podría vetarlo antes de la fecha límite, pero dice que lo dejará seguir. La Cámara de Representantes lo aprobó 331–0, y ningún senador se opuso. Trump dijo que la promesa de China de comprar productos agrícolas estadounidenses ahora está “MUERTA”.",
+   "note": "Actualización: la edición del viernes informó que él planeaba firmarlo.",
+   "sources": [
+    {
+     "name": "NBC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/reversal-trump-says-not-sign-220334863.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "67b3ef08"
+  },
+  {
+   "id": "iran-letter-tankers",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Irán ignoró una carta de EE. UU. que pedía conversaciones directas, dice una agencia de noticias iraní",
+   "summary": "La carta era del vicepresidente JD Vance y del secretario del Tesoro, Scott Bessent, dicen los informes de prensa.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Vista en blanco y negro de Teherán y sus montañas",
+    "credit": "Foto de archivo: Julia Maudlin, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La carta tenía fecha del 5 de diciembre. Decía que EE. UU. quería conversaciones directas en cuestión de días y que dejaría de usar intermediarios, informó Axios.",
+    "Fars, una agencia de noticias iraní, dijo que EE. UU. envió una carta y que Irán la ignoró. El Ministerio de Relaciones Exteriores de Irán acusó a EE. UU. de filtrarla para dar la impresión de que los estadounidenses quieren diplomacia e Irán no.",
+    "El Ministerio de Relaciones Exteriores de Irán dice que está abierto a la diplomacia. Quiere que EE. UU. primero quite las sanciones y su bloqueo naval y ponga fin a la guerra.",
+    "Trump le dijo a Fox News el domingo que Irán estaba en “territorio muy peligroso” y que “más le vale tener cuidado”.",
+    "El ejército de Irán dijo que otros tres buques petroleros chocaron con minas marinas y se incendiaron durante la noche cerca del estrecho de Ormuz, una ruta clave para el petróleo del mundo. Dijo que ignoraron advertencias y entraron en una zona restringida. No nombró los barcos ni dijo si hubo heridos."
+   ],
+   "claims": [],
+   "left": "CBS News destacó que las conversaciones están estancadas y dio las condiciones de Irán para empezarlas.",
+   "right": "Breitbart destacó las advertencias de Trump y la presión sobre la economía de Irán.",
+   "bottom": "Los dos lados no están hablando directamente, y los combates en el mar siguen. El informe que leímos no confirmó por su cuenta lo que Irán dice sobre las minas. Los problemas en el estrecho pueden hacer subir el precio de la gasolina aquí. Trump dijo la semana pasada que no había un plan inmediato para más ataques contra Irán.",
+   "sources": [
+    {
+     "name": "CBS News, via AOL",
+     "url": "https://www.aol.com/articles/j-d-vance-sent-iran-091654000.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/27/trump-iran-is-treading-on-very-dangerous-territory-tehran-vows-to-continue-nuclear-activity/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Muslim Network TV",
+     "url": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "5751e7fd"
+  },
+  {
+   "id": "cowboys-lose-jaguars",
+   "place": "local",
+   "topic": "Sports",
+   "headline": "Los Cowboys pierden 30–24 contra los Jaguars en Arlington",
+   "summary": "Una cuarta oportunidad fallida acabó con su última esperanza el domingo por la noche.",
+   "photo": {
+    "file": "photos/card-sports.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Sports (Deportes)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Dallas ganaba 24–20 en el tercer cuarto en el AT&T Stadium.",
+    "Jacksonville recuperó la ventaja con un pase de touchdown al principio del último cuarto. Más tarde, un gol de campo largo dejó el marcador 30–24.",
+    "El mariscal de campo Dak Prescott lanzó tres pases de touchdown y dos intercepciones.",
+    "Ya tiene 31 pases de touchdown esta temporada. Es su quinta temporada con al menos 30, con lo que supera a Tony Romo y logra el récord del equipo, informa Dallas Sports Journal.",
+    "Dallas recuperó el balón con 4:33 por jugar, pero no pudo anotar."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Los Cowboys ya estaban fuera de los playoffs, como informó una edición anterior. Fue un partido cerrado, y Dallas tuvo una última oportunidad pero no pudo anotar.",
+   "sources": [
+    {
+     "name": "Dallas Sports Journal",
+     "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "ebdaeaf1"
+  },
+  {
+   "id": "texas-divided-legislature",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "El gobierno de Texas estará dividido en enero: lo que eso podría significar",
+   "summary": "Los legisladores empiezan a trabajar el 12 de enero. Los demócratas controlarán la Cámara de Representantes y la oficina del gobernador. Los republicanos controlarán el Senado.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La demócrata Gina Hinojosa ganó la elección para gobernadora en noviembre.",
+    "El Senado tendrá 19 republicanos y 12 demócratas, así que los republicanos pueden bloquear allí los proyectos de ley de la Cámara de Representantes.",
+    "Los demócratas han presentado proyectos de ley para acabar con los vales escolares y para anular una ley sobre los alguaciles y la inmigración. Esa ley exige que los alguaciles de condados que manejan cárceles busquen acuerdos con el gobierno federal.",
+    "La campaña de Hinojosa prometió un pago único de $1,500 por hogar.",
+    "A principios de diciembre, KXAN contó 106 proyectos de ley presentados con palabras sobre derogar, o cancelar, leyes estatales. Dijo que no es un conteo exacto."
+   ],
+   "claims": [
+    {
+     "claim": "La prohibición del aborto está a punto de ser derogada",
+     "verdict": "Not supported",
+     "why": "Algunos legisladores quieren derogarla, informa KXAN. Pero The Daily Signal dice que es poco probable una derogación total con un Senado republicano."
+    }
+   ],
+   "left": "The Texas Tribune, en noviembre, destacó cuánto esperan cambiar los demócratas ahora que ganaron la Cámara de Representantes.",
+   "right": "The Daily Signal destacó el estancamiento. Citó a un grupo conservador de políticas públicas que espera una sesión bastante moderada.",
+   "bottom": "Presentar un proyecto de ley es solo el primer paso. Para convertirse en ley, debe aprobarse en la Cámara de Representantes y en el Senado. Como cada partido controla una de las dos cámaras, los cambios grandes necesitarán votos de ambos lados. Muchos proyectos de ley de los que usted oye hablar nunca se aprobarán. Nuestra página de proyectos y leyes sigue los que más le interesan a la gente.",
+   "sources": [
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/12/27/texas-legislature-2027-political-showdown/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "KXAN, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-legislators-file-over-100-224029413.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f48d2a6d"
+  },
+  {
+   "id": "ukraine-attacks-dec-27",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Ataques rusos matan al menos a 13 personas en Ucrania, dicen funcionarios locales",
+   "summary": "Los ataques ocurrieron días después de que terminara una tregua de 48 horas el día de Navidad, informan Al Jazeera y AP.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo más antigua del monasterio Pechersk Lavra en Kiev, no del lugar de los ataques: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Funcionarios informaron de cuatro muertos en la región de Donetsk y cuatro en la región de Járkiv.",
+    "En Mykolaiv, el alcalde dijo que murió una mujer embarazada.",
+    "Una persona murió en Kremenchuk y al menos 26 resultaron heridas, dijo el gobernador regional.",
+    "Se informó de una muerte en cada una de las regiones de Kiev, Zaporiyia e Ivano-Frankivsk.",
+    "El presidente de Ucrania dijo que sus fuerzas atacaron una planta rusa que fabrica piezas de misiles. El informe no lo confirmó de forma independiente."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El número de muertos viene de funcionarios ucranianos. Lo informaron Al Jazeera y AP, y no hemos visto una verificación externa. El informe no tiene respuesta de Rusia sobre estas muertes. El presidente ruso, Vladimir Putin, dijo que espera la paz “cuanto antes, mejor”. Pero la tregua fue corta, y el informe no menciona una más larga.",
+   "sources": [
+    {
+     "name": "Al Jazeera and AP",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f14cd303"
+  },
+  {
+   "id": "medicare-drug-prices-2027",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Los precios de Medicare bajan el 1 de enero para 15 medicinas, entre ellas Ozempic y Wegovy",
+   "summary": "Medicare, el plan de salud principalmente para personas de 65 años o más, negoció precios más bajos con los fabricantes de medicinas.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Estetoscopio sobre una mesa gris",
+    "credit": "Foto de archivo: Jacek Halicki, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El precio negociado por Medicare para 30 días de Ozempic, Rybelsus o Wegovy será de $274. El precio de lista en 2024 era de $959.",
+    "Janumet y Tradjenta, ambas para la diabetes, bajan más del 80% respecto a sus precios de lista de 2024.",
+    "Usted debe tener cobertura de medicinas de Medicare, ya sea la Parte D o un plan Medicare Advantage que incluya medicinas.",
+    "Los planes de medicinas de Medicare deben incluir estas 15 medicinas en sus listas de medicinas cubiertas.",
+    "Las negociaciones sobre otro grupo de medicinas podrían traer más precios bajos en 2028."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Estos son los precios que acordaron Medicare y los fabricantes. No siempre son lo que usted paga en el mostrador. Eso depende de su plan, así que su costo quizá no baje la misma cantidad. Llame a su plan o al 1-800-MEDICARE para preguntar por sus propias medicinas. No deje ni cambie una medicina sin hablar con su médico o farmacéutico.",
+   "sources": [
+    {
+     "name": "Medicare agency (CMS) fact sheet",
+     "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/ozempic-wegovy-other-drugs-getting-huge-medicare-price-cuts-who-qualifies",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "e6792fd1"
+  },
+  {
+   "id": "decatur-police-shooting",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Un policía de Decatur le dispara a una mujer de Fort Worth durante una parada de tráfico",
+   "summary": "La policía dice que ella avanzó hacia el agente con lo que él creyó que era un cuchillo. Los informes no coinciden sobre la gravedad de sus heridas.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Crime",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Ocurrió poco antes de las 3 a.m. del sábado en South U.S. 81, en Decatur, en el condado de Wise.",
+    "La policía dice que la mujer, de 36 años, se bajó de su camioneta van y se alejó caminando después de que la detuvieron.",
+    "La policía dice que ella ignoró las órdenes de detenerse, hizo amenazas y avanzó hacia el agente.",
+    "La llevaron por aire a un hospital en Denton. FOX 4 y The Dallas Morning News dijeron el sábado por la noche que estaba en estado crítico. Un informe anterior de CBS Texas dijo que estaba estable y que sus heridas no ponían en peligro su vida.",
+    "El agente está con licencia, lo cual es norma del departamento. Los Texas Rangers, los detectives del estado, dirigen la investigación."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Hasta ahora este relato viene solo de la policía. Los informes que leímos no tienen declaraciones de la mujer, de su familia ni de un abogado. No dicen si hay video ni si se encontró un cuchillo. No la nombramos porque los informes no dicen que haya sido acusada.",
+   "sources": [
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Dallas Morning News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/decatur-police-shot-woman-displayed-004746628.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "1b40ba78"
+  },
+  {
+   "id": "hasina-turned-back",
+   "place": "world",
+   "topic": "Politics",
+   "headline": "La depuesta líder de Bangladesh, Sheikh Hasina, da la vuelta en la frontera y dice que le negaron la entrada",
+   "summary": "Trató de regresar desde India el lunes, aunque un tribunal de Bangladesh la ha condenado a muerte.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Politics",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Hasina, de 79 años, fue a la frontera el lunes. Dijo que Bangladesh no la dejó entrar.",
+    "Bangladesh había dicho que ella solo podía volver mediante una entrega legal, llamada extradición, y que sería arrestada.",
+    "Un tribunal la condenó el año pasado, en su ausencia, por crímenes de lesa humanidad por la represión mortal de manifestantes en 2024. Ella niega los cargos.",
+    "Quiere que se levante la prohibición de la actividad política de su partido, la Liga Awami. También quiere que se libere a prisioneros.",
+    "Se informó de enfrentamientos en Bangladesh. Israel Hayom dio dos cifras distintas de muertos, así que no damos ninguna."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Llegó a la frontera, pero no cruzó, según los informes. El gobierno dice que solo puede volver mediante extradición y que sería arrestada. Ella dice que está dispuesta a regresar aun con una condena a muerte.",
+   "note": "Actualización: la edición del domingo informó que ella planeaba regresar el lunes.",
+   "sources": [
+    {
+     "name": "Israel Hayom",
+     "url": "https://www.israelhayom.com/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Al Jazeera (background on the conviction)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Diplomat",
+     "url": "https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "26611dd7"
+  },
+  {
+   "id": "texas-new-emergency-alerts",
+   "place": "texas",
+   "topic": "Safety",
+   "headline": "Texas tiene reglas nuevas para las alertas de cortes de luz y de tirador activo",
+   "summary": "Las reglas entraron en vigor el domingo.",
+   "photo": {
+    "file": "photos/texas-power-lines.jpg",
+    "alt": "Torre de transmisión eléctrica en un rancho de Texas",
+    "credit": "Foto de archivo de líneas eléctricas en el condado de Clay, Texas: Jphill19, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Se puede enviar una alerta de corte de luz cuando hay cortes planeados y rotativos o están por empezar.",
+    "Esas alertas saldrán principalmente por estaciones de televisión y radio.",
+    "En caso de un tirador activo, la policía local puede pedir al estado que envíe una alerta a los teléfonos que estén a una distancia de hasta 50 millas del último lugar conocido del tirador.",
+    "La policía primero debe verificar cuatro cosas. Una es que se pueda identificar el último lugar conocido del tirador.",
+    "Una alerta de tirador dura una hora. La policía puede pedir más tiempo."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La alerta de luz es para un problema estatal o regional. No es para un cable caído en su calle. Para eso, llame a su compañía de electricidad. Revise la configuración de su teléfono para asegurarse de que las alertas de emergencia estén activadas. Si está en peligro, llame al 911.",
+   "sources": [
+    {
+     "name": "FOX 7 Austin",
+     "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "82b55991"
+  },
+  {
+   "id": "noreaster-monday",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Una gran tormenta costera golpea el Este el lunes con lluvia, viento y nieve",
+   "summary": "Unos 60 millones de personas, desde Carolina del Norte hasta Maine, están en su camino.",
+   "photo": {
+    "file": "photos/snow-plow.jpg",
+    "alt": "Quitanieves despeja una carretera entre pinos nevados",
+    "credit": "Foto de archivo de una carretera de Oregon, no de esta tormenta: Departamento de Transporte de Oregon, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Se pronosticó que la tormenta, llamada nor’easter, sería peor el lunes y duraría hasta el martes.",
+    "Se esperan hasta 3 pulgadas de lluvia en lugares todavía mojados por la tormenta de la semana pasada.",
+    "Los vientos podrían tener ráfagas de 40 mph, con inundaciones en la costa y cortes de luz.",
+    "Partes de las Catskills y las Adirondacks, en Nueva York, podrían recibir de 12 a 16 pulgadas de nieve.",
+    "Los 21 condados de Nueva Jersey estaban bajo vigilancia meteorológica."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Esto es un pronóstico y puede cambiar. Si va a volar del norte de Texas a la Costa Este, o va a cambiar de avión allí, consulte con su aerolínea antes de salir de casa.",
+   "note": "Actualización: esta nota da seguimiento a la del pronóstico del domingo.",
+   "sources": [
+    {
+     "name": "Associated Press, via WTOK",
+     "url": "https://www.wtok.com/2026/12/28/powerful-noreaster-poised-strike-14-state-region-start-years-final-week/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "4e42bfd9"
+  },
+  {
+   "id": "serbia-president-saicic",
+   "place": "world",
+   "topic": "Politics",
+   "headline": "El candidato apoyado por estudiantes se declara ganador de la elección presidencial en Serbia",
+   "summary": "Un observador independiente muestra a Radomir Saicic muy adelante. Participó cerca de uno de cada tres votantes.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Politics",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Un observador electoral independiente, CRTA, proyectó cerca del 84% de los votos para él. Ivica Dacic quedó después, con cerca del 9%. Los resultados oficiales finales no habían salido en los informes que leímos.",
+    "Saicic es un profesor de química de 65 años.",
+    "Participó cerca del 33% de los votantes. CRTA dijo que es la participación más baja en una elección presidencial serbia desde 1990.",
+    "El partido del expresidente Aleksandar Vucic les dijo a sus votantes que se quedaran en casa y no presentó candidato.",
+    "El movimiento estudiantil ganó la elección del parlamento en octubre. Eso puso fin a 14 años en el poder del partido de Vucic."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Si los resultados oficiales coinciden, el movimiento estudiantil habrá ganado tanto el parlamento como la presidencia. Por la baja participación y el boicot, el resultado quizá no muestre lo que siente todo el país. El partido de Vucic dice que sus miembros han sido blanco de un trato injusto desde octubre. En Serbia, el presidente tiene poderes limitados. La mayor parte del poder está en el gobierno.",
+   "sources": [
+    {
+     "name": "IntelliNews, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "3bc88985"
+  }
+ ]
+}

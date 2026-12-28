@@ -1,0 +1,639 @@
+{
+ "date": "2026-12-28",
+ "updated": "6:14 a.m. Central",
+ "stories": [
+  {
+   "id": "us-strikes-cuba",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "U.S. bombs military sites in Havana; Cuba rejects the reason given",
+   "summary": "President Trump announced the strike early Monday. Cuba’s president said one person was hurt.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Plain dark blue card with the words War & conflict",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Trump said the U.S. hit a military facility and a naval shipyard at the port of Havana, Cuba’s capital. He said attack drones were built and tested there.",
+    "Defense Secretary Pete Hegseth said F-35 fighter jets carried out the strike.",
+    "Trump warned of a “much more powerful and severe attack” if Cuba makes offensive moves.",
+    "Cuban President Miguel Díaz-Canel said Cuba has no offensive weapons meant to strike U.S. territory. He called the strike limited. He said it damaged an armed forces site and a small fire was put out.",
+    "He said Cuba wants to avoid a wider fight. But he said its forces are “fully combat-ready” and it will “respond forcefully to any aggression.”",
+    "Congress is split. Rep. Carlos Gimenez, a Florida Republican, said he backs the action “150%.” Sen. Ruben Gallego, an Arizona Democrat, called it a “stupid war.” Sen. Mike Lee, a Utah Republican, wants a briefing and noted that no approval was sought from Congress."
+   ],
+   "claims": [
+    {
+     "claim": "All of Cuba’s offensive weapons were destroyed",
+     "verdict": "Not proven yet",
+     "why": "Trump said this. Cuba says it had no offensive weapons meant to strike the U.S."
+    }
+   ],
+   "left": "We could not open a left-leaning outlet’s full report. Two House Democrats, Pramila Jayapal of Washington and Maxine Dexter of Oregon, called the strike illegal or unconstitutional.",
+   "right": "Fox News stressed the administration’s case: the drone threat and the targets hit. The early version we read had no response from Cuba.",
+   "bottom": "Both governments say the strike happened. They disagree on why. The U.S. says it removed a drone threat. Cuba says it had no offensive weapons meant to strike the U.S. We found no independent proof yet of what was destroyed or how many people were hurt. Political.org, citing an administration official, reports that a small group of top leaders in Congress was told shortly before the strike. Details may change.",
+   "note": "Update: Sunday’s edition said no attack had been ordered that we knew of. That has changed.",
+   "sources": [
+    {
+     "name": "Reuters, via The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/27/trump-says-us-hit-military-targets-in-cuba/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Reuters, via Yahoo News (Cuba’s response)",
+     "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/28/trumps-cuba-strike-splits-lawmakers-as-gimenez-cheers-gallego-decries-stupid-war/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "NBC News live updates",
+     "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+     "lean": "left",
+     "read": false
+    }
+   ],
+   "lead": true
+  },
+  {
+   "id": "north-texas-drought-new-year",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Freezing mornings, then 70s for New Year’s Day as North Texas drought gets worse",
+   "summary": "Cold mornings are forecast Monday and Tuesday. Then it warms up.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Downtown Fort Worth buildings under a gray sky",
+    "credit": "File photo: Nicolas Henderson, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Highs should be near 60 Monday, in the mid-60s Wednesday and around 70 on New Year’s Eve, FOX 4 forecasters say.",
+    "New Year’s Day could reach about 74.",
+    "The National Weather Service expects dry weather through the end of the year.",
+    "DFW Airport has had less than 30 inches of rain in 2026. That is more than 8 inches below normal.",
+    "The core of the Dallas-Fort Worth area is in moderate to severe drought. It is worse to the east."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Cover plants and bring pets in on the cold mornings. Dry grass also means a higher risk of fire, so be careful with fireworks, grills and cigarettes this week. Rain and storms are possible next weekend. The weather service says some storms could be severe, but it is not very sure yet.",
+   "sources": [
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "National Weather Service Fort Worth",
+     "url": "https://forecast.weather.gov/product.php?site=FWD&issuedby=FWD&product=AFD&format=txt&version=1&glossary=0",
+     "lean": "official",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "somalia-money-transfer-ban",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump says he will ban sending money from the U.S. to Somalia",
+   "summary": "He says the money reaches criminals and terrorists. Axios reports he gave no evidence. We found no report that the order has been signed.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "North front of the White House with a fountain",
+    "credit": "File photo: Nishkid64, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "Trump announced the plan in a post Sunday. He said an executive order, a written order from the president, is coming.",
+    "Many immigrants send money home to help family. This money is called remittances.",
+    "Estimates of this money differ. One research group says $1.7 billion a year, about 15% of Somalia’s economy. Somalia’s central bank says $3.1 billion, nearly a quarter of it, Axios reports.",
+    "Trump has not said whether money for family support or aid would still be allowed, Axios reports.",
+    "Rights groups say Trump is using some fraud cases to target whole immigrant communities, Reuters reports."
+   ],
+   "claims": [
+    {
+     "claim": "Stolen welfare money sent to Somalia “routinely winds up in the hands of criminals, terrorists, and radical jihadists”",
+     "verdict": "Not proven yet",
+     "why": "Axios says Trump gave no evidence. It reports a federal prosecutor said last December that investigators found no evidence that people charged in Minnesota fraud cases were trying to pay for terrorism. Axios also reports that some money may have reached the terrorist group al-Shabab indirectly."
+    }
+   ],
+   "left": "Axios stressed the lack of evidence and how much Somalia’s economy depends on this money.",
+   "right": "Just the News stressed Trump’s charge that welfare money was stolen, and his long fight with Rep. Ilhan Omar, a Minnesota Democrat.",
+   "bottom": "This is a plan, not a rule yet. Nothing changes until an order is signed, and we do not know what it will say. Some Somali immigrants have been charged in a large Minnesota fraud case, AP reports. Those charges are not proof that family money sent to Somalia pays for terrorism. A judge has separately paused, for now, a move that could lead to more than 4,400 Somali refugees being deported.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/politics-policy/trump-bans-money-transfers-somalia",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Reuters, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-seeks-ban-somalis-sending-172603046.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Associated Press, via PBS News",
+     "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "martin-frost-dies",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Martin Frost, longtime North Texas congressman who helped lay the groundwork for AMBER Alerts, dies at 84",
+   "summary": "The Democrat grew up in Fort Worth and represented North Texas in Congress for nearly three decades.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "West front of the U.S. Capitol",
+    "credit": "File photo: Architect of the Capitol, public domain"
+   },
+   "facts": [
+    "Frost died Sunday, according to U.S. Rep. Marc Veasey, a Fort Worth Democrat. The report we read gave no cause of death.",
+    "His district ran from east Fort Worth to Dallas and toward Navarro County.",
+    "After a 9-year-old Arlington girl was murdered, he brought forward the Amber Hagerman Child Protection Act. He also helped write bills that laid the groundwork for the national AMBER Alert system.",
+    "He led the House Democrats’ campaign committee in the 1990s and later the House Democratic Caucus.",
+    "He left Congress in January 2005, after losing his 2004 race."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "AMBER Alerts are the phone and highway-sign messages that go out when a child is taken. Veasey said Texas “has lost a giant.” The Tarrant County Democratic Party praised Frost for working across party lines.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/27/texas-former-congressman-martin-frost/",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "trump-chip-bill-unsigned",
+   "place": "us",
+   "topic": "Technology",
+   "headline": "Trump says he won’t sign AI chip bill, but it can become law anyway",
+   "summary": "On Thursday he said he would sign it. On Sunday he changed his mind.",
+   "photo": {
+    "file": "photos/circuit-board.jpg",
+    "alt": "Close-up of a computer circuit board",
+    "credit": "File photo: quapan, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The bill bans sales of the most advanced artificial intelligence, or AI, chips to China and several other countries. It also makes it harder to sell some other chips abroad.",
+    "It passed both the House and the Senate unanimously.",
+    "Trump called the bill “misguided” and said it “hurts the Farmers of the United States.” He said he will let it move forward but will not sign it.",
+    "If a president does not sign or veto a bill in time, it becomes law while Congress is in session. NBC News puts his deadline at Jan. 1.",
+    "China says it will take steps in response."
+   ],
+   "claims": [
+    {
+     "claim": "Trump vetoed the chip bill",
+     "verdict": "False",
+     "why": "He said he will not sign it but will let it move forward. A veto would send it back to Congress."
+    }
+   ],
+   "left": "NBC News stressed that this was a sudden reversal and that both the House and the Senate passed the bill unanimously.",
+   "right": "Fox Business stressed Trump’s reasons: ties with China and harm to farmers.",
+   "bottom": "The bill is on track to become law without the president’s signature. He could still veto it before the deadline, but he says he will let it go ahead. The House passed it 331–0, and no senator objected. Trump said China’s promise to buy American farm goods is now “DEAD.”",
+   "note": "Update: Friday’s edition reported that he planned to sign it.",
+   "sources": [
+    {
+     "name": "NBC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/reversal-trump-says-not-sign-220334863.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "iran-letter-tankers",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Iran ignored U.S. letter asking for direct talks, Iranian news agency says",
+   "summary": "The letter came from Vice President JD Vance and Treasury Secretary Scott Bessent, news reports say.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Black and white view of Tehran and its mountains",
+    "credit": "File photo: Julia Maudlin, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The letter was dated Dec. 5. It said the U.S. wanted direct talks within days and would stop using go-betweens, Axios reported.",
+    "Fars, an Iranian news agency, said the U.S. sent a letter and Iran ignored it. Iran’s foreign ministry accused the U.S. of leaking it to give the impression that the Americans want diplomacy and Iran does not.",
+    "Iran’s foreign ministry says it is open to diplomacy. It wants the U.S. to first lift sanctions and its naval blockade and end the war.",
+    "Trump told Fox News on Sunday that Iran was in “very dangerous territory” and “better be careful.”",
+    "Iran’s army said three more tankers hit sea mines and caught fire overnight near the Strait of Hormuz, a key route for the world’s oil. It said they ignored warnings and entered a restricted area. It did not name the ships or say if anyone was hurt."
+   ],
+   "claims": [],
+   "left": "CBS News stressed that talks are stuck, and gave Iran’s conditions for starting them.",
+   "right": "Breitbart stressed Trump’s warnings and the pressure on Iran’s economy.",
+   "bottom": "The two sides are not talking directly, and the fighting at sea goes on. The report we read did not confirm Iran’s mine claims on its own. Trouble in the strait can push up gas prices here. Trump said last week there was no immediate plan for more strikes on Iran.",
+   "sources": [
+    {
+     "name": "CBS News, via AOL",
+     "url": "https://www.aol.com/articles/j-d-vance-sent-iran-091654000.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/27/trump-iran-is-treading-on-very-dangerous-territory-tehran-vows-to-continue-nuclear-activity/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Muslim Network TV",
+     "url": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "cowboys-lose-jaguars",
+   "place": "local",
+   "topic": "Sports",
+   "headline": "Cowboys lose to Jaguars 30–24 in Arlington",
+   "summary": "A failed fourth down ended their last chance Sunday night.",
+   "photo": {
+    "file": "photos/card-sports.jpg",
+    "alt": "Plain dark blue card with the word Sports",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Dallas led 24–20 in the third quarter at AT&T Stadium.",
+    "Jacksonville took the lead back on a touchdown pass early in the fourth quarter. A long field goal later made it 30–24.",
+    "Quarterback Dak Prescott threw three touchdown passes and two interceptions.",
+    "He now has 31 touchdown passes this season. It is his fifth season with at least 30, which passes Tony Romo for the team record, Dallas Sports Journal reports.",
+    "Dallas got the ball back with 4:33 left but could not score."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The Cowboys were already out of the playoffs, as an earlier edition reported. This was a close game, and Dallas had one last chance but could not score.",
+   "sources": [
+    {
+     "name": "Dallas Sports Journal",
+     "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-divided-legislature",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Texas government will be split in January: what that could mean",
+   "summary": "Lawmakers start work Jan. 12. Democrats will run the House and the governor’s office. Republicans will run the Senate.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Democrat Gina Hinojosa won the governor’s race in November.",
+    "The Senate will have 19 Republicans and 12 Democrats, so Republicans there can block House bills.",
+    "Democrats have filed bills to end school vouchers and to undo a law about sheriffs and immigration. It requires sheriffs in counties that run jails to seek agreements with the federal government.",
+    "Hinojosa’s campaign promised a one-time $1,500 payment per household.",
+    "In early December, KXAN counted 106 filed bills with wording about repealing, or canceling, state law. It said that is not an exact count."
+   ],
+   "claims": [
+    {
+     "claim": "The abortion ban is about to be repealed",
+     "verdict": "Not supported",
+     "why": "Some lawmakers want to repeal it, KXAN reports. But The Daily Signal calls a full repeal unlikely with a Republican Senate."
+    }
+   ],
+   "left": "The Texas Tribune, in November, stressed how much Democrats hope to change now that they won the House.",
+   "right": "The Daily Signal stressed gridlock. It quoted a conservative policy group that expects a fairly moderate session.",
+   "bottom": "Filing a bill is only a first step. To become law, it must pass both the House and the Senate. With each party running one of them, big changes will need votes from both sides. Many bills you hear about will never pass. Our Bills & Laws page tracks the ones people ask about most.",
+   "sources": [
+    {
+     "name": "The Daily Signal",
+     "url": "https://www.dailysignal.com/2026/12/27/texas-legislature-2027-political-showdown/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "KXAN, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-legislators-file-over-100-224029413.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "ukraine-attacks-dec-27",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Russian attacks kill at least 13 people in Ukraine, local officials say",
+   "summary": "The attacks came days after a 48-hour truce ended on Christmas Day, Al Jazeera and AP report.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of the strikes: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Officials reported four people killed in the Donetsk region and four in the Kharkiv region.",
+    "In Mykolaiv, the mayor said a pregnant woman was killed.",
+    "One person was killed in Kremenchuk and at least 26 were hurt, the regional governor said.",
+    "One death each was reported in the Kyiv, Zaporizhzhia and Ivano-Frankivsk regions.",
+    "Ukraine’s president said his forces hit a Russian plant that makes missile parts. The report did not confirm that independently."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The death count comes from Ukrainian officials. It was reported by Al Jazeera and AP, and we have not seen an outside check. The report has no Russian answer about these deaths. Russian President Vladimir Putin said he hopes for peace “the sooner the better.” But the truce was short, and the report does not mention a longer one.",
+   "sources": [
+    {
+     "name": "Al Jazeera and AP",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "medicare-drug-prices-2027",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Medicare prices drop Jan. 1 for 15 drugs, including Ozempic and Wegovy",
+   "summary": "Medicare, the health plan mainly for people 65 and older, bargained with drug makers for lower prices.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Stethoscope on a gray table",
+    "credit": "File photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Medicare’s bargained price for a 30-day supply of Ozempic, Rybelsus or Wegovy will be $274. The list price in 2024 was $959.",
+    "Janumet and Tradjenta, both for diabetes, drop by more than 80% from their 2024 list prices.",
+    "You must have Medicare drug coverage, either Part D or a Medicare Advantage plan that includes drugs.",
+    "Medicare drug plans must include these 15 drugs on their lists of covered drugs.",
+    "Talks on another group of drugs could bring more lower prices in 2028."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "These are the prices Medicare and the drug makers agreed on. They are not always what you pay at the counter. That depends on your plan, so your cost may not drop by the same amount. Call your plan or 1-800-MEDICARE to ask about your own drugs. Do not stop or switch a medicine without talking to your doctor or pharmacist.",
+   "sources": [
+    {
+     "name": "Medicare agency (CMS) fact sheet",
+     "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/ozempic-wegovy-other-drugs-getting-huge-medicare-price-cuts-who-qualifies",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "decatur-police-shooting",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Decatur police officer shoots Fort Worth woman during traffic stop",
+   "summary": "Police say she came at the officer with what he believed was a knife. Reports differ on how badly she was hurt.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Plain dark blue card with the word Crime",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "It happened just before 3 a.m. Saturday on South U.S. 81 in Decatur, in Wise County.",
+    "Police say the woman, 36, got out of her van and walked away after being pulled over.",
+    "Police say she ignored orders to stop, made threats and moved toward the officer.",
+    "She was flown to a hospital in Denton. FOX 4 and The Dallas Morning News said Saturday evening that she was in critical condition. An earlier CBS Texas report said she was stable and her injuries were not life-threatening.",
+    "The officer is on leave, which is department policy. The Texas Rangers, the state’s detectives, are leading the investigation."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "So far this account comes only from the police. The reports we read have no statement from the woman, her family or a lawyer. They do not say whether there is video or whether a knife was found. We are not naming her because the reports do not say she has been charged.",
+   "sources": [
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/decatur-police-shooting-incident-12-26-2026/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Dallas Morning News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/decatur-police-shot-woman-displayed-004746628.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "hasina-turned-back",
+   "place": "world",
+   "topic": "Politics",
+   "headline": "Ousted Bangladesh leader Sheikh Hasina turns back at border, says she was denied entry",
+   "summary": "She tried to return from India on Monday, even though a court in Bangladesh has sentenced her to death.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Plain dark blue card with the word Politics",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Hasina, 79, went to the border on Monday. She said Bangladesh would not let her in.",
+    "Bangladesh had said she could only come back through a legal handover, called extradition, and would be arrested.",
+    "A court convicted her last year, while she was away, of crimes against humanity over a deadly crackdown on protesters in 2024. She denies the charges.",
+    "She wants the ban on political activity by her party, the Awami League, lifted. She also wants prisoners freed.",
+    "Clashes were reported in Bangladesh. Israel Hayom gave two different death counts, so we are not stating one."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "She reached the border but did not cross, reports say. The government says she can only come back through extradition and would be arrested. She says she is prepared to go back even with a death sentence.",
+   "note": "Update: Sunday’s edition reported that she planned to return on Monday.",
+   "sources": [
+    {
+     "name": "Israel Hayom",
+     "url": "https://www.israelhayom.com/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Al Jazeera (background on the conviction)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "The Diplomat",
+     "url": "https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "texas-new-emergency-alerts",
+   "place": "texas",
+   "topic": "Safety",
+   "headline": "Texas has new rules for power outage and active shooter alerts",
+   "summary": "The rules took effect Sunday.",
+   "photo": {
+    "file": "photos/texas-power-lines.jpg",
+    "alt": "Electric transmission tower on Texas ranch land",
+    "credit": "File photo of power lines in Clay County, Texas: Jphill19, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A power outage alert can go out when planned, rotating outages are happening or about to start.",
+    "Those alerts will go mainly through TV and radio stations.",
+    "For an active shooter, local police can ask the state to send an alert to phones up to 50 miles from the shooter’s last known place.",
+    "Police must first check four things. One is that the shooter’s last known place can be identified.",
+    "A shooter alert lasts one hour. Police can ask for more time."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The power alert is for a statewide or regional problem. It is not for a downed line on your street. For that, call your electric company. Check your phone’s settings to be sure emergency alerts are turned on. In danger, call 911.",
+   "sources": [
+    {
+     "name": "FOX 7 Austin",
+     "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "noreaster-monday",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Big coastal storm hits the East on Monday with rain, wind and snow",
+   "summary": "About 60 million people from North Carolina to Maine are in its path.",
+   "photo": {
+    "file": "photos/snow-plow.jpg",
+    "alt": "Snow plow clearing a highway between snowy evergreens",
+    "credit": "File photo of an Oregon highway, not this storm: Oregon Department of Transportation, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The storm, called a nor’easter, was forecast to be worst on Monday and last into Tuesday.",
+    "Up to 3 inches of rain is expected in places still wet from last week’s storm.",
+    "Winds could gust to 40 mph, with flooding along the coast and power outages.",
+    "Parts of the Catskills and Adirondacks in New York could get 12 to 16 inches of snow.",
+    "All 21 New Jersey counties were under weather watches."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This is a forecast, and it can change. If you are flying from North Texas to the East Coast, or changing planes there, check with your airline before you leave home.",
+   "note": "Update: This follows Sunday’s forecast story.",
+   "sources": [
+    {
+     "name": "Associated Press, via WTOK",
+     "url": "https://www.wtok.com/2026/12/28/powerful-noreaster-poised-strike-14-state-region-start-years-final-week/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "serbia-president-saicic",
+   "place": "world",
+   "topic": "Politics",
+   "headline": "Student-backed candidate claims win in Serbia’s presidential race",
+   "summary": "An independent monitor shows Radomir Saicic far ahead. About one in three voters took part.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Plain dark blue card with the word Politics",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "An independent election monitor, CRTA, projected about 84% of the vote for him. Ivica Dacic was next with about 9%. Final official results were not out in the reports we read.",
+    "Saicic is a 65-year-old chemistry professor.",
+    "About 33% of voters took part. CRTA called it the lowest for a Serbian presidential race since 1990.",
+    "The party of former President Aleksandar Vucic told its voters to stay home and ran no candidate.",
+    "The student movement won the parliament election in October. That ended the Vucic party’s 14 years in power."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "If official results agree, the student movement will have won both the parliament and the presidency. Because of the low turnout and the boycott, the result may not show how the whole country feels. The Vucic party says its members have been unfairly targeted since October. In Serbia, the president has limited powers. Most of the power sits with the government.",
+   "sources": [
+    {
+     "name": "IntelliNews, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  }
+ ]
+}

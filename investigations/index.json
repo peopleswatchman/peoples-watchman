@@ -1,5 +1,5 @@
 {
- "updated": "December 22, 2026",
+ "updated": "December 28, 2026",
  "intro": {
   "n": "$186 billion",
   "t": "in federal payments in fiscal 2025 that should not have been made or were the wrong amount, by agencies’ own estimates. That includes honest mistakes; it is not all fraud.",
@@ -7,6 +7,101 @@
   "u": "https://www.gao.gov/products/gao-26-108694"
  },
  "cases": [
+  {
+   "id": "dallas-county-schools",
+   "sector": "Texas schools",
+   "status": "Proven in court",
+   "headline": "Dallas County Schools: bribes for bus cameras, and an agency that voters shut down",
+   "summary": "This agency ran school buses, not classrooms. Its chief took bribes from a camera company. Voters closed it in 2017.",
+   "photo": {
+    "file": "photos/school-bus.jpg",
+    "alt": "Yellow school bus with its door open",
+    "credit": "File photo of a school bus, not one of this agency’s: deandisalvo, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "money": [
+    {
+     "n": "$3.5 million+",
+     "t": "what the camera company’s chief admitted paying local officials to win contracts"
+    },
+    {
+     "n": "$103 million",
+     "t": "the agency’s debt when it closed, not the amount stolen"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "Before 2017",
+     "what": "The agency runs about 2,000 school buses and collects property taxes. It buys cameras that catch drivers who pass stopped buses."
+    },
+    {
+     "when": "2017",
+     "what": "Dallas County voters abolish the agency. The Justice Department says it closed in November."
+    },
+    {
+     "when": "August 2018",
+     "what": "Dallas Mayor Pro Tem Dwaine Caraway resigns and pleads guilty. Robert Leonard, head of the camera company, Force Multiplier Solutions, also pleads guilty."
+    },
+    {
+     "when": "April 2019",
+     "what": "Caraway gets 4 years and 8 months in prison."
+    },
+    {
+     "when": "May 2019",
+     "what": "Leonard gets 7 years and is ordered to pay back $125 million."
+    },
+    {
+     "when": "August 2019",
+     "what": "Former agency superintendent Rick Sorrells gets 7 years."
+    }
+   ],
+   "facts": [
+    "Most of the bribes went through a fake consulting firm. Some was paid as suits, trips, casino chips and cash.",
+    "Caraway admitted taking about $450,000. In return, he voted to promote and continue the camera program. He also pleaded guilty to tax evasion.",
+    "Former board president Larry Duncan pleaded guilty to tax evasion, not bribery. He got six months of home confinement."
+   ],
+   "claims": [
+    {
+     "claim": "The bribes caused all of the $103 million debt",
+     "verdict": "Needs context",
+     "why": "Prosecutors said the scheme led to the agency’s collapse, and a judge ordered Leonard to pay back $125 million. But the records we read do not say how much of the debt came from the scheme."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Leonard and Caraway pleaded guilty in the bribery scheme. Sorrells went to prison for taking bribes. Duncan’s plea was for tax evasion. Sorrells told the judge that greed led him to make “horrific decisions.” The Justice Department and KERA pages we read carry no statement from Leonard or Caraway. The agency closed with about $103 million in debt.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department, Leonard sentence",
+     "url": "https://www.justice.gov/usao-ndtx/pr/bribe-payer-dcs-scheme-sentenced-7-years-federal-prison-ordered-pay-125m-restitution",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "U.S. Justice Department, Caraway sentence",
+     "url": "https://www.justice.gov/usao-ndtx/pr/fmr-dallas-mayor-pro-tem-dwaine-caraway-sentenced-56-months-bribery-scheme",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "KERA News, Sorrells sentence",
+     "url": "https://www.keranews.org/post/ex-superintendent-dallas-county-school-bus-system-sentenced",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "U.S. Justice Department, Duncan plea",
+     "url": "https://www.justice.gov/usao-ndtx/pr/amid-bribery-scandal-former-dallas-city-councilman-pleads-guilty-tax-evasion",
+     "lean": "official",
+     "read": false
+    },
+    {
+     "name": "Dallas Morning News, Sorrells sentence",
+     "url": "https://dallasnews.com/news/crime/2019/08/07/ex-superintendent-perfect-life-will-now-spend-7-years-federal-prison-taking-bribes",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
   {
    "id": "usaid",
    "sector": "Foreign aid",

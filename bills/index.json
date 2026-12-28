@@ -1,5 +1,5 @@
 {
- "updated": "December 27, 2026",
+ "updated": "December 28, 2026",
  "dates": [
   [
    "Jan. 12",
@@ -1376,9 +1376,28 @@
    "who": "Chip makers such as Nvidia, and companies that use AI chips.",
    "now": "The administration sets these limits now and can change them without Congress.",
    "yes": "Supporters say it keeps powerful technology away from China’s military.",
-   "no": "Chip makers have fought limits like these, saying they cost American companies sales.",
+   "no": "Chip makers have fought limits like these, saying they cost American companies sales. The president calls the bill misguided and says it hurts farmers and ties with China.",
    "sources": [
-    {"name": "Squire Patton Boggs, law firm",
+    {
+     "name": "NBC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/reversal-trump-says-not-sign-220334863.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Squire Patton Boggs, law firm",
      "url": "https://www.squirepattonboggs.com/media/p1op1143/congress-passes-legislation-restricting-china.pdf",
      "lean": "center",
      "read": true
@@ -1415,13 +1434,13 @@
     }
    ],
    "by": "",
-   "eff": "Different dates, once signed",
+   "eff": "Not in effect yet",
    "stage": 4,
-   "status": "Passed. Waiting for the president to sign.",
+   "status": "Passed. The president says he won’t sign it, but it can still become law.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "ABC News reports the president said on Dec. 24 that the bill had just reached him and that he will sign it. He also said many details are up to him.",
+   "note": "On Dec. 27 the president said he will not sign this bill but will let it move forward. On Dec. 24 he had said he would sign it. If he does not sign or veto it in time, it becomes law without his name. NBC News puts his deadline at Jan. 1.",
    "vote": "No. Congress has voted. The House vote was 331–0, and no senator objected.",
    "track": [
     {
