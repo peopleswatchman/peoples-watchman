@@ -137,6 +137,9 @@ def build():
         for g,z in((0,s),(1,S.get(n))):
             if not z:it[g]=None;continue
             b=f'<p class="eb">{e(tr(z["topic"],g))}</p><h1>{e(z["title"])}</h1><p class="sum">{e(z["short"])}</p><p><b>{e(tr("How good is the evidence?",g))}</b> {e(z["proof"])}</p><p class="mut">{W["upd"][g]}: {e(words(he["updated"],g))}</p>'
+            if z.get('chart'):
+                t=z['chart'];cell='padding:10px 8px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top'
+                b+=f'<h2>{e(t["title"])}</h2><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:15px;line-height:1.35"><tr>'+''.join(f'<th scope="col" style="{cell}">{e(h)}</th>' for h in t['head'])+'</tr>'+''.join('<tr>'+f'<th scope="row" style="{cell}">{e(r[0])}</th>'+''.join(f'<td style="{cell}">{e(c)}</td>' for c in r[1:])+'</tr>' for r in t['rows'])+f'</table></div><p class="mut" style="margin-top:10px">{e(t["note"])}</p>'
             if z.get('compare'):b+=H('Side by side, for building muscle',g)+f'<p class="mut">{e(tr("The order and labels are ours, based on the studies listed below.",g))}</p>'+''.join(f'<div class="c"><h3>{e(c["what"])}</h3><span class="v">{e(c["grade"])}</span><p>{e(c["text"])}</p></div>' for c in z['compare'])
             b+=H('What studies found',g)+ul(z['helps'])+H('Risks and side effects',g)+ul(z['risks'])+f'<div class="sd m" style="margin-top:30px"><h3>{e(tr("Be careful",g))}</h3><p>{e(z["care"])}</p></div>'
             b+=claims(z['claims'],'Heard this?',g)+(H('In court',g)+ul(z['courts']) if z.get('courts') else '')+H('What we still do not know',g)+f'<p>{e(z["unknown"])}</p>'

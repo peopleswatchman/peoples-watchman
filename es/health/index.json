@@ -105,7 +105,7 @@
    "helps": [
     "En 1,863 adultos que levantaban pesas, la proteína adicional sumó en promedio unos dos tercios de libra de masa magra.",
     "El beneficio dejó de aumentar alrededor de los 0.7 gramos de proteína por libra de peso corporal al día. Eso es unos 105 a 110 gramos para una persona de 150 libras. Los investigadores no estaban seguros del punto exacto.",
-    "La cantidad básica fijada para evitar una deficiencia es menor: unos 54 gramos al día para un adulto de 150 libras. Algunos expertos dicen que los adultos mayores necesitan más que eso."
+    "La cantidad básica fijada para evitar una deficiencia es menor: unos 54 gramos al día para un adulto de 150 libras. Algunos expertos dicen que los adultos de 65 años o más necesitan más que eso, unos 0.45 a 0.55 gramos por libra al día."
    ],
    "risks": [
     "Consumer Reports analizó 23 polvos y batidos en 2025. Más de dos tercios tenían más plomo en una porción de lo que sus expertos dicen que es seguro para un día.",
@@ -118,6 +118,11 @@
      "claim": "Los batidos de proteína forman músculo por sí solos",
      "verdict": "Not supported",
      "why": "Una revisión de 2022 no encontró un aumento claro de masa magra por añadir proteína sin ejercicio. Pero solo seis estudios examinaron esto, y la evidencia se calificó como de certeza baja."
+    },
+    {
+     "claim": "Usted necesita 1 gramo de proteína por libra de peso corporal",
+     "verdict": "Needs context",
+     "why": "Es más de lo que necesita la mayoría de la gente. En una revisión de 49 estudios de personas que levantaban pesas, el beneficio para los músculos dejó de aumentar alrededor de los 0.7 gramos por libra al día. Los investigadores no estaban seguros del punto exacto, y su rango iba de unos 0.5 a 1.0. Dijeron que cerca de 1 gramo por libra puede tener sentido para quienes quieren ganar el máximo de músculo con las pesas. Así que es lo más alto del rango, no el mínimo. Los estudios no incluyeron a personas que estaban reduciendo calorías. Cleveland Clinic dice que hasta unos 0.9 gramos por libra se considera seguro para personas físicamente activas."
     },
     {
      "claim": "Todos necesitan mucha más proteína",
@@ -161,9 +166,70 @@
      "name": "National Kidney Foundation, protein",
      "url": "https://www.kidney.org/kidney-topics/ckd-diet-how-much-protein-right-amount",
      "kind": "group"
+    },
+    {
+     "name": "Dietary Guidelines for Americans, 2025 to 2030",
+     "url": "https://sandovalextension.nmsu.edu/documents/Dietary-Guidelines-for-Americans-2025-2030.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Stanford Medicine, how much protein",
+     "url": "https://med.stanford.edu/news/insights/2026/03/how-much-protein.html",
+     "kind": "group"
+    },
+    {
+     "name": "Cleveland Clinic, too much protein",
+     "url": "https://health.clevelandclinic.org/can-you-eat-too-much-protein",
+     "kind": "group"
+    },
+    {
+     "name": "Protein needs in older adults, Nutrients, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963165/",
+     "kind": "study"
     }
    ],
-   "h": "ba583efb"
+   "chart": {
+    "title": "¿Cuánta proteína al día?",
+    "head": [
+     "Meta",
+     "Gramos por libra",
+     "150 libras",
+     "180 libras",
+     "200 libras"
+    ],
+    "rows": [
+     [
+      "Mínimo para evitar que falte",
+      0.36,
+      54,
+      65,
+      73
+     ],
+     [
+      "Nuevas guías federales, meta sugerida",
+      "0.54 a 0.73",
+      "82 a 109",
+      "98 a 131",
+      "109 a 145"
+     ],
+     [
+      "Levantar pesas: donde el beneficio para los músculos dejó de aumentar",
+      "unos 0.73",
+      "unos 110",
+      "unos 132",
+      "unos 147"
+     ],
+     [
+      "La regla de “1 gramo por libra”",
+      1,
+      150,
+      180,
+      200
+     ]
+    ],
+    "note": "Son gramos para todo el día, sumando la comida y los batidos. Son para adultos sanos. No use esta tabla para niños, ni si está embarazada o tiene enfermedad de los riñones. Pregunte a su médico cuál es la cantidad correcta. Si usted tiene obesidad, usar su peso completo puede dar un número demasiado alto. Pregunte a un médico o dietista qué peso usar."
+   },
+   "h": "d2b7e8ba"
   },
   {
    "id": "health-protein-types",

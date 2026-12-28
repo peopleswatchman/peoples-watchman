@@ -103,7 +103,7 @@
    "helps": [
     "In 1,863 adults who lifted weights, extra protein added about two thirds of a pound of lean mass on average.",
     "The benefit leveled off at around 0.7 grams of protein per pound of body weight a day. That is about 105 to 110 grams for a 150-pound person. The researchers were not certain of the exact point.",
-    "The basic amount set to prevent a shortage is lower: about 54 grams a day for a 150-pound adult. Some experts say older adults need more than that."
+    "The basic amount set to prevent a shortage is lower: about 54 grams a day for a 150-pound adult. Some experts say adults 65 and older need more than that, about 0.45 to 0.55 grams per pound a day."
    ],
    "risks": [
     "Consumer Reports tested 23 powders and shakes in 2025. More than two thirds had more lead in one serving than its experts say is safe for a day.",
@@ -116,6 +116,11 @@
      "claim": "Protein shakes build muscle by themselves",
      "verdict": "Not supported",
      "why": "A 2022 review found no clear gain in lean mass from added protein without exercise. But only six studies looked at this, and the evidence was rated low certainty."
+    },
+    {
+     "claim": "You need 1 gram of protein per pound of body weight",
+     "verdict": "Needs context",
+     "why": "That is more than most people need. In a review of 49 studies of people who lifted weights, the muscle benefit leveled off at around 0.7 grams per pound a day. The researchers were not certain of the exact point, and their range went from about 0.5 to 1.0. They said about 1 gram per pound may make sense for people who want the most muscle from lifting. So it is the top of the range, not the minimum. The studies did not include people who were cutting calories. Cleveland Clinic says up to about 0.9 grams per pound is considered safe for physically active people."
     },
     {
      "claim": "Everyone needs far more protein",
@@ -159,8 +164,69 @@
      "name": "National Kidney Foundation, protein",
      "url": "https://www.kidney.org/kidney-topics/ckd-diet-how-much-protein-right-amount",
      "kind": "group"
+    },
+    {
+     "name": "Dietary Guidelines for Americans, 2025 to 2030",
+     "url": "https://sandovalextension.nmsu.edu/documents/Dietary-Guidelines-for-Americans-2025-2030.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Stanford Medicine, how much protein",
+     "url": "https://med.stanford.edu/news/insights/2026/03/how-much-protein.html",
+     "kind": "group"
+    },
+    {
+     "name": "Cleveland Clinic, too much protein",
+     "url": "https://health.clevelandclinic.org/can-you-eat-too-much-protein",
+     "kind": "group"
+    },
+    {
+     "name": "Protein needs in older adults, Nutrients, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963165/",
+     "kind": "study"
     }
-   ]
+   ],
+   "chart": {
+    "title": "How much protein a day?",
+    "head": [
+     "Goal",
+     "Grams per pound",
+     "150 pounds",
+     "180 pounds",
+     "200 pounds"
+    ],
+    "rows": [
+     [
+      "Minimum to avoid a shortage",
+      0.36,
+      54,
+      65,
+      73
+     ],
+     [
+      "New federal guidelines, suggested goal",
+      "0.54 to 0.73",
+      "82 to 109",
+      "98 to 131",
+      "109 to 145"
+     ],
+     [
+      "Lifting weights: where the muscle benefit leveled off",
+      "about 0.73",
+      "about 110",
+      "about 132",
+      "about 147"
+     ],
+     [
+      "The “1 gram per pound” rule",
+      1,
+      150,
+      180,
+      200
+     ]
+    ],
+    "note": "These are grams for the whole day, from food and shakes together. They are for healthy adults. Do not use this table for children, or if you are pregnant or have kidney disease. Ask your doctor for the right amount. If you have obesity, using your full body weight can set the number too high. Ask a doctor or dietitian what weight to use."
+   }
   },
   {
    "id": "health-protein-types",
