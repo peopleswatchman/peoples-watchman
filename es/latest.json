@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-28T15:19:32-06:00",
- "h0": "d1e08be0",
+ "checked": "2026-12-28T17:15:15-06:00",
+ "h0": "3b0b35ab",
  "items": [
+  {
+   "when": "Hoy, 3:36 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Las tormentas han dejado sin electricidad a más de 680,000 hogares y negocios de Estados Unidos, informa The Weather Channel, que cita a PowerOutage.us. Más de 1,100 vuelos en Estados Unidos fueron cancelados el lunes y más de 5,300 se retrasaron, dice, citando a FlightAware. Si va a viajar en avión a la costa este o a hacer escala allí, consulte primero con su aerolínea.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates",
+   "h": "527d770b"
+  },
+  {
+   "when": "Hoy, 3:25 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Las bolsas de Estados Unidos cerraron con una ligera baja el lunes, después de los ataques estadounidenses contra Cuba y mientras los inversionistas evaluaban los próximos límites a la venta de chips de inteligencia artificial a China, informa Reuters. El Dow bajó 0.11%, a 50,481.92; el S&P 500 cayó 0.16%, a 7,418.97, y el Nasdaq perdió 0.38%, a 25,090.63.",
+   "source": "Reuters, via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+   "h": "820a8b35"
+  },
   {
    "when": "Hoy, 1:14 p.m.",
    "place": "world",
@@ -21,15 +39,6 @@
    "h": "207a9d0c"
   },
   {
-   "when": "Hoy, 8:44 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Las tormentas han dejado sin electricidad a más de 400,000 hogares y negocios de Estados Unidos, incluidos unos 260,000 en Virginia, informa The Independent, que cita a PowerOutage.us. Más de 800 vuelos en Estados Unidos fueron cancelados el lunes por la mañana, según FlightAware. La gobernadora de Nueva Jersey declaró el estado de emergencia. Si va a viajar en avión a la costa este o a hacer escala allí, consulte primero con su aerolínea.",
-   "source": "The Independent, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/monster-storms-hammer-us-coast-144419108.html",
-   "h": "83eefc17"
-  },
-  {
    "when": "Esta mañana",
    "place": "world",
    "status": "Confirmed",
@@ -46,15 +55,6 @@
    "source": "Axios",
    "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
    "h": "fe4fcd59"
-  },
-  {
-   "when": "Esta mañana",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El presidente Trump advirtió que si Cuba realiza “cualquier movimiento ofensivo contra Estados Unidos”, seguirá un “ataque mucho más poderoso y severo”. Dijo que el ataque estadounidense del lunes tenía como objetivo eliminar el “programa ofensivo de drones y misiles” de Cuba.",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
-   "h": "9a8e2815"
   },
   {
    "when": "Hoy, 5:00 a.m.",
@@ -105,10 +105,10 @@
    "when": "Domingo, 12:12 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El Servicio Meteorológico Nacional en Fort Worth espera tiempo seco hasta el final de 2026, sin alertas de vigilancia ni advertencias vigentes según su pronóstico del domingo al mediodía. Se pronostican temperaturas máximas para el lunes entre los 50 grados altos y los 60 bajos (Fahrenheit), con mínimas por la mañana cerca o por debajo del punto de congelación fuera de las zonas urbanas. Es posible que haya lluvias y tormentas eléctricas el próximo fin de semana; los meteorólogos dicen que algunas podrían ser severas si se dan ciertas condiciones, pero su confianza es baja por ahora.",
+   "text": "En su pronóstico del domingo al mediodía, el Servicio Nacional de Meteorología en Fort Worth esperaba tiempo seco hasta el final de 2026, con temperaturas máximas muy por encima de lo normal de miércoles a viernes. Es posible que haya lluvias y tormentas eléctricas el próximo fin de semana; los meteorólogos dijeron que la probabilidad de tiempo severo era incierta.",
    "source": "National Weather Service Fort Worth",
    "url": "https://forecast.weather.gov/product.php?site=FWD&issuedby=FWD&product=AFD&format=txt&version=1&glossary=0",
-   "h": "13d12c38"
+   "h": "3db86159"
   }
  ]
 }

@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-28T15:19:32-06:00",
+ "checked": "2026-12-28T17:15:15-06:00",
  "items": [
+  {
+   "when": "Today, 3:36 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Storms have knocked out power to more than 680,000 U.S. homes and businesses, The Weather Channel reports, citing PowerOutage.us. More than 1,100 U.S. flights were canceled Monday and more than 5,300 delayed, it says, citing FlightAware. If you are flying to or through the East Coast, check with your airline first.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates"
+  },
+  {
+   "when": "Today, 3:25 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "U.S. stocks closed slightly lower Monday after the U.S. strikes on Cuba and as investors weighed coming limits on AI chip sales to China, Reuters reports. The Dow slipped 0.11% to 50,481.92, the S&P 500 fell 0.16% to 7,418.97 and the Nasdaq lost 0.38% to 25,090.63.",
+   "source": "Reuters, via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+  },
   {
    "when": "Today, 1:14 p.m.",
    "place": "world",
@@ -18,14 +34,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
   },
   {
-   "when": "Today, 8:44 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Storms have left more than 400,000 U.S. homes and businesses without power, including about 260,000 in Virginia, The Independent reports, citing PowerOutage.us. More than 800 U.S. flights were canceled Monday morning, according to FlightAware. New Jersey’s governor declared a state of emergency. If you are flying to or through the East Coast, check with your airline first.",
-   "source": "The Independent, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/monster-storms-hammer-us-coast-144419108.html"
-  },
-  {
    "when": "This morning",
    "place": "world",
    "status": "Confirmed",
@@ -40,14 +48,6 @@
    "text": "Members of Congress are split over the U.S. strikes in Cuba, Axios reports. Florida Republicans Carlos Giménez and María Elvira Salazar supported them. Kentucky Republican Thomas Massie said Congress did not authorize them, and Arizona Democrat Yassamin Ansari called for a War Powers Resolution and a cutoff of money for more military action against Cuba.",
    "source": "Axios",
    "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
-  },
-  {
-   "when": "This morning",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "President Trump warned that if Cuba makes “any offensive moves against the U.S.,” a “much more powerful and severe attack” will follow. He said Monday’s U.S. strike was meant to eliminate Cuba’s “offensive drone and missile program.”",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
   },
   {
    "when": "Today, 5:00 a.m.",
@@ -93,7 +93,7 @@
    "when": "Sunday, 12:12 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service in Fort Worth expects dry weather through the end of 2026, with no watches or warnings in effect as of its Sunday midday forecast. Highs are forecast in the upper 50s to low 60s on Monday, with morning lows near or below freezing outside urban areas. Showers and thunderstorms are possible next weekend; forecasters say some could be severe under the right conditions, but their confidence is low for now.",
+   "text": "In its Sunday midday forecast, the National Weather Service in Fort Worth expected dry weather through the end of 2026, with highs well above normal from Wednesday through Friday. Showers and thunderstorms are possible next weekend; forecasters said the chance of severe weather was uncertain.",
    "source": "National Weather Service Fort Worth",
    "url": "https://forecast.weather.gov/product.php?site=FWD&issuedby=FWD&product=AFD&format=txt&version=1&glossary=0"
   }
