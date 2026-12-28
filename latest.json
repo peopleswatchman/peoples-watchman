@@ -1,8 +1,16 @@
 {
- "checked": "2026-12-27T23:19:16-06:00",
+ "checked": "2026-12-28T01:19:22-06:00",
  "items": [
   {
-   "when": "Today, 10:50 p.m.",
+   "when": "Sunday night",
+   "place": "world",
+   "status": "Developing",
+   "text": "Bangladesh’s ousted prime minister, Sheikh Hasina, plans to try to enter the country from India on Monday at the Benapole border crossing, her party says. The chief prosecutor says anyone involved in crimes against humanity who is seen at the border will be arrested immediately and sent to Dhaka. A court sentenced her to death in her absence in 2025 for crimes against humanity; she rejects the charges, AFP reports.",
+   "source": "AFP, via IOL",
+   "url": "https://iol.co.za/news/world/2026-12-28-sheikh-hasina-faces-immediate-arrest-on-return-to-bangladesh-from-exile/"
+  },
+  {
+   "when": "Sunday, 10:50 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "The Jacksonville Jaguars beat the Dallas Cowboys 30-24 on Sunday night at AT&T Stadium in Arlington. Dallas had a last chance to answer after a late Jacksonville field goal, but its final drive ended on a failed fourth-down pass.",
@@ -10,7 +18,7 @@
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/"
   },
   {
-   "when": "Today, 5:30 p.m.",
+   "when": "Sunday, 5:30 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "Israeli police said 31 officers were hurt and about 100 people were arrested when a protest by thousands of people against the new government in Tel Aviv turned violent Saturday night into early Sunday, AP reports. Before the protest, Prime Minister Gadi Eisenkot warned against “dangerous incitement.”",
@@ -18,7 +26,7 @@
    "url": "https://www.whec.com/ap-top-news/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement/"
   },
   {
-   "when": "Today, 4:38 p.m.",
+   "when": "Sunday, 4:38 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "President Trump said in a social media post Sunday that he will issue an executive order banning money transfers from Somali immigrants to their home country, AP reports. He said the money often ends up with criminals and terrorists. The head of CAIR-Minnesota, a Muslim civil rights group, said the plan would stop Somali Americans from using their own money to help loved ones.",
@@ -26,7 +34,7 @@
    "url": "https://www.witn.com/2026/12/27/trump-targets-somali-remittances-new-national-security-move/"
   },
   {
-   "when": "Today, 2:05 p.m.",
+   "when": "Sunday, 2:05 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "President Trump is continuing a long holiday trip in Florida as questions grow about possible U.S. military action in Cuba, AP reports. He has repeated a line he has used for months: “We’ll see what happens.” Cuba’s president, Miguel Díaz-Canel, said Saturday there will be “no surrender.”",
@@ -34,7 +42,7 @@
    "url": "https://www.clickondetroit.com/news/politics/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/"
   },
   {
-   "when": "Today, 12:00 p.m.",
+   "when": "Sunday, 12:00 p.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "The new Congress is set to meet for the first time at noon Eastern on Sunday, Jan. 3, with Democrats holding majorities of 56-44 in the Senate and 260-175 in the House, Gray DC reports. House Democrats have nominated Rep. Hakeem Jeffries for speaker; the full House still has to vote.",
@@ -42,7 +50,7 @@
    "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/"
   },
   {
-   "when": "Today, 10:35 a.m.",
+   "when": "Sunday, 10:35 a.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "New Texas rules for two kinds of emergency alerts took effect Sunday, FOX 7 Austin reports. One warns the public when the power grid may not meet demand and rotating outages are happening or about to happen; the other lets local police ask the state to send active shooter alerts to phones up to 50 miles from the shooter’s last known location.",
@@ -50,7 +58,7 @@
    "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday"
   },
   {
-   "when": "This morning",
+   "when": "Sunday morning",
    "place": "world",
    "status": "Claim only",
    "text": "Ukrainian officials say Russian attacks killed at least 12 people across the country, including four in the Donetsk region and four in the Kharkiv region, days after a 48-hour Christmas ceasefire ended. We have not independently confirmed the death toll.",
@@ -58,7 +66,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
   },
   {
-   "when": "Today, 7:55 a.m.",
+   "when": "Sunday, 7:55 a.m.",
    "place": "local",
    "status": "Forecast",
    "text": "The core of the Dallas-Fort Worth area is in moderate to severe drought, FOX 4 reports, and rainfall at DFW Airport is more than 8 inches below normal for the year. Its forecast calls for morning freezes Monday and Tuesday, with no rain expected through New Year’s Day.",
@@ -66,7 +74,7 @@
    "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027"
   },
   {
-   "when": "Today, 4:08 a.m.",
+   "when": "Sunday, 4:08 a.m.",
    "place": "us",
    "status": "Forecast",
    "text": "A strong coastal storm is expected to bring heavy rain, high winds and flooding to parts of the Northeast from Sunday night through Tuesday, The Watchers reports, citing the National Weather Service. A high wind warning covers Boston and Cape Cod on Monday, with gusts up to 65 mph possible. Up to 16 inches of snow is forecast in parts of the Adirondacks, with higher totals possible in some spots.",
@@ -74,20 +82,12 @@
    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
   },
   {
-   "when": "This morning",
+   "when": "Sunday morning",
    "place": "world",
    "status": "Confirmed",
    "text": "Hezbollah said Sunday that its senior military commander known as Abu Issa was killed in an Israeli strike south of Beirut. Israel’s military had said Saturday that it targeted him, describing him as the group’s chief of staff.",
    "source": "AFP, via Daily Sun",
    "url": "https://www.daily-sun.com/world/916900"
-  },
-  {
-   "when": "This morning",
-   "place": "world",
-   "status": "Claim only",
-   "text": "The party of Bangladesh’s ousted prime minister, Sheikh Hasina, says she will cross back from India by land on Monday, though a court in Bangladesh convicted her while she was away and sentenced her to death in 2025. The country’s chief prosecutor says she faces arrest right away if she crosses; she rejects the verdict.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
   }
  ]
 }

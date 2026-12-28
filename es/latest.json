@@ -1,105 +1,105 @@
 {
- "checked": "2026-12-27T23:19:16-06:00",
- "h0": "a3a88ce4",
+ "checked": "2026-12-28T01:19:22-06:00",
+ "h0": "949793de",
  "items": [
   {
-   "when": "Hoy, 10:50 p.m.",
+   "when": "Domingo por la noche",
+   "place": "world",
+   "status": "Developing",
+   "text": "Sheikh Hasina, la ex primera ministra de Bangladesh que fue sacada del poder, planea intentar entrar al país desde India el lunes por el cruce fronterizo de Benapole, dice su partido. El fiscal principal dice que cualquier persona involucrada en crímenes contra la humanidad que sea vista en la frontera será arrestada de inmediato y enviada a Daca. Un tribunal la sentenció a muerte en ausencia en 2025 por crímenes contra la humanidad; ella rechaza los cargos, informa AFP.",
+   "source": "AFP, via IOL",
+   "url": "https://iol.co.za/news/world/2026-12-28-sheikh-hasina-faces-immediate-arrest-on-return-to-bangladesh-from-exile/",
+   "h": "f67ab9c8"
+  },
+  {
+   "when": "Domingo, 10:50 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Los Jacksonville Jaguars les ganaron 30-24 a los Dallas Cowboys el domingo por la noche en el AT&T Stadium, en Arlington. Dallas tuvo una última oportunidad de responder después de un gol de campo de Jacksonville hacia el final del partido, pero su última serie ofensiva terminó con un pase fallido en cuarta oportunidad.",
    "source": "Dallas Sports Journal",
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
-   "h": "fff71d3a"
+   "h": "6a9dd059"
   },
   {
-   "when": "Hoy, 5:30 p.m.",
+   "when": "Domingo, 5:30 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "La policía israelí dijo que 31 agentes resultaron heridos y unas 100 personas fueron arrestadas cuando una protesta de miles de personas contra el nuevo gobierno en Tel Aviv se tornó violenta entre la noche del sábado y la madrugada del domingo, informa AP. Antes de la protesta, el primer ministro Gadi Eisenkot advirtió contra la “incitación peligrosa”.",
    "source": "AP, via WHEC",
    "url": "https://www.whec.com/ap-top-news/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement/",
-   "h": "3066fe8a"
+   "h": "96b7950b"
   },
   {
-   "when": "Hoy, 4:38 p.m.",
+   "when": "Domingo, 4:38 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "El presidente Trump dijo el domingo en una publicación en redes sociales que emitirá una orden ejecutiva para prohibir los envíos de dinero de inmigrantes somalíes a su país de origen, informa AP. Dijo que el dinero a menudo termina en manos de criminales y terroristas. El director de CAIR-Minnesota, un grupo musulmán de derechos civiles, dijo que el plan impediría que los somalíes estadounidenses usen su propio dinero para ayudar a sus seres queridos.",
    "source": "AP, via WITN",
    "url": "https://www.witn.com/2026/12/27/trump-targets-somali-remittances-new-national-security-move/",
-   "h": "ab3f8c58"
+   "h": "f6892559"
   },
   {
-   "when": "Hoy, 2:05 p.m.",
+   "when": "Domingo, 2:05 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "El presidente Trump continúa un largo viaje de fin de año en Florida mientras crecen las preguntas sobre una posible acción militar de Estados Unidos en Cuba, informa AP. Ha repetido una frase que usa desde hace meses: “Ya veremos qué pasa”. El presidente de Cuba, Miguel Díaz-Canel, dijo el sábado que no habrá “rendición”.",
    "source": "AP, via ClickOnDetroit",
    "url": "https://www.clickondetroit.com/news/politics/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/",
-   "h": "adf80584"
+   "h": "854ff163"
   },
   {
-   "when": "Hoy, 12:00 p.m.",
+   "when": "Domingo, 12:00 p.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "El nuevo Congreso tiene previsto reunirse por primera vez el domingo 3 de enero al mediodía, hora del Este, con mayorías demócratas de 56-44 en el Senado y 260-175 en la Cámara de Representantes, informa Gray DC. Los demócratas de la Cámara han nominado al representante Hakeem Jeffries para presidente de la Cámara; aún falta el voto del pleno de la Cámara.",
    "source": "Gray DC, via Local News Live",
    "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/",
-   "h": "5875175c"
+   "h": "1052aafb"
   },
   {
-   "when": "Hoy, 10:35 a.m.",
+   "when": "Domingo, 10:35 a.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "El domingo entraron en vigor nuevas reglas de Texas para dos tipos de alertas de emergencia, informa FOX 7 Austin. Una avisa al público cuando la red eléctrica podría no cubrir la demanda y hay apagones rotativos en curso o a punto de ocurrir; la otra permite que la policía local pida al estado enviar alertas de tirador activo a los teléfonos que estén hasta a 50 millas de la última ubicación conocida del tirador.",
    "source": "FOX 7 Austin",
    "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday",
-   "h": "a84b36c5"
+   "h": "bede48a4"
   },
   {
-   "when": "Esta mañana",
+   "when": "Domingo por la mañana",
    "place": "world",
    "status": "Claim only",
    "text": "Funcionarios ucranianos dicen que ataques rusos mataron al menos a 12 personas en todo el país, entre ellas cuatro en la región de Donetsk y cuatro en la región de Járkiv, días después de que terminara un alto el fuego navideño de 48 horas. No hemos confirmado de forma independiente la cifra de muertos.",
    "source": "Al Jazeera and AP",
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
-   "h": "e0b54658"
+   "h": "50d21926"
   },
   {
-   "when": "Hoy, 7:55 a.m.",
+   "when": "Domingo, 7:55 a.m.",
    "place": "local",
    "status": "Forecast",
    "text": "El centro del área de Dallas-Fort Worth tiene una sequía de moderada a severa, informa FOX 4, y la lluvia en el aeropuerto DFW está más de 8 pulgadas por debajo de lo normal para el año. Su pronóstico prevé heladas en la mañana del lunes y del martes, y no se espera lluvia de aquí al día de Año Nuevo, inclusive.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027",
-   "h": "783526fe"
+   "h": "fc359ddd"
   },
   {
-   "when": "Hoy, 4:08 a.m.",
+   "when": "Domingo, 4:08 a.m.",
    "place": "us",
    "status": "Forecast",
    "text": "Se espera que una fuerte tormenta costera lleve lluvia intensa, vientos fuertes e inundaciones a partes del noreste del país desde el domingo por la noche hasta el martes, informa The Watchers, que cita al Servicio Nacional de Meteorología. Un aviso de vientos fuertes cubre Boston y Cape Cod el lunes, con posibles ráfagas de hasta 65 mph. Se pronostican hasta 16 pulgadas de nieve en partes de los Adirondacks, y es posible que caiga más en algunos lugares.",
    "source": "The Watchers",
    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/",
-   "h": "28fd0c3d"
+   "h": "a43bae3e"
   },
   {
-   "when": "Esta mañana",
+   "when": "Domingo por la mañana",
    "place": "world",
    "status": "Confirmed",
    "text": "Hezbollah dijo el domingo que su alto comandante militar conocido como Abu Issa murió en un ataque israelí al sur de Beirut. El ejército de Israel había dicho el sábado que el ataque iba dirigido contra él, y lo describió como el jefe del Estado Mayor del grupo.",
    "source": "AFP, via Daily Sun",
    "url": "https://www.daily-sun.com/world/916900",
-   "h": "c03bd342"
-  },
-  {
-   "when": "Esta mañana",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El partido de Sheikh Hasina, la ex primera ministra de Bangladesh que fue sacada del poder, dice que ella regresará desde India por tierra el lunes, aunque un tribunal de Bangladesh la condenó en ausencia y la sentenció a muerte en 2025. El fiscal principal del país dice que ella se expone a ser arrestada de inmediato si cruza; ella rechaza el veredicto.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
-   "h": "bde294a"
+   "h": "fab4f690"
   }
  ]
 }
