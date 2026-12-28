@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T19:17:56-06:00",
- "h0": "9efda649",
+ "checked": "2026-12-27T21:19:53-06:00",
+ "h0": "44a2fdb",
  "items": [
   {
    "when": "Hoy, 5:30 p.m.",
@@ -100,15 +100,6 @@
    "source": "AP, via WINK News",
    "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html",
    "h": "996066a7"
-  },
-  {
-   "when": "Sábado, 7:55 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "Un agente de la policía de Decatur le disparó a una mujer de 36 años de Fort Worth en la madrugada del sábado, después de ordenarle que detuviera su vehículo, y la llevaron por aire a un hospital en estado crítico, informa FOX 4. Los Texas Rangers están investigando.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife",
-   "h": "336cd25a"
   }
  ]
 }
