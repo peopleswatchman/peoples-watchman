@@ -8,6 +8,26 @@ Both sides|Los dos lados
 Proposed bills|Proyectos de ley
 Calendar|Calendario
 Investigations|Investigaciones
+Supplements|Suplementos
+Peptides|Péptidos
+Heart|Corazón
+Food|Alimentos
+Health and fitness: what is true?|Salud y ejercicio: ¿qué es cierto?
+What the studies show about popular supplements, foods and medicines, next to what people say online.|Lo que muestran los estudios sobre suplementos, alimentos y medicinas populares, junto a lo que se dice en internet.
+This page is information, not medical advice. Talk to your doctor or pharmacist before you start or stop anything. In an emergency, call 911.|Esta página es información, no consejo médico. Hable con su médico o farmacéutico antes de empezar o dejar algo. En una emergencia, llame al 911.
+See all health topics|Ver todos los temas de salud
+How good is the evidence?|¿Qué tan buenas son las pruebas?
+The health topics could not be loaded. Close the page and open it again.|No se pudieron cargar los temas de salud. Cierre la página y ábrala otra vez.
+Back to health and fitness|Volver a salud y ejercicio
+What studies found|Lo que hallaron los estudios
+Risks and side effects|Riesgos y efectos secundarios
+Be careful|Tenga cuidado
+In court|En los tribunales
+What we still do not know|Lo que aún no sabemos
+study or review|estudio o revisión
+news or clinic report|noticia o informe de una clínica
+health group|organización de salud
+company statement|declaración de la empresa
 Reporters|Reporteros
 Watching the powerful. Telling it straight.|Vigilamos a los poderosos. Hablamos claro.
 Not left. Not right.|Ni izquierda. Ni derecha.

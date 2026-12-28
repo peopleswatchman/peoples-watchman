@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes one plain page for each story, bill and investigation, in English and Spanish, so search
+"""Makes one plain page for each story, bill, investigation and health topic, in English and Spanish, so search
 engines can find them, plus lists of every page, sitemap.xml and robots.txt.
 tools/es.py build runs this by itself. Never edit the pages by hand."""
 import json,os,re,sys,html
@@ -15,19 +15,19 @@ for l in open(R+'es/es.js',encoding='utf-8').read().split('const T=`')[1].split(
 MO='January February March April May June July August September October November December'.split()
 ME='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 W={'all':('All stories, bills and investigations','Todas las noticias, proyectos e investigaciones'),'home':('Read today’s news','Leer las noticias de hoy'),'none':('',''),
-'stories':('Stories','Noticias'),'bills':('Bills and laws','Proyectos y leyes'),'cases':('Investigations','Investigaciones'),'by':('Filed by','Presentado por'),'eff':('Takes effect','Entra en vigor'),
+'stories':('Stories','Noticias'),'bills':('Bills and laws','Proyectos y leyes'),'cases':('Investigations','Investigaciones'),'health':('Health and fitness','Salud y ejercicio'),'by':('Filed by','Presentado por'),'eff':('Takes effect','Entra en vigor'),
 'status':('Where it stands','En qué va'),'does':('What it does','Qué hace'),'photo':('Photo','Foto'),'upd':('Last checked','Última revisión'),
 'note':('Claude, an AI, wrote this from the reports listed here, and a separate AI check compared it with them. Open the sources before acting on anything important. See a mistake? Email','Claude, una inteligencia artificial (IA), escribió esto a partir de los reportes que aparecen aquí y lo tradujo del inglés. Otra revisión de IA comparó las versiones. Abra las fuentes antes de actuar en algo importante. ¿Ve un error? Escriba a'),
 'tag':('News in everyday words. Facts checked. Both sides shown.','Noticias en palabras de todos los días. Datos revisados. Los dos lados.')}
 PL={'local':('Dallas–Fort Worth','Dallas–Fort Worth'),'texas':('Texas','Texas'),'us':('U.S.','Estados Unidos'),'world':('World','Mundo')}
-P={'s':('story/','es/noticia/'),'b':('bill/','es/proyecto/'),'i':('investigation/','es/investigacion/')}
+P={'s':('story/','es/noticia/'),'b':('bill/','es/proyecto/'),'i':('investigation/','es/investigacion/'),'h':('health/','es/salud/')}
 def day(d,g):
     y,m,x=map(int,d.split('-'));return f'{x} de {ME[m-1]} de {y}' if g else f'{MO[m-1]} {x}, {y}'
 def words(s,g):
     if not g:return s
     m=re.match(r'(\w+) (\d+), (\d{4})$',s);return f'{m[2]} de {ME[MO.index(m[1])]} de {m[3]}' if m and m[1] in MO else s
 def build():
-    changed=0;smap=[];lists={0:{'s':[],'b':[],'i':[]},1:{'s':[],'b':[],'i':[]}}
+    changed=0;smap=[];lists={0:{'s':[],'b':[],'i':[],'h':[]},1:{'s':[],'b':[],'i':[],'h':[]}}
     def put(p,t):
         nonlocal changed
         f=R+p;os.makedirs(os.path.dirname(f) or '.',exist_ok=True)
@@ -131,9 +131,20 @@ def build():
             b+=(H('See for yourself',g)+''.join(f'<p><a href="{e(x["u"])}">{e(x["t"])}</a></p>' for x in z['watch'])) if z.get('watch') else ''
             it[g]=(z['headline'],z['summary'],b+src(z.get('sources'),g),z['photo']['file'] if z.get('photo') else 'share.jpg')
         emit('i',s['id'],it,iso(iv['updated']))
+    he=J('health/index.json');S=spanish('health/index.json',he['items'],'items')
+    for n,s in enumerate(he['items']):
+        it={}
+        for g,z in((0,s),(1,S.get(n))):
+            if not z:it[g]=None;continue
+            b=f'<p class="eb">{e(tr(z["topic"],g))}</p><h1>{e(z["title"])}</h1><p class="sum">{e(z["short"])}</p><p><b>{e(tr("How good is the evidence?",g))}</b> {e(z["proof"])}</p><p class="mut">{W["upd"][g]}: {e(words(he["updated"],g))}</p>'
+            b+=H('What studies found',g)+ul(z['helps'])+H('Risks and side effects',g)+ul(z['risks'])+f'<div class="sd m" style="margin-top:30px"><h3>{e(tr("Be careful",g))}</h3><p>{e(z["care"])}</p></div>'
+            b+=claims(z['claims'],'Heard this?',g)+(H('In court',g)+ul(z['courts']) if z.get('courts') else '')+H('What we still do not know',g)+f'<p>{e(z["unknown"])}</p>'
+            b+=f'<p style="margin-top:24px"><b>{e(tr("This page is information, not medical advice. Talk to your doctor or pharmacist before you start or stop anything. In an emergency, call 911.",g))}</b></p>'
+            it[g]=(z['title'],z['short'],b+src(z.get('sources'),g),'share.jpg')
+        emit('h',s['id'].removeprefix('health-'),it,iso(he['updated']))
     for g in(0,1):
         b=f'<h1>{W["all"][g]}</h1>'
-        for k,h in(('s','stories'),('b','bills'),('i','cases')):
+        for k,h in(('s','stories'),('b','bills'),('i','cases'),('h','health')):
             b+=f'<h2>{W[h][g]}</h2><ul class="ls">'+''.join(f'<li><a href="/{p}">{e(t)}</a>'+(f'<br><span class="mut">{day(d,g)}</span>' if k=='s' else '')+'</li>' for p,t,d in lists[g][k])+'</ul>'
         path,oth=('es/todo/','all/') if g else ('all/','es/todo/');put(path+'index.html',shell(g,path,oth,W['all'][g],W['tag'][g],b,typ='website'));smap.append((path,today,oth,g,''))
     recent=set(days[:2]);x='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

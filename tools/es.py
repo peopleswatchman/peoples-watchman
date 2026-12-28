@@ -7,11 +7,11 @@ Run "build" after ANY change to the English files. Each Spanish entry carries a 
 English entry. If the English changed, the page shows the English until Spanish is rebuilt."""
 import json,os,re,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
-SKIP={'id','place','topic','file','name','url','u','read','date','d','checked','scope','stage','num','sector','verdict','link','channel','c','updated','source','lean','use'}
+SKIP={'id','place','topic','file','name','url','u','read','date','d','checked','scope','stage','num','sector','verdict','link','channel','c','kind','updated','source','lean','use'}
 LISTS=('stories','bills','items','people','cases')
 FIRST='2026-12-23' # older editions stay in English
 def files():
-    return ['editions/%s.json'%d for d in json.load(open(R+'editions/index.json')) if d>=FIRST]+['bills/index.json','calendar/index.json','sides/index.json','latest.json','reporters/index.json','investigations/index.json']
+    return ['editions/%s.json'%d for d in json.load(open(R+'editions/index.json')) if d>=FIRST]+['bills/index.json','calendar/index.json','sides/index.json','latest.json','reporters/index.json','investigations/index.json','health/index.json']
 def skip(f,k):
     return k in SKIP or (f in('latest.json','investigations/index.json') and k=='status') or (f=='calendar/index.json' and k=='who') or (f=='reporters/index.json' and k in('kind','title','t'))
 def walk(o,f,cb):

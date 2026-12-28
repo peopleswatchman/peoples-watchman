@@ -1,0 +1,902 @@
+{
+ "updated": "December 28, 2026",
+ "h0": "7128005c",
+ "items": [
+  {
+   "id": "health-creatine",
+   "topic": "Supplements",
+   "title": "Creatina",
+   "proof": "Evidencia sólida para la fuerza",
+   "short": "Funciona para la fuerza, si usted también levanta pesas. Las mejoras son modestas. En adultos sanos, los estudios no han encontrado que dañe los riñones.",
+   "helps": [
+    "Una revisión abarcó 69 estudios y 1,937 personas. En promedio, quienes tomaban creatina aumentaron unas 3 libras más en press de banca o de pecho y unas 12 libras más en sentadilla que quienes tomaban una pastilla sin medicina (placebo).",
+    "Las mejoras fueron menores, o no fueron claras, en mujeres y adultos mayores. Se ha estudiado a menos mujeres."
+   ],
+   "risks": [
+    "Algunas personas suben de 2 a 4 libras en el primer mes, en su mayor parte por agua.",
+    "En 685 ensayos, los efectos secundarios fueron más o menos igual de comunes con la creatina (4.6%) que con una pastilla sin medicina (placebo) (4.2%).",
+    "Una revisión de 2025 no encontró ningún cambio significativo en la capacidad de los riñones para filtrar. La creatina puede subir la creatinina, un número que sale en un análisis de sangre, sin que haya daño en los riñones. Dígale a su médico que la toma antes de hacerse un análisis de los riñones."
+   ],
+   "care": "Estos estudios no prueban que sea segura para personas que ya tienen enfermedad de los riñones. Si ese es su caso, si está embarazada o si es para un niño, pregunte primero a un médico.",
+   "claims": [
+    {
+     "claim": "La creatina arruina los riñones sanos",
+     "verdict": "False",
+     "why": "Los estudios analizados en conjunto no encontraron ningún cambio significativo en el filtrado de los riñones. La mayoría fueron cortos, y no resuelven la duda para las personas con enfermedad de los riñones."
+    },
+    {
+     "claim": "La creatina hace que se le caiga el pelo",
+     "verdict": "Not proven yet",
+     "why": "Un ensayo de 2025 no encontró ningún efecto en el pelo ni en la hormona que preocupa a la gente. Pero solo 38 hombres lo terminaron, y duró 12 semanas."
+    },
+    {
+     "claim": "La creatina lo hace más inteligente",
+     "verdict": "Not proven yet",
+     "why": "Los expertos en seguridad de los alimentos de la Unión Europea revisaron 23 estudios en personas y dijeron que no se ha establecido un beneficio para el cerebro. Las dosis altas por poco tiempo mostraron un posible efecto en la memoria, pero el uso regular no."
+    }
+   ],
+   "unknown": "No tenemos buenas respuestas a largo plazo para las personas con enfermedad de los riñones, y hay menos investigación en mujeres.",
+   "sources": [
+    {
+     "name": "Strength analysis, 1,937 people",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/40944139",
+     "kind": "study"
+    },
+    {
+     "name": "Side effects across 685 trials, Journal of the International Society of Sports Nutrition",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12291206",
+     "kind": "study"
+    },
+    {
+     "name": "Kidney review, BMC Nephrology",
+     "url": "https://doaj.org/article/82cc8c98f10345128d49d0d3cdc535af",
+     "kind": "study"
+    },
+    {
+     "name": "Hair loss trial",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/",
+     "kind": "study"
+    },
+    {
+     "name": "European Food Safety Authority, brain claim",
+     "url": "https://doaj.org/article/27af9c95cedc4f79ae68f5eea189a0aa",
+     "kind": "official"
+    },
+    {
+     "name": "National Institutes of Health, exercise supplements",
+     "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+     "kind": "official"
+    },
+    {
+     "name": "American Kidney Fund on creatine",
+     "url": "https://www.kidneyfund.org/article/creatine-scoop-essential-cautions-kidney-community",
+     "kind": "group"
+    }
+   ],
+   "h": "ccf6a0e"
+  },
+  {
+   "id": "health-protein",
+   "topic": "Supplements",
+   "title": "Batidos y polvos de proteína",
+   "proof": "Evidencia sólida, efecto pequeño",
+   "short": "La proteína adicional ayuda a formar un poco más de músculo si usted levanta pesas. Sin ejercicio, los estudios no encontraron un aumento claro de músculo. Algunos polvos contienen plomo.",
+   "helps": [
+    "En 1,863 adultos que levantaban pesas, la proteína adicional sumó en promedio unos dos tercios de libra de masa magra.",
+    "El beneficio dejó de aumentar alrededor de los 0.7 gramos de proteína por libra de peso corporal al día. Eso es unos 105 a 110 gramos para una persona de 150 libras. Los investigadores no estaban seguros del punto exacto.",
+    "La cantidad básica fijada para evitar una deficiencia es menor: unos 54 gramos al día para un adulto de 150 libras. Algunos expertos dicen que los adultos mayores necesitan más que eso."
+   ],
+   "risks": [
+    "Consumer Reports analizó 23 polvos y batidos en 2025. Más de dos tercios tenían más plomo en una porción de lo que sus expertos dicen que es seguro para un día.",
+    "Ese límite es mucho más estricto que los niveles de referencia de la Administración de Alimentos y Medicamentos (FDA). El reportero del grupo dijo que incluso los peores productos estaban muy por debajo de lo que causaría un daño inmediato. La preocupación es el uso diario durante mucho tiempo.",
+    "Los polvos de origen vegetal tuvieron en promedio nueve veces el plomo de los polvos lácteos."
+   ],
+   "care": "Si tiene enfermedad de los riñones, pregunte a su médico cuánta proteína le conviene. Si está embarazada o compra para un niño, pregunte primero por el plomo.",
+   "claims": [
+    {
+     "claim": "Los batidos de proteína forman músculo por sí solos",
+     "verdict": "Not supported",
+     "why": "Una revisión de 2022 no encontró un aumento claro de masa magra por añadir proteína sin ejercicio. Pero solo seis estudios examinaron esto, y la evidencia se calificó como de certeza baja."
+    },
+    {
+     "claim": "Todos necesitan mucha más proteína",
+     "verdict": "Needs context",
+     "why": "Las nuevas guías federales sugieren más que el mínimo anterior. Pero FactCheck.org informa que los adultos estadounidenses ya consumen en promedio una cantidad cercana a ese nuevo rango."
+    },
+    {
+     "claim": "Toda la proteína en polvo está llena de plomo",
+     "verdict": "Needs context",
+     "why": "Muchos de los productos analizados superaron un límite estricto. Los polvos lácteos y de suero de leche tuvieron en general los niveles más bajos."
+    }
+   ],
+   "unknown": "No encontramos un estudio que resuelva si un batido es mejor que la misma proteína en los alimentos. Varios estudios sobre proteína tenían vínculos con empresas de alimentos.",
+   "sources": [
+    {
+     "name": "Protein and muscle analysis, British Journal of Sports Medicine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/",
+     "kind": "study"
+    },
+    {
+     "name": "Protein with and without exercise, 2022 review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8978023",
+     "kind": "study"
+    },
+    {
+     "name": "Lead testing by Consumer Reports, reported by NPR",
+     "url": "https://www.opb.org/article/2025/10/16/consumer-reports-finds-lead-in-popular-protein-powders/",
+     "kind": "news"
+    },
+    {
+     "name": "National Academies, daily protein amount",
+     "url": "https://www.nationalacademies.org/cdn/materials/9fba0d30-b2c0-4294-bbe2-3cd3146c4f1f",
+     "kind": "official"
+    },
+    {
+     "name": "FactCheck.org on protein needs",
+     "url": "https://www.factcheck.org/2026/02/americans-dont-need-dramatically-more-protein-despite-officials-claims/",
+     "kind": "news"
+    },
+    {
+     "name": "National Kidney Foundation, protein",
+     "url": "https://www.kidney.org/kidney-topics/ckd-diet-how-much-protein-right-amount",
+     "kind": "group"
+    }
+   ],
+   "h": "ba583efb"
+  },
+  {
+   "id": "health-amino-acids",
+   "topic": "Supplements",
+   "title": "Aminoácidos (BCAA)",
+   "proof": "Se ha mostrado poco beneficio",
+   "short": "Los BCAA son tres de las piezas que forman la proteína. Los estudios encontraron que por sí solos hacen muy poco por el músculo o el rendimiento.",
+   "helps": [
+    "En hombres entrenados, el dolor muscular fue un poco menor en las horas antes de cumplirse 24 horas del ejercicio. Al medirlo a las 24 y a las 48 horas, no hubo una diferencia significativa."
+   ],
+   "risks": [
+    "Los Institutos Nacionales de Salud dicen que los suplementos de BCAA parecen ser seguros para adultos sanos en cantidades comunes. No encontramos un estudio sólido de seguridad a largo plazo."
+   ],
+   "care": "Si toma medicinas o tiene un problema de salud, pregunte a su médico o farmacéutico antes de empezar. No tome BCAA si tiene la enfermedad de la orina con olor a jarabe de arce, una afección poco común en la que el cuerpo no puede descomponerlos. Puede ser mortal.",
+   "claims": [
+    {
+     "claim": "Los BCAA forman músculo por sí solos",
+     "verdict": "Not supported",
+     "why": "Una revisión de 2022 llamó “insignificantes” a los beneficios en el rendimiento y la forma del cuerpo. Su cuerpo necesita todos los aminoácidos esenciales para formar músculo, y la proteína completa los tiene. Una revisión de 2017 no encontró buena evidencia en personas para esa afirmación. Algunos estudios cortos sí sugieren mejoras cuando se añaden BCAA al entrenamiento."
+    },
+    {
+     "claim": "Los BCAA quitan el dolor muscular",
+     "verdict": "Needs context",
+     "why": "Una revisión encontró un beneficio pequeño solo en las primeras 24 horas. Otra encontró resultados mixtos."
+    }
+   ],
+   "unknown": "Todavía no hemos revisado la investigación sobre los EAA, que contienen todos los aminoácidos esenciales. Aquí no afirmamos nada sobre ellos.",
+   "sources": [
+    {
+     "name": "BCAA review in athletes, Nutrients, 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9571679/",
+     "kind": "study"
+    },
+    {
+     "name": "Soreness review, Nutrients, 2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8230327/",
+     "kind": "study"
+    },
+    {
+     "name": "BCAAs and muscle building, 2017 review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5568273",
+     "kind": "study"
+    },
+    {
+     "name": "National Institutes of Health, exercise supplements",
+     "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+     "kind": "official"
+    },
+    {
+     "name": "MedlinePlus, maple syrup urine disease",
+     "url": "https://medlineplus.gov/ency/article/000373.htm",
+     "kind": "official"
+    }
+   ],
+   "h": "15c9a7a5"
+  },
+  {
+   "id": "health-collagen",
+   "topic": "Supplements",
+   "title": "Colágeno",
+   "proof": "Evidencia mixta",
+   "short": "Las revisiones no coinciden sobre la piel. En un análisis grande de 2025, el beneficio apareció en los estudios pagados por empresas y desapareció en los que no lo eran. Para el dolor de rodilla, la evidencia sigue siendo incierta.",
+   "helps": [
+    "Para la artritis de rodilla, una revisión de noviembre de 2026 de 8 ensayos encontró menos dolor en promedio. Pero calificó la evidencia como de certeza “muy baja” y dijo que el efecto era incierto.",
+    "Otra revisión de 2026 fue más positiva. Encontró mejoras en la hidratación y la elasticidad de la piel, menos dolor en las articulaciones y pequeñas mejoras en músculo y fuerza. Pero 15 de las 16 revisiones en las que se basó fueron calificadas como de calidad baja o muy baja."
+   ],
+   "risks": [
+    "En la revisión sobre artritis de rodilla, los efectos secundarios graves no fueron más comunes que con una pastilla sin medicina (placebo). Solo dos ensayos, con 165 personas, midieron eso."
+   ],
+   "care": "El colágeno viene de animales, a menudo vacas o pescado. Revise la etiqueta si tiene alguna alergia a alimentos.",
+   "claims": [
+    {
+     "claim": "El colágeno borra las arrugas",
+     "verdict": "Not proven yet",
+     "why": "Un análisis de 2025 reunió 23 ensayos con 1,474 personas. En conjunto mostraron un beneficio. Pero los ensayos sin dinero de empresas no encontraron ningún efecto en las arrugas, la hidratación o la elasticidad. Los ensayos de alta calidad tampoco encontraron un efecto significativo."
+    },
+    {
+     "claim": "El colágeno reconstruye sus articulaciones",
+     "verdict": "Not proven yet",
+     "why": "Algunos ensayos informan de menos dolor. Eso no es lo mismo que hacer crecer de nuevo el cartílago."
+    }
+   ],
+   "unknown": "Se necesitan estudios más grandes e independientes tanto para la piel como para las articulaciones. Grupos de la industria cuestionan el análisis de 2025 sobre la piel.",
+   "courts": [
+    "En 2020 la Comisión Federal de Comercio demandó a los vendedores de otro producto para las articulaciones, Ostinol, por afirmar que hacía crecer hueso y cartílago. En febrero de 2023 anunció una propuesta de orden de acuerdo que prohibiría esas afirmaciones sin pruebas sólidas. No pudimos confirmar si el juez la firmó. Ese caso no trataba del colágeno en polvo común."
+   ],
+   "sources": [
+    {
+     "name": "Collagen and skin, American Journal of Medicine, 2025",
+     "url": "https://www.em-consulte.com/article/1744550/effects-of-collagen-supplements-on-skin-aging-a-sy",
+     "kind": "study"
+    },
+    {
+     "name": "Supplements for arthritis, Osteoarthritis and Cartilage Open, 2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884651",
+     "kind": "study"
+    },
+    {
+     "name": "Collagen review of reviews, 2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12968778/",
+     "kind": "study"
+    },
+    {
+     "name": "Federal Trade Commission, Ostinol case",
+     "url": "https://search.ftc.gov/news-events/news/press-releases/2023/02/ftc-order-bar-zycal-bioceuticals-deceptive-health-marketing",
+     "kind": "official"
+    },
+    {
+     "name": "NutraIngredients, industry response",
+     "url": "https://nutraingredients.com/Article/2025/08/26/industry-reacts-to-meta-analysis-concluding-collagen-supplements-show-no-proven-benefit-for-skin-aging",
+     "kind": "news"
+    },
+    {
+     "name": "Cleveland Clinic, collagen",
+     "url": "https://health.clevelandclinic.org/what-do-collagen-peptides-do/amp",
+     "kind": "news"
+    }
+   ],
+   "h": "b56e51bb"
+  },
+  {
+   "id": "health-peptides",
+   "topic": "Peptides",
+   "title": "Péptidos: BPC-157, TB-500 y otros",
+   "proof": "Muy poca evidencia en personas",
+   "short": "Lo que se afirma popularmente va mucho más allá de las pruebas. La mayor parte de la investigación sobre BPC-157 es en animales. Ninguno de los péptidos de esta página está aprobado por la Administración de Alimentos y Medicamentos (FDA) para sanar, para el músculo o contra el envejecimiento.",
+   "helps": [
+    "BPC-157: una revisión de 2025 encontró solo tres estudios pequeños en personas, con unas 30 personas en total. No informaron de efectos secundarios, pero ninguno fue grande ni riguroso.",
+    "TB-500: es un pedazo de una proteína natural más grande. La FDA dijo que no había encontrado datos sobre personas que recibieran este pedazo."
+   ],
+   "risks": [
+    "BPC-157: la FDA ha advertido que algunas formas de usarlo pueden provocar una reacción inmunitaria no deseada, y que la información sobre su seguridad es limitada. El personal de la FDA también recibió tres informes de problemas después de inyecciones. No está claro si el BPC-157 los causó.",
+    "CJC-1295: la FDA dice que ha identificado efectos secundarios graves, entre ellos un ritmo cardíaco más rápido.",
+    "Ipamorelina: se informó de dos muertes en un estudio de pacientes de cirugía en hospital que la recibieron por vía intravenosa. La FDA dice que no está claro si el fármaco tuvo algo que ver.",
+    "GHK-Cu: la preocupación de la FDA es con las versiones inyectadas, que pueden causar una reacción inmunitaria. Eso es distinto de las cremas para la piel.",
+    "Melanotan II, que se vende para broncearse: la FDA cita informes de casos de melanoma, un cáncer de piel, y de una afección cerebral grave. Los informes de casos no pueden probar la causa.",
+    "La FDA no revisa para uso en personas los productos que se venden como “solo para uso en investigación”."
+   ],
+   "care": "Hable con un médico con licencia antes de usar cualquier producto inyectado. Busque ayuda de inmediato si tiene dificultad para respirar, hinchazón de la cara o la garganta, dolor de pecho o desmayo. No damos dosis.",
+   "claims": [
+    {
+     "claim": "La FDA aprobó el BPC-157",
+     "verdict": "False",
+     "why": "No lo ha aprobado. En diciembre de 2026 el Departamento de Salud de EE. UU. dijo que no planea actuar contra las farmacias con licencia estatal que preparen seis péptidos, entre ellos BPC-157 y TB-500, si cumplen 11 condiciones. El propio centro de medicamentos de la FDA recomendó en contra de los seis. Un panel de asesores externos votó a favor en julio de 2026. Para el BPC-157 la votación fue de 8 a 6. Esta política no es una aprobación de la FDA."
+    },
+    {
+     "claim": "Está probado que el BPC-157 sana las lesiones",
+     "verdict": "Not proven yet",
+     "why": "Los autores de la revisión de 2025 dijeron que, con la evidencia actual, no se debe recomendar para el cuidado de músculos y articulaciones."
+    },
+    {
+     "claim": "Los péptidos son naturales, así que son seguros",
+     "verdict": "False",
+     "why": "Parecerse a algo que está en el cuerpo no hace que un producto sea seguro. La seguridad depende de las pruebas, y se han hecho muy pocas en personas."
+    }
+   ],
+   "unknown": "Las reglas están cambiando rápido. La FDA ha propuesto dejar CJC-1295 e ipamorelina fuera de la lista que las farmacias pueden usar. Eso no es definitivo. Las reuniones de asesores de la FDA están programadas para el 17 de febrero de 2027 sobre GHK-Cu y el 18 de febrero sobre Melanotan II.",
+   "courts": [
+    "Una farmacia de Kentucky, Tailor Made Compounding, se declaró culpable de distribuir medicamentos no aprobados, entre ellos BPC-157, CJC-1295 e ipamorelina. En 2021 recibió tres años de libertad condicional y entregó alrededor de $1.79 millones. El caso trató de ventas ilegales, no de si alguien resultó dañado.",
+    "En julio de 2026 un hombre que vendía medicamentos por internet fue sentenciado a 21 meses en una prisión federal por una conspiración relacionada con medicamentos mal etiquetados. Incluían péptidos como semaglutida y tirzepatida, traídos de China. Los sitios web decían que eran “solo para fines de investigación”."
+   ],
+   "sources": [
+    {
+     "name": "U.S. health department policy on six peptides, December 2026",
+     "url": "https://www.hhs.gov/sites/default/files/hhs-enforcement-discretion-policy-regarding-503a-compounding-pharmacies-peptide-drug-substances.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "FDA safety risks page",
+     "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+     "kind": "official"
+    },
+    {
+     "name": "FDA proposed rule, CJC-1295 and ipamorelin",
+     "url": "https://public-inspection.federalregister.gov/2026-25439.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "FDA advisory meeting notice, February 2027",
+     "url": "https://public-inspection.federalregister.gov/2026-26316.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "BPC-157 review, 2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12446177/",
+     "kind": "study"
+    },
+    {
+     "name": "Justice Department, Kentucky pharmacy case",
+     "url": "https://justice.gov/usao-edky/pr/nicholasville-compounding-pharmacy-and-its-owner-sentenced-unlawful-distribution",
+     "kind": "official"
+    },
+    {
+     "name": "Justice Department, online drug sales case",
+     "url": "https://www.justice.gov/usao-wdmi/pr/2026_0723_Piper_Sentencing_PR",
+     "kind": "official"
+    },
+    {
+     "name": "RAPS, advisory panel vote",
+     "url": "https://www.raps.org/resource/fda-advisory-committee-backs-two-controversial-peptides.html",
+     "kind": "news"
+    },
+    {
+     "name": "Federal Register notice of the policy",
+     "url": "https://public-inspection.federalregister.gov/2026-26219.pdf",
+     "kind": "official"
+    }
+   ],
+   "h": "1f787dd0"
+  },
+  {
+   "id": "health-weight-loss-shots",
+   "topic": "Peptides",
+   "title": "Inyecciones para bajar de peso (Wegovy, Zepbound)",
+   "proof": "Evidencia sólida",
+   "short": "Estos son medicamentos a base de péptidos que la FDA ha aprobado. Funcionan mucho mejor que una inyección sin medicina (placebo), y los efectos secundarios en el estómago son comunes. Las versiones mezcladas por farmacias no están aprobadas por la FDA.",
+   "helps": [
+    "Semaglutida (Wegovy), con la dosis de 2.4 mg: las personas bajaron alrededor del 15% de su peso en 68 semanas, en comparación con alrededor del 2% con una inyección sin medicina (placebo).",
+    "Tirzepatida (Zepbound): las personas bajaron alrededor del 15% al 21% de su peso en 72 semanas, según la dosis, en comparación con alrededor del 3% con una inyección sin medicina (placebo).",
+    "Los fabricantes pagaron ambos estudios."
+   ],
+   "risks": [
+    "Náuseas: 44% con Wegovy 2.4 mg en comparación con 16% con una inyección sin medicina (placebo). Con Zepbound, de 25% a 29% en comparación con 8%. La diarrea y los vómitos también son comunes.",
+    "Menos comunes pero graves: inflamación del páncreas, enfermedad de la vesícula biliar, daño en los riñones por deshidratación y reacciones graves del estómago.",
+    "Las dos etiquetas llevan la advertencia más fuerte de la FDA, sobre un tipo de tumor de tiroides. Se vio en ratas y ratones. No se ha demostrado si ocurre en personas.",
+    "En noviembre de 2026 la FDA exigió una nueva advertencia sobre un problema poco común de los ojos llamado NAION, que puede causar pérdida repentina de la vista. El riesgo es muy bajo, y no está probado que las inyecciones lo causen."
+   ],
+   "care": "No las use si usted o un familiar ha tenido cáncer medular de tiroides, o si usted tiene una afección llamada MEN 2. Dígale a su médico si está embarazada o planea estarlo. La etiqueta de Wegovy dice que se debe dejar al menos 2 meses antes de un embarazo planeado. Zepbound puede hacer que las pastillas anticonceptivas funcionen menos bien, así que pregunte por un método anticonceptivo de respaldo. Avise a su equipo médico que usa estas inyecciones antes de cualquier cirugía. Busque ayuda de inmediato si tiene un dolor de estómago fuerte que no se quita o una pérdida repentina de la vista.",
+   "claims": [
+    {
+     "claim": "Las versiones preparadas en farmacias son iguales a las de marca",
+     "verdict": "False",
+     "why": "La FDA dice que no revisa la seguridad, la eficacia ni la calidad de los medicamentos preparados en farmacias antes de que se vendan. Hasta el 31 de octubre de 2026 tenía más de 1,150 informes de problemas vinculados a la semaglutida preparada en farmacias y más de 900 de la tirzepatida preparada en farmacias. Los informes no prueban que el medicamento fuera la causa."
+    },
+    {
+     "claim": "Estas inyecciones causan pensamientos suicidas",
+     "verdict": "Not supported",
+     "why": "En enero de 2026 la FDA pidió a los fabricantes que quitaran esa advertencia, y ya no está en ninguna de las dos etiquetas. Su revisión de 91 ensayos no encontró un aumento del riesgo. Aun así, dígale a su médico si tiene depresión nueva o pensamientos suicidas. Puede llamar o enviar un mensaje de texto al 988 para recibir ayuda."
+    }
+   ],
+   "unknown": "Muchas personas vuelven a subir de peso después de dejarlas. En un estudio de 327 personas, quienes dejaron la semaglutida recuperaron en un año unas dos terceras partes del peso que habían perdido. Hay pocos datos más allá de un año después de dejarlas.",
+   "sources": [
+    {
+     "name": "Semaglutide trial, New England Journal of Medicine",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33567185/",
+     "kind": "study"
+    },
+    {
+     "name": "Zepbound label, FDA",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Wegovy label, FDA",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "FDA concerns about unapproved versions",
+     "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+     "kind": "official"
+    },
+    {
+     "name": "FDA on the suicide warning",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp",
+     "kind": "official"
+    },
+    {
+     "name": "FDA on the eye warning, November 2026",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
+     "kind": "official"
+    },
+    {
+     "name": "Weight regain study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542252/",
+     "kind": "study"
+    },
+    {
+     "name": "University of Oxford, weight regain review",
+     "url": "https://www.phc.ox.ac.uk/news/weight-regain-after-stopping-weight-loss-drugs-review",
+     "kind": "study"
+    },
+    {
+     "name": "Eli Lilly, Zepbound study (the maker’s own account)",
+     "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-surmount-1-results-published-new-england-journal-medicine",
+     "kind": "company"
+    }
+   ],
+   "h": "782bf98"
+  },
+  {
+   "id": "health-cholesterol",
+   "topic": "Heart",
+   "title": "Cómo mantener un colesterol saludable",
+   "proof": "Buena evidencia",
+   "short": "Comer menos grasa saturada y más fibra, hacer ejercicio y, si usted tiene sobrepeso, bajar un poco de peso ayudan. Cada una de estas cosas baja un poco el colesterol LDL, el “malo”.",
+   "helps": [
+    "Reducir la grasa saturada durante dos años o más significó unos 17 problemas del corazón y derrames cerebrales menos por cada 1,000 personas. No redujo las muertes en esos estudios.",
+    "El ejercicio bajó el LDL unos 7 puntos en promedio.",
+    "Los suplementos de fibra soluble lo bajaron unos 8 puntos en promedio, aunque la evidencia se calificó como muy incierta. La avena y los frijoles son alimentos con fibra soluble.",
+    "Para los adultos con sobrepeso, los Institutos Nacionales de Salud dicen que bajar entre 3% y 5% del peso corporal puede mejorar el colesterol. Para una persona de 200 libras, eso es de 6 a 10 libras."
+   ],
+   "risks": [
+    "Los cambios en el estilo de vida pueden no ser suficientes para todos. Algunas personas heredan un colesterol muy alto y necesitan medicina.",
+    "La levadura roja de arroz, que se vende como opción natural, puede contener la misma sustancia que una estatina, en cantidades que varían mucho. En un análisis, solo 1 de 37 productos estaba por debajo del límite de Europa para una toxina que puede dañar los riñones."
+   ],
+   "care": "El colesterol alto por lo general no da síntomas. La manera de saberlo es con un análisis de sangre. Pregunte a su médico qué significan sus números para usted.",
+   "claims": [
+    {
+     "claim": "El colesterol no importa",
+     "verdict": "False",
+     "why": "Estudios clínicos grandes muestran que bajar el LDL con estatinas reduce los ataques al corazón y los derrames cerebrales."
+    },
+    {
+     "claim": "La levadura roja de arroz es un reemplazo seguro y natural de las estatinas",
+     "verdict": "False",
+     "why": "Los Institutos Nacionales de Salud dicen que puede tener los mismos efectos secundarios que el medicamento, y algunos productos contienen una toxina que daña los riñones."
+    }
+   ],
+   "unknown": "Las nuevas guías de Estados Unidos de marzo de 2026 volvieron a poner metas numéricas para el LDL. Un editorial en una revista de médicos de familia dice que las metas para personas sin enfermedad del corazón no se han probado en estudios clínicos.",
+   "sources": [
+    {
+     "name": "Saturated fat review summary, American Family Physician",
+     "url": "https://www.aafp.org/afp/2022/0100/od2",
+     "kind": "study"
+    },
+    {
+     "name": "Exercise and cholesterol, Sports Medicine",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39331324/",
+     "kind": "study"
+    },
+    {
+     "name": "Soluble fiber analysis",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10201678/",
+     "kind": "study"
+    },
+    {
+     "name": "National Institutes of Health, cholesterol treatment",
+     "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment",
+     "kind": "official"
+    },
+    {
+     "name": "National Institutes of Health, red yeast rice",
+     "url": "https://www.nccih.nih.gov/health/red-yeast-rice",
+     "kind": "official"
+    },
+    {
+     "name": "Editorial on the 2026 guidelines, American Family Physician",
+     "url": "https://www.aafp.org/afp/2026/1100/editorials-assessing-acc-aha-dyslipidemia-guideline",
+     "kind": "study"
+    },
+    {
+     "name": "Centers for Disease Control and Prevention, cholesterol testing",
+     "url": "https://www.cdc.gov/cholesterol/testing/",
+     "kind": "official"
+    },
+    {
+     "name": "Centers for Disease Control and Prevention, inherited high cholesterol",
+     "url": "https://www.cdc.gov/heart-disease-family-history/about/about-familial-hypercholesterolemia.html",
+     "kind": "official"
+    },
+    {
+     "name": "U.S. Preventive Services Task Force evidence summary",
+     "url": "https://uspstf.ahrq.gov/uspstf/document/final-evidence-summary/statin-use-in-adults-preventive-medication",
+     "kind": "official"
+    }
+   ],
+   "h": "c42bdf63"
+  },
+  {
+   "id": "health-statins",
+   "topic": "Heart",
+   "title": "Estatinas: ¿funcionan y son seguras?",
+   "proof": "Evidencia sólida",
+   "short": "Sí, previenen ataques al corazón y derrames cerebrales. El beneficio es mayor para las personas con mayor riesgo. Los efectos secundarios son reales, pero menos comunes de lo que mucha gente cree.",
+   "helps": [
+    "En personas sin enfermedad del corazón, las estatinas evitaron alrededor de 1 muerte por cada 286 personas tratadas, en un período de 1 a 6 años. Los ataques al corazón bajaron un poco menos de 1 por cada 100 personas.",
+    "En personas que ya tienen enfermedad del corazón o de las arterias, los investigadores calculan que tomar cinco años una estatina común evita un ataque al corazón, un derrame cerebral o un problema parecido en unas 10 de cada 100."
+   ],
+   "risks": [
+    "Dolor muscular: en estudios clínicos con una pastilla sin medicina (placebo), el 27.1% de las personas que tomaban una estatina tuvo dolor o debilidad muscular, en comparación con el 26.6% de las que tomaban el placebo. El riesgo adicional se dio sobre todo en el primer año.",
+    "Diabetes: las estatinas aumentan la probabilidad de un diagnóstico de diabetes, más aún en dosis más fuertes. La mayoría de los casos adicionales fueron en personas que ya tenían el azúcar en la sangre alta.",
+    "La destrucción grave del músculo es rara: unos 2 a 3 casos por cada 100,000 personas al año. Puede dañar los riñones.",
+    "También se encontraron pequeños aumentos en algunos análisis de sangre del hígado y un poco más de hinchazón. Los estudios clínicos no mostraron más enfermedades graves del hígado."
+   ],
+   "care": "No deje de tomar una estatina por su cuenta. Llame a su médico. Busque ayuda de inmediato si tiene dolor o debilidad muscular con orina oscura, piel u ojos amarillos, hinchazón de la cara o la garganta, o dificultad para respirar. Si está embarazada, planea estarlo o está amamantando, llame a su médico de inmediato. La Administración de Alimentos y Medicamentos (FDA) dice que la mayoría de las pacientes debe dejar las estatinas durante el embarazo, y que no se recomienda amamantar mientras se toma una.",
+   "claims": [
+    {
+     "claim": "Las estatinas causan pérdida de memoria",
+     "verdict": "Not supported",
+     "why": "Un análisis de 2026 en The Lancet, de estudios clínicos con 123,940 personas, no encontró un aumento significativo de los problemas de memoria."
+    },
+    {
+     "claim": "El dolor muscular por las estatinas está solo en su mente",
+     "verdict": "False",
+     "why": "El dolor es real. Los estudios clínicos muestran que el medicamento causa una pequeña parte. En un estudio de 60 personas que habían dejado las estatinas, la pastilla sin medicina (placebo) provocó casi tantos síntomas como la estatina."
+    },
+    {
+     "claim": "Las estatinas aumentan el riesgo de diabetes",
+     "verdict": "True",
+     "why": "El aumento es moderado. Los investigadores dicen que el efecto en la diabetes ya está contado en el beneficio general para el corazón."
+    }
+   ],
+   "unknown": "En 2022, un panel de expertos de Estados Unidos dijo que no había suficiente evidencia sobre empezar una estatina a los 76 años o más sin enfermedad del corazón. Desde entonces se publicó un estudio clínico grande. Siguió durante unos 6 años a 9,971 personas de 70 años o más sin enfermedad del corazón, diabetes ni demencia. Tuvieron ataques al corazón, derrames cerebrales y problemas parecidos el 6.0% de las personas que tomaban una estatina y el 8.3% de las que tomaban una pastilla sin medicina (placebo). No ayudó claramente a las personas a vivir más tiempo sin demencia ni discapacidad. Pregunte a su médico qué le conviene a usted.",
+   "courts": [
+    "Más de 3,000 mujeres demandaron a Pfizer y dijeron que Lipitor les causó diabetes. En junio de 2018, una corte federal de apelaciones confirmó el fallo a favor de Pfizer, porque las mujeres no tenían pruebas de expertos que la corte pudiera aceptar. La corte no decidió que las estatinas nunca aumentan el riesgo de diabetes."
+   ],
+   "sources": [
+    {
+     "name": "U.S. Preventive Services Task Force evidence summary",
+     "url": "https://uspstf.ahrq.gov/uspstf/document/final-evidence-summary/statin-use-in-adults-preventive-medication",
+     "kind": "official"
+    },
+    {
+     "name": "Task Force recommendation, JAMA",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35997723/",
+     "kind": "official"
+    },
+    {
+     "name": "Muscle pain analysis, The Lancet, 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7613583",
+     "kind": "study"
+    },
+    {
+     "name": "Diabetes analysis, The Lancet Diabetes and Endocrinology, 2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615958",
+     "kind": "study"
+    },
+    {
+     "name": "Side effects on labels, The Lancet, 2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619005",
+     "kind": "study"
+    },
+    {
+     "name": "Dummy pill study of people who quit statins",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453640",
+     "kind": "study"
+    },
+    {
+     "name": "MedlinePlus, atorvastatin warning signs",
+     "url": "https://medlineplus.gov/druginfo/meds/a600045.html",
+     "kind": "official"
+    },
+    {
+     "name": "FDA on statins and pregnancy",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy",
+     "kind": "official"
+    },
+    {
+     "name": "Appeals court ruling, Lipitor cases",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/17-1140/17-1140-2018-06-12.html",
+     "kind": "official"
+    },
+    {
+     "name": "Statin trial in older adults, European Society of Cardiology, 2026",
+     "url": "https://www.escardio.org/news/press/press-releases/cholesterol-lowering-medication-reduces-major-cardiovascular-events-by-30-per-cent-in-older-people-without-known-cardiovascular-disease/",
+     "kind": "study"
+    }
+   ],
+   "h": "307c0e85"
+  },
+  {
+   "id": "health-seed-oils",
+   "topic": "Food",
+   "title": "Aceites de semillas",
+   "proof": "Los dos lados exageran",
+   "short": "Los estudios no muestran que los aceites de semillas, como los de maíz y soya, sean veneno. Tampoco muestran claramente que solo agregar más de ellos prevenga ataques al corazón. Usarlos en lugar de mantequilla y otras grasas saturadas tiene mejor respaldo.",
+   "helps": [
+    "Importa qué reemplaza el aceite. Una revisión de Cochrane de 2020 encontró menos problemas del corazón y derrames cerebrales cuando las personas reemplazaron la grasa saturada con grasa poliinsaturada, el tipo que tienen muchos aceites de semillas, o con alimentos ricos en almidón. La Asociación Americana del Corazón aconseja elegir grasas no saturadas en lugar de grasas saturadas.",
+    "Comer más omega-6, la grasa principal de muchos aceites de semillas, en lugar de otras grasas bajó el colesterol total unos 13 puntos."
+   ],
+   "risks": [
+    "En una revisión de 19 estudios clínicos con 6,461 adultos, comer más omega-6 no hizo una diferencia clara, ni buena ni mala, en las muertes o los problemas del corazón.",
+    "Los críticos señalan dos estudios clínicos viejos. Uno, de Sídney, incluyó a 458 hombres con problemas recientes del corazón. Murieron más hombres en el grupo que recibió aceite de cártamo y margarina que en el grupo de comparación. En el otro, de Minnesota, el colesterol bajó, pero las muertes no. Los dos terminaron hace más de 50 años y tienen limitaciones serias."
+   ],
+   "care": "Muchos alimentos hechos con aceites de semillas, como las papitas y la comida frita, también tienen mucha sal y muchas calorías. Comer menos de ellos es buena idea por otras razones.",
+   "claims": [
+    {
+     "claim": "Los aceites de semillas causan inflamación",
+     "verdict": "Not supported",
+     "why": "Una revisión de 30 estudios clínicos con 1,377 personas no encontró un aumento significativo en las señales de inflamación en la sangre. Una señal puede subir cuando se come mucho más, así que esa parte es menos segura."
+    },
+    {
+     "claim": "Los aceites de semillas son tóxicos",
+     "verdict": "Not supported",
+     "why": "Los estudios clínicos analizados en conjunto no encontraron un aumento claro de muertes ni de problemas del corazón."
+    },
+    {
+     "claim": "Cambiar a aceites de semillas previene ataques al corazón",
+     "verdict": "Not proven yet",
+     "why": "Los estudios clínicos apuntaron a menos ataques al corazón, pero el resultado podría deberse a la casualidad."
+    }
+   ],
+   "unknown": "La mayoría de los estudios clínicos fueron pequeños o cortos, y gran parte de la evidencia se calificó como de baja calidad.",
+   "sources": [
+    {
+     "name": "Cochrane review of omega-6 fats, 2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516799",
+     "kind": "study"
+    },
+    {
+     "name": "Inflammation review, Food and Function, 2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28752873/",
+     "kind": "study"
+    },
+    {
+     "name": "Sydney trial, BMJ, 2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4688426",
+     "kind": "study"
+    },
+    {
+     "name": "Minnesota trial, BMJ, 2016",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4836695",
+     "kind": "study"
+    },
+    {
+     "name": "Cochrane review of saturated fat, 2020",
+     "url": "https://www.cochrane.org/news/reduction-saturated-fat-intake-cardiovascular-disease",
+     "kind": "study"
+    },
+    {
+     "name": "American Heart Association diet guidance, 2026",
+     "url": "https://www.eurekalert.org/news-releases/1121784",
+     "kind": "group"
+    },
+    {
+     "name": "American Heart Association on seed oils",
+     "url": "https://heart.org/en/news/2024/08/20/theres-no-reason-to-avoid-seed-oils-and-plenty-of-reasons-to-eat-them",
+     "kind": "group"
+    }
+   ],
+   "h": "11f18fb6"
+  },
+  {
+   "id": "health-organic",
+   "topic": "Food",
+   "title": "Alimentos orgánicos",
+   "proof": "Menos pesticidas; beneficio para la salud no probado",
+   "short": "Las frutas y verduras orgánicas tienen menos pesticidas. Los estudios no han mostrado que sean más nutritivas ni que hagan más sanas a las personas.",
+   "helps": [
+    "Las frutas y verduras orgánicas tuvieron menos probabilidad de tener restos de pesticidas. Comer todo orgánico redujo los restos de pesticidas en el cuerpo hasta en 90% en algunos estudios cortos.",
+    "El pollo y el cerdo orgánicos tuvieron menos probabilidad de llevar gérmenes resistentes a varios antibióticos."
+   ],
+   "risks": [
+    "Por lo general cuestan más. Si por el precio usted compra menos frutas y verduras, no vale la pena el cambio.",
+    "En una revisión de 2012, los restos de pesticidas en los alimentos convencionales estaban en general dentro de los límites de seguridad."
+   ],
+   "care": "Lave todas las frutas y verduras, sean orgánicas o no.",
+   "claims": [
+    {
+     "claim": "Orgánico significa sin pesticidas",
+     "verdict": "False",
+     "why": "Una revisión de Stanford señaló que los alimentos orgánicos no siempre están libres de pesticidas."
+    },
+    {
+     "claim": "Los alimentos orgánicos previenen el cáncer",
+     "verdict": "Not proven yet",
+     "why": "Dos estudios grandes no coinciden. Uno, de 623,080 mujeres británicas, no encontró una reducción del cáncer en general. Otro, de 68,946 adultos franceses, encontró un riesgo 25% menor en quienes comían más alimentos orgánicos. Ninguno puede probar la causa."
+    },
+    {
+     "claim": "Los alimentos orgánicos tienen más vitaminas",
+     "verdict": "Not supported",
+     "why": "La revisión de 2012 no encontró una diferencia constante en las vitaminas."
+    }
+   ],
+   "unknown": "Hay pocos estudios largos que midan la salud de las personas, en vez de lo que contienen los alimentos.",
+   "courts": [
+    "En 2019, el líder de lo que el Departamento de Justicia llamó el caso de fraude orgánico más grande en la historia de Estados Unidos fue sentenciado a más de 10 años de prisión. Se había declarado culpable de fraude electrónico. La mayor parte del grano vendido como orgánico no lo era. Un caso no significa que la mayoría de los alimentos orgánicos sean falsos."
+   ],
+   "sources": [
+    {
+     "name": "Stanford Medicine on its 2012 review",
+     "url": "https://med.stanford.edu/news/all-news/2012/09/little-evidence-of-health-benefits-from-organic-foods-study-finds.html",
+     "kind": "study"
+    },
+    {
+     "name": "Annals of Internal Medicine, 2012",
+     "url": "https://ncbi.nlm.nih.gov/pubmed/22944875",
+     "kind": "study"
+    },
+    {
+     "name": "Review of organic diets and health",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019963",
+     "kind": "study"
+    },
+    {
+     "name": "British study of cancer",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4007233",
+     "kind": "study"
+    },
+    {
+     "name": "French study of cancer",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30422212/",
+     "kind": "study"
+    },
+    {
+     "name": "Justice Department, organic fraud case",
+     "url": "https://www.justice.gov/usao-ndia/pr/field-schemes-fraud-results-over-decade-federal-prison-leader-largest-organic-fraud",
+     "kind": "official"
+    },
+    {
+     "name": "FDA, washing produce",
+     "url": "https://fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+     "kind": "official"
+    }
+   ],
+   "h": "2953e30e"
+  },
+  {
+   "id": "health-eggs",
+   "topic": "Food",
+   "title": "Huevos: pasteurizados, de gallinas de pastoreo y el colesterol",
+   "proof": "Buena evidencia para la mayoría de las personas",
+   "short": "Comer alrededor de un huevo al día no se relacionó con enfermedad del corazón en la mayoría de las personas. En inglés, “pasteurized” (pasteurizado) y “pasture-raised” (de gallinas de pastoreo) suenan parecido, pero significan cosas muy distintas.",
+   "helps": [
+    "Los huevos pasteurizados se tratan, por lo general con calor suave, para matar la salmonela, un germen que enferma a las personas. Son la opción más segura para todo lo que se come crudo o poco cocido.",
+    "“De gallinas de pastoreo” se refiere a cómo viven las gallinas. Un estudio pequeño encontró en esos huevos una proporción de omega-3 de alrededor del triple, pero ninguna diferencia significativa en la vitamina D. Analizó solo 6 huevos por grupo."
+   ],
+   "risks": [
+    "Cualquier huevo crudo o poco cocido puede tener salmonela, incluso los de gallinas sin jaula. Un brote de 2026 relacionado con huevos de granjas de Texas enfermó a 134 personas, y 34 fueron al hospital. Ya se declaró terminado.",
+    "Para las personas con diabetes tipo 2, los estudios no coinciden. Algunos relacionan comer más huevos con más enfermedad del corazón. Si usted tiene diabetes, pregunte a su médico cuántos huevos le convienen."
+   ],
+   "care": "Cocine los huevos hasta que la clara y la yema estén firmes. Los niños, los adultos mayores, las mujeres embarazadas y las personas con defensas débiles corren el mayor riesgo por la salmonela. Si su colesterol LDL está alto, pregunte a su médico sobre los huevos.",
+   "claims": [
+    {
+     "claim": "Los huevos causan ataques al corazón",
+     "verdict": "Not supported",
+     "why": "Un estudio de 2020 en la revista BMJ siguió a unas 215,000 personas y reunió los datos de otros estudios. Comer alrededor de un huevo al día no se relacionó con enfermedad del corazón en general."
+    },
+    {
+     "claim": "“Sin jaula” significa que las gallinas salen al aire libre",
+     "verdict": "False",
+     "why": "El Departamento de Agricultura de Estados Unidos dice que las gallinas sin jaula pueden moverse libremente dentro de gallineros techados. No promete tiempo al aire libre."
+    },
+    {
+     "claim": "Los huevos marrones son más saludables que los blancos",
+     "verdict": "False",
+     "why": "El Departamento de Agricultura dice que sus nutrientes no son significativamente diferentes."
+    }
+   ],
+   "unknown": "Los estudios como el de la revista BMJ muestran relaciones, no causas. El Departamento de Agricultura dice que “de pastoreo” (pasture-raised) no tiene una definición única para los huevos.",
+   "courts": [
+    "Unos compradores demandaron a Vital Farms en una corte federal en Austin por la forma en que promocionaba sus huevos. En septiembre de 2024, un juez no permitió que el caso avanzara como demanda colectiva. Esa orden no decidió si se engañó a alguien. En enero de 2025, Vital Farms dijo que los compradores habían aceptado retirar sus reclamos y que no les pagó nada. No encontramos un documento de la corte que lo confirme."
+   ],
+   "sources": [
+    {
+     "name": "Eggs and heart disease, BMJ, 2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7190072",
+     "kind": "study"
+    },
+    {
+     "name": "Agriculture Department, egg safety",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "kind": "official"
+    },
+    {
+     "name": "FDA, egg safety",
+     "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+     "kind": "official"
+    },
+    {
+     "name": "FDA, 2026 egg outbreak",
+     "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-eggs-july-2026",
+     "kind": "official"
+    },
+    {
+     "name": "Pasture-raised egg study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9658713/",
+     "kind": "study"
+    },
+    {
+     "name": "Agriculture Department, egg labels",
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "kind": "official"
+    },
+    {
+     "name": "Agriculture Department memo on pasture-raised eggs",
+     "url": "https://www.ams.usda.gov/sites/default/files/media/QAD%20709%20Policy%20Update%20Memo%204-22-25.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Court order, Vital Farms case",
+     "url": "https://cases.justia.com/federal/district-courts/texas/txwdce/1:2021cv00447/1134667/188/0.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Vital Farms statement on the lawsuit (the company’s own account)",
+     "url": "https://vitalfarms.com/whats-happening-with-the-vital-farms-lawsuit/",
+     "kind": "company"
+    }
+   ],
+   "h": "778a35fa"
+  },
+  {
+   "id": "health-grass-fed-beef",
+   "topic": "Food",
+   "title": "Carne de res alimentada con pasto",
+   "proof": "Diferencia real, pero muy pequeña",
+   "short": "La carne de res alimentada con pasto tiene más grasa omega-3, pero la cantidad es muy pequeña. Ningún estudio que encontramos muestra que lleve a una mejor salud.",
+   "helps": [
+    "En un estudio clínico de 4 semanas, las personas que comieron carne de res y de cordero de animales alimentados con pasto tuvieron más omega-3 en la sangre que las que comieron carne de animales alimentados con grano. La cantidad adicional que comieron fue de solo unos 21 miligramos al día.",
+    "El mismo estudio clínico no encontró una diferencia significativa en el colesterol ni en la presión arterial. Participaron 38 personas."
+   ],
+   "risks": [
+    "Sigue siendo carne roja. La agencia del cáncer de la Organización Mundial de la Salud dice que la carne procesada, como el tocino y las salchichas de hot dog, es una causa conocida de cáncer. Dice que la carne roja es una causa “probable”, con base en evidencia limitada. La relación es sobre todo con el cáncer de colon y de recto. La clasificación muestra qué tan fuerte es la prueba, no qué tan grande es el riesgo.",
+    "Una revisión de 2022 calificó de débil la evidencia que relaciona la carne roja sin procesar con enfermedades. Que la evidencia sea débil no prueba que esa carne sea segura."
+   ],
+   "care": "Si su médico le dijo que limite la grasa saturada, eso incluye la carne de res alimentada con pasto.",
+   "claims": [
+    {
+     "claim": "La carne de res alimentada con pasto es una buena fuente de omega-3",
+     "verdict": "Needs context",
+     "why": "Texas A&M informa de unos 0.055 gramos en una hamburguesa de 4 onzas, en comparación con 0.020 gramos en la de res alimentada con grano. Las dos cantidades son pequeñas."
+    },
+    {
+     "claim": "Alimentada con pasto significa sin antibióticos ni hormonas",
+     "verdict": "False",
+     "why": "Esas son afirmaciones aparte en la etiqueta. Según las guías del Departamento de Agricultura, “alimentada con pasto” se refiere a lo que comió el ganado."
+    }
+   ],
+   "unknown": "No encontramos estudios grandes y largos que comparen la salud de quienes comen carne de res alimentada con pasto con la de quienes comen carne de res alimentada con granos.",
+   "sources": [
+    {
+     "name": "Grass-fed meat trial, British Journal of Nutrition, 2011",
+     "url": "https://www.cambridge.org/core/product/B52D258D6025E6D7FC76FEDA49B4032D/core-reader",
+     "kind": "study"
+    },
+    {
+     "name": "Texas A&M Department of Animal Science",
+     "url": "https://animalscience.tamu.edu/?p=23049",
+     "kind": "study"
+    },
+    {
+     "name": "Agriculture Department label guideline, 2024",
+     "url": "https://www.usda.gov/sites/default/files/guidance-documents/FSIS.%20FSIS%20Guideline%20on%20Substantiating%20Animal-Raising%20or%20Environment-Related%20Labeling%20Claims.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "World Health Organization cancer agency",
+     "url": "https://www.iarc.who.int/wp-content/uploads/2018/11/Monographs-QA_Vol114.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Red meat evidence review, Nature Medicine, 2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36216940/",
+     "kind": "study"
+    },
+    {
+     "name": "National Institutes of Health, saturated fat",
+     "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment",
+     "kind": "official"
+    }
+   ],
+   "h": "c10900c7"
+  }
+ ]
+}
