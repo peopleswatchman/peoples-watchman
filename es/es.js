@@ -21,6 +21,8 @@ The health topics could not be loaded. Close the page and open it again.|No se p
 Back to health and fitness|Volver a salud y ejercicio
 What studies found|Lo que hallaron los estudios
 Risks and side effects|Riesgos y efectos secundarios
+Side by side, for building muscle|Comparación para ganar músculo
+The order and labels are ours, based on the studies listed below.|El orden y las etiquetas son nuestros, según los estudios que aparecen abajo.
 Be careful|Tenga cuidado
 In court|En los tribunales
 What we still do not know|Lo que aún no sabemos

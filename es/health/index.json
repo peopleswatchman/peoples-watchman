@@ -166,6 +166,303 @@
    "h": "ba583efb"
   },
   {
+   "id": "health-protein-types",
+   "topic": "Supplements",
+   "title": "Comparación de proteínas en polvo: suero de leche, chícharo, soya y más",
+   "proof": "Buenas pruebas para el suero de leche y la soya, pocas para las demás",
+   "short": "El suero de leche tiene las pruebas más sólidas para desarrollar músculo. La soya es la opción vegetal mejor comprobada. El colágeno es la opción más débil para el músculo. La cantidad de proteína que usted come al día importa más que el tipo.",
+   "compare": [
+    {
+     "what": "Aislado de suero de leche",
+     "grade": "Las mejores pruebas",
+     "text": "El suero de leche, en todas sus formas, quedó en primer lugar en una revisión de 36 ensayos publicada en 2026. El aislado tiene muy poca lactosa, el azúcar de la leche que le cae mal al estómago a algunas personas."
+    },
+    {
+     "what": "Concentrado de suero de leche",
+     "grade": "Las mejores pruebas",
+     "text": "También es suero de leche, pero con más lactosa. El tipo común, con 80% de proteína, tiene alrededor de 4% a 5%. No encontramos buenas pruebas de que el aislado desarrolle más músculo que el concentrado."
+    },
+    {
+     "what": "Caseína",
+     "grade": "Buenas pruebas",
+     "text": "Es la proteína de la leche que se digiere lentamente. En un estudio pequeño de 16 atletas, dio resultados más o menos iguales a los del suero de leche."
+    },
+    {
+     "what": "Soya",
+     "grade": "Buenas pruebas",
+     "text": "En 17 ensayos, una revisión de 2025 no encontró una diferencia clara en el músculo entre la proteína de soya y la de leche. Pero en la revisión de 2026, la soya quedó por debajo del suero de leche, y no quedó claro que superara a un polvo sin proteína (placebo). Es la proteína vegetal con más pruebas."
+    },
+    {
+     "what": "Chícharo",
+     "grade": "Buenas, pero menos pruebas",
+     "text": "En un estudio de 12 semanas con 161 hombres, no hubo una diferencia significativa en músculo ni en fuerza entre el chícharo y el suero de leche. Pero ninguno de los dos superó claramente a un polvo sin proteína (placebo) en el resultado principal. Lo pagó un fabricante de proteína de chícharo."
+    },
+    {
+     "what": "Mezclas vegetales",
+     "grade": "Buenas, pero menos pruebas",
+     "text": "En un estudio de 12 semanas, una mezcla de soya y chícharo aumentó el músculo más o menos lo mismo que el suero de leche. El estudio tuvo 44 hombres jóvenes y ningún grupo que tomara un polvo sin proteína (placebo). Mezclar plantas puede completar lo que le falta a cada una."
+    },
+    {
+     "what": "Carne de res",
+     "grade": "Algunas pruebas",
+     "text": "En un estudio pequeño de 8 semanas con 30 personas, el polvo de carne de res y el de suero de leche dieron aumentos parecidos de masa magra. Un segundo estudio pequeño, con 41 personas, también vio aumentos con ambos. Los aumentos de fuerza no fueron mejores que con un polvo de azúcar."
+    },
+    {
+     "what": "Arroz",
+     "grade": "Algunas pruebas",
+     "text": "Tiene poca lisina, un componente de las proteínas que el cuerpo necesita. Dos estudios pequeños no encontraron una diferencia significativa con el suero de leche. Los pagaron empresas con vínculos con la proteína de arroz."
+    },
+    {
+     "what": "Clara de huevo",
+     "grade": "No hay suficientes pruebas",
+     "text": "Tiene una puntuación alta en calidad de proteína. Pero en un estudio de 8 semanas con 30 mujeres atletas, una dosis diaria pequeña no aumentó el músculo ni la fuerza más que un polvo de azúcar."
+    },
+    {
+     "what": "Cáñamo",
+     "grade": "No hay suficientes pruebas",
+     "text": "Tiene una puntuación baja en calidad de proteína. Un estudio de 8 semanas con 34 personas lo comparó con la soya, y los resultados variaron entre hombres y mujeres."
+    },
+    {
+     "what": "Colágeno",
+     "grade": "La más débil para el músculo",
+     "text": "Le falta triptófano, un componente de las proteínas que el cuerpo necesita. En un estudio de 10 semanas con 22 personas, los músculos crecieron menos que con el suero de leche. Los aumentos de fuerza fueron parecidos."
+    }
+   ],
+   "helps": [
+    "En una revisión de 2025, la proteína animal tuvo una pequeña ventaja sobre la vegetal para el músculo. No hubo una diferencia significativa en la fuerza, ni en el músculo de las personas de 60 años o más.",
+    "Cuando hombres jóvenes comieron la misma cantidad alta de proteína, los veganos que usaron soya y los que comían carne y usaron suero de leche ganaron una cantidad parecida de músculo en las piernas.",
+    "Que no se haya encontrado una diferencia no es lo mismo que haber demostrado que son iguales. Muchos de estos estudios fueron pequeños."
+   ],
+   "risks": [
+    "Plomo: en pruebas de Consumer Reports con 23 productos, los polvos de origen vegetal tuvieron en promedio nueve veces el plomo de los de leche. Pero la mitad de los productos de leche también tenía demasiado para el uso diario, según el límite estricto del grupo. Una prueba posterior de cinco productos de proteína en polvo con sabor a chocolate encontró cuatro por debajo de ese límite, incluido uno hecho de chícharo. El límite es mucho más estricto que los niveles de referencia de la FDA.",
+    "Alergia a la leche: el suero de leche y la caseína son proteínas de la leche. El aislado no es seguro para alguien con alergia a la leche, aunque tenga poca lactosa.",
+    "Alergia al huevo y a la soya: los polvos de clara de huevo y de soya también pueden causar reacciones graves en personas alérgicas al huevo o a la soya.",
+    "Alergia al cacahuate: algunos niños con alergia al cacahuate también reaccionan al chícharo, a veces de forma grave. El chícharo no es uno de los nueve alérgenos principales que las etiquetas de Estados Unidos deben señalar, así que lea la lista de ingredientes.",
+    "Gases e hinchazón: la causa puede ser la lactosa o los endulzantes añadidos llamados alcoholes de azúcar, como el sorbitol. Revise la lista de ingredientes."
+   ],
+   "care": "La FDA no aprueba ni analiza las proteínas en polvo antes de que se vendan. Un sello de un laboratorio independiente, como NSF Certified for Sport, significa que se revisó si la etiqueta del producto es correcta y si tiene niveles dañinos de contaminantes. No significa que tenga cero plomo. Si usted tiene una enfermedad de los riñones, está embarazada o compra para un niño, pregunte primero a un médico.",
+   "claims": [
+    {
+     "claim": "El aislado de suero de leche desarrolla más músculo que el suero de leche normal",
+     "verdict": "Not proven yet",
+     "why": "Una revisión de 2019 sobre atletas no encontró un aumento claro de músculo con ninguno de los dos. La diferencia más clara es la lactosa."
+    },
+    {
+     "claim": "La proteína vegetal no desarrolla músculo",
+     "verdict": "Not supported",
+     "why": "En 17 ensayos, no hubo una diferencia clara entre la proteína de soya y la de leche. El chícharo y una mezcla de soya y chícharo dieron resultados más o menos iguales a los del suero de leche, cada uno en un solo estudio. Pero los polvos vegetales tienen menos pruebas que el suero de leche."
+    },
+    {
+     "claim": "La soya baja la testosterona en los hombres",
+     "verdict": "Not supported",
+     "why": "Una revisión de 41 estudios publicada en 2021 no encontró un efecto significativo en la testosterona ni en el estrógeno de los hombres."
+    },
+    {
+     "claim": "El suero de leche causa acné",
+     "verdict": "Not proven yet",
+     "why": "Los estudios no coinciden. Un ensayo de 6 meses con 49 hombres no encontró un aumento significativo. Otro estudio encontró un mayor uso de suero de leche entre varones con acné, pero eso no puede demostrar la causa."
+    },
+    {
+     "claim": "La proteína en polvo arruina los riñones sanos",
+     "verdict": "Not supported",
+     "why": "Una revisión de 28 ensayos publicada en 2018 no encontró daño en la capacidad de los riñones para filtrar por las dietas más altas en proteína en adultos sin enfermedad de los riñones. Los estudios duraron dos años o menos, y la certeza se calificó como baja o muy baja."
+    }
+   ],
+   "courts": [
+    "Algunas demandas han acusado a empresas de “protein spiking” (inflar la proteína), que significa agregar ingredientes baratos que hacen que la cifra de proteína parezca más alta. Una demanda colectiva terminó en un acuerdo, con aprobación final en abril de 2016. Un acuerdo no es prueba de que se haya hecho algo indebido.",
+    "En un caso de 2018, un tribunal de apelaciones dijo que las normas federales impedían el reclamo mismo por “protein spiking” (inflar la proteína). Permitió que siguiera adelante un reclamo sobre el origen de la proteína. En un caso de 2019, un juez permitió que siguieran adelante los reclamos sobre la etiqueta frontal y el nombre del producto, pero desestimó un reclamo. Ninguna de las dos decisiones resolvió si los reclamos eran ciertos. No verificamos cómo terminaron esos casos."
+   ],
+   "unknown": "Solo unos pocos estudios pequeños han probado los polvos de huevo, carne de res y cáñamo. La mayoría de los estudios se hicieron con hombres y duraron alrededor de dos a tres meses.",
+   "sources": [
+    {
+     "name": "Ranking of protein types, Frontiers in Nutrition, 2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13490089/",
+     "kind": "study"
+    },
+    {
+     "name": "Animal and plant protein review, Nutrition Reviews, 2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12166177/",
+     "kind": "study"
+    },
+    {
+     "name": "Whey isolate and concentrate review, Nutrients, 2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769754/",
+     "kind": "study"
+    },
+    {
+     "name": "University of Wisconsin, what is in whey",
+     "url": "https://cdr.wisc.edu/dairy-ingredients-faqs",
+     "kind": "study"
+    },
+    {
+     "name": "Whey and casein study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761774/",
+     "kind": "study"
+    },
+    {
+     "name": "Pea and whey study, 2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4307635",
+     "kind": "study"
+    },
+    {
+     "name": "Soy and pea blend study, 2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12509290/",
+     "kind": "study"
+    },
+    {
+     "name": "Rice and whey study, 2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706190",
+     "kind": "study"
+    },
+    {
+     "name": "Rice and whey study, 2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698202/",
+     "kind": "study"
+    },
+    {
+     "name": "Collagen and whey study, 2022",
+     "url": "https://ouci.dntb.gov.ua/works/4NGPMaxl",
+     "kind": "study"
+    },
+    {
+     "name": "Protein quality scores, 2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7590266/",
+     "kind": "study"
+    },
+    {
+     "name": "Collagen and tryptophan",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6566836/",
+     "kind": "study"
+    },
+    {
+     "name": "Vegans and meat eaters study, 2021",
+     "url": "https://experts.mcmaster.ca/display/publication1960616",
+     "kind": "study"
+    },
+    {
+     "name": "How much protein matters, British Journal of Sports Medicine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/",
+     "kind": "study"
+    },
+    {
+     "name": "Consumer Reports, lead in protein powders",
+     "url": "https://www.consumerreports.org/health/food-safety/lead-in-protein-powders-shakes-a4206364640/",
+     "kind": "news"
+    },
+    {
+     "name": "Consumer Reports, five low-lead powders",
+     "url": "https://www.consumerreports.org/health/food-safety/these-five-protein-powders-had-low-lead-levels-a1151050701",
+     "kind": "news"
+    },
+    {
+     "name": "Pea and peanut allergy in children",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9544501",
+     "kind": "study"
+    },
+    {
+     "name": "Pea protein reactions and labels",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509857/",
+     "kind": "study"
+    },
+    {
+     "name": "Soy and testosterone review, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33383165/",
+     "kind": "study"
+    },
+    {
+     "name": "Whey and acne trial",
+     "url": "https://www.hmpgloballearningnetwork.com/site/thederm/news/whey-protein-supplementation-and-male-acne",
+     "kind": "news"
+    },
+    {
+     "name": "Whey and acne, second study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11022506/",
+     "kind": "study"
+    },
+    {
+     "name": "Protein and kidneys review, 2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236074",
+     "kind": "study"
+    },
+    {
+     "name": "Poison Control, sweeteners and gas",
+     "url": "https://poison.org/articles/do-protein-bars-give-you-gas",
+     "kind": "official"
+    },
+    {
+     "name": "FDA questions and answers on supplements",
+     "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+     "kind": "official"
+    },
+    {
+     "name": "NSF Certified for Sport",
+     "url": "https://nsfsport-prod.nsf.org/news-resources/documents/nsf_ds_certified_for_sport.pdf",
+     "kind": "group"
+    },
+    {
+     "name": "Protein spiking settlement, Truth in Advertising",
+     "url": "https://truthinadvertising.org/class-action/muscletech-six-star-fuel-one-and-more",
+     "kind": "news"
+    },
+    {
+     "name": "Appeals court ruling, 2018",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-15374/16-15374-2018-10-12.html",
+     "kind": "official"
+    },
+    {
+     "name": "Federal court ruling, 2019",
+     "url": "https://cases.justia.com/federal/district-courts/illinois/ilndce/1:2015cv11459/319617/222/0.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Beef and whey study, 2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595383/",
+     "kind": "study"
+    },
+    {
+     "name": "Whey, beef and chicken study",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28399016/",
+     "kind": "study"
+    },
+    {
+     "name": "Egg white study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3497008/",
+     "kind": "study"
+    },
+    {
+     "name": "Hemp and soy study",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37847288/",
+     "kind": "study"
+    },
+    {
+     "name": "FARE, milk allergy",
+     "url": "https://www.foodallergy.org/living-food-allergy/food-allergy-essentials/common-allergens/milk",
+     "kind": "group"
+    },
+    {
+     "name": "FARE, milk allergy and lactose intolerance",
+     "url": "https://www.foodallergy.org/resources/milk-allergy-vs-lactose-intolerance",
+     "kind": "group"
+    },
+    {
+     "name": "FDA, food allergies and labels",
+     "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+     "kind": "official"
+    },
+    {
+     "name": "NPR on lead limits",
+     "url": "https://www.opb.org/article/2025/10/16/consumer-reports-finds-lead-in-popular-protein-powders/",
+     "kind": "news"
+    },
+    {
+     "name": "National Kidney Foundation, protein",
+     "url": "https://www.kidney.org/kidney-topics/ckd-diet-how-much-protein-right-amount",
+     "kind": "group"
+    }
+   ],
+   "h": "c1b90fb0"
+  },
+  {
    "id": "health-amino-acids",
    "topic": "Supplements",
    "title": "Aminoácidos (BCAA)",

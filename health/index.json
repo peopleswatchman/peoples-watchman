@@ -163,6 +163,302 @@
    ]
   },
   {
+   "id": "health-protein-types",
+   "topic": "Supplements",
+   "title": "Protein powders compared: whey, pea, soy and more",
+   "proof": "Good for whey and soy, thin for others",
+   "short": "Whey has the strongest proof for building muscle. Soy is the best-proven plant choice. Collagen is the weakest pick for muscle. How much protein you eat in a day matters more than the type.",
+   "compare": [
+    {
+     "what": "Whey isolate",
+     "grade": "Best proof",
+     "text": "Whey of all kinds ranked first in a 2026 review of 36 trials. Isolate has very little lactose, the milk sugar that upsets some stomachs."
+    },
+    {
+     "what": "Whey concentrate",
+     "grade": "Best proof",
+     "text": "This is also whey, with more lactose. The common 80% protein kind has about 4% to 5%. We found no good proof that isolate builds more muscle than concentrate."
+    },
+    {
+     "what": "Casein",
+     "grade": "Good",
+     "text": "This is the slow-digesting milk protein. In one small study of 16 athletes, it did about as well as whey."
+    },
+    {
+     "what": "Soy",
+     "grade": "Good",
+     "text": "Across 17 trials, a 2025 review found no clear difference in muscle between soy and milk protein. But in the 2026 review, soy ranked below whey, and its gain over a dummy powder was not certain. It has the most proof of any plant protein."
+    },
+    {
+     "what": "Pea",
+     "grade": "Good, less proof",
+     "text": "In a 12-week study of 161 men, there was no significant difference in muscle or strength between pea and whey. But neither one clearly beat a dummy powder in the main result. A pea protein maker paid for it."
+    },
+    {
+     "what": "Plant blends",
+     "grade": "Good, less proof",
+     "text": "In one 12-week study, a soy and pea blend added about as much muscle as whey. The study had 44 young men and no dummy powder group. Mixing plants can fill in what each one lacks."
+    },
+    {
+     "what": "Beef",
+     "grade": "Some proof",
+     "text": "In a small 8-week study of 30 people, beef and whey powder led to similar gains in lean mass. A second small study of 41 people also saw gains with both. Strength gains were no better than with a sugar powder."
+    },
+    {
+     "what": "Rice",
+     "grade": "Some proof",
+     "text": "It is low in lysine, a building block the body needs. Two small studies found no significant difference from whey. Companies with ties to rice protein paid for them."
+    },
+    {
+     "what": "Egg white",
+     "grade": "Not enough proof",
+     "text": "It scores high for protein quality. But in one 8-week study of 30 female athletes, a small daily dose added no more muscle or strength than a sugar powder."
+    },
+    {
+     "what": "Hemp",
+     "grade": "Not enough proof",
+     "text": "It scores low for protein quality. One 8-week study of 34 people compared it with soy, and results were mixed between men and women."
+    },
+    {
+     "what": "Collagen",
+     "grade": "Weakest for muscle",
+     "text": "It is missing tryptophan, a building block the body needs. In a 10-week study of 22 people, muscles grew less than with whey. Strength gains were similar."
+    }
+   ],
+   "helps": [
+    "Animal protein had a small edge over plant protein for muscle in a 2025 review. There was no significant difference in strength, or in muscle for people 60 and older.",
+    "When young men ate the same high amount of protein, vegans using soy and meat eaters using whey gained similar leg muscle.",
+    "No difference found is not the same as proven equal. Many of these studies were small."
+   ],
+   "risks": [
+    "Lead: in Consumer Reports tests of 23 products, plant-based powders averaged nine times the lead of dairy ones. But half of the dairy products were still too high for daily use by the group’s strict limit. A later test of five chocolate powders found four under that limit, including one made from pea. The limit is much stricter than the FDA’s guide levels.",
+    "Milk allergy: whey and casein are milk proteins. Isolate is not safe for someone with a milk allergy, even though it has little lactose.",
+    "Egg and soy allergy: egg white and soy powders can also cause serious reactions in people allergic to egg or soy.",
+    "Peanut allergy: some children with peanut allergy also react to pea, sometimes severely. Pea is not one of the nine major allergens that U.S. labels must call out, so read the ingredient list.",
+    "Gas and bloating: lactose or added sweeteners called sugar alcohols, such as sorbitol, may be the cause. Check the ingredient list."
+   ],
+   "care": "The FDA does not approve or test protein powders before they are sold. A seal from an outside tester, such as NSF Certified for Sport, means the product was checked for label accuracy and harmful levels of contaminants. It does not mean zero lead. If you have kidney disease, are pregnant, or are buying for a child, ask a doctor first.",
+   "claims": [
+    {
+     "claim": "Whey isolate builds more muscle than regular whey",
+     "verdict": "Not proven yet",
+     "why": "A 2019 review of athletes found no clear muscle gain from either one. The clearest difference is lactose."
+    },
+    {
+     "claim": "Plant protein does not build muscle",
+     "verdict": "Not supported",
+     "why": "Across 17 trials, there was no clear difference between soy and milk protein. Pea and a soy and pea blend did about as well as whey in single studies. But plant powders have less proof than whey."
+    },
+    {
+     "claim": "Soy lowers testosterone in men",
+     "verdict": "Not supported",
+     "why": "A 2021 review of 41 studies found no significant effect on testosterone or estrogen in men."
+    },
+    {
+     "claim": "Whey causes acne",
+     "verdict": "Not proven yet",
+     "why": "Studies disagree. A 6-month trial of 49 men found no significant increase. Another study found more whey use among males with acne, but that cannot prove cause."
+    },
+    {
+     "claim": "Protein powder ruins healthy kidneys",
+     "verdict": "Not supported",
+     "why": "A 2018 review of 28 trials found no harm to kidney filtering from higher-protein diets in adults without kidney disease. The studies lasted two years or less, and the certainty was rated low or very low."
+    }
+   ],
+   "courts": [
+    "Some lawsuits have accused companies of “protein spiking,” which means adding cheap ingredients that make the protein number look higher. One class action was settled, with final approval in April 2016. A settlement is not proof of wrongdoing.",
+    "In a 2018 case, an appeals court said federal rules blocked the spiking claim itself. It let a claim about where the protein came from go forward. In a 2019 case, a judge let claims about the front label and the product name go forward, but threw out one claim. Neither ruling decided whether the claims were true. We did not check how those cases ended."
+   ],
+   "unknown": "Only a few small studies have tested egg, beef and hemp powders. Most studies were in men and lasted about two to three months.",
+   "sources": [
+    {
+     "name": "Ranking of protein types, Frontiers in Nutrition, 2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13490089/",
+     "kind": "study"
+    },
+    {
+     "name": "Animal and plant protein review, Nutrition Reviews, 2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12166177/",
+     "kind": "study"
+    },
+    {
+     "name": "Whey isolate and concentrate review, Nutrients, 2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769754/",
+     "kind": "study"
+    },
+    {
+     "name": "University of Wisconsin, what is in whey",
+     "url": "https://cdr.wisc.edu/dairy-ingredients-faqs",
+     "kind": "study"
+    },
+    {
+     "name": "Whey and casein study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761774/",
+     "kind": "study"
+    },
+    {
+     "name": "Pea and whey study, 2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4307635",
+     "kind": "study"
+    },
+    {
+     "name": "Soy and pea blend study, 2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12509290/",
+     "kind": "study"
+    },
+    {
+     "name": "Rice and whey study, 2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706190",
+     "kind": "study"
+    },
+    {
+     "name": "Rice and whey study, 2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3698202/",
+     "kind": "study"
+    },
+    {
+     "name": "Collagen and whey study, 2022",
+     "url": "https://ouci.dntb.gov.ua/works/4NGPMaxl",
+     "kind": "study"
+    },
+    {
+     "name": "Protein quality scores, 2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7590266/",
+     "kind": "study"
+    },
+    {
+     "name": "Collagen and tryptophan",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6566836/",
+     "kind": "study"
+    },
+    {
+     "name": "Vegans and meat eaters study, 2021",
+     "url": "https://experts.mcmaster.ca/display/publication1960616",
+     "kind": "study"
+    },
+    {
+     "name": "How much protein matters, British Journal of Sports Medicine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/",
+     "kind": "study"
+    },
+    {
+     "name": "Consumer Reports, lead in protein powders",
+     "url": "https://www.consumerreports.org/health/food-safety/lead-in-protein-powders-shakes-a4206364640/",
+     "kind": "news"
+    },
+    {
+     "name": "Consumer Reports, five low-lead powders",
+     "url": "https://www.consumerreports.org/health/food-safety/these-five-protein-powders-had-low-lead-levels-a1151050701",
+     "kind": "news"
+    },
+    {
+     "name": "Pea and peanut allergy in children",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9544501",
+     "kind": "study"
+    },
+    {
+     "name": "Pea protein reactions and labels",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509857/",
+     "kind": "study"
+    },
+    {
+     "name": "Soy and testosterone review, 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33383165/",
+     "kind": "study"
+    },
+    {
+     "name": "Whey and acne trial",
+     "url": "https://www.hmpgloballearningnetwork.com/site/thederm/news/whey-protein-supplementation-and-male-acne",
+     "kind": "news"
+    },
+    {
+     "name": "Whey and acne, second study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11022506/",
+     "kind": "study"
+    },
+    {
+     "name": "Protein and kidneys review, 2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236074",
+     "kind": "study"
+    },
+    {
+     "name": "Poison Control, sweeteners and gas",
+     "url": "https://poison.org/articles/do-protein-bars-give-you-gas",
+     "kind": "official"
+    },
+    {
+     "name": "FDA questions and answers on supplements",
+     "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+     "kind": "official"
+    },
+    {
+     "name": "NSF Certified for Sport",
+     "url": "https://nsfsport-prod.nsf.org/news-resources/documents/nsf_ds_certified_for_sport.pdf",
+     "kind": "group"
+    },
+    {
+     "name": "Protein spiking settlement, Truth in Advertising",
+     "url": "https://truthinadvertising.org/class-action/muscletech-six-star-fuel-one-and-more",
+     "kind": "news"
+    },
+    {
+     "name": "Appeals court ruling, 2018",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-15374/16-15374-2018-10-12.html",
+     "kind": "official"
+    },
+    {
+     "name": "Federal court ruling, 2019",
+     "url": "https://cases.justia.com/federal/district-courts/illinois/ilndce/1:2015cv11459/319617/222/0.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Beef and whey study, 2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595383/",
+     "kind": "study"
+    },
+    {
+     "name": "Whey, beef and chicken study",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28399016/",
+     "kind": "study"
+    },
+    {
+     "name": "Egg white study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3497008/",
+     "kind": "study"
+    },
+    {
+     "name": "Hemp and soy study",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37847288/",
+     "kind": "study"
+    },
+    {
+     "name": "FARE, milk allergy",
+     "url": "https://www.foodallergy.org/living-food-allergy/food-allergy-essentials/common-allergens/milk",
+     "kind": "group"
+    },
+    {
+     "name": "FARE, milk allergy and lactose intolerance",
+     "url": "https://www.foodallergy.org/resources/milk-allergy-vs-lactose-intolerance",
+     "kind": "group"
+    },
+    {
+     "name": "FDA, food allergies and labels",
+     "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+     "kind": "official"
+    },
+    {
+     "name": "NPR on lead limits",
+     "url": "https://www.opb.org/article/2025/10/16/consumer-reports-finds-lead-in-popular-protein-powders/",
+     "kind": "news"
+    },
+    {
+     "name": "National Kidney Foundation, protein",
+     "url": "https://www.kidney.org/kidney-topics/ckd-diet-how-much-protein-right-amount",
+     "kind": "group"
+    }
+   ]
+  },
+  {
    "id": "health-amino-acids",
    "topic": "Supplements",
    "title": "Amino acids (BCAAs)",

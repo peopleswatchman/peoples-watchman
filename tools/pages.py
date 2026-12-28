@@ -137,6 +137,7 @@ def build():
         for g,z in((0,s),(1,S.get(n))):
             if not z:it[g]=None;continue
             b=f'<p class="eb">{e(tr(z["topic"],g))}</p><h1>{e(z["title"])}</h1><p class="sum">{e(z["short"])}</p><p><b>{e(tr("How good is the evidence?",g))}</b> {e(z["proof"])}</p><p class="mut">{W["upd"][g]}: {e(words(he["updated"],g))}</p>'
+            if z.get('compare'):b+=H('Side by side, for building muscle',g)+f'<p class="mut">{e(tr("The order and labels are ours, based on the studies listed below.",g))}</p>'+''.join(f'<div class="c"><h3>{e(c["what"])}</h3><span class="v">{e(c["grade"])}</span><p>{e(c["text"])}</p></div>' for c in z['compare'])
             b+=H('What studies found',g)+ul(z['helps'])+H('Risks and side effects',g)+ul(z['risks'])+f'<div class="sd m" style="margin-top:30px"><h3>{e(tr("Be careful",g))}</h3><p>{e(z["care"])}</p></div>'
             b+=claims(z['claims'],'Heard this?',g)+(H('In court',g)+ul(z['courts']) if z.get('courts') else '')+H('What we still do not know',g)+f'<p>{e(z["unknown"])}</p>'
             b+=f'<p style="margin-top:24px"><b>{e(tr("This page is information, not medical advice. Talk to your doctor or pharmacist before you start or stop anything. In an emergency, call 911.",g))}</b></p>'
