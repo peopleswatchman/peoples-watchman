@@ -910,7 +910,8 @@
     "Dolor muscular: en estudios clínicos con una pastilla sin medicina (placebo), el 27.1% de las personas que tomaban una estatina tuvo dolor o debilidad muscular, en comparación con el 26.6% de las que tomaban el placebo. El riesgo adicional se dio sobre todo en el primer año.",
     "Diabetes: las estatinas aumentan la probabilidad de un diagnóstico de diabetes, más aún en dosis más fuertes. La mayoría de los casos adicionales fueron en personas que ya tenían el azúcar en la sangre alta.",
     "La destrucción grave del músculo es rara: unos 2 a 3 casos por cada 100,000 personas al año. Puede dañar los riñones.",
-    "También se encontraron pequeños aumentos en algunos análisis de sangre del hígado y un poco más de hinchazón. Los estudios clínicos no mostraron más enfermedades graves del hígado."
+    "También se encontraron pequeños aumentos en algunos análisis de sangre del hígado y un poco más de hinchazón. Los estudios clínicos no mostraron más enfermedades graves del hígado.",
+    "Unas pocas personas reportan pérdida de memoria o confusión. En 2012, la FDA agregó esto a las etiquetas de las estatinas. Dijo que los problemas por lo general no son graves y desaparecen al dejar la estatina. Los estudios clínicos grandes no han encontrado un aumento significativo de los problemas de memoria. Avise a su médico si nota esto, pero no deje el medicamento por su cuenta."
    ],
    "care": "No deje de tomar una estatina por su cuenta. Llame a su médico. Busque ayuda de inmediato si tiene dolor o debilidad muscular con orina oscura, piel u ojos amarillos, hinchazón de la cara o la garganta, o dificultad para respirar. Si está embarazada, planea estarlo o está amamantando, llame a su médico de inmediato. La Administración de Alimentos y Medicamentos (FDA) dice que la mayoría de las pacientes debe dejar las estatinas durante el embarazo, y que no se recomienda amamantar mientras se toma una.",
    "claims": [
@@ -918,6 +919,16 @@
      "claim": "Las estatinas causan pérdida de memoria",
      "verdict": "Not supported",
      "why": "Un análisis de 2026 en The Lancet, de estudios clínicos con 123,940 personas, no encontró un aumento significativo de los problemas de memoria."
+    },
+    {
+     "claim": "Las estatinas causan Alzheimer o demencia",
+     "verdict": "Not supported",
+     "why": "El cerebro produce su propio colesterol, y el colesterol de la sangre no pasa al cerebro. En un estudio clínico de 2026 con 9,971 personas de 70 años o más, la demencia fue casi igual de común con una estatina que con una pastilla sin medicina (placebo) durante unos 6 años. El estudio no puede descartar un daño pequeño ni un beneficio pequeño. No demuestra que las estatinas prevengan la demencia."
+    },
+    {
+     "claim": "Algunas estatinas son mejores para el cerebro que otras",
+     "verdict": "Not proven yet",
+     "why": "La rosuvastatina y la pravastatina entran al cerebro con menos facilidad. Un estudio grande de expedientes de pacientes encontró algo menos de Alzheimer con ese tipo que con la atorvastatina o la simvastatina. Con ambos tipos hubo menos que en las personas que no tomaban estatinas. Ese tipo de estudio no puede demostrar la causa, y las revisiones dicen que los resultados son mixtos. No cambie de estatina por esta razón sin hablar con su médico."
     },
     {
      "claim": "El dolor muscular por las estatinas está solo en su mente",
@@ -984,9 +995,203 @@
      "name": "Statin trial in older adults, European Society of Cardiology, 2026",
      "url": "https://www.escardio.org/news/press/press-releases/cholesterol-lowering-medication-reduces-major-cardiovascular-events-by-30-per-cent-in-older-people-without-known-cardiovascular-disease/",
      "kind": "study"
+    },
+    {
+     "name": "Statins in people 70 and older, 2026 review",
+     "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.2047942/full",
+     "kind": "study"
+    },
+    {
+     "name": "Statins and the brain, 2026 review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13356006/",
+     "kind": "study"
+    },
+    {
+     "name": "Statins and Alzheimer’s, patient records study, 2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022028/",
+     "kind": "study"
+    },
+    {
+     "name": "Statins and thinking, 2018 review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5830056",
+     "kind": "study"
+    },
+    {
+     "name": "FDA on statin label changes",
+     "url": "https://www.fda.gov/drugs/special-features/cholesterol-lowering-drugs-get-labeling-changes",
+     "kind": "official"
     }
    ],
-   "h": "307c0e85"
+   "h": "6e477c2e"
+  },
+  {
+   "id": "health-repatha",
+   "topic": "Heart",
+   "title": "Repatha y otras opciones si usted no puede tomar estatinas",
+   "proof": "Evidencia sólida",
+   "short": "Repatha no es una estatina. Es una inyección que reduce el colesterol LDL, el “malo”, más o menos a la mitad. En personas con alto riesgo, también reduce la probabilidad de un ataque al corazón o un derrame cerebral. Muchas personas que no toleran las estatinas pueden usarla, pero algunas siguen teniendo dolor muscular. Es una de varias opciones.",
+   "ct": "Lado a lado: opciones además de las estatinas",
+   "compare": [
+    {
+     "what": "Repatha (evolocumab)",
+     "grade": "Inyección, pruebas sólidas",
+     "text": "Se aplica cada dos semanas o una vez al mes. Redujo el colesterol LDL cerca de un 54% en personas que tuvieron problemas musculares con las estatinas."
+    },
+    {
+     "what": "Praluent (alirocumab)",
+     "grade": "Inyección, pruebas sólidas",
+     "text": "Funciona igual que Repatha. Se aplica cada dos o cuatro semanas. Entre personas que habían tenido hace poco un ataque al corazón o un dolor de pecho fuerte por enfermedad del corazón, el 9.5% de quienes usaban Praluent tuvo un problema grave del corazón o un derrame cerebral, en comparación con el 11.1% de quienes recibieron una inyección sin medicina (placebo). La mayoría también tomaba una estatina."
+    },
+    {
+     "what": "Ezetimiba (Zetia)",
+     "grade": "Pastilla, buenas pruebas",
+     "text": "En el estudio de Repatha con personas que tuvieron problemas musculares con las estatinas, la ezetimiba redujo el colesterol LDL cerca de un 17%. Agregada a una estatina, evitó unos 2 problemas del corazón o derrames cerebrales por cada 100 personas en 6 años. Todas esas personas habían tenido hace poco un ataque al corazón o un dolor de pecho fuerte por enfermedad del corazón."
+    },
+    {
+     "what": "Ácido bempedoico (Nexletol)",
+     "grade": "Pastilla, buenas pruebas",
+     "text": "Se probó en personas que no podían tomar estatinas. Evitó unos 2 problemas del corazón por cada 100 personas en poco más de 3 años. La gota y los cálculos biliares fueron más comunes que con una pastilla sin medicina (placebo). La etiqueta también advierte sobre desgarros de tendones, que fueron raros. El riesgo es mayor si usted tiene más de 60 años, toma esteroides o ciertos antibióticos, o tiene insuficiencia renal o ha tenido problemas de tendones."
+    },
+    {
+     "what": "Leqvio (inclisirán)",
+     "grade": "Inyección, primeros resultados",
+     "text": "En noviembre de 2026, su fabricante, Novartis, dijo que un estudio clínico grande encontró menos problemas del corazón cuando se agregó a otro tratamiento. Las cifras completas aún no se han publicado."
+    },
+    {
+     "what": "Lipfendra (enlicitida)",
+     "grade": "Pastilla nueva",
+     "text": "La FDA la aprobó en julio de 2026. Redujo el colesterol LDL cerca de un 56% en comparación con una pastilla sin medicina (placebo). Se toma con el estómago vacío. En un estudio clínico, la diarrea y los mareos fueron más comunes que con una pastilla sin medicina. Todavía no se ha demostrado que prevenga ataques al corazón."
+    }
+   ],
+   "helps": [
+    "Entre personas con alto riesgo que nunca habían tenido un ataque al corazón ni un derrame cerebral, el 5.5% de quienes usaban Repatha tuvo un ataque al corazón, un derrame cerebral o murió por una causa del corazón, en comparación con el 7.3% de quienes recibieron una inyección sin medicina (placebo). Eso es alrededor de 2 menos por cada 100 personas.",
+    "Entre personas que ya tenían enfermedad del corazón o de las arterias, fue el 5.9% en comparación con el 7.4%.",
+    "La mayoría de las personas en esos dos estudios clínicos también tomaba una estatina: cerca del 87% en el primero y casi todas en el segundo.",
+    "En un seguimiento de 473 personas durante unos 5 años, Repatha no cambió los puntajes en una prueba de planificación y solución de problemas. Los investigadores dijeron que hace falta estudiar más a las personas con mayor riesgo de demencia.",
+    "Costo: en octubre de 2025, el fabricante fijó un precio de $239 al mes para quienes pagan sin seguro. Revise el precio actual antes de comprar. Si su plan de medicamentos de Medicare cubre Repatha, lo máximo que usted paga por todos los medicamentos cubiertos es $2,100 en 2026 y $2,400 en 2027."
+   ],
+   "risks": [
+    "El dolor muscular todavía puede ocurrir. Entre personas que tuvieron problemas musculares con las estatinas, el 20.7% tuvo síntomas musculares con Repatha y el 28.8% con ezetimiba. Esa diferencia podría deberse al azar.",
+    "Los efectos secundarios más comunes fueron síntomas de resfriado y gripe, dolor de espalda y dolor en el lugar de la inyección. La mayoría fueron solo un poco más comunes que con una inyección sin medicina (placebo).",
+    "Pueden ocurrir reacciones alérgicas graves, incluida la hinchazón de la cara o la garganta. No use Repatha si ya ha tenido una reacción alérgica grave a este medicamento. Algunas versiones tienen látex en la tapa de la aguja, así que avise a su médico o farmacéutico si usted es alérgico al látex."
+   ],
+   "care": "No deje una estatina ni cambie de medicamento por su cuenta. Dígale a su médico qué sintió y cuándo empezó. Una dosis más baja u otra estatina puede funcionar. Busque ayuda de inmediato si tiene dificultad para respirar o hinchazón de la cara, los labios, la lengua o la garganta. Si está embarazada, planea estarlo o está amamantando, hable con su médico antes de tomar cualquiera de estos medicamentos. Si queda embarazada mientras toma uno, llame a su médico de inmediato. Por lo general, Nexletol se debe dejar durante el embarazo, y Lipfendra puede dañar al bebé en gestación.",
+   "claims": [
+    {
+     "claim": "Repatha es una estatina",
+     "verdict": "False",
+     "why": "Es un bloqueador de PCSK9, un tipo diferente de medicamento. Las estatinas reducen la cantidad de colesterol que produce el hígado. Repatha ayuda al hígado a eliminar más colesterol LDL de la sangre."
+    },
+    {
+     "claim": "Repatha nunca causa dolor muscular",
+     "verdict": "False",
+     "why": "Algunas personas tuvieron dolor muscular al usarla. En un estudio de personas que habían tenido problemas musculares con las estatinas, cerca del 21% tuvo síntomas musculares con Repatha. Solo 1 de 145 personas (0.7%) dejó de usarla por esos síntomas, en comparación con 5 de 73 (6.8%) con ezetimiba. El estudio fue pequeño y no incluyó una inyección sin medicina (placebo) en esa etapa."
+    },
+    {
+     "claim": "Si una estatina le causa dolor, usted nunca podrá tomar una estatina",
+     "verdict": "Not supported",
+     "why": "En estudios donde las personas no sabían qué pastilla tomaban, cerca del 36% no toleró la estatina, pero el 26% tampoco toleró la pastilla sin medicina (placebo). Muchas personas pueden volver a tomar una estatina."
+    },
+    {
+     "claim": "El seguro nunca cubre Repatha",
+     "verdict": "False",
+     "why": "El fabricante dice que cerca del 98% de las personas con seguro privado y el 83% de las personas con Medicare tienen cobertura. Esa cifra incluye planes que exigen una aprobación previa o que piden probar primero un medicamento más barato. Si un plan dice que no, usted puede pedir una excepción o apelar. Es posible que su médico tenga que enviar una carta."
+    }
+   ],
+   "unknown": "En los estudios clínicos grandes de Repatha, la mayoría de las personas también tomaba una estatina. Por eso hay menos pruebas de que prevenga ataques al corazón en personas que no toman ninguna estatina. Los fabricantes de medicamentos pagaron varios de estos estudios.",
+   "sources": [
+    {
+     "name": "Repatha label, DailyMed",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e",
+     "kind": "official"
+    },
+    {
+     "name": "Repatha in people with statin muscle trouble, University of Oxford record",
+     "url": "https://www.ctsu.ox.ac.uk/publications/613098",
+     "kind": "study"
+    },
+    {
+     "name": "American College of Cardiology on the same study",
+     "url": "https://www.acc.org/latest-in-cardiology/clinical-trials/2016/03/29/22/36/gauss-3?w_nav=CI",
+     "kind": "group"
+    },
+    {
+     "name": "Repatha and thinking skills, 5-year follow-up",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39718423/",
+     "kind": "study"
+    },
+    {
+     "name": "Ezetimibe trial, American College of Cardiology",
+     "url": "https://www.acc.org/latest-in-cardiology/clinical-trials/2014/11/18/16/25/improve-it",
+     "kind": "group"
+    },
+    {
+     "name": "Bempedoic acid review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10900064",
+     "kind": "study"
+    },
+    {
+     "name": "Leqvio early results, TCTMD",
+     "url": "https://www.tctmd.com/news/inclisiran-reduces-mace-patients-ascvd-orion-4-top-line-results",
+     "kind": "news"
+    },
+    {
+     "name": "Merck on Lipfendra (the maker’s own account)",
+     "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-is-the-first-and-only-once-daily-oral-pcsk9-inhibitor-approved-by-the-u-s-fda-to-reduce-ldl-c-in-adults-with-hypercholesterolemia/",
+     "kind": "company"
+    },
+    {
+     "name": "Trying a statin again, review",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10735036/",
+     "kind": "study"
+    },
+    {
+     "name": "Medicare drug cost limit for 2026",
+     "url": "https://www.cms.gov/newsroom/fact-sheets/final-cy-2026-part-d-redesign-program-instructions",
+     "kind": "official"
+    },
+    {
+     "name": "Amgen on its cash price (the maker’s own account)",
+     "url": "https://www.amgen.com/newsroom/press-releases/2025/10/c-o-r-r-e-c-t-i-o-n----amgen",
+     "kind": "company"
+    },
+    {
+     "name": "Repatha.com on coverage (the maker’s own account)",
+     "url": "https://www.repatha.com/repatha-cost",
+     "kind": "company"
+    },
+    {
+     "name": "Praluent label, FDA",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125559s047lbl.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Nexletol label, FDA",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211616s024lbl.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "WebMD on Lipfendra",
+     "url": "https://www.webmd.com/drugs/updates/lipfendra-enlicitide-daily-pcsk9-inhibitor-pill-to-lower-bad-cholesterol",
+     "kind": "news"
+    },
+    {
+     "name": "Medicare and You 2027",
+     "url": "https://www.medicare.gov/publications/10050-medicare-and-you.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Medicare drug plan rules",
+     "url": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/plan-rules",
+     "kind": "official"
+    },
+    {
+     "name": "Medicare appeals booklet",
+     "url": "https://www.medicare.gov/publications/11525-medicare-appeals.pdf",
+     "kind": "official"
+    }
+   ],
+   "h": "a70d09e6"
   },
   {
    "id": "health-seed-oils",
