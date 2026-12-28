@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-28T03:20:04-06:00",
- "h0": "31889a4e",
+ "checked": "2026-12-28T05:19:22-06:00",
+ "h0": "fc053ce2",
  "items": [
+  {
+   "when": "Hoy, 4:14 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "A la ex primera ministra de Bangladesh Sheikh Hasina, que fue derrocada, le negaron la entrada a Bangladesh el lunes cuando intentó regresar desde India por un cruce fronterizo terrestre, informan Israel Hayom y Muslim Network TV. Fuentes de seguridad dijeron a la agencia de noticias Anadolu que ella no tenía documentos de viaje válidos, según Muslim Network TV; ella acusó a las autoridades de Bangladesh de bloquearle el paso. Huyó a India en agosto de 2024 tras un levantamiento encabezado por estudiantes, y un tribunal de Bangladesh la condenó a muerte en ausencia el año pasado por crímenes de lesa humanidad; ella rechaza los cargos.",
+   "source": "Israel Hayom; Muslim Network TV, citing Anadolu",
+   "url": "https://www.israelhayom.com/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh",
+   "h": "82c2a711"
+  },
   {
    "when": "Domingo, 10:50 p.m.",
    "place": "local",
@@ -12,13 +21,13 @@
    "h": "6a9dd059"
   },
   {
-   "when": "Domingo, 9:30 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Cientos de simpatizantes de Sheikh Hasina, la ex primera ministra de Bangladesh que fue derrocada, se reunieron el lunes en Calcuta, India, mientras ella planeaba cruzar de regreso a Bangladesh, informó AFP el lunes por la mañana, hora de la India. Un exministro de Relaciones Exteriores de su gobierno dijo a AFP que ella llegaría a la frontera a más tardar al mediodía; el informe, publicado antes de esa hora, no dice si llegó, y dice que el comercio en el cruce fue suspendido por dos días. Un tribunal de Bangladesh la condenó a muerte en ausencia el año pasado por crímenes de lesa humanidad; ella rechaza los cargos.",
-   "source": "AFP, via Yahoo News UK",
-   "url": "https://uk.news.yahoo.com/hundreds-gather-indian-city-ahead-033052523.html",
-   "h": "a7cf4432"
+   "when": "Domingo, 8:39 p.m.",
+   "place": "us",
+   "status": "Forecast",
+   "text": "Se pronostica que una tormenta del noreste (“nor’easter”) traerá lluvia fuerte, vientos fuertes e inundaciones costeras desde Carolina del Norte hasta Maine, y que seguirá hasta el martes inclusive, informa AP, que cita al Servicio Nacional de Meteorología. Unos 60 millones de personas en al menos 14 estados y Washington, D.C., están en su trayectoria prevista, y AP dice que podría trastornar los viajes del lunes. Se pronostica una acumulación máxima de 12 a 16 pulgadas de nieve en partes de las montañas Catskills y Adirondacks.",
+   "source": "AP, via WTOK",
+   "url": "https://www.wtok.com/2026/12/28/powerful-noreaster-poised-strike-14-state-region-start-years-final-week/",
+   "h": "4af11c3f"
   },
   {
    "when": "Domingo, 5:30 p.m.",
@@ -73,15 +82,6 @@
    "source": "Al Jazeera and AP",
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
    "h": "50d21926"
-  },
-  {
-   "when": "Domingo, 4:08 a.m.",
-   "place": "us",
-   "status": "Forecast",
-   "text": "Se espera que una fuerte tormenta costera lleve lluvia intensa, vientos fuertes e inundaciones a partes del noreste del país desde el domingo por la noche hasta el martes, informa The Watchers, que cita al Servicio Nacional de Meteorología. Un aviso de vientos fuertes cubre Boston y Cape Cod el lunes, con posibles ráfagas de hasta 65 mph. Se pronostican hasta 16 pulgadas de nieve en partes de los Adirondacks, y es posible que caiga más en algunos lugares.",
-   "source": "The Watchers",
-   "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/",
-   "h": "a43bae3e"
   },
   {
    "when": "Domingo por la mañana",

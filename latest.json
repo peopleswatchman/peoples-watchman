@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-28T03:20:04-06:00",
+ "checked": "2026-12-28T05:19:22-06:00",
  "items": [
+  {
+   "when": "Today, 4:14 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Bangladesh’s ousted prime minister, Sheikh Hasina, was refused entry to Bangladesh on Monday when she tried to return from India at a land border crossing, Israel Hayom and Muslim Network TV report. Security sources told the Anadolu news agency she did not have valid travel documents, according to Muslim Network TV; she accused Bangladeshi authorities of blocking her way. She fled to India in August 2024 after a student-led uprising, and a Bangladeshi tribunal sentenced her to death in her absence last year for crimes against humanity; she rejects the charges.",
+   "source": "Israel Hayom; Muslim Network TV, citing Anadolu",
+   "url": "https://www.israelhayom.com/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh"
+  },
   {
    "when": "Sunday, 10:50 p.m.",
    "place": "local",
@@ -10,12 +18,12 @@
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/"
   },
   {
-   "when": "Sunday, 9:30 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Hundreds of supporters of Bangladesh’s ousted prime minister, Sheikh Hasina, gathered in Kolkata, India, on Monday as she planned to cross back into Bangladesh, AFP reported Monday morning India time. A former foreign minister in her government told AFP she would reach the border by midday; the report, published before then, does not say whether she did, and says trade at the crossing was suspended for two days. A Bangladeshi tribunal sentenced her to death in her absence last year for crimes against humanity; she rejects the charges.",
-   "source": "AFP, via Yahoo News UK",
-   "url": "https://uk.news.yahoo.com/hundreds-gather-indian-city-ahead-033052523.html"
+   "when": "Sunday, 8:39 p.m.",
+   "place": "us",
+   "status": "Forecast",
+   "text": "A nor’easter is forecast to bring heavy rain, strong winds and coastal flooding from North Carolina to Maine through Tuesday, AP reports, citing the National Weather Service. About 60 million people in at least 14 states and Washington, D.C., are in its projected path, and AP says it could disrupt Monday travel. As much as 12 to 16 inches of snow is forecast in parts of the Catskills and Adirondacks.",
+   "source": "AP, via WTOK",
+   "url": "https://www.wtok.com/2026/12/28/powerful-noreaster-poised-strike-14-state-region-start-years-final-week/"
   },
   {
    "when": "Sunday, 5:30 p.m.",
@@ -64,14 +72,6 @@
    "text": "Ukrainian officials say Russian attacks killed at least 12 people across the country, including four in the Donetsk region and four in the Kharkiv region, days after a 48-hour Christmas ceasefire ended. We have not independently confirmed the death toll.",
    "source": "Al Jazeera and AP",
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-  },
-  {
-   "when": "Sunday, 4:08 a.m.",
-   "place": "us",
-   "status": "Forecast",
-   "text": "A strong coastal storm is expected to bring heavy rain, high winds and flooding to parts of the Northeast from Sunday night through Tuesday, The Watchers reports, citing the National Weather Service. A high wind warning covers Boston and Cape Cod on Monday, with gusts up to 65 mph possible. Up to 16 inches of snow is forecast in parts of the Adirondacks, with higher totals possible in some spots.",
-   "source": "The Watchers",
-   "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
   },
   {
    "when": "Sunday morning",
