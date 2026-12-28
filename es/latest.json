@@ -1,16 +1,7 @@
 {
- "checked": "2026-12-28T01:19:22-06:00",
- "h0": "949793de",
+ "checked": "2026-12-28T03:20:04-06:00",
+ "h0": "31889a4e",
  "items": [
-  {
-   "when": "Domingo por la noche",
-   "place": "world",
-   "status": "Developing",
-   "text": "Sheikh Hasina, la ex primera ministra de Bangladesh que fue sacada del poder, planea intentar entrar al país desde India el lunes por el cruce fronterizo de Benapole, dice su partido. El fiscal principal dice que cualquier persona involucrada en crímenes contra la humanidad que sea vista en la frontera será arrestada de inmediato y enviada a Daca. Un tribunal la sentenció a muerte en ausencia en 2025 por crímenes contra la humanidad; ella rechaza los cargos, informa AFP.",
-   "source": "AFP, via IOL",
-   "url": "https://iol.co.za/news/world/2026-12-28-sheikh-hasina-faces-immediate-arrest-on-return-to-bangladesh-from-exile/",
-   "h": "f67ab9c8"
-  },
   {
    "when": "Domingo, 10:50 p.m.",
    "place": "local",
@@ -19,6 +10,15 @@
    "source": "Dallas Sports Journal",
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
    "h": "6a9dd059"
+  },
+  {
+   "when": "Domingo, 9:30 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Cientos de simpatizantes de Sheikh Hasina, la ex primera ministra de Bangladesh que fue derrocada, se reunieron el lunes en Calcuta, India, mientras ella planeaba cruzar de regreso a Bangladesh, informó AFP el lunes por la mañana, hora de la India. Un exministro de Relaciones Exteriores de su gobierno dijo a AFP que ella llegaría a la frontera a más tardar al mediodía; el informe, publicado antes de esa hora, no dice si llegó, y dice que el comercio en el cruce fue suspendido por dos días. Un tribunal de Bangladesh la condenó a muerte en ausencia el año pasado por crímenes de lesa humanidad; ella rechaza los cargos.",
+   "source": "AFP, via Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/hundreds-gather-indian-city-ahead-033052523.html",
+   "h": "a7cf4432"
   },
   {
    "when": "Domingo, 5:30 p.m.",
@@ -39,13 +39,13 @@
    "h": "f6892559"
   },
   {
-   "when": "Domingo, 2:05 p.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "El presidente Trump continúa un largo viaje de fin de año en Florida mientras crecen las preguntas sobre una posible acción militar de Estados Unidos en Cuba, informa AP. Ha repetido una frase que usa desde hace meses: “Ya veremos qué pasa”. El presidente de Cuba, Miguel Díaz-Canel, dijo el sábado que no habrá “rendición”.",
-   "source": "AP, via ClickOnDetroit",
-   "url": "https://www.clickondetroit.com/news/politics/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/",
-   "h": "854ff163"
+   "when": "Domingo, 12:12 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El Servicio Meteorológico Nacional en Fort Worth espera tiempo seco hasta el final de 2026, sin alertas de vigilancia ni advertencias vigentes según su pronóstico del domingo al mediodía. Se pronostican temperaturas máximas para el lunes entre los 50 grados altos y los 60 bajos (Fahrenheit), con mínimas por la mañana cerca o por debajo del punto de congelación fuera de las zonas urbanas. Es posible que haya lluvias y tormentas eléctricas el próximo fin de semana; los meteorólogos dicen que algunas podrían ser severas si se dan ciertas condiciones, pero su confianza es baja por ahora.",
+   "source": "National Weather Service Fort Worth",
+   "url": "https://forecast.weather.gov/product.php?site=FWD&amp=&issuedby=FWD&amp=&product=AFD&amp=&format=txt&amp=&version=1&amp=&glossary=0",
+   "h": "39d18609"
   },
   {
    "when": "Domingo, 12:00 p.m.",
@@ -73,15 +73,6 @@
    "source": "Al Jazeera and AP",
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
    "h": "50d21926"
-  },
-  {
-   "when": "Domingo, 7:55 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El centro del área de Dallas-Fort Worth tiene una sequía de moderada a severa, informa FOX 4, y la lluvia en el aeropuerto DFW está más de 8 pulgadas por debajo de lo normal para el año. Su pronóstico prevé heladas en la mañana del lunes y del martes, y no se espera lluvia de aquí al día de Año Nuevo, inclusive.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027",
-   "h": "fc359ddd"
   },
   {
    "when": "Domingo, 4:08 a.m.",

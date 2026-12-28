@@ -1,14 +1,6 @@
 {
- "checked": "2026-12-28T01:19:22-06:00",
+ "checked": "2026-12-28T03:20:04-06:00",
  "items": [
-  {
-   "when": "Sunday night",
-   "place": "world",
-   "status": "Developing",
-   "text": "Bangladesh’s ousted prime minister, Sheikh Hasina, plans to try to enter the country from India on Monday at the Benapole border crossing, her party says. The chief prosecutor says anyone involved in crimes against humanity who is seen at the border will be arrested immediately and sent to Dhaka. A court sentenced her to death in her absence in 2025 for crimes against humanity; she rejects the charges, AFP reports.",
-   "source": "AFP, via IOL",
-   "url": "https://iol.co.za/news/world/2026-12-28-sheikh-hasina-faces-immediate-arrest-on-return-to-bangladesh-from-exile/"
-  },
   {
    "when": "Sunday, 10:50 p.m.",
    "place": "local",
@@ -16,6 +8,14 @@
    "text": "The Jacksonville Jaguars beat the Dallas Cowboys 30-24 on Sunday night at AT&T Stadium in Arlington. Dallas had a last chance to answer after a late Jacksonville field goal, but its final drive ended on a failed fourth-down pass.",
    "source": "Dallas Sports Journal",
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/"
+  },
+  {
+   "when": "Sunday, 9:30 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Hundreds of supporters of Bangladesh’s ousted prime minister, Sheikh Hasina, gathered in Kolkata, India, on Monday as she planned to cross back into Bangladesh, AFP reported Monday morning India time. A former foreign minister in her government told AFP she would reach the border by midday; the report, published before then, does not say whether she did, and says trade at the crossing was suspended for two days. A Bangladeshi tribunal sentenced her to death in her absence last year for crimes against humanity; she rejects the charges.",
+   "source": "AFP, via Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/hundreds-gather-indian-city-ahead-033052523.html"
   },
   {
    "when": "Sunday, 5:30 p.m.",
@@ -34,12 +34,12 @@
    "url": "https://www.witn.com/2026/12/27/trump-targets-somali-remittances-new-national-security-move/"
   },
   {
-   "when": "Sunday, 2:05 p.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "President Trump is continuing a long holiday trip in Florida as questions grow about possible U.S. military action in Cuba, AP reports. He has repeated a line he has used for months: “We’ll see what happens.” Cuba’s president, Miguel Díaz-Canel, said Saturday there will be “no surrender.”",
-   "source": "AP, via ClickOnDetroit",
-   "url": "https://www.clickondetroit.com/news/politics/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/"
+   "when": "Sunday, 12:12 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service in Fort Worth expects dry weather through the end of 2026, with no watches or warnings in effect as of its Sunday midday forecast. Highs are forecast in the upper 50s to low 60s on Monday, with morning lows near or below freezing outside urban areas. Showers and thunderstorms are possible next weekend; forecasters say some could be severe under the right conditions, but their confidence is low for now.",
+   "source": "National Weather Service Fort Worth",
+   "url": "https://forecast.weather.gov/product.php?site=FWD&amp=&issuedby=FWD&amp=&product=AFD&amp=&format=txt&amp=&version=1&amp=&glossary=0"
   },
   {
    "when": "Sunday, 12:00 p.m.",
@@ -64,14 +64,6 @@
    "text": "Ukrainian officials say Russian attacks killed at least 12 people across the country, including four in the Donetsk region and four in the Kharkiv region, days after a 48-hour Christmas ceasefire ended. We have not independently confirmed the death toll.",
    "source": "Al Jazeera and AP",
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-  },
-  {
-   "when": "Sunday, 7:55 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The core of the Dallas-Fort Worth area is in moderate to severe drought, FOX 4 reports, and rainfall at DFW Airport is more than 8 inches below normal for the year. Its forecast calls for morning freezes Monday and Tuesday, with no rain expected through New Year’s Day.",
-   "source": "FOX 4",
-   "url": "https://www.fox4news.com/weather/dallas-weather-worsening-drought-grips-dfw-ahead-brief-freezes-warm-start-2027"
   },
   {
    "when": "Sunday, 4:08 a.m.",
