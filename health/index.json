@@ -13,10 +13,11 @@
    ],
    "risks": [
     "Some people gain 2 to 4 pounds in the first month, mostly from water.",
+    "Some people get diarrhea. In a 28-day study of 59 male soccer players, 56% of those who took 10 grams at once each day had it. That compares with 29% of those who split it into two 5-gram servings, and 35% of those who took a placebo with no creatine.",
     "Across 685 trials, side effects were about as common with creatine (4.6%) as with a dummy pill (4.2%).",
     "A 2025 review found no significant change in how well the kidneys filter. Creatine can raise creatinine, a number on a blood test, without kidney damage. Tell your doctor you take it before a kidney test."
    ],
-   "care": "These studies do not prove it is safe for people who already have kidney disease. If that is you, or you are pregnant, or it is for a child, ask a doctor first.",
+   "care": "These studies do not prove it is safe for people who already have kidney disease. If that is you, or you are pregnant, or it is for a child, ask a doctor first. If you get diarrhea that lasts more than two days (one day for a child), stop taking it and call a doctor. If you see blood or black stools, stop and call a doctor right away.",
    "claims": [
     {
      "claim": "Creatine wrecks healthy kidneys",
@@ -32,6 +33,11 @@
      "claim": "Creatine makes you smarter",
      "verdict": "Not proven yet",
      "why": "The European Union’s food safety experts reviewed 23 human studies and said a brain benefit has not been established. Short-term high doses showed a possible effect on memory, but regular use did not."
+    },
+    {
+     "claim": "Stirring creatine into warm water prevents diarrhea",
+     "verdict": "Not proven yet",
+     "why": "Some people say this works for them. Creatine does dissolve better in warm water. But we found no study that tested whether this prevents diarrhea. It is a simple thing to try: stir it into a full glass of warm water for a couple of minutes until you see no powder, then drink it. Splitting a large dose has better evidence, but that comes from one study of male athletes."
     }
    ],
    "unknown": "We do not have good long-term answers for people with kidney disease, and there is less research on women.",
@@ -70,6 +76,21 @@
      "name": "American Kidney Fund on creatine",
      "url": "https://www.kidneyfund.org/article/creatine-scoop-essential-cautions-kidney-community",
      "kind": "group"
+    },
+    {
+     "name": "Creatine and stomach problems in athletes, 2008",
+     "url": "https://www.bisp-surf.de/Record/PU200903001190",
+     "kind": "study"
+    },
+    {
+     "name": "Creatine review, how well it dissolves, 2011",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3080578",
+     "kind": "study"
+    },
+    {
+     "name": "National Institutes of Health, when to see a doctor for diarrhea",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+     "kind": "official"
     }
    ]
   },

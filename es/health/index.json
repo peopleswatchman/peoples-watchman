@@ -14,10 +14,11 @@
    ],
    "risks": [
     "Algunas personas suben de 2 a 4 libras en el primer mes, en su mayor parte por agua.",
+    "A algunas personas les da diarrea. En un estudio de 28 días con 59 futbolistas hombres, le dio al 56% de los que tomaban 10 gramos de una sola vez cada día. En comparación, le dio al 29% de los que los dividían en dos porciones de 5 gramos y al 35% de los que tomaban un placebo sin creatina.",
     "En 685 ensayos, los efectos secundarios fueron más o menos igual de comunes con la creatina (4.6%) que con una pastilla sin medicina (placebo) (4.2%).",
     "Una revisión de 2025 no encontró ningún cambio significativo en la capacidad de los riñones para filtrar. La creatina puede subir la creatinina, un número que sale en un análisis de sangre, sin que haya daño en los riñones. Dígale a su médico que la toma antes de hacerse un análisis de los riñones."
    ],
-   "care": "Estos estudios no prueban que sea segura para personas que ya tienen enfermedad de los riñones. Si ese es su caso, si está embarazada o si es para un niño, pregunte primero a un médico.",
+   "care": "Estos estudios no prueban que sea segura para personas que ya tienen enfermedad de los riñones. Si ese es su caso, si está embarazada o si es para un niño, pregunte primero a un médico. Si le da diarrea y dura más de dos días (un día en el caso de un niño), deje de tomarla y llame a un médico. Si ve sangre o heces negras, deje de tomarla y llame a un médico de inmediato.",
    "claims": [
     {
      "claim": "La creatina arruina los riñones sanos",
@@ -33,6 +34,11 @@
      "claim": "La creatina lo hace más inteligente",
      "verdict": "Not proven yet",
      "why": "Los expertos en seguridad de los alimentos de la Unión Europea revisaron 23 estudios en personas y dijeron que no se ha establecido un beneficio para el cerebro. Las dosis altas por poco tiempo mostraron un posible efecto en la memoria, pero el uso regular no."
+    },
+    {
+     "claim": "Mezclar la creatina en agua tibia evita la diarrea",
+     "verdict": "Not proven yet",
+     "why": "Algunas personas dicen que les funciona. Es cierto que la creatina se disuelve mejor en agua tibia. Pero no encontramos ningún estudio que probara si esto evita la diarrea. Es algo sencillo de probar: revuélvala en un vaso lleno de agua tibia un par de minutos hasta que no vea polvo y luego tómela. Dividir una dosis grande tiene mejor evidencia, pero viene de un solo estudio con atletas hombres."
     }
    ],
    "unknown": "No tenemos buenas respuestas a largo plazo para las personas con enfermedad de los riñones, y hay menos investigación en mujeres.",
@@ -71,9 +77,24 @@
      "name": "American Kidney Fund on creatine",
      "url": "https://www.kidneyfund.org/article/creatine-scoop-essential-cautions-kidney-community",
      "kind": "group"
+    },
+    {
+     "name": "Creatine and stomach problems in athletes, 2008",
+     "url": "https://www.bisp-surf.de/Record/PU200903001190",
+     "kind": "study"
+    },
+    {
+     "name": "Creatine review, how well it dissolves, 2011",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3080578",
+     "kind": "study"
+    },
+    {
+     "name": "National Institutes of Health, when to see a doctor for diarrhea",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+     "kind": "official"
     }
    ],
-   "h": "ccf6a0e"
+   "h": "720634c5"
   },
   {
    "id": "health-protein",
