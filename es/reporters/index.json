@@ -1,6 +1,6 @@
 {
- "updated": "December 24, 2026",
- "h0": "20164458",
+ "updated": "December 28, 2026",
+ "h0": "7128005c",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -314,37 +314,49 @@
    "side": "Centro",
    "who": "Fundó Tangle, un boletín que toma una noticia grande al día y muestra los mejores puntos de la izquierda y de la derecha. Después da su propia opinión.",
    "channel": "https://www.readtangle.com/",
-   "title": "A year-end economic snapshot",
+   "title": "The U.S. strikes Cuba.",
    "kind": "Article",
-   "date": "December 2026",
-   "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
-   "says": "Analiza los precios, los empleos y las tasas de interés. Dice que las señales son mixtas y duda que una sola decisión en Washington baje los precios pronto.",
+   "date": "Dec. 28, 2026",
+   "u": "https://www.readtangle.com/us-strikes-cuba-december-2026/",
+   "says": "Habla del ataque de Estados Unidos contra Cuba que el presidente Trump anunció el lunes. Muestra opiniones de la derecha, de la izquierda y de escritores cubanos. Su propia opinión es que Trump no ha dado una razón suficiente para el ataque, y que el riesgo de un conflicto largo es muy grande.",
    "items": [
     {
-     "claim": "La Reserva Federal subió las tasas de interés a entre 4% y 4.25% el 9 de diciembre.",
+     "claim": "Trump ya ha lanzado ataques contra 11 países, más que cualquier otro presidente moderno.",
      "verdict": "True",
-     "why": "Varias noticias sobre el anuncio de la Reserva Federal dan las mismas cifras. El voto fue 12 a 0."
+     "why": "Esto cuenta sus dos mandatos. PolitiFact contó 10 países en marzo, y con Cuba son 11. Le sigue el presidente Obama, con siete. PolitiFact comparó solo a los presidentes desde los ataques del 11 de septiembre. Un experto con quien habló dijo que las tropas en tierra son una mejor medida, y que los presidentes Bush y Obama enviaron muchas más."
     },
     {
-     "claim": "El país perdió 6,000 empleos en noviembre.",
-     "verdict": "True",
-     "why": "Las noticias sobre el informe de empleo del gobierno dan la misma cifra, con el desempleo en 4%."
+     "claim": "Trump impuso un embargo petrolero a Cuba en enero de 2026, y desde entonces Cuba ha tenido apagones nacionales con regularidad.",
+     "verdict": "Needs context",
+     "why": "Trump firmó una orden el 29 de enero que amenazaba con aranceles adicionales a los países que suministran petróleo a Cuba. Estados Unidos también había impedido ya que el petróleo de Venezuela llegara a Cuba. La falta de combustible ya causaba apagones diarios cuando la orden tenía solo unos días."
     },
     {
-     "claim": "Ninguna decisión por sí sola bajará los precios pronto.",
-     "verdict": "His opinion",
-     "why": "Es su opinión sobre hacia dónde van las cosas, no algo que ya se pueda comprobar."
+     "claim": "Sin una amenaza inminente, el presidente no tiene autorización del Congreso para iniciar una guerra.",
+     "verdict": "Not settled",
+     "why": "La Constitución le da al Congreso el poder de declarar la guerra. Pero presidentes de ambos partidos han ordenado ataques limitados sin una votación. Trump dijo: “Fue una amenaza directa a nuestra patria”. El senador Chris Coons, demócrata, dice que Trump también dijo que no había información de inteligencia de que Cuba estuviera a punto de atacar. Los demócratas del Senado dicen que presentarán una resolución de poderes de guerra, una medida para hacer que Trump ponga fin a la acción militar contra Cuba."
     }
    ],
-   "other": "Escritores de izquierda culpan a la guerra con Irán, los aranceles y el costo de la energía por los precios altos. Algunos en la derecha dicen que las alzas de tasas de la Reserva Federal frenan la economía.",
+   "other": "Trump dice que el ataque destruyó un sitio militar y un astillero en el puerto de La Habana. Funcionarios de Estados Unidos dicen que Cuba desarrollaba allí drones de ataque. El presidente de Cuba, Miguel Díaz-Canel, niega tener armas destinadas a atacar a Estados Unidos y calificó el ataque de “completamente injustificado”. Esta noticia es nueva y los detalles pueden cambiar.",
    "sources": [
     {
-     "name": "Forbes: rates and jobs",
-     "url": "https://forbes.com/sites/danirvine/2026/12/21/fewer-tickets-bigger-box-office-what-avengers-doomsday-tells-the-fed"
+     "name": "Tangle’s article",
+     "url": "https://www.readtangle.com/us-strikes-cuba-december-2026/"
     },
     {
-     "name": "Tangle’s article",
-     "url": "https://www.readtangle.com/year-end-economic-snapshot-2026/"
+     "name": "PolitiFact: countries struck",
+     "url": "https://politifact.com/factchecks/2026/mar/20/elizabeth-warren/trump-military-strikes-iran-venezuela/"
+    },
+    {
+     "name": "Al Jazeera: what we know",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+    },
+    {
+     "name": "Congressional Research Service: U.S. policy toward Cuba",
+     "url": "https://www.everycrsreport.com/reports/IN12650.html"
     }
    ],
    "more": [
@@ -372,9 +384,54 @@
      "t": "The best and worst takes of 2026.",
      "d": "Dec. 18",
      "u": "https://www.readtangle.com/best-and-worst-takes-of-2026/"
+    },
+    {
+     "t": "A year-end economic snapshot",
+     "d": "December 2026",
+     "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
+     "c": "chk-yearend"
     }
    ],
-   "h": "5e5ede0d"
+   "checks": [
+    {
+     "id": "chk-yearend",
+     "title": "A year-end economic snapshot",
+     "kind": "Article",
+     "date": "December 2026",
+     "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
+     "short": "Las cifras de tasas de interés y de empleos en este artículo son correctas. Su idea de que ninguna decisión por sí sola bajará los precios pronto es una opinión, no algo que se pueda comprobar todavía.",
+     "says": "Analiza los precios, los empleos y las tasas de interés. Dice que las señales son mixtas y duda que una sola decisión en Washington baje los precios pronto.",
+     "items": [
+      {
+       "claim": "La Reserva Federal subió las tasas de interés a entre 4% y 4.25% el 9 de diciembre.",
+       "verdict": "True",
+       "why": "Varias noticias sobre el anuncio de la Reserva Federal dan las mismas cifras. El voto fue 12 a 0."
+      },
+      {
+       "claim": "El país perdió 6,000 empleos en noviembre.",
+       "verdict": "True",
+       "why": "Las noticias sobre el informe de empleo del gobierno dan la misma cifra, con el desempleo en 4%."
+      },
+      {
+       "claim": "Ninguna decisión por sí sola bajará los precios pronto.",
+       "verdict": "His opinion",
+       "why": "Es su opinión sobre hacia dónde van las cosas, no algo que ya se pueda comprobar."
+      }
+     ],
+     "other": "Escritores de izquierda culpan a la guerra con Irán, los aranceles y el costo de la energía por los precios altos. Algunos en la derecha dicen que las alzas de tasas de la Reserva Federal frenan la economía.",
+     "sources": [
+      {
+       "name": "Forbes: rates and jobs",
+       "url": "https://forbes.com/sites/danirvine/2026/12/21/fewer-tickets-bigger-box-office-what-avengers-doomsday-tells-the-fed"
+      },
+      {
+       "name": "Tangle’s article",
+       "url": "https://www.readtangle.com/year-end-economic-snapshot-2026/"
+      }
+     ]
+    }
+   ],
+   "h": "44f079fe"
   },
   {
    "id": "rep-nate-friedman",

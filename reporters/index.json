@@ -1,5 +1,5 @@
 {
- "updated": "December 24, 2026",
+ "updated": "December 28, 2026",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -311,37 +311,49 @@
    "side": "Middle",
    "who": "He started Tangle, a newsletter that takes one big story a day and shows the best points from the left and the right. Then he gives his own view.",
    "channel": "https://www.readtangle.com/",
-   "title": "A year-end economic snapshot",
+   "title": "The U.S. strikes Cuba.",
    "kind": "Article",
-   "date": "December 2026",
-   "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
-   "says": "He looks at prices, jobs and interest rates. He says the signs are mixed and doubts any one decision in Washington will bring prices down soon.",
+   "date": "Dec. 28, 2026",
+   "u": "https://www.readtangle.com/us-strikes-cuba-december-2026/",
+   "says": "He covers the U.S. strike on Cuba that President Trump announced Monday. He shows views from the right, the left and Cuban writers. His own view is that Trump has not given a good enough reason for the strike, and that the risk of a long conflict is very large.",
    "items": [
     {
-     "claim": "The Federal Reserve raised interest rates to between 4% and 4.25% on Dec. 9.",
+     "claim": "Trump has now launched strikes on 11 countries, more than any modern president.",
      "verdict": "True",
-     "why": "Several news reports on the Fed’s announcement give the same numbers. The vote was 12 to 0."
+     "why": "This counts both of his terms. PolitiFact counted 10 countries in March, and Cuba makes 11. President Obama was next with seven. PolitiFact compared only presidents since the Sept. 11 attacks. One expert it spoke with said troops on the ground are a better measure, and Presidents Bush and Obama sent far more."
     },
     {
-     "claim": "The country lost 6,000 jobs in November.",
-     "verdict": "True",
-     "why": "News reports on the government’s jobs report give the same number, with unemployment at 4%."
+     "claim": "Trump put an oil embargo on Cuba in January 2026, and Cuba has had regular nationwide blackouts since.",
+     "verdict": "Needs context",
+     "why": "Trump signed an order on Jan. 29 that threatened extra tariffs on countries that supply oil to Cuba. The U.S. had also stopped Venezuela’s oil from going to Cuba. Fuel shortages were already causing daily blackouts when the order was only days old."
     },
     {
-     "claim": "No single decision will bring prices down soon.",
-     "verdict": "His opinion",
-     "why": "This is his view of where things are headed, not something that can be checked yet."
+     "claim": "Without an imminent threat, the president has no authority from Congress to launch a war.",
+     "verdict": "Not settled",
+     "why": "The Constitution gives Congress the power to declare war. But presidents of both parties have ordered limited strikes without a vote. Trump said, “It was a direct threat to our homeland.” Sen. Chris Coons, a Democrat, says Trump also said there was no intelligence that Cuba was about to attack. Senate Democrats say they will file a War Powers Resolution, a measure to make Trump end military action against Cuba."
     }
    ],
-   "other": "Writers on the left blame the Iran war, tariffs and energy costs for high prices. Some on the right say the Fed’s rate increases are holding the economy back.",
+   "other": "Trump says the strike destroyed a military site and shipyard in Havana’s port. U.S. officials say Cuba was developing attack drones there. Cuba’s president, Miguel Díaz-Canel, denies having weapons meant to attack the U.S. and called the strike “completely unjustified.” This story is new, and details may change.",
    "sources": [
     {
-     "name": "Forbes: rates and jobs",
-     "url": "https://forbes.com/sites/danirvine/2026/12/21/fewer-tickets-bigger-box-office-what-avengers-doomsday-tells-the-fed"
+     "name": "Tangle’s article",
+     "url": "https://www.readtangle.com/us-strikes-cuba-december-2026/"
     },
     {
-     "name": "Tangle’s article",
-     "url": "https://www.readtangle.com/year-end-economic-snapshot-2026/"
+     "name": "PolitiFact: countries struck",
+     "url": "https://politifact.com/factchecks/2026/mar/20/elizabeth-warren/trump-military-strikes-iran-venezuela/"
+    },
+    {
+     "name": "Al Jazeera: what we know",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+    },
+    {
+     "name": "Congressional Research Service: U.S. policy toward Cuba",
+     "url": "https://www.everycrsreport.com/reports/IN12650.html"
     }
    ],
    "more": [
@@ -369,6 +381,51 @@
      "t": "The best and worst takes of 2026.",
      "d": "Dec. 18",
      "u": "https://www.readtangle.com/best-and-worst-takes-of-2026/"
+    },
+    {
+     "t": "A year-end economic snapshot",
+     "d": "December 2026",
+     "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
+     "c": "chk-yearend"
+    }
+   ],
+   "checks": [
+    {
+     "id": "chk-yearend",
+     "title": "A year-end economic snapshot",
+     "kind": "Article",
+     "date": "December 2026",
+     "u": "https://www.readtangle.com/year-end-economic-snapshot-2026/",
+     "short": "The interest rate and job numbers in this article are right. His view that no single decision will bring prices down soon is an opinion, not something that can be checked yet.",
+     "says": "He looks at prices, jobs and interest rates. He says the signs are mixed and doubts any one decision in Washington will bring prices down soon.",
+     "items": [
+      {
+       "claim": "The Federal Reserve raised interest rates to between 4% and 4.25% on Dec. 9.",
+       "verdict": "True",
+       "why": "Several news reports on the Fed’s announcement give the same numbers. The vote was 12 to 0."
+      },
+      {
+       "claim": "The country lost 6,000 jobs in November.",
+       "verdict": "True",
+       "why": "News reports on the government’s jobs report give the same number, with unemployment at 4%."
+      },
+      {
+       "claim": "No single decision will bring prices down soon.",
+       "verdict": "His opinion",
+       "why": "This is his view of where things are headed, not something that can be checked yet."
+      }
+     ],
+     "other": "Writers on the left blame the Iran war, tariffs and energy costs for high prices. Some on the right say the Fed’s rate increases are holding the economy back.",
+     "sources": [
+      {
+       "name": "Forbes: rates and jobs",
+       "url": "https://forbes.com/sites/danirvine/2026/12/21/fewer-tickets-bigger-box-office-what-avengers-doomsday-tells-the-fed"
+      },
+      {
+       "name": "Tangle’s article",
+       "url": "https://www.readtangle.com/year-end-economic-snapshot-2026/"
+      }
+     ]
     }
    ]
   },
