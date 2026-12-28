@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-28T05:19:22-06:00",
- "h0": "fc053ce2",
+ "checked": "2026-12-28T07:18:56-06:00",
+ "h0": "d5f87b66",
  "items": [
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "EE. UU. bombardeó sitios militares en La Habana, la capital de Cuba, anunció el presidente Trump temprano el lunes; dijo que allí se construían y probaban drones de ataque. El presidente de Cuba, Miguel Díaz-Canel, dijo que una persona resultó herida y que Cuba no tiene armas ofensivas destinadas a atacar territorio de EE. UU. Todavía no hemos encontrado pruebas independientes de qué se destruyó ni de cuántas personas resultaron heridas.",
+   "source": "Reuters, via Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html",
+   "h": "392e37df"
+  },
   {
    "when": "Hoy, 4:14 a.m.",
    "place": "world",
@@ -10,6 +19,15 @@
    "source": "Israel Hayom; Muslim Network TV, citing Anadolu",
    "url": "https://www.israelhayom.com/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh",
    "h": "82c2a711"
+  },
+  {
+   "when": "Durante la noche",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El ejército de Irán dijo que otros tres buques petroleros chocaron con minas marinas y se incendiaron durante la noche cerca del estrecho de Ormuz, una ruta clave para el petróleo del mundo. Dijo que los buques ignoraron advertencias y entraron en una zona restringida, pero no dio sus nombres ni dijo si hubo heridos. No hemos confirmado esto de forma independiente.",
+   "source": "Muslim Network TV",
+   "url": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/",
+   "h": "3be7f46d"
   },
   {
    "when": "Domingo, 10:50 p.m.",
@@ -30,22 +48,40 @@
    "h": "4af11c3f"
   },
   {
-   "when": "Domingo, 5:30 p.m.",
-   "place": "world",
+   "when": "Domingo",
+   "place": "us",
    "status": "Confirmed",
-   "text": "La policía israelí dijo que 31 agentes resultaron heridos y unas 100 personas fueron arrestadas cuando una protesta de miles de personas contra el nuevo gobierno en Tel Aviv se tornó violenta entre la noche del sábado y la madrugada del domingo, informa AP. Antes de la protesta, el primer ministro Gadi Eisenkot advirtió contra la “incitación peligrosa”.",
-   "source": "AP, via WHEC",
-   "url": "https://www.whec.com/ap-top-news/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement/",
-   "h": "96b7950b"
+   "text": "El presidente Trump dijo el domingo que no firmará un proyecto de ley que prohibiría vender los chips de IA más avanzados a China y a varios otros países, pero que lo dejará avanzar. Lo llamó “equivocado”. Si no lo firma ni lo veta a tiempo y el Congreso está en sesión, se convierte en ley; NBC News dice que la fecha límite del presidente es el 1 de enero.",
+   "source": "NBC News, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/reversal-trump-says-not-sign-220334863.html",
+   "h": "d2980b43"
+  },
+  {
+   "when": "Domingo",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "El exrepresentante federal Martin Frost, un demócrata que creció en Fort Worth y representó al norte de Texas en el Congreso por casi tres décadas, murió el domingo a los 84 años, según el representante federal Marc Veasey. Frost ayudó a escribir proyectos de ley que sentaron las bases del sistema nacional de alertas AMBER.",
+   "source": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/27/texas-former-congressman-martin-frost/",
+   "h": "e38b827d"
+  },
+  {
+   "when": "De nuestra edición del lunes",
+   "place": "world",
+   "status": "Developing",
+   "text": "El candidato Radomir Saicic, respaldado por los estudiantes, se declaró ganador de la elección presidencial de Serbia. Un observador independiente, CRTA, proyectó que obtuvo cerca del 84% de los votos. Participó cerca del 33% de los votantes. Los resultados oficiales finales aún no aparecían en las noticias que leímos.",
+   "source": "IntelliNews, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+   "h": "508e0325"
   },
   {
    "when": "Domingo, 4:38 p.m.",
    "place": "us",
    "status": "Developing",
-   "text": "El presidente Trump dijo el domingo en una publicación en redes sociales que emitirá una orden ejecutiva para prohibir los envíos de dinero de inmigrantes somalíes a su país de origen, informa AP. Dijo que el dinero a menudo termina en manos de criminales y terroristas. El director de CAIR-Minnesota, un grupo musulmán de derechos civiles, dijo que el plan impediría que los somalíes estadounidenses usen su propio dinero para ayudar a sus seres queridos.",
-   "source": "AP, via WITN",
+   "text": "El presidente Trump dijo el domingo en una publicación en redes sociales que emitirá una orden ejecutiva para prohibir los envíos de dinero de inmigrantes somalíes a su país de origen, informa AP. Afirmó que dinero robado de la asistencia pública y enviado allí a menudo termina en manos de criminales y terroristas; Axios informa que no dio pruebas. El director de CAIR-Minnesota, un grupo musulmán de derechos civiles, dijo que el plan impediría que los somalíes estadounidenses usen su propio dinero para ayudar a sus seres queridos.",
+   "source": "AP, via WITN; Axios",
    "url": "https://www.witn.com/2026/12/27/trump-targets-somali-remittances-new-national-security-move/",
-   "h": "f6892559"
+   "h": "8ae9bdb8"
   },
   {
    "when": "Domingo, 12:12 p.m.",
@@ -53,17 +89,8 @@
    "status": "Forecast",
    "text": "El Servicio Meteorológico Nacional en Fort Worth espera tiempo seco hasta el final de 2026, sin alertas de vigilancia ni advertencias vigentes según su pronóstico del domingo al mediodía. Se pronostican temperaturas máximas para el lunes entre los 50 grados altos y los 60 bajos (Fahrenheit), con mínimas por la mañana cerca o por debajo del punto de congelación fuera de las zonas urbanas. Es posible que haya lluvias y tormentas eléctricas el próximo fin de semana; los meteorólogos dicen que algunas podrían ser severas si se dan ciertas condiciones, pero su confianza es baja por ahora.",
    "source": "National Weather Service Fort Worth",
-   "url": "https://forecast.weather.gov/product.php?site=FWD&amp=&issuedby=FWD&amp=&product=AFD&amp=&format=txt&amp=&version=1&amp=&glossary=0",
-   "h": "39d18609"
-  },
-  {
-   "when": "Domingo, 12:00 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El nuevo Congreso tiene previsto reunirse por primera vez el domingo 3 de enero al mediodía, hora del Este, con mayorías demócratas de 56-44 en el Senado y 260-175 en la Cámara de Representantes, informa Gray DC. Los demócratas de la Cámara han nominado al representante Hakeem Jeffries para presidente de la Cámara; aún falta el voto del pleno de la Cámara.",
-   "source": "Gray DC, via Local News Live",
-   "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/",
-   "h": "1052aafb"
+   "url": "https://forecast.weather.gov/product.php?site=FWD&issuedby=FWD&product=AFD&format=txt&version=1&glossary=0",
+   "h": "13d12c38"
   },
   {
    "when": "Domingo, 10:35 a.m.",
@@ -78,19 +105,10 @@
    "when": "Domingo por la mañana",
    "place": "world",
    "status": "Claim only",
-   "text": "Funcionarios ucranianos dicen que ataques rusos mataron al menos a 12 personas en todo el país, entre ellas cuatro en la región de Donetsk y cuatro en la región de Járkiv, días después de que terminara un alto el fuego navideño de 48 horas. No hemos confirmado de forma independiente la cifra de muertos.",
+   "text": "Funcionarios ucranianos dicen que ataques rusos mataron al menos a 13 personas en todo el país, incluidas cuatro en la región de Donetsk y cuatro en la región de Járkiv, días después de que terminó un alto el fuego navideño de 48 horas. No hemos confirmado de forma independiente el número de muertos.",
    "source": "Al Jazeera and AP",
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
-   "h": "50d21926"
-  },
-  {
-   "when": "Domingo por la mañana",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Hezbollah dijo el domingo que su alto comandante militar conocido como Abu Issa murió en un ataque israelí al sur de Beirut. El ejército de Israel había dicho el sábado que el ataque iba dirigido contra él, y lo describió como el jefe del Estado Mayor del grupo.",
-   "source": "AFP, via Daily Sun",
-   "url": "https://www.daily-sun.com/world/916900",
-   "h": "fab4f690"
+   "h": "23e099c5"
   }
  ]
 }
