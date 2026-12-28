@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-27T21:19:53-06:00",
- "h0": "44a2fdb",
+ "checked": "2026-12-27T23:19:16-06:00",
+ "h0": "a3a88ce4",
  "items": [
+  {
+   "when": "Hoy, 10:50 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Los Jacksonville Jaguars les ganaron 30-24 a los Dallas Cowboys el domingo por la noche en el AT&T Stadium, en Arlington. Dallas tuvo una última oportunidad de responder después de un gol de campo de Jacksonville hacia el final del partido, pero su última serie ofensiva terminó con un pase fallido en cuarta oportunidad.",
+   "source": "Dallas Sports Journal",
+   "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
+   "h": "fff71d3a"
+  },
   {
    "when": "Hoy, 5:30 p.m.",
    "place": "world",
@@ -69,10 +78,10 @@
    "when": "Hoy, 4:08 a.m.",
    "place": "us",
    "status": "Forecast",
-   "text": "Se espera que una fuerte tormenta costera lleve lluvia intensa, vientos fuertes e inundaciones a partes del noreste del país desde esta noche hasta el martes, informa The Watchers, que cita al Servicio Nacional de Meteorología. Un aviso de vientos fuertes cubre Boston y Cape Cod el lunes, con posibles ráfagas de hasta 65 mph. Se pronostican hasta 16 pulgadas de nieve en partes de los Adirondacks, y es posible que caiga más en algunos lugares.",
+   "text": "Se espera que una fuerte tormenta costera lleve lluvia intensa, vientos fuertes e inundaciones a partes del noreste del país desde el domingo por la noche hasta el martes, informa The Watchers, que cita al Servicio Nacional de Meteorología. Un aviso de vientos fuertes cubre Boston y Cape Cod el lunes, con posibles ráfagas de hasta 65 mph. Se pronostican hasta 16 pulgadas de nieve en partes de los Adirondacks, y es posible que caiga más en algunos lugares.",
    "source": "The Watchers",
    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/",
-   "h": "c77844"
+   "h": "28fd0c3d"
   },
   {
    "when": "Esta mañana",
@@ -87,19 +96,10 @@
    "when": "Esta mañana",
    "place": "world",
    "status": "Claim only",
-   "text": "El partido de Sheikh Hasina, la ex primera ministra de Bangladesh que fue sacada del poder, dice que ella regresará desde India por tierra el lunes, aunque un tribunal de Bangladesh la condenó en ausencia y la sentenció a muerte en 2025. El fiscal principal del país dice que será arrestada de inmediato si cruza; ella niega los cargos.",
+   "text": "El partido de Sheikh Hasina, la ex primera ministra de Bangladesh que fue sacada del poder, dice que ella regresará desde India por tierra el lunes, aunque un tribunal de Bangladesh la condenó en ausencia y la sentenció a muerte en 2025. El fiscal principal del país dice que ella se expone a ser arrestada de inmediato si cruza; ella rechaza el veredicto.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
-   "h": "9ca268d4"
-  },
-  {
-   "when": "Sábado, 11:04 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Disparos y ataques israelíes mataron al menos a 10 personas en Gaza, informa Associated Press. El ejército de Israel dijo que atacó a un militante en Beit Lahiya y mató a otras dos personas que cruzaron la “línea amarilla” y se acercaron a sus tropas.",
-   "source": "AP, via WINK News",
-   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html",
-   "h": "996066a7"
+   "h": "bde294a"
   }
  ]
 }

@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-27T21:19:53-06:00",
+ "checked": "2026-12-27T23:19:16-06:00",
  "items": [
+  {
+   "when": "Today, 10:50 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "The Jacksonville Jaguars beat the Dallas Cowboys 30-24 on Sunday night at AT&T Stadium in Arlington. Dallas had a last chance to answer after a late Jacksonville field goal, but its final drive ended on a failed fourth-down pass.",
+   "source": "Dallas Sports Journal",
+   "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/"
+  },
   {
    "when": "Today, 5:30 p.m.",
    "place": "world",
@@ -61,7 +69,7 @@
    "when": "Today, 4:08 a.m.",
    "place": "us",
    "status": "Forecast",
-   "text": "A strong coastal storm is expected to bring heavy rain, high winds and flooding to parts of the Northeast from tonight through Tuesday, The Watchers reports, citing the National Weather Service. A high wind warning covers Boston and Cape Cod on Monday, with gusts up to 65 mph possible. Up to 16 inches of snow is forecast in parts of the Adirondacks, with higher totals possible in some spots.",
+   "text": "A strong coastal storm is expected to bring heavy rain, high winds and flooding to parts of the Northeast from Sunday night through Tuesday, The Watchers reports, citing the National Weather Service. A high wind warning covers Boston and Cape Cod on Monday, with gusts up to 65 mph possible. Up to 16 inches of snow is forecast in parts of the Adirondacks, with higher totals possible in some spots.",
    "source": "The Watchers",
    "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
   },
@@ -77,17 +85,9 @@
    "when": "This morning",
    "place": "world",
    "status": "Claim only",
-   "text": "The party of Bangladesh’s ousted prime minister, Sheikh Hasina, says she will cross back from India by land on Monday, though a court in Bangladesh convicted her while she was away and sentenced her to death in 2025. The country’s chief prosecutor says she faces arrest right away if she crosses; she denies the charges.",
+   "text": "The party of Bangladesh’s ousted prime minister, Sheikh Hasina, says she will cross back from India by land on Monday, though a court in Bangladesh convicted her while she was away and sentenced her to death in 2025. The country’s chief prosecutor says she faces arrest right away if she crosses; she rejects the verdict.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
-  },
-  {
-   "when": "Saturday, 11:04 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Israeli fire killed at least 10 people in Gaza, the Associated Press reports. Israel’s military said it struck a militant in Beit Lahiya and killed two others who crossed the “yellow line” and approached its troops.",
-   "source": "AP, via WINK News",
-   "url": "https://www.winknews.com/news/international/ap-news-in-brief-at-12-04-a-m-est/article_9e778802-fb5f-567f-ada6-97f1b2c27478.html"
   }
  ]
 }
