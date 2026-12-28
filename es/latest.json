@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-28T11:19:25-06:00",
- "h0": "32f6bec0",
+ "checked": "2026-12-28T13:17:31-06:00",
+ "h0": "7a81fd9f",
  "items": [
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Cuba está rompiendo sus lazos diplomáticos con Estados Unidos después del ataque estadounidense en La Habana, dijo el lunes el ministro de Relaciones Exteriores, Bruno Rodríguez. El presidente Miguel Díaz-Canel dijo que Cuba “responderá con contundencia a cualquier agresión”.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+   "h": "d344c231"
+  },
   {
    "when": "Hoy, 8:44 a.m.",
    "place": "us",
@@ -28,6 +37,15 @@
    "source": "Axios",
    "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
    "h": "fe4fcd59"
+  },
+  {
+   "when": "Hoy, 5:00 a.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Nim Kidd, quien dirige desde hace años la respuesta a desastres en Texas, aceptó seguir en el cargo con la gobernadora electa Gina Hinojosa, informa el Texas Tribune. Kidd ha dirigido la División de Manejo de Emergencias de Texas desde 2010, cuando Rick Perry era gobernador.",
+   "source": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/",
+   "h": "ee4ad84e"
   },
   {
    "when": "Hoy, 4:55 a.m.",
@@ -73,24 +91,6 @@
    "source": "NBC News, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/reversal-trump-says-not-sign-220334863.html",
    "h": "d2980b43"
-  },
-  {
-   "when": "Domingo",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "El exrepresentante federal Martin Frost, un demócrata que creció en Fort Worth y representó al norte de Texas en el Congreso por casi tres décadas, murió el domingo a los 84 años, según el representante federal Marc Veasey. Frost ayudó a escribir proyectos de ley que sentaron las bases del sistema nacional de alertas AMBER.",
-   "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/27/texas-former-congressman-martin-frost/",
-   "h": "e38b827d"
-  },
-  {
-   "when": "De nuestra edición del lunes",
-   "place": "world",
-   "status": "Developing",
-   "text": "El candidato Radomir Saicic, respaldado por los estudiantes, se declaró ganador de la elección presidencial de Serbia. Un observador independiente, CRTA, proyectó que obtuvo cerca del 84% de los votos. Participó cerca del 33% de los votantes. Los resultados oficiales finales aún no aparecían en las noticias que leímos.",
-   "source": "IntelliNews, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
-   "h": "508e0325"
   },
   {
    "when": "Domingo, 4:38 p.m.",
