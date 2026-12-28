@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-27T17:15:44-06:00",
+ "checked": "2026-12-27T19:17:56-06:00",
  "items": [
+  {
+   "when": "Today, 5:30 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Israeli police said 31 officers were hurt and about 100 people were arrested when a protest by thousands of people against the new government in Tel Aviv turned violent Saturday night into early Sunday, AP reports. Before the protest, Prime Minister Gadi Eisenkot warned against “dangerous incitement.”",
+   "source": "AP, via WHEC",
+   "url": "https://www.whec.com/ap-top-news/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement/"
+  },
   {
    "when": "Today, 4:38 p.m.",
    "place": "us",
@@ -26,12 +34,12 @@
    "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/"
   },
   {
-   "when": "Today, 12:00 p.m.",
-   "place": "us",
+   "when": "Today, 10:35 a.m.",
+   "place": "texas",
    "status": "Confirmed",
-   "text": "Mike Waltz is set to become White House press secretary on Friday, Gray DC reports. He is a former Florida congressman and was previously President Trump’s national security adviser.",
-   "source": "Gray DC, via Local News Live",
-   "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/"
+   "text": "New Texas rules for two kinds of emergency alerts took effect Sunday, FOX 7 Austin reports. One warns the public when the power grid may not meet demand and rotating outages are happening or about to happen; the other lets local police ask the state to send active shooter alerts to phones up to 50 miles from the shooter’s last known location.",
+   "source": "FOX 7 Austin",
+   "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday"
   },
   {
    "when": "This morning",
@@ -88,14 +96,6 @@
    "text": "A Decatur police officer shot a 36-year-old Fort Worth woman early Saturday after pulling her over, and she was flown to a hospital in critical condition, FOX 4 reports. The Texas Rangers are investigating.",
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife"
-  },
-  {
-   "when": "Saturday, 1:14 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Gov.-elect Gina Hinojosa is scheduled to be sworn in at noon on Tuesday, Jan. 19, at the Texas Capitol in Austin, along with Lt. Gov.-elect Vikki Goodwin. Organizers have not yet released all ticket and access details for the inaugural events.",
-   "source": "KPRC 2",
-   "url": "https://www.click2houston.com/news/local/2026/12/26/gina-hinojosa-inauguration-dates-events-and-what-to-know-about-texas-2027-celebration/"
   }
  ]
 }

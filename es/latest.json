@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-27T17:15:44-06:00",
- "h0": "bf1137e8",
+ "checked": "2026-12-27T19:17:56-06:00",
+ "h0": "9efda649",
  "items": [
+  {
+   "when": "Hoy, 5:30 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "La policía israelí dijo que 31 agentes resultaron heridos y unas 100 personas fueron arrestadas cuando una protesta de miles de personas contra el nuevo gobierno en Tel Aviv se tornó violenta entre la noche del sábado y la madrugada del domingo, informa AP. Antes de la protesta, el primer ministro Gadi Eisenkot advirtió contra la “incitación peligrosa”.",
+   "source": "AP, via WHEC",
+   "url": "https://www.whec.com/ap-top-news/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement/",
+   "h": "3066fe8a"
+  },
   {
    "when": "Hoy, 4:38 p.m.",
    "place": "us",
@@ -30,13 +39,13 @@
    "h": "5875175c"
   },
   {
-   "when": "Hoy, 12:00 p.m.",
-   "place": "us",
+   "when": "Hoy, 10:35 a.m.",
+   "place": "texas",
    "status": "Confirmed",
-   "text": "Está previsto que Mike Waltz asuma el viernes como secretario de prensa de la Casa Blanca, informa Gray DC. Es excongresista por Florida y antes fue asesor de seguridad nacional del presidente Trump.",
-   "source": "Gray DC, via Local News Live",
-   "url": "https://www.localnewslive.com/2026/12/27/week-ahead-washington-week-december-27/",
-   "h": "146818f"
+   "text": "El domingo entraron en vigor nuevas reglas de Texas para dos tipos de alertas de emergencia, informa FOX 7 Austin. Una avisa al público cuando la red eléctrica podría no cubrir la demanda y hay apagones rotativos en curso o a punto de ocurrir; la otra permite que la policía local pida al estado enviar alertas de tirador activo a los teléfonos que estén hasta a 50 millas de la última ubicación conocida del tirador.",
+   "source": "FOX 7 Austin",
+   "url": "https://www.fox7austin.com/news/new-texas-dps-rules-statewide-power-outage-active-shooter-alerts-take-effect-sunday",
+   "h": "a84b36c5"
   },
   {
    "when": "Esta mañana",
@@ -100,15 +109,6 @@
    "source": "FOX 4",
    "url": "https://www.fox4news.com/news/north-texas-police-officer-shoots-fort-worth-woman-claims-she-came-him-knife",
    "h": "336cd25a"
-  },
-  {
-   "when": "Sábado, 1:14 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Está previsto que la gobernadora electa Gina Hinojosa tome juramento al mediodía del martes 19 de enero en el Capitolio de Texas, en Austin, junto con la vicegobernadora electa Vikki Goodwin. Los organizadores aún no han dado a conocer todos los detalles sobre boletos y acceso a los eventos de la toma de posesión.",
-   "source": "KPRC 2",
-   "url": "https://www.click2houston.com/news/local/2026/12/26/gina-hinojosa-inauguration-dates-events-and-what-to-know-about-texas-2027-celebration/",
-   "h": "a2ccf0f3"
   }
  ]
 }
