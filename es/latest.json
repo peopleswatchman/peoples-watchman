@@ -1,15 +1,24 @@
 {
- "checked": "2026-12-28T13:17:31-06:00",
- "h0": "7a81fd9f",
+ "checked": "2026-12-28T15:19:32-06:00",
+ "h0": "d1e08be0",
  "items": [
   {
-   "when": "Esta mañana",
+   "when": "Hoy, 1:14 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Un petrolero que salía del estrecho de Ormuz fue alcanzado el lunes por un proyectil no identificado y se informó que un tripulante resultó herido, según UKMTO, una agencia británica que vigila la seguridad de la navegación. Ocurrió a unas nueve millas náuticas al este de Kumzar, Omán. El barco siguió navegando por sus propios medios.",
+   "source": "Shafaq News, citing UKMTO",
+   "url": "https://shafaq.com/en/World/Crew-member-injured-in-Hormuz-tanker-strike",
+   "h": "72cbe879"
+  },
+  {
+   "when": "Hoy",
    "place": "world",
    "status": "Confirmed",
-   "text": "Cuba está rompiendo sus lazos diplomáticos con Estados Unidos después del ataque estadounidense en La Habana, dijo el lunes el ministro de Relaciones Exteriores, Bruno Rodríguez. El presidente Miguel Díaz-Canel dijo que Cuba “responderá con contundencia a cualquier agresión”.",
-   "source": "Al Jazeera",
+   "text": "Cuba está rompiendo sus lazos diplomáticos con Estados Unidos después del ataque estadounidense en La Habana, dijo el lunes el ministro de Relaciones Exteriores, Bruno Rodríguez. El presidente Miguel Díaz-Canel dijo que Cuba “responderá con contundencia a cualquier agresión”. También dijo que Cuba no mantendrá conversaciones con Estados Unidos bajo “coerción”.",
+   "source": "Al Jazeera; Al Jazeera live updates",
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
-   "h": "d344c231"
+   "h": "207a9d0c"
   },
   {
    "when": "Hoy, 8:44 a.m.",
@@ -37,6 +46,15 @@
    "source": "Axios",
    "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
    "h": "fe4fcd59"
+  },
+  {
+   "when": "Esta mañana",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El presidente Trump advirtió que si Cuba realiza “cualquier movimiento ofensivo contra Estados Unidos”, seguirá un “ataque mucho más poderoso y severo”. Dijo que el ataque estadounidense del lunes tenía como objetivo eliminar el “programa ofensivo de drones y misiles” de Cuba.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+   "h": "9a8e2815"
   },
   {
    "when": "Hoy, 5:00 a.m.",
@@ -82,24 +100,6 @@
    "source": "Dallas Sports Journal",
    "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
    "h": "6a9dd059"
-  },
-  {
-   "when": "Domingo",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El presidente Trump dijo el domingo que no firmará un proyecto de ley que prohibiría vender los chips de IA más avanzados a China y a varios otros países, pero que lo dejará avanzar. Lo llamó “equivocado”. Si no lo firma ni lo veta a tiempo y el Congreso está en sesión, se convierte en ley; NBC News dice que la fecha límite del presidente es el 1 de enero.",
-   "source": "NBC News, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/reversal-trump-says-not-sign-220334863.html",
-   "h": "d2980b43"
-  },
-  {
-   "when": "Domingo, 4:38 p.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "El presidente Trump dijo el domingo en una publicación en redes sociales que emitirá una orden ejecutiva para prohibir los envíos de dinero de inmigrantes somalíes a su país de origen, informa AP. Afirmó que dinero robado de la asistencia pública y enviado allí a menudo termina en manos de criminales y terroristas; Axios informa que no dio pruebas. El director de CAIR-Minnesota, un grupo musulmán de derechos civiles, dijo que el plan impediría que los somalíes estadounidenses usen su propio dinero para ayudar a sus seres queridos.",
-   "source": "AP, via WITN; Axios",
-   "url": "https://www.witn.com/2026/12/27/trump-targets-somali-remittances-new-national-security-move/",
-   "h": "8ae9bdb8"
   },
   {
    "when": "Domingo, 12:12 p.m.",
