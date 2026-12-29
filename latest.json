@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T11:19:11-06:00",
+ "checked": "2026-12-29T13:14:49-06:00",
  "items": [
   {
    "when": "Today, 8:41 a.m.",
@@ -8,6 +8,14 @@
    "text": "The U.N. Security Council set an emergency meeting for this morning on the U.S. strikes on Cuba, at Cuba’s request. U.N. human rights chief Volker Türk said human rights must not be used as a pretext to justify the unlawful use of force. President Trump said Cuba was developing a weapons program; Cuba denies it, and the Associated Press reports the evidence so far is scant.",
    "source": "AP, via WSLS",
    "url": "https://www.wsls.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/"
+  },
+  {
+   "when": "Today, 6:37 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "FOX 4 forecasts a mostly cloudy Tuesday in Dallas-Fort Worth with a high of 57 and a low around 38, then highs in the 70s from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms"
   },
   {
    "when": "Today, 4:51 a.m.",
@@ -72,14 +80,6 @@
    "text": "Cuba is cutting diplomatic ties with the United States after the U.S. attack in Havana, Foreign Minister Bruno Rodríguez said Monday. President Miguel Díaz-Canel said Cuba will “respond forcefully to any aggression.” He also said Cuba will not hold talks with the United States under “coercion.”",
    "source": "Al Jazeera; Al Jazeera live updates",
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
-  },
-  {
-   "when": "Yesterday, 7:56 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "FOX 4’s Monday forecast calls for a high of 59 in Dallas-Fort Worth on Tuesday, warming to the mid-70s on New Year’s Day, Friday. Showers and storms are expected Saturday night into Sunday, drying out by Sunday afternoon.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/weather/dallas-weather-cold-start-dfw-gives-way-sunny-skies-big-new-years-warm-up-before-weekend-storms"
   },
   {
    "when": "Yesterday, 4:55 a.m.",

@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T11:19:11-06:00",
- "h0": "b22d73bc",
+ "checked": "2026-12-29T13:14:49-06:00",
+ "h0": "be6bd8c8",
  "items": [
   {
    "when": "Hoy, 8:41 a.m.",
@@ -10,6 +10,15 @@
    "source": "AP, via WSLS",
    "url": "https://www.wsls.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/",
    "h": "1c15367f"
+  },
+  {
+   "when": "Hoy, 6:37 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "FOX 4 pronostica para el martes en Dallas-Fort Worth un cielo mayormente nublado, con una máxima de 57 grados y una mínima de alrededor de 38, y luego máximas de entre 70 y 79 grados de jueves a sábado. Un frente frío podría traer tormentas del sábado por la noche al domingo, y algunas podrían ser severas, con ráfagas de viento dañinas.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms",
+   "h": "72d34b50"
   },
   {
    "when": "Hoy, 4:51 a.m.",
@@ -82,15 +91,6 @@
    "source": "Al Jazeera; Al Jazeera live updates",
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
    "h": "d7f9796b"
-  },
-  {
-   "when": "Ayer, 7:56 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El pronóstico del lunes de FOX 4 prevé una máxima de 59 grados en Dallas-Fort Worth el martes, con temperaturas que subirán a alrededor de 75 grados el viernes, día de Año Nuevo. Se esperan lluvias y tormentas desde la noche del sábado hasta el domingo, y el tiempo se volverá seco para la tarde del domingo.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/weather/dallas-weather-cold-start-dfw-gives-way-sunny-skies-big-new-years-warm-up-before-weekend-storms",
-   "h": "efba2f96"
   },
   {
    "when": "Ayer, 4:55 a.m.",
