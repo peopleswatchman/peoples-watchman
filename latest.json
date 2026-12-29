@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-29T13:14:49-06:00",
+ "checked": "2026-12-29T15:15:12-06:00",
  "items": [
+  {
+   "when": "Today, 12:15 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "The Lone Star NYE fireworks and drone show at Reunion Tower in Dallas starts at 11:59 p.m. Thursday, with no public viewing on the tower’s lawn or GeO-Deck. From 10 p.m. to 1 a.m., four lanes will close on Reunion Boulevard East and on parts of the Stemmons Freeway service road; other nearby lane closures start at 7:15 p.m. Dallas police say they are adding officers citywide and will close parks and limit bridge traffic.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety"
+  },
+  {
+   "when": "Today, 10:20 a.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Stricter Texas photo ID rules for vehicle title transactions and standard registration renewals begin Jan. 10, 2027, High Plains Public Radio reports. The rules apply online, by mail and in person. Accepted IDs include an unexpired U.S. passport, a REAL ID or a current Permanent Resident Card, and the Texas Department of Motor Vehicles publishes the full list.",
+   "source": "High Plains Public Radio",
+   "url": "https://www.hppr.org/hppr-news/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027"
+  },
   {
    "when": "Today, 8:41 a.m.",
    "place": "world",
@@ -80,14 +96,6 @@
    "text": "Cuba is cutting diplomatic ties with the United States after the U.S. attack in Havana, Foreign Minister Bruno Rodríguez said Monday. President Miguel Díaz-Canel said Cuba will “respond forcefully to any aggression.” He also said Cuba will not hold talks with the United States under “coercion.”",
    "source": "Al Jazeera; Al Jazeera live updates",
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
-  },
-  {
-   "when": "Yesterday, 4:55 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Tarrant County’s newly elected top officials will be sworn in at several ceremonies on Jan. 1 and 2, the Star-Telegram reports. County Judge-elect Alisa Simmons’ ceremony is set for noon on Jan. 1 at the 1895 Courthouse in downtown Fort Worth, and District Attorney-elect Tiffany Burks’ is at noon on Jan. 2 at St. Andrews United Methodist Church. Some of the events ask guests to RSVP.",
-   "source": "Fort Worth Star-Telegram, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html"
   }
  ]
 }

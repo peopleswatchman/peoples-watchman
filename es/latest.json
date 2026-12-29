@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-29T13:14:49-06:00",
- "h0": "be6bd8c8",
+ "checked": "2026-12-29T15:15:12-06:00",
+ "h0": "8f18f645",
  "items": [
+  {
+   "when": "Hoy, 12:15 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "El espectáculo de fuegos artificiales y drones Lone Star NYE en Reunion Tower, en Dallas, empieza a las 11:59 p.m. del jueves, sin acceso del público para verlo desde el césped de la torre ni desde el GeO-Deck. De 10 p.m. a 1 a.m. se cerrarán cuatro carriles en Reunion Boulevard East y en partes de la vía de servicio de la autopista Stemmons; otros cierres de carriles cercanos empiezan a las 7:15 p.m. La policía de Dallas dice que va a sumar agentes en toda la ciudad, y que cerrará parques y limitará el tráfico en los puentes.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety",
+   "h": "e7c8df6a"
+  },
+  {
+   "when": "Hoy, 10:20 a.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Las reglas más estrictas de Texas sobre identificación con foto para los trámites de título de vehículos y las renovaciones estándar de registro empiezan el 10 de enero de 2027, informa High Plains Public Radio. Las reglas se aplican en línea, por correo y en persona. Las identificaciones aceptadas incluyen un pasaporte de Estados Unidos vigente, una REAL ID o una tarjeta de residente permanente vigente, y el Departamento de Vehículos Motorizados de Texas publica la lista completa.",
+   "source": "High Plains Public Radio",
+   "url": "https://www.hppr.org/hppr-news/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027",
+   "h": "6cf8c4b1"
+  },
   {
    "when": "Hoy, 8:41 a.m.",
    "place": "world",
@@ -91,15 +109,6 @@
    "source": "Al Jazeera; Al Jazeera live updates",
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
    "h": "d7f9796b"
-  },
-  {
-   "when": "Ayer, 4:55 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Los principales funcionarios recién elegidos del condado de Tarrant tomarán juramento en varias ceremonias el 1 y el 2 de enero, informa el Star-Telegram. La ceremonia de la jueza electa del condado, Alisa Simmons, está prevista para el mediodía del 1 de enero en el edificio 1895 Courthouse, en el centro de Fort Worth, y la de la fiscal de distrito electa, Tiffany Burks, es al mediodía del 2 de enero en la iglesia St. Andrews United Methodist Church. Algunos de los eventos piden a los invitados que confirmen su asistencia.",
-   "source": "Fort Worth Star-Telegram, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
-   "h": "8a7c05cf"
   }
  ]
 }
