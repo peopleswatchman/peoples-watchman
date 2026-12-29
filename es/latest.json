@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-28T17:15:15-06:00",
- "h0": "3b0b35ab",
+ "checked": "2026-12-28T19:20:06-06:00",
+ "h0": "56c7d3b5",
  "items": [
+  {
+   "when": "Hoy, 4:31 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Líderes demócratas en el Congreso planean tomar medidas la próxima semana sobre los ataques de Estados Unidos contra Cuba. El líder demócrata de la Cámara de Representantes, Hakeem Jeffries, dijo que la Cámara impulsará una resolución sobre poderes de guerra para prohibir las hostilidades militares en Cuba. El senador Mark Warner dijo que la persona que dirige la Inteligencia Nacional y la que dirige la CIA comparecerán ante el Comité de Inteligencia en una sesión clasificada la próxima semana.",
+   "source": "ABC News (Australia) live updates",
+   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+   "h": "9bf3f473"
+  },
+  {
+   "when": "Hoy, 4:05 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El Consejo de Seguridad de la ONU celebrará una reunión de emergencia el martes por la mañana, hora de Nueva York, sobre los ataques de Estados Unidos contra Cuba, a petición de Cuba. El secretario general de la ONU, António Guterres, y el presidente de Francia, Emmanuel Macron, dijeron que los ataques violan el derecho internacional. Trump defendió los ataques y rechazó las críticas de Macron.",
+   "source": "ABC News (Australia) live updates",
+   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+   "h": "6d0e4437"
+  },
   {
    "when": "Hoy, 3:36 p.m.",
    "place": "us",
@@ -48,15 +66,6 @@
    "h": "392e37df"
   },
   {
-   "when": "Hoy, 5:27 a.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Los miembros del Congreso están divididos sobre los ataques de Estados Unidos en Cuba, informa Axios. Los republicanos de Florida Carlos Giménez y María Elvira Salazar los apoyaron. El republicano de Kentucky Thomas Massie dijo que el Congreso no los autorizó, y la demócrata de Arizona Yassamin Ansari pidió una resolución de poderes de guerra y que se corte el dinero para más acciones militares contra Cuba.",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
-   "h": "fe4fcd59"
-  },
-  {
    "when": "Hoy, 5:00 a.m.",
    "place": "texas",
    "status": "Confirmed",
@@ -82,15 +91,6 @@
    "source": "Israel Hayom; Muslim Network TV, citing Anadolu",
    "url": "https://www.israelhayom.com/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh",
    "h": "82c2a711"
-  },
-  {
-   "when": "Durante la noche",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El ejército de Irán dijo que otros tres buques petroleros chocaron con minas marinas y se incendiaron durante la noche cerca del estrecho de Ormuz, una ruta clave para el petróleo del mundo. Dijo que los buques ignoraron advertencias y entraron en una zona restringida, pero no dio sus nombres ni dijo si hubo heridos. No hemos confirmado esto de forma independiente.",
-   "source": "Muslim Network TV",
-   "url": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/",
-   "h": "3be7f46d"
   },
   {
    "when": "Domingo, 10:50 p.m.",
