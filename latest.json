@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-29T03:20:47-06:00",
+ "checked": "2026-12-29T05:19:52-06:00",
  "items": [
+  {
+   "when": "Monday night",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Iran’s foreign minister, Abbas Araghchi, called the United States a “significant and urgent threat” to global peace after the U.S. launched attacks on Cuba. President Trump said the U.S. has “total control” of the Strait of Hormuz and that Iran is in its “final period.”",
+   "source": "Al Jazeera live updates",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+  },
   {
    "when": "Yesterday, 7:15 p.m.",
    "place": "world",
@@ -50,14 +58,6 @@
    "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates"
   },
   {
-   "when": "Yesterday, 1:14 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "A tanker leaving the Strait of Hormuz was struck by an unidentified projectile Monday and one crew member was reported hurt, according to UKMTO, a British agency that tracks shipping safety. It happened about nine nautical miles east of Kumzar, Oman. The ship continued under its own power.",
-   "source": "Shafaq News, citing UKMTO",
-   "url": "https://shafaq.com/en/World/Crew-member-injured-in-Hormuz-tanker-strike"
-  },
-  {
    "when": "Yesterday",
    "place": "world",
    "status": "Confirmed",
@@ -66,20 +66,20 @@
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
   },
   {
+   "when": "Yesterday, 7:56 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "FOX 4’s Monday forecast calls for a high of 59 in Dallas-Fort Worth on Tuesday, warming to the mid-70s on New Year’s Day, Friday. Showers and storms are expected Saturday night into Sunday, drying out by Sunday afternoon.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/weather/dallas-weather-cold-start-dfw-gives-way-sunny-skies-big-new-years-warm-up-before-weekend-storms"
+  },
+  {
    "when": "Yesterday morning",
    "place": "world",
    "status": "Confirmed",
    "text": "The U.S. bombed military sites in Havana, Cuba’s capital, President Trump announced early Monday; he said attack drones were built and tested there. Cuban President Miguel Díaz-Canel said one person was hurt and that Cuba has no offensive weapons meant to strike U.S. territory. We have found no independent proof yet of what was destroyed or how many people were hurt.",
    "source": "Reuters, via Yahoo News",
    "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html"
-  },
-  {
-   "when": "Yesterday, 6:01 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "Dallas-Fort Worth is not expected to see rain until Saturday evening into early Sunday, according to the National Weather Service in Fort Worth. Temperatures should warm toward the end of the week. For the newest forecast, see weather.gov/fwd.",
-   "source": "The Dallas Morning News, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/d-fws-last-week-december-120100323.html"
   },
   {
    "when": "Yesterday, 5:00 a.m.",
