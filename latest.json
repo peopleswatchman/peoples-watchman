@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-29T07:19:58-06:00",
+ "checked": "2026-12-29T09:19:32-06:00",
  "items": [
+  {
+   "when": "Today, 8:41 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "The U.N. Security Council set an emergency meeting for this morning on the U.S. strikes on Cuba, at Cuba’s request. U.N. human rights chief Volker Türk said human rights must not be used as a pretext to justify the unlawful use of force. President Trump said Cuba was developing a weapons program; Cuba denies it, and the Associated Press reports the evidence so far is scant.",
+   "source": "AP, via WSLS",
+   "url": "https://www.wsls.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/"
+  },
   {
    "when": "Today, 4:51 a.m.",
    "place": "world",
@@ -40,14 +48,6 @@
    "text": "Ukrainian President Volodymyr Zelenskyy said Monday that Russia is preparing to fire about 70 missiles at energy sites, water supplies and other key services before a short New Year truce. Reports differ on the truce dates. He also said deliveries of air defense missiles to Ukraine are being delayed.",
    "source": "ANI, via WebIndia123",
    "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html"
-  },
-  {
-   "when": "Yesterday, 4:05 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "The U.N. Security Council will hold an emergency meeting Tuesday morning, New York time, on the U.S. strikes on Cuba, at Cuba’s request. U.N. Secretary-General António Guterres and French President Emmanuel Macron said the strikes violate international law. Trump defended the strikes and rejected Macron’s criticism.",
-   "source": "ABC News (Australia) live updates",
-   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
   },
   {
    "when": "Yesterday",

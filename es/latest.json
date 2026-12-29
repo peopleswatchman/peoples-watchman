@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-29T07:19:58-06:00",
- "h0": "cac4e0e6",
+ "checked": "2026-12-29T09:19:32-06:00",
+ "h0": "1c4e3924",
  "items": [
+  {
+   "when": "Hoy, 8:41 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El Consejo de Seguridad de la ONU fijó para esta mañana una reunión de emergencia sobre los ataques de Estados Unidos contra Cuba, a petición de Cuba. El jefe de derechos humanos de la ONU, Volker Türk, dijo que los derechos humanos no deben usarse como pretexto para justificar el uso ilegal de la fuerza. El presidente Trump dijo que Cuba estaba desarrollando un programa de armas; Cuba lo niega, y Associated Press informa que las pruebas hasta ahora son escasas.",
+   "source": "AP, via WSLS",
+   "url": "https://www.wsls.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/",
+   "h": "1c15367f"
+  },
   {
    "when": "Hoy, 4:51 a.m.",
    "place": "world",
@@ -46,15 +55,6 @@
    "source": "ANI, via WebIndia123",
    "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html",
    "h": "57ce525"
-  },
-  {
-   "when": "Ayer, 4:05 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "El Consejo de Seguridad de la ONU celebrará una reunión de emergencia el martes por la mañana, hora de Nueva York, sobre los ataques de Estados Unidos contra Cuba, a petición de Cuba. El secretario general de la ONU, António Guterres, y el presidente de Francia, Emmanuel Macron, dijeron que los ataques violan el derecho internacional. Trump defendió los ataques y rechazó las críticas de Macron.",
-   "source": "ABC News (Australia) live updates",
-   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
-   "h": "c0954b38"
   },
   {
    "when": "Ayer",
