@@ -1,114 +1,114 @@
 {
- "checked": "2026-12-28T23:19:08-06:00",
- "h0": "9c79dbe6",
+ "checked": "2026-12-29T01:19:51-06:00",
+ "h0": "a1c15a59",
  "items": [
   {
-   "when": "Hoy, 7:15 p.m.",
+   "when": "Ayer, 7:15 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "El ejército de Estados Unidos dijo el lunes que destruyó un dron marítimo iraní que, según sospechaba, intentaba colocar minas en el estrecho de Ormuz. No dijo de inmediato si el dron había puesto alguna mina en el agua.",
    "source": "Fox News, via WWBL",
    "url": "https://www.wwbl.com/2026/12/28/us-forces-take-out-iranian-sea-drone-suspected-of-attempting-to-plant-mines-in-critical-waterway/",
-   "h": "de37ee8d"
+   "h": "5b7bb62c"
   },
   {
-   "when": "Hoy, 5:41 p.m.",
+   "when": "Ayer, 6:13 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El líder demócrata de la Cámara de Representantes, Hakeem Jeffries, dijo que la Cámara impulsará una resolución sobre poderes de guerra para prohibir las hostilidades militares en Cuba cuando el nuevo Congreso tome posesión la próxima semana. El senador Chris Coons, que tiene previsto presidir el Comité de Relaciones Exteriores, dijo que llamará al secretario de Estado, Marco Rubio, a testificar en enero.",
+   "source": "ABC News (Australia) live updates",
+   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+   "h": "76c3055e"
+  },
+  {
+   "when": "Ayer, 5:41 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "El presidente de Ucrania, Volodymyr Zelenskyy, dijo el lunes que Rusia se prepara para lanzar unos 70 misiles contra instalaciones de energía, suministros de agua y otros servicios esenciales antes de un alto el fuego de Año Nuevo propuesto del 31 de diciembre al 2 de enero. También dijo que se están retrasando las entregas de misiles de defensa aérea a Ucrania.",
    "source": "ANI, via WebIndia123",
    "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html",
-   "h": "61b5752b"
+   "h": "81015d6c"
   },
   {
-   "when": "Hoy, 4:31 p.m.",
-   "place": "us",
+   "when": "Ayer, 5:23 p.m.",
+   "place": "world",
    "status": "Confirmed",
-   "text": "Líderes demócratas en el Congreso planean tomar medidas la próxima semana sobre los ataques de Estados Unidos contra Cuba. El líder demócrata de la Cámara de Representantes, Hakeem Jeffries, dijo que la Cámara impulsará una resolución sobre poderes de guerra para prohibir las hostilidades militares en Cuba. El senador Mark Warner dijo que la persona que dirige la Inteligencia Nacional y la que dirige la CIA comparecerán ante el Comité de Inteligencia en una sesión clasificada la próxima semana.",
+   "text": "La Administración Federal de Aviación de Estados Unidos (FAA) y la Agencia de Seguridad Aérea de la Unión Europea indicaron a las aerolíneas que no vuelen en la región de vuelo de La Habana después de los ataques de Estados Unidos. La recomendación de la agencia europea está vigente hasta el lunes 4 de enero. Aerolíneas como American Airlines cancelaron vuelos a Cuba el lunes.",
    "source": "ABC News (Australia) live updates",
    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
-   "h": "9bf3f473"
+   "h": "2c16b7e4"
   },
   {
-   "when": "Hoy, 4:05 p.m.",
+   "when": "Ayer, 4:05 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "El Consejo de Seguridad de la ONU celebrará una reunión de emergencia el martes por la mañana, hora de Nueva York, sobre los ataques de Estados Unidos contra Cuba, a petición de Cuba. El secretario general de la ONU, António Guterres, y el presidente de Francia, Emmanuel Macron, dijeron que los ataques violan el derecho internacional. Trump defendió los ataques y rechazó las críticas de Macron.",
    "source": "ABC News (Australia) live updates",
    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
-   "h": "6d0e4437"
+   "h": "c0954b38"
   },
   {
-   "when": "Hoy, 3:36 p.m.",
+   "when": "Ayer, 3:36 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "Las tormentas han dejado sin electricidad a más de 680,000 hogares y negocios de Estados Unidos, informa The Weather Channel, que cita a PowerOutage.us. Más de 1,100 vuelos en Estados Unidos fueron cancelados el lunes y más de 5,300 se retrasaron, dice, citando a FlightAware. Si va a viajar en avión a la costa este o a hacer escala allí, consulte primero con su aerolínea.",
    "source": "The Weather Channel",
    "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates",
-   "h": "527d770b"
+   "h": "c7a663cc"
   },
   {
-   "when": "Hoy, 1:14 p.m.",
+   "when": "Ayer, 1:14 p.m.",
    "place": "world",
    "status": "Developing",
    "text": "Un petrolero que salía del estrecho de Ormuz fue alcanzado el lunes por un proyectil no identificado y se informó que un tripulante resultó herido, según UKMTO, una agencia británica que vigila la seguridad de la navegación. Ocurrió a unas nueve millas náuticas al este de Kumzar, Omán. El barco siguió navegando por sus propios medios.",
    "source": "Shafaq News, citing UKMTO",
    "url": "https://shafaq.com/en/World/Crew-member-injured-in-Hormuz-tanker-strike",
-   "h": "72cbe879"
+   "h": "9217d0ba"
   },
   {
-   "when": "Hoy",
+   "when": "Ayer",
    "place": "world",
    "status": "Confirmed",
    "text": "Cuba está rompiendo sus lazos diplomáticos con Estados Unidos después del ataque estadounidense en La Habana, dijo el lunes el ministro de Relaciones Exteriores, Bruno Rodríguez. El presidente Miguel Díaz-Canel dijo que Cuba “responderá con contundencia a cualquier agresión”. También dijo que Cuba no mantendrá conversaciones con Estados Unidos bajo “coerción”.",
    "source": "Al Jazeera; Al Jazeera live updates",
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
-   "h": "207a9d0c"
+   "h": "d7f9796b"
   },
   {
-   "when": "Hoy",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "La Corte Suprema de Tailandia suspendió el lunes a 25 senadores en ejercicio tras aceptar un caso de la Comisión Electoral que acusa a 77 personas, entre ellas los senadores, de ponerse de acuerdo para amañar la elección del Senado de 2024. Los senadores no pueden votar ni asistir a las sesiones hasta que haya un fallo definitivo.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
-   "h": "e1239a6f"
-  },
-  {
-   "when": "Esta mañana",
+   "when": "Ayer por la mañana",
    "place": "world",
    "status": "Confirmed",
    "text": "EE. UU. bombardeó sitios militares en La Habana, la capital de Cuba, anunció el presidente Trump temprano el lunes; dijo que allí se construían y probaban drones de ataque. El presidente de Cuba, Miguel Díaz-Canel, dijo que una persona resultó herida y que Cuba no tiene armas ofensivas destinadas a atacar territorio de EE. UU. Todavía no hemos encontrado pruebas independientes de qué se destruyó ni de cuántas personas resultaron heridas.",
    "source": "Reuters, via Yahoo News",
    "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html",
-   "h": "392e37df"
+   "h": "62bdedd1"
   },
   {
-   "when": "Hoy, 6:01 a.m.",
+   "when": "Ayer, 6:01 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "No se espera lluvia en Dallas-Fort Worth hasta el periodo entre el anochecer del sábado y la madrugada del domingo, según el Servicio Meteorológico Nacional en Fort Worth. Las temperaturas deberían subir hacia el final de la semana.",
+   "text": "No se espera lluvia en Dallas-Fort Worth hasta la noche del sábado y la madrugada del domingo, según el Servicio Meteorológico Nacional en Fort Worth. Las temperaturas deberían subir hacia el final de la semana. Para ver el pronóstico más reciente, consulte weather.gov/fwd.",
    "source": "The Dallas Morning News, via Yahoo News",
    "url": "https://www.yahoo.com/news/weather-news/articles/d-fws-last-week-december-120100323.html",
-   "h": "783ef79"
+   "h": "3348d700"
   },
   {
-   "when": "Hoy, 5:00 a.m.",
+   "when": "Ayer, 5:00 a.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Nim Kidd, quien dirige desde hace años la respuesta a desastres en Texas, aceptó seguir en el cargo con la gobernadora electa Gina Hinojosa, informa el Texas Tribune. Kidd ha dirigido la División de Manejo de Emergencias de Texas desde 2010, cuando Rick Perry era gobernador.",
    "source": "Texas Tribune",
    "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/",
-   "h": "ee4ad84e"
+   "h": "dd63f46d"
   },
   {
-   "when": "Hoy, 4:55 a.m.",
+   "when": "Ayer, 4:55 a.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Los principales funcionarios recién elegidos del condado de Tarrant tomarán juramento en varias ceremonias el 1 y el 2 de enero, informa el Star-Telegram. La ceremonia de la jueza electa del condado, Alisa Simmons, está prevista para el mediodía del 1 de enero en el edificio 1895 Courthouse, en el centro de Fort Worth, y la de la fiscal de distrito electa, Tiffany Burks, es al mediodía del 2 de enero en la iglesia St. Andrews United Methodist Church. Algunos de los eventos piden a los invitados que confirmen su asistencia.",
    "source": "Fort Worth Star-Telegram, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
-   "h": "1550dd70"
+   "h": "8a7c05cf"
   }
  ]
 }

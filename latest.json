@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-28T23:19:08-06:00",
+ "checked": "2026-12-29T01:19:51-06:00",
  "items": [
   {
-   "when": "Today, 7:15 p.m.",
+   "when": "Yesterday, 7:15 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "The U.S. military said Monday that it destroyed an Iranian sea drone it suspected of trying to lay mines in the Strait of Hormuz. It did not immediately say whether the drone had put any mines in the water.",
@@ -10,7 +10,15 @@
    "url": "https://www.wwbl.com/2026/12/28/us-forces-take-out-iranian-sea-drone-suspected-of-attempting-to-plant-mines-in-critical-waterway/"
   },
   {
-   "when": "Today, 5:41 p.m.",
+   "when": "Yesterday, 6:13 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "House Democratic leader Hakeem Jeffries said the House will advance a war powers resolution to prohibit military hostilities in Cuba when the new Congress is sworn in next week. Sen. Chris Coons, who is set to chair the Foreign Relations Committee, said he will call Secretary of State Marco Rubio to testify in January.",
+   "source": "ABC News (Australia) live updates",
+   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+  },
+  {
+   "when": "Yesterday, 5:41 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Ukrainian President Volodymyr Zelenskyy said Monday that Russia is preparing to fire about 70 missiles at energy sites, water supplies and other key services before a proposed New Year ceasefire from Dec. 31 to Jan. 2. He also said deliveries of air defense missiles to Ukraine are being delayed.",
@@ -18,15 +26,15 @@
    "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html"
   },
   {
-   "when": "Today, 4:31 p.m.",
-   "place": "us",
+   "when": "Yesterday, 5:23 p.m.",
+   "place": "world",
    "status": "Confirmed",
-   "text": "Democratic leaders in Congress plan action next week on the U.S. strikes on Cuba. House Democratic leader Hakeem Jeffries said the House will advance a war powers resolution to prohibit military hostilities in Cuba. Sen. Mark Warner said the director of national intelligence and the CIA director will appear before the Intelligence Committee in a classified session next week.",
+   "text": "The Federal Aviation Administration and the European Union Aviation Safety Agency told airlines not to fly in the Havana flight region after the U.S. strikes. The European agency’s advice runs until Monday, Jan. 4. Carriers including American Airlines canceled flights to Cuba on Monday.",
    "source": "ABC News (Australia) live updates",
    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
   },
   {
-   "when": "Today, 4:05 p.m.",
+   "when": "Yesterday, 4:05 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "The U.N. Security Council will hold an emergency meeting Tuesday morning, New York time, on the U.S. strikes on Cuba, at Cuba’s request. U.N. Secretary-General António Guterres and French President Emmanuel Macron said the strikes violate international law. Trump defended the strikes and rejected Macron’s criticism.",
@@ -34,7 +42,7 @@
    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
   },
   {
-   "when": "Today, 3:36 p.m.",
+   "when": "Yesterday, 3:36 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "Storms have knocked out power to more than 680,000 U.S. homes and businesses, The Weather Channel reports, citing PowerOutage.us. More than 1,100 U.S. flights were canceled Monday and more than 5,300 delayed, it says, citing FlightAware. If you are flying to or through the East Coast, check with your airline first.",
@@ -42,7 +50,7 @@
    "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates"
   },
   {
-   "when": "Today, 1:14 p.m.",
+   "when": "Yesterday, 1:14 p.m.",
    "place": "world",
    "status": "Developing",
    "text": "A tanker leaving the Strait of Hormuz was struck by an unidentified projectile Monday and one crew member was reported hurt, according to UKMTO, a British agency that tracks shipping safety. It happened about nine nautical miles east of Kumzar, Oman. The ship continued under its own power.",
@@ -50,7 +58,7 @@
    "url": "https://shafaq.com/en/World/Crew-member-injured-in-Hormuz-tanker-strike"
   },
   {
-   "when": "Today",
+   "when": "Yesterday",
    "place": "world",
    "status": "Confirmed",
    "text": "Cuba is cutting diplomatic ties with the United States after the U.S. attack in Havana, Foreign Minister Bruno Rodríguez said Monday. President Miguel Díaz-Canel said Cuba will “respond forcefully to any aggression.” He also said Cuba will not hold talks with the United States under “coercion.”",
@@ -58,15 +66,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
   },
   {
-   "when": "Today",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Thailand’s Supreme Court on Monday suspended 25 sitting senators after accepting an Election Commission case that accuses 77 people, including the senators, of colluding to rig the 2024 Senate election. The senators cannot vote or attend sessions until there is a final verdict.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case"
-  },
-  {
-   "when": "This morning",
+   "when": "Yesterday morning",
    "place": "world",
    "status": "Confirmed",
    "text": "The U.S. bombed military sites in Havana, Cuba’s capital, President Trump announced early Monday; he said attack drones were built and tested there. Cuban President Miguel Díaz-Canel said one person was hurt and that Cuba has no offensive weapons meant to strike U.S. territory. We have found no independent proof yet of what was destroyed or how many people were hurt.",
@@ -74,15 +74,15 @@
    "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html"
   },
   {
-   "when": "Today, 6:01 a.m.",
+   "when": "Yesterday, 6:01 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "Dallas-Fort Worth is not expected to see rain until Saturday evening into early Sunday, according to the National Weather Service in Fort Worth. Temperatures should warm toward the end of the week.",
+   "text": "Dallas-Fort Worth is not expected to see rain until Saturday evening into early Sunday, according to the National Weather Service in Fort Worth. Temperatures should warm toward the end of the week. For the newest forecast, see weather.gov/fwd.",
    "source": "The Dallas Morning News, via Yahoo News",
    "url": "https://www.yahoo.com/news/weather-news/articles/d-fws-last-week-december-120100323.html"
   },
   {
-   "when": "Today, 5:00 a.m.",
+   "when": "Yesterday, 5:00 a.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Texas’ longtime disaster chief, Nim Kidd, has agreed to stay on under Gov.-elect Gina Hinojosa, the Texas Tribune reports. Kidd has led the Texas Division of Emergency Management since 2010, when Rick Perry was governor.",
@@ -90,7 +90,7 @@
    "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/"
   },
   {
-   "when": "Today, 4:55 a.m.",
+   "when": "Yesterday, 4:55 a.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Tarrant County’s newly elected top officials will be sworn in at several ceremonies on Jan. 1 and 2, the Star-Telegram reports. County Judge-elect Alisa Simmons’ ceremony is set for noon on Jan. 1 at the 1895 Courthouse in downtown Fort Worth, and District Attorney-elect Tiffany Burks’ is at noon on Jan. 2 at St. Andrews United Methodist Church. Some of the events ask guests to RSVP.",
