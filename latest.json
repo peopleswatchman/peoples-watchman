@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-28T19:20:06-06:00",
+ "checked": "2026-12-28T21:19:12-06:00",
  "items": [
+  {
+   "when": "Today, 5:41 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Ukrainian President Volodymyr Zelenskyy said Monday that Russia is preparing to fire about 70 missiles at energy sites, water supplies and other key services before a proposed New Year ceasefire from Dec. 31 to Jan. 2. He also said deliveries of air defense missiles to Ukraine are being delayed.",
+   "source": "ANI, via WebIndia123",
+   "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html"
+  },
   {
    "when": "Today, 4:31 p.m.",
    "place": "us",
@@ -26,14 +34,6 @@
    "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates"
   },
   {
-   "when": "Today, 3:25 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "U.S. stocks closed slightly lower Monday after the U.S. strikes on Cuba and as investors weighed coming limits on AI chip sales to China, Reuters reports. The Dow slipped 0.11% to 50,481.92, the S&P 500 fell 0.16% to 7,418.97 and the Nasdaq lost 0.38% to 25,090.63.",
-   "source": "Reuters, via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
-  },
-  {
    "when": "Today, 1:14 p.m.",
    "place": "world",
    "status": "Developing",
@@ -48,6 +48,14 @@
    "text": "Cuba is cutting diplomatic ties with the United States after the U.S. attack in Havana, Foreign Minister Bruno Rodríguez said Monday. President Miguel Díaz-Canel said Cuba will “respond forcefully to any aggression.” He also said Cuba will not hold talks with the United States under “coercion.”",
    "source": "Al Jazeera; Al Jazeera live updates",
    "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+  },
+  {
+   "when": "Today",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Thailand’s Supreme Court on Monday suspended 25 sitting senators after accepting an Election Commission case that accuses 77 people, including the senators, of colluding to rig the 2024 Senate election. The senators cannot vote or attend sessions until there is a final verdict.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case"
   },
   {
    "when": "This morning",
@@ -72,14 +80,6 @@
    "text": "Tarrant County’s newly elected top officials will be sworn in at several ceremonies on Jan. 1 and 2, the Star-Telegram reports. County Judge-elect Alisa Simmons’ ceremony is set for noon on Jan. 1 at the 1895 Courthouse in downtown Fort Worth, and District Attorney-elect Tiffany Burks’ is at noon on Jan. 2 at St. Andrews United Methodist Church. Some of the events ask guests to RSVP.",
    "source": "Fort Worth Star-Telegram, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html"
-  },
-  {
-   "when": "Today, 4:14 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Bangladesh’s ousted prime minister, Sheikh Hasina, was refused entry to Bangladesh on Monday when she tried to return from India at a land border crossing, Israel Hayom and Muslim Network TV report. Security sources told the Anadolu news agency she did not have valid travel documents, according to Muslim Network TV; she accused Bangladeshi authorities of blocking her way. She fled to India in August 2024 after a student-led uprising, and a Bangladeshi tribunal sentenced her to death in her absence last year for crimes against humanity; she rejects the charges.",
-   "source": "Israel Hayom; Muslim Network TV, citing Anadolu",
-   "url": "https://www.israelhayom.com/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh"
   },
   {
    "when": "Sunday, 10:50 p.m.",
