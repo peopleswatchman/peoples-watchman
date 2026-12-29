@@ -1,7 +1,34 @@
 {
- "checked": "2026-12-29T15:15:12-06:00",
- "h0": "8f18f645",
+ "checked": "2026-12-29T17:19:17-06:00",
+ "h0": "46ec8b48",
  "items": [
+  {
+   "when": "Hoy, 3:13 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Las bolsas de EE. UU. cerraron a la baja el martes. El Dow bajó 0.05%, a 50,455.94; el S&P 500 cayó 0.34%, a 7,393.40, y el Nasdaq cayó 0.61%, a 24,936.33. Bajaron las acciones de fabricantes de chips, encabezadas por Micron, y subieron los rendimientos de los bonos del Tesoro.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "h": "93d99280"
+  },
+  {
+   "when": "Hoy, 1:37 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Se espera que una resolución sobre poderes de guerra relacionada con Cuba llegue al pleno de la Cámara de Representantes el próximo martes, dijo el representante Gregory Meeks, próximo presidente del Comité de Asuntos Exteriores de la Cámara. Prohibiría más hostilidades de EE. UU. contra Cuba sin la aprobación del Congreso. Meeks dijo que prevé que el presidente Trump la vete.",
+   "source": "The Hill, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/house-vote-next-week-cuba-193748657.html",
+   "h": "fb3d0755"
+  },
+  {
+   "when": "Hoy, 12:36 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El Consejo de Seguridad de la ONU se reunió el martes por los ataques de EE. UU. en Cuba y no tomó ninguna medida. El jefe de la ONU, António Guterres, dijo que los ataques violaron el derecho internacional y pidió a todas las partes que se abstengan de más acciones militares. El presidente Trump defendió los ataques y dijo que Cuba representaba una amenaza directa para Estados Unidos. Cuba rompió los lazos diplomáticos que le quedaban con EE. UU. y ordenó la salida de los diplomáticos estadounidenses.",
+   "source": "AP and Gray News, via WCAX",
+   "url": "https://www.wcax.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba/",
+   "h": "b40ddddc"
+  },
   {
    "when": "Hoy, 12:15 p.m.",
    "place": "local",
@@ -19,15 +46,6 @@
    "source": "High Plains Public Radio",
    "url": "https://www.hppr.org/hppr-news/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027",
    "h": "6cf8c4b1"
-  },
-  {
-   "when": "Hoy, 8:41 a.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "El Consejo de Seguridad de la ONU fijó para esta mañana una reunión de emergencia sobre los ataques de Estados Unidos contra Cuba, a petición de Cuba. El jefe de derechos humanos de la ONU, Volker Türk, dijo que los derechos humanos no deben usarse como pretexto para justificar el uso ilegal de la fuerza. El presidente Trump dijo que Cuba estaba desarrollando un programa de armas; Cuba lo niega, y Associated Press informa que las pruebas hasta ahora son escasas.",
-   "source": "AP, via WSLS",
-   "url": "https://www.wsls.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/",
-   "h": "1c15367f"
   },
   {
    "when": "Hoy, 6:37 a.m.",
@@ -66,24 +84,6 @@
    "h": "5b7bb62c"
   },
   {
-   "when": "Ayer, 6:13 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El líder demócrata de la Cámara de Representantes, Hakeem Jeffries, dijo que la Cámara impulsará una resolución sobre poderes de guerra para prohibir las hostilidades militares en Cuba cuando el nuevo Congreso tome posesión la próxima semana. El senador Chris Coons, que tiene previsto presidir el Comité de Relaciones Exteriores, dijo que llamará al secretario de Estado, Marco Rubio, a testificar en enero. El senador Mark Warner dijo que quienes ocupan la dirección de inteligencia nacional y la dirección de la CIA se han comprometido a comparecer en una sesión clasificada la próxima semana.",
-   "source": "ABC News (Australia) live updates",
-   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
-   "h": "c76469ad"
-  },
-  {
-   "when": "Ayer, 5:41 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El presidente de Ucrania, Volodymyr Zelenskyy, dijo el lunes que Rusia se prepara para lanzar unos 70 misiles contra instalaciones de energía, suministros de agua y otros servicios esenciales antes de una breve tregua de Año Nuevo. Los informes no coinciden en las fechas de la tregua. También dijo que se están retrasando las entregas de misiles de defensa aérea a Ucrania.",
-   "source": "ANI, via WebIndia123",
-   "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html",
-   "h": "57ce525"
-  },
-  {
    "when": "Ayer",
    "place": "us",
    "status": "Confirmed",
@@ -100,15 +100,6 @@
    "source": "Texas Public Radio",
    "url": "https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility",
    "h": "1b3f10ca"
-  },
-  {
-   "when": "Ayer",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Cuba está rompiendo sus lazos diplomáticos con Estados Unidos después del ataque estadounidense en La Habana, dijo el lunes el ministro de Relaciones Exteriores, Bruno Rodríguez. El presidente Miguel Díaz-Canel dijo que Cuba “responderá con contundencia a cualquier agresión”. También dijo que Cuba no mantendrá conversaciones con Estados Unidos bajo “coerción”.",
-   "source": "Al Jazeera; Al Jazeera live updates",
-   "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
-   "h": "d7f9796b"
   }
  ]
 }
