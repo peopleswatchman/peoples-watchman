@@ -1,6 +1,6 @@
 {
- "updated": "December 28, 2026",
- "h0": "7128005c",
+ "updated": "December 29, 2026",
+ "h0": "56c6f5d",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -361,6 +361,11 @@
    ],
    "more": [
     {
+     "t": "The Chinese car ban.",
+     "d": "Dec. 29",
+     "u": "https://www.readtangle.com/congress-chinese-car-ban/"
+    },
+    {
      "t": "Howard Lutnick testifies before Congress.",
      "d": "Dec. 22",
      "u": "https://www.readtangle.com/howard-lutnick-testifies-senate/"
@@ -379,11 +384,6 @@
      "t": "The Epstein Files Transparency Act II becomes law.",
      "d": "Dec. 21",
      "u": "https://www.readtangle.com/epstein-files-transparency-act-ii-becomes-law/"
-    },
-    {
-     "t": "The best and worst takes of 2026.",
-     "d": "Dec. 18",
-     "u": "https://www.readtangle.com/best-and-worst-takes-of-2026/"
     },
     {
      "t": "A year-end economic snapshot",
@@ -431,7 +431,7 @@
      ]
     }
    ],
-   "h": "44f079fe"
+   "h": "c4e5dd7c"
   },
   {
    "id": "rep-nate-friedman",
