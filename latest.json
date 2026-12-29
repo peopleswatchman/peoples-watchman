@@ -1,13 +1,21 @@
 {
- "checked": "2026-12-29T05:19:52-06:00",
+ "checked": "2026-12-29T07:19:58-06:00",
  "items": [
   {
-   "when": "Monday night",
+   "when": "Today, 4:51 a.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "Iran’s foreign minister, Abbas Araghchi, called the United States a “significant and urgent threat” to global peace after the U.S. launched attacks on Cuba. President Trump said the U.S. has “total control” of the Strait of Hormuz and that Iran is in its “final period.”",
-   "source": "Al Jazeera live updates",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+   "text": "Yemen’s Houthi-run health ministry said a strike Monday evening in the port city of Mokha killed at least 28 people. It blamed Saudi Arabia, which did not immediately respond. The Associated Press said it could not independently verify the claims.",
+   "source": "AP, via WBBM Newsradio 780",
+   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
+  },
+  {
+   "when": "Today, 4:51 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Iranian state media reported that three oil tankers struck naval mines while trying to pass through the Strait of Hormuz. Iran’s Revolutionary Guard navy said the ships had tried to use unauthorized routes.",
+   "source": "AP, via WBBM Newsradio 780",
+   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
   },
   {
    "when": "Yesterday, 7:15 p.m.",
@@ -29,17 +37,9 @@
    "when": "Yesterday, 5:41 p.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "Ukrainian President Volodymyr Zelenskyy said Monday that Russia is preparing to fire about 70 missiles at energy sites, water supplies and other key services before a proposed New Year ceasefire from Dec. 31 to Jan. 2. He also said deliveries of air defense missiles to Ukraine are being delayed.",
+   "text": "Ukrainian President Volodymyr Zelenskyy said Monday that Russia is preparing to fire about 70 missiles at energy sites, water supplies and other key services before a short New Year truce. Reports differ on the truce dates. He also said deliveries of air defense missiles to Ukraine are being delayed.",
    "source": "ANI, via WebIndia123",
    "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html"
-  },
-  {
-   "when": "Yesterday, 5:23 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "The Federal Aviation Administration and the European Union Aviation Safety Agency told airlines not to fly in the Havana flight region after the U.S. strikes. The European agency’s advice runs until Monday, Jan. 4. Carriers including American Airlines canceled flights to Cuba on Monday.",
-   "source": "ABC News (Australia) live updates",
-   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
   },
   {
    "when": "Yesterday, 4:05 p.m.",
@@ -50,12 +50,20 @@
    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
   },
   {
-   "when": "Yesterday, 3:36 p.m.",
+   "when": "Yesterday",
    "place": "us",
+   "status": "Confirmed",
+   "text": "A federal judge in Maryland on Monday struck down four Trump administration limits on who can be excused from Medicaid work rules for being seriously ill. The work rules themselves still stand. The administration says it is appealing, Political.org reports.",
+   "source": "Political.org",
+   "url": "https://political.org/2026/12/28/maryland-federal-judge-strikes-down-four-medicaid-medically-frail-work-rule-provisions/"
+  },
+  {
+   "when": "Yesterday",
+   "place": "texas",
    "status": "Developing",
-   "text": "Storms have knocked out power to more than 680,000 U.S. homes and businesses, The Weather Channel reports, citing PowerOutage.us. More than 1,100 U.S. flights were canceled Monday and more than 5,300 delayed, it says, citing FlightAware. If you are flying to or through the East Coast, check with your airline first.",
-   "source": "The Weather Channel",
-   "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates"
+   "text": "ICE said Monday that it is not holding people at a San Antonio warehouse it plans to turn into a detention center. Activist groups had shared a video and said detainees were being brought there. ICE said officers made a “brief stop” Sunday and no detainees went inside; the city is working to confirm what happened.",
+   "source": "Texas Public Radio",
+   "url": "https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility"
   },
   {
    "when": "Yesterday",
@@ -72,22 +80,6 @@
    "text": "FOX 4’s Monday forecast calls for a high of 59 in Dallas-Fort Worth on Tuesday, warming to the mid-70s on New Year’s Day, Friday. Showers and storms are expected Saturday night into Sunday, drying out by Sunday afternoon.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/weather/dallas-weather-cold-start-dfw-gives-way-sunny-skies-big-new-years-warm-up-before-weekend-storms"
-  },
-  {
-   "when": "Yesterday morning",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "The U.S. bombed military sites in Havana, Cuba’s capital, President Trump announced early Monday; he said attack drones were built and tested there. Cuban President Miguel Díaz-Canel said one person was hurt and that Cuba has no offensive weapons meant to strike U.S. territory. We have found no independent proof yet of what was destroyed or how many people were hurt.",
-   "source": "Reuters, via Yahoo News",
-   "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html"
-  },
-  {
-   "when": "Yesterday, 5:00 a.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Texas’ longtime disaster chief, Nim Kidd, has agreed to stay on under Gov.-elect Gina Hinojosa, the Texas Tribune reports. Kidd has led the Texas Division of Emergency Management since 2010, when Rick Perry was governor.",
-   "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/"
   },
   {
    "when": "Yesterday, 4:55 a.m.",

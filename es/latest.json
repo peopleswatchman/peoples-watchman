@@ -1,15 +1,24 @@
 {
- "checked": "2026-12-29T05:19:52-06:00",
- "h0": "9d73725e",
+ "checked": "2026-12-29T07:19:58-06:00",
+ "h0": "cac4e0e6",
  "items": [
   {
-   "when": "Lunes por la noche",
+   "when": "Hoy, 4:51 a.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "El ministro de Relaciones Exteriores de Irán, Abbas Araghchi, dijo que Estados Unidos es una “amenaza significativa y urgente” para la paz mundial después de que Estados Unidos lanzara ataques contra Cuba. El presidente Trump dijo que Estados Unidos tiene “control total” del estrecho de Ormuz y que Irán está en su “período final”.",
-   "source": "Al Jazeera live updates",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
-   "h": "eece06c0"
+   "text": "El Ministerio de Salud de Yemen controlado por los hutíes dijo que un ataque el lunes por la noche en la ciudad portuaria de Mokha mató al menos a 28 personas. Culpó a Arabia Saudita, que no respondió de inmediato. The Associated Press dijo que no pudo verificar esas afirmaciones de forma independiente.",
+   "source": "AP, via WBBM Newsradio 780",
+   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
+   "h": "50d5ad6b"
+  },
+  {
+   "when": "Hoy, 4:51 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Medios estatales de Irán informaron que tres buques petroleros chocaron con minas navales cuando intentaban pasar por el estrecho de Ormuz. La fuerza naval de la Guardia Revolucionaria de Irán dijo que los barcos habían intentado usar rutas no autorizadas.",
+   "source": "AP, via WBBM Newsradio 780",
+   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
+   "h": "19e917e"
   },
   {
    "when": "Ayer, 7:15 p.m.",
@@ -33,19 +42,10 @@
    "when": "Ayer, 5:41 p.m.",
    "place": "world",
    "status": "Claim only",
-   "text": "El presidente de Ucrania, Volodymyr Zelenskyy, dijo el lunes que Rusia se prepara para lanzar unos 70 misiles contra instalaciones de energía, suministros de agua y otros servicios esenciales antes de un alto el fuego de Año Nuevo propuesto del 31 de diciembre al 2 de enero. También dijo que se están retrasando las entregas de misiles de defensa aérea a Ucrania.",
+   "text": "El presidente de Ucrania, Volodymyr Zelenskyy, dijo el lunes que Rusia se prepara para lanzar unos 70 misiles contra instalaciones de energía, suministros de agua y otros servicios esenciales antes de una breve tregua de Año Nuevo. Los informes no coinciden en las fechas de la tregua. También dijo que se están retrasando las entregas de misiles de defensa aérea a Ucrania.",
    "source": "ANI, via WebIndia123",
    "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html",
-   "h": "81015d6c"
-  },
-  {
-   "when": "Ayer, 5:23 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "La Administración Federal de Aviación de Estados Unidos (FAA) y la Agencia de Seguridad Aérea de la Unión Europea indicaron a las aerolíneas que no vuelen en la región de vuelo de La Habana después de los ataques de Estados Unidos. La recomendación de la agencia europea está vigente hasta el lunes 4 de enero. Aerolíneas como American Airlines cancelaron vuelos a Cuba el lunes.",
-   "source": "ABC News (Australia) live updates",
-   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
-   "h": "2c16b7e4"
+   "h": "57ce525"
   },
   {
    "when": "Ayer, 4:05 p.m.",
@@ -57,13 +57,22 @@
    "h": "c0954b38"
   },
   {
-   "when": "Ayer, 3:36 p.m.",
+   "when": "Ayer",
    "place": "us",
+   "status": "Confirmed",
+   "text": "Un juez federal de Maryland anuló el lunes cuatro límites del gobierno de Trump sobre quiénes pueden quedar exentos de las reglas de trabajo de Medicaid por estar gravemente enfermos. Las reglas de trabajo en sí siguen vigentes. El gobierno dice que está apelando, informa Political.org.",
+   "source": "Political.org",
+   "url": "https://political.org/2026/12/28/maryland-federal-judge-strikes-down-four-medicaid-medically-frail-work-rule-provisions/",
+   "h": "df6eef35"
+  },
+  {
+   "when": "Ayer",
+   "place": "texas",
    "status": "Developing",
-   "text": "Las tormentas han dejado sin electricidad a más de 680,000 hogares y negocios de Estados Unidos, informa The Weather Channel, que cita a PowerOutage.us. Más de 1,100 vuelos en Estados Unidos fueron cancelados el lunes y más de 5,300 se retrasaron, dice, citando a FlightAware. Si va a viajar en avión a la costa este o a hacer escala allí, consulte primero con su aerolínea.",
-   "source": "The Weather Channel",
-   "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates",
-   "h": "c7a663cc"
+   "text": "ICE dijo el lunes que no tiene personas detenidas en un almacén de San Antonio que planea convertir en un centro de detención. Grupos activistas habían compartido un video y dijeron que estaban llevando detenidos allí. ICE dijo que los agentes hicieron una “parada breve” el domingo y que ningún detenido entró; la ciudad está tratando de confirmar qué pasó.",
+   "source": "Texas Public Radio",
+   "url": "https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility",
+   "h": "1b3f10ca"
   },
   {
    "when": "Ayer",
@@ -82,24 +91,6 @@
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/weather/dallas-weather-cold-start-dfw-gives-way-sunny-skies-big-new-years-warm-up-before-weekend-storms",
    "h": "efba2f96"
-  },
-  {
-   "when": "Ayer por la mañana",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "EE. UU. bombardeó sitios militares en La Habana, la capital de Cuba, anunció el presidente Trump temprano el lunes; dijo que allí se construían y probaban drones de ataque. El presidente de Cuba, Miguel Díaz-Canel, dijo que una persona resultó herida y que Cuba no tiene armas ofensivas destinadas a atacar territorio de EE. UU. Todavía no hemos encontrado pruebas independientes de qué se destruyó ni de cuántas personas resultaron heridas.",
-   "source": "Reuters, via Yahoo News",
-   "url": "https://www.yahoo.com/news/world/articles/cubas-diaz-canel-rejects-us-114135385.html",
-   "h": "62bdedd1"
-  },
-  {
-   "when": "Ayer, 5:00 a.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Nim Kidd, quien dirige desde hace años la respuesta a desastres en Texas, aceptó seguir en el cargo con la gobernadora electa Gina Hinojosa, informa el Texas Tribune. Kidd ha dirigido la División de Manejo de Emergencias de Texas desde 2010, cuando Rick Perry era gobernador.",
-   "source": "Texas Tribune",
-   "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/",
-   "h": "dd63f46d"
   },
   {
    "when": "Ayer, 4:55 a.m.",
