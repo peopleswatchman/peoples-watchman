@@ -1,5 +1,5 @@
 {
- "updated": "December 28, 2026",
+ "updated": "December 29, 2026",
  "dates": [
   [
    "12 de enero",
@@ -30,7 +30,7 @@
    "Se acaba el dinero del gobierno"
   ]
  ],
- "h0": "352f4e62",
+ "h0": "fd59b0e3",
  "bills": [
   {
    "id": "bill-under-21-rifles",
@@ -1369,6 +1369,12 @@
      "url": "https://sports.yahoo.com/college-sports/articles/protect-college-sports-act-explained-015001787.html",
      "lean": "center",
      "read": false
+    },
+    {
+     "name": "Tennessee Star",
+     "url": "https://tennesseestar.com/policy/report-trump-to-sign-college-sports-bill-next-week-at-white-house/zschmidt/2026/12/28/",
+     "lean": "right",
+     "read": true
     }
    ],
    "by": "",
@@ -1378,7 +1384,7 @@
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "",
+   "note": "Un reportero de Yahoo Sports dice que se espera que el presidente lo firme en la Casa Blanca el 4 de enero. Los planes pueden cambiar.",
    "vote": "No. El Congreso ya votó. El voto de la Cámara fue 218–205 y el del Senado 71–27.",
    "track": [
     {
@@ -1397,7 +1403,7 @@
     "no": "Los críticos dicen que limita lo que pueden ganar los jugadores, pero no el sueldo de los entrenadores.",
     "vote": "No. El Congreso ya votó que sí."
    },
-   "h": "dc9736c"
+   "h": "f44c39a9"
   },
   {
    "id": "us-ai-chips",

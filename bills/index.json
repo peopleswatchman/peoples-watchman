@@ -1,5 +1,5 @@
 {
- "updated": "December 28, 2026",
+ "updated": "December 29, 2026",
  "dates": [
   [
    "Jan. 12",
@@ -1333,6 +1333,12 @@
      "url": "https://sports.yahoo.com/college-sports/articles/protect-college-sports-act-explained-015001787.html",
      "lean": "center",
      "read": false
+    },
+    {
+     "name": "Tennessee Star",
+     "url": "https://tennesseestar.com/policy/report-trump-to-sign-college-sports-bill-next-week-at-white-house/zschmidt/2026/12/28/",
+     "lean": "right",
+     "read": true
     }
    ],
    "by": "",
@@ -1342,7 +1348,7 @@
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "",
+   "note": "A Yahoo Sports reporter says the president is expected to sign it at the White House on Jan. 4. Plans can change.",
    "vote": "No. Congress has voted. The House vote was 218–205 and the Senate vote was 71–27.",
    "track": [
     {

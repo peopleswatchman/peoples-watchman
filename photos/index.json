@@ -336,6 +336,12 @@
    "alt": "Plain dark blue card with the word Sports",
    "credit": "No photo: we did not have one that fits this story.",
    "use": "Sports stories when no real photo fits"
+  },
+  {
+   "file": "photos/card-health.jpg",
+   "alt": "Plain dark blue card with the word Health",
+   "credit": "No photo: we did not have one that fits this story.",
+   "use": "Health stories when no real photo fits"
   }
  ]
 }

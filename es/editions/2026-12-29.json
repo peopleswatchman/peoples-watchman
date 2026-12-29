@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-29",
+ "updated": "5:59 a.m. Central",
+ "h0": "2248498b",
+ "stories": [
+  {
+   "id": "cuba-breaks-ties-un-meeting",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Cuba rompe relaciones con EE. UU. tras los ataques; el Consejo de Seguridad de la ONU se reúne hoy",
+   "summary": "EE. UU. bombardeó sitios militares en La Habana el lunes de madrugada. Los demócratas de la Cámara planean impulsar una medida la próxima semana para detener más combates.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con las palabras War & conflict",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Cuba dice que pone fin a sus relaciones diplomáticas con Estados Unidos.",
+    "El Consejo de Seguridad de la ONU, el grupo de la ONU que trata asuntos de guerra y paz, tiene una reunión de emergencia esta mañana. Cuba la pidió.",
+    "El presidente de Cuba dice que una persona resultó herida. CBS News informó que ningún soldado estadounidense murió.",
+    "El jefe de la ONU, António Guterres, y el presidente de Francia, Emmanuel Macron, dijeron que los ataques violaron el derecho internacional. Trump dijo que no había oído esa acusación, informa CBS News.",
+    "El líder demócrata de la Cámara, Hakeem Jeffries, dijo que los demócratas presentarán la próxima semana una resolución sobre poderes de guerra. Buscaría detener los combates de EE. UU. en Cuba.",
+    "Varios republicanos de Florida en el Congreso apoyaron los ataques. Pero el representante Brian Fitzpatrick, republicano de Pensilvania, dijo que se violó la ley de poderes de guerra."
+   ],
+   "claims": [
+    {
+     "claim": "Cuba era una amenaza grave para Estados Unidos",
+     "verdict": "Not proven yet",
+     "why": "CBS informa que Trump dijo que la inteligencia no mostraba que un ataque estuviera por ocurrir, pero que “algo habría pasado en algún momento”."
+    }
+   ],
+   "left": "CBS News dio gran parte de su espacio a las preguntas del Congreso. El senador Mark Warner, demócrata de Virginia, calificó de “risible” la afirmación sobre la amenaza.",
+   "right": "Fox News destacó la amenaza de los drones y el apoyo de republicanos de Florida. También citó a Jeffries, quien dijo que Estados Unidos no necesita otra guerra.",
+   "bottom": "Los dos gobiernos coinciden en que los ataques ocurrieron. No están de acuerdo en el porqué. Trump dice que Cuba construía drones de ataque que amenazaban a EE. UU. Cuba dice que no tiene armas destinadas a atacar a EE. UU. No hemos encontrado pruebas independientes de la amenaza ni de lo que fue destruido.",
+   "note": "Actualización: Esto da seguimiento a la noticia del lunes sobre los ataques. La ruptura de relaciones por parte de Cuba y la reunión de la ONU son nuevas.",
+   "sources": [
+    {
+     "name": "CBS News live updates",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Security Council Report",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ABC News Australia live updates",
+     "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "a5e4e360"
+  },
+  {
+   "id": "tarrant-officials-sworn-in",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Los nuevos líderes del condado de Tarrant asumen sus cargos esta semana: cuándo y dónde",
+   "summary": "Seis demócratas recién elegidos prestarán juramento el viernes y el sábado.",
+   "photo": {
+    "file": "photos/tarrant-courthouse.jpg",
+    "alt": "Palacio de justicia del condado de Tarrant en Fort Worth bajo un cielo azul",
+    "credit": "Foto de archivo: Jruizalvarez, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Jueza del condado Alisa Simmons: viernes 1 de enero al mediodía, en el palacio de justicia de 1895, 100 W. Weatherford St., Fort Worth. Si hace mal tiempo, se traslada a la iglesia Great Commission Baptist Church, 7700 McCart Ave. Será la primera mujer y la primera persona afroamericana en el cargo.",
+    "Comisionado Jared Williams, Precinto 2: viernes a las 9 a.m. en el edificio del condado en 700 E. Abram St., Arlington.",
+    "Secretario del distrito Nathan Smith y secretaria del condado Lydia Bean: viernes a las 9:30 a.m. en el edificio Vandergriff Civil Courts Building, 100 N. Calhoun St., Fort Worth.",
+    "Comisionada Nydia Cardenas, Precinto 4: viernes a las 4 p.m. en la escuela North Side High School. Será la primera comisionada latina del condado.",
+    "Fiscal de distrito Tiffany Burks: sábado 2 de enero al mediodía, en la iglesia St. Andrews United Methodist Church, 511 Missouri Ave., Fort Worth."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El juez del condado dirige la corte de comisionados, que fija el presupuesto y la tasa de impuestos del condado. El fiscal de distrito decide qué cargos presentar. Simmons venció al republicano Tim O’Hare, el actual juez del condado. Burks venció al republicano Phil Sorrells, el actual fiscal de distrito. Algunos actos piden que se inscriba antes, así que confirme antes de ir.",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "7b7d933e"
+  },
+  {
+   "id": "texas-senate-seats-empty",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Dos escaños del Senado de Texas probablemente estarán vacíos cuando los legisladores empiecen a trabajar el 12 de enero",
+   "summary": "Los demócratas dicen que el gobernador Greg Abbott está retrasando las elecciones especiales en Dallas y Austin.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Son escaños del Senado estatal, no del Senado de EE. UU.",
+    "Nathan Johnson, de Dallas, ganó la elección para fiscal general. Sarah Eckhardt, de Austin, ganó la elección para contralora, quien administra el dinero del estado. Los dos dejaron el Senado el 7 de diciembre, informa Newsweek.",
+    "Unos 1.9 millones de personas viven en los dos distritos.",
+    "La representante estatal Ana-María Rodríguez Ramos, demócrata que busca el escaño de Dallas, le escribió a Abbott para exigirle que fije las elecciones.",
+    "Newsweek pidió comentarios a la oficina de Abbott. Su artículo no incluye ninguna respuesta.",
+    "Si un gobernador no actúa en 20 días, es posible que los funcionarios electorales locales puedan convocar la elección. Newsweek informa que ese plazo terminó el 27 de diciembre."
+   ],
+   "claims": [
+    {
+     "claim": "Solo el gobernador puede convocar estas elecciones",
+     "verdict": "Needs context",
+     "why": "La ley estatal le da a él la primera oportunidad. Después de 20 días, es posible que los funcionarios locales puedan actuar, informan Newsweek y Off the Kuff."
+    }
+   ],
+   "left": "Off the Kuff, un blog liberal, dijo que Abbott debería convocar las elecciones ya, y que los funcionarios locales pueden actuar si él no lo hace.",
+   "right": "The Center Square, en un informe de noviembre, destacó quiénes son los candidatos. Señaló que Abbott o la gobernadora electa Gina Hinojosa, quien asume el cargo el 19 de enero, podrían fijar la fecha.",
+   "bottom": "Las elecciones especiales toman semanas, así que es probable que estos escaños estén vacíos el primer día. Los republicanos tendrán la mayoría de los escaños del Senado de todos modos. Pero una demócrata, Vikki Goodwin, dirigirá el Senado como vicegobernadora. Newsweek informa que Abbott fijó una elección el 2 de febrero para un escaño vacante de la Cámara de Texas en el condado de Tarrant, el Distrito 93. Los votantes pueden consultar las fechas en VoteTexas.gov.",
+   "links": [
+    {
+     "t": "VoteTexas.gov",
+     "u": "https://www.votetexas.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Newsweek, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/greg-abbott-accused-election-delays-021300711.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Off the Kuff, a Texas politics blog",
+     "url": "https://www.offthekuff.com/wp/?p=126319",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "The Center Square, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/two-texas-senate-seats-grabs-203400370.html",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "7d5979d1"
+  },
+  {
+   "id": "medicaid-medically-frail-ruling",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Un tribunal anula parte de las reglas de trabajo de Medicaid para personas con enfermedades graves",
+   "summary": "Aun así, las reglas de trabajo en sí empiezan el 1 de enero en algunos estados.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Estetoscopio sobre una mesa gris",
+    "credit": "Foto de archivo: Jacek Halicki, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Medicaid es cobertura de salud para personas de bajos ingresos. Una ley de 2025 dice que muchos adultos deben trabajar, estudiar o hacer voluntariado 80 horas al mes para conservarla.",
+    "La ley exime a las personas “médicamente frágiles”, como las que tienen enfermedades graves.",
+    "El gobierno de Trump agregó una prueba. Las personas enfermas tenían que demostrar que su enfermedad limita su capacidad de trabajar.",
+    "Un tribunal federal en Maryland anuló esa prueba el lunes, junto con otros tres límites. Uno hacía más difícil eximir a las personas con cinco años o más de recuperación de una adicción.",
+    "Es la segunda derrota. El 29 de octubre, un tribunal en Boston bloqueó la prueba en un caso aparte presentado por 25 estados gobernados por demócratas y Washington, D.C. El gobierno apeló ese fallo y dice que también está apelando este, informa Political.org."
+   ],
+   "claims": [
+    {
+     "claim": "El tribunal puso fin a las reglas de trabajo de Medicaid",
+     "verdict": "False",
+     "why": "El tribunal anuló cuatro límites sobre quién queda exento por estar enfermo. Las reglas de trabajo siguen en pie."
+    }
+   ],
+   "left": "States Newsroom, que escribió antes del fallo del lunes, destacó la confusión de los estados y los pacientes. Citó sobre todo a críticos de la prueba y dijo que el gobierno no respondió de inmediato.",
+   "right": "Conservative Daily News cubrió el fallo, pero no pudimos abrir su artículo.",
+   "bottom": "Las reglas de trabajo siguen siendo ley. El fallo trata de quién queda exento por estar enfermo y cómo lo demuestra. States Newsroom informa que 31 estados aceptaron más tiempo, hasta el 30 de junio de 2027, antes de aplicarlas. Doce seguirán adelante para enero. Todavía no está claro cómo se aplica el fallo del lunes en cada estado. Si recibe una carta sobre su Medicaid, ábrala y contéstela. Texas nunca amplió Medicaid a la mayoría de los adultos de bajos ingresos, así que estas reglas de trabajo afectan sobre todo a otros estados.",
+   "sources": [
+    {
+     "name": "States Newsroom (Stateline), via Gilmer Mirror",
+     "url": "https://www.gilmermirror.com/2026/12/24/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "GovBrief Today",
+     "url": "https://govbrief.today/what-happened-today-december-28-2026/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/28/maryland-federal-judge-strikes-down-four-medicaid-medically-frail-work-rule-provisions/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Democracy Forward (group that sued)",
+     "url": "https://democracyforward.org/news/press-releases/federal-court-blocks-backdoor-medicaid-work-requirements-for-people-with-disabilities-and-chronic-conditions/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Conservative Daily News",
+     "url": "https://conservativedailynews.com/2026/12/federal-judge-strikes-down-medicaid-medical-exemption-limits-january-1/",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "h": "97058862"
+  },
+  {
+   "id": "ukraine-new-year-truce-warning",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Zelenskyy advierte de un gran ataque ruso antes de una breve tregua de Año Nuevo",
+   "summary": "El presidente de Ucrania dice que Rusia prepara unos 70 misiles, informa la agencia de noticias ANI.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo más antigua del monasterio Pechersk Lavra en Kiev, no del lugar de los ataques: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El presidente Volodymyr Zelenskyy dijo que Rusia prepara un ataque grande. ANI dice que él mencionó como blancos las plantas eléctricas, el suministro de agua y otros servicios esenciales.",
+    "También dijo que los envíos de misiles de defensa aérea a Ucrania están retrasados, informa ANI.",
+    "Hay planes para una breve tregua de Año Nuevo. Los informes no coinciden en las fechas. The Kyiv Independent dice que del 30 de diciembre al 1 de enero. La agencia de noticias ANI dice que del 31 de diciembre al 2 de enero.",
+    "Hay otra tregua prevista del 5 al 7 de enero, cuando muchos rusos celebran la Navidad, informa The Kyiv Independent.",
+    "La tregua navideña de 48 horas empezó el 24 de diciembre. El 26 de diciembre, después de que terminó, un ataque contra Kyiv mató a una persona e hirió a 13, dice el periódico."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Esto es una advertencia, no un ataque que ya ocurrió. Viene de Ucrania, y no hemos visto que nadie más la confirme. Los informes que leímos no tienen respuesta de Rusia. EE. UU. ayudó a lograr la tregua navideña, pero hubo muertos tanto durante la tregua como justo después de que terminó.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ANI, via WebIndia123",
+     "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f1e7381f"
+  },
+  {
+   "id": "san-antonio-ice-warehouse",
+   "place": "texas",
+   "topic": "Immigration",
+   "headline": "ICE dice que no tiene detenidos en un almacén de San Antonio tras difundirse un video",
+   "summary": "La ciudad intenta averiguar qué muestra el video.",
+   "photo": {
+    "file": "photos/san-antonio-skyline.jpg",
+    "alt": "Horizonte de San Antonio al anochecer",
+    "credit": "Foto de archivo: Doc Searls, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Grupos activistas compartieron un video el domingo. Dijeron que ICE, la agencia que hace cumplir las leyes de inmigración, había empezado a llevar detenidos al edificio.",
+    "ICE dijo el lunes que unos agentes hicieron una “breve parada” el domingo para usar las instalaciones del edificio. Dijo que ningún detenido entró.",
+    "La alcaldesa Gina Ortiz Jones dijo que la ciudad trabajaba para confirmar lo que pasó.",
+    "ICE compró el almacén del East Side en enero por $66.1 millones. Planea un centro para hasta 1,500 personas, informa Texas Public Radio.",
+    "La ciudad presentó una demanda en octubre. Dice que el gobierno omitió un estudio obligatorio del efecto en el medio ambiente.",
+    "Un tribunal puso en pausa la demanda el 30 de noviembre mientras las dos partes llegaban a un acuerdo provisional, informa Texas Public Radio. Los términos completos no son públicos. El próximo informe al tribunal debe presentarse el 15 de enero."
+   ],
+   "claims": [
+    {
+     "claim": "ICE ha empezado a tener detenidos en el almacén",
+     "verdict": "Not proven yet",
+     "why": "Los activistas dicen que sí. ICE dice que ningún detenido ha estado adentro."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "El video muestra a agentes y vehículos de ICE en el edificio. Eso por sí solo no prueba que hubiera alguien detenido allí, e ICE lo niega con firmeza. En los informes que leímos, nadie independiente ha confirmado ninguna de las dos versiones. Un portavoz de Seguridad Nacional criticó como políticas las preocupaciones ambientales de la ciudad, informa MySA.",
+   "sources": [
+    {
+     "name": "Texas Public Radio",
+     "url": "https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "MySA, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/mystery-shrouds-san-antonio-ice-210200966.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f373c189"
+  },
+  {
+   "id": "transgender-troops-appeals-order",
+   "place": "us",
+   "topic": "Military",
+   "headline": "Un tribunal de apelaciones se niega a suspender la orden que protege a los militares transgénero que demandaron",
+   "summary": "Los tres jueces estuvieron de acuerdo, incluido uno nombrado por el presidente Trump.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Mazo de madera de un juez sobre su base",
+    "credit": "Foto de archivo: Blogtrepreneur, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El tribunal de apelaciones en Washington, D.C., falló el domingo. Dos de los jueces fueron elegidos por el presidente Obama y uno por el presidente Trump.",
+    "La orden permite que los militares que demandaron sirvan según las reglas vigentes antes de la prohibición de Trump.",
+    "La jueza Ana Reyes, elegida por el presidente Biden, bloqueó por primera vez la prohibición para ellos en marzo de 2025. Este mes les dijo a las fuerzas armadas que cumplieran esa orden.",
+    "El gobierno dijo que ella había cambiado su orden, y que por eso podía apelar. Los jueces dijeron que ella solo repitió lo que la orden ya exigía.",
+    "Ella le dio al Pentágono hasta el jueves 31 de diciembre para empezar a reincorporar a los militares del caso que quieran volver."
+   ],
+   "claims": [
+    {
+     "claim": "El tribunal anuló la prohibición para todos",
+     "verdict": "False",
+     "why": "Solo se negó a suspender una orden que cubre a las personas que demandaron."
+    }
+   ],
+   "left": "The Advocate, un medio de noticias LGBTQ, destacó que los militares vuelven al trabajo y que un juez elegido por Trump estuvo de acuerdo.",
+   "right": "The Daily BS, un sitio conservador, también destacó al juez elegido por Trump. Se burló de los abogados del gobierno.",
+   "bottom": "Este fallo es limitado. Cubre a las personas de la demanda, no a todos los militares transgénero. No decide si la prohibición es legal. Un juicio sobre eso está previsto para empezar el 4 de enero, informa The Advocate. En un caso aparte, la Corte Suprema dejó que la prohibición entrara en vigor en mayo de 2025 mientras sigue la disputa. En agosto, el gobierno le pidió que tratara el asunto. Los informes que leímos no citan la respuesta del Pentágono a este fallo.",
+   "sources": [
+    {
+     "name": "The Advocate",
+     "url": "https://www.advocate.com/politics/national/trans-troops-return-duty",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "The Daily BS",
+     "url": "https://thedailybs.com/2026/12/28/trump-appointed-judge-joins-two-obama-appointees-in-rejecting-pentagons-emergency-appeal-over-transgender-troops",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Mediaite, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/federal-court-panel-including-trump-045807270.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f8779b7d"
+  },
+  {
+   "id": "congo-ebola-7000",
+   "place": "world",
+   "topic": "Health",
+   "headline": "El ébola ha matado a más de 7,000 personas en el Congo mientras los combates frenan a los trabajadores de salud",
+   "summary": "Es el segundo brote de ébola más mortal registrado.",
+   "photo": {
+    "file": "photos/card-health.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Health (Salud)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "El Ministerio de Salud del Congo reportó 7,021 muertes y 13,946 casos confirmados el sábado, informa AP. Más de 3,900 personas se han recuperado.",
+    "El ébola es una enfermedad muy grave. Se transmite por contacto con los fluidos corporales de una persona enferma.",
+    "No hay vacuna ni tratamiento aprobado para este tipo, llamado Bundibugyo. Se están haciendo pruebas de algunos.",
+    "Cuatro de las ocho provincias afectadas llevan 42 días sin casos nuevos. En las otras cuatro hay combates por todas partes.",
+    "Se han reportado más de 130 ataques contra centros de salud desde mayo.",
+    "El jefe de la Organización Mundial de la Salud pidió una tregua para que los trabajadores de salud puedan hacer su trabajo con seguridad."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Las cifras vienen del gobierno del Congo. La enfermedad también llegó a Kenia, Nigeria y Uganda, pero los tres ya fueron declarados libres de ella. El peor brote, en África Occidental hace unos diez años, mató a más de 11,000 personas. El informe que leímos no menciona ningún caso en EE. UU.",
+   "sources": [
+    {
+     "name": "Associated Press, via PBS News",
+     "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168970",
+     "lean": "official",
+     "read": true
+    }
+   ],
+   "h": "4df92d3d"
+  },
+  {
+   "id": "east-lancaster-hit-and-run",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Arrestan a quien conducía tras la muerte de un hombre atropellado en East Lancaster Avenue, en Fort Worth",
+   "summary": "La policía dice que quien conducía se fue sin parar a ayudar.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Crime",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Ocurrió hacia las 5:40 a.m. del 22 de diciembre en la cuadra 1800 de East Lancaster Avenue, informa el Fort Worth Star-Telegram.",
+    "El hombre, de 61 años, cruzaba la calle, dice un informe policial. Murió en el lugar.",
+    "Una persona de 39 años que conducía fue arrestada, informa el periódico. Dice que los registros de la cárcel muestran un cargo de colisión con muerte.",
+    "El artículo del Star-Telegram no tiene ninguna declaración de quien conducía ni de un abogado."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Un cargo no es una condena. A la persona que conducía no la han declarado culpable de nada. No damos los nombres de las personas involucradas. En Texas, quien conduce en un choque que hiere a alguien debe parar y ayudar. Si ve un choque, llame al 911.",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/61-old-man-fatally-struck-020658335.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "9ab53cec"
+  },
+  {
+   "id": "college-sports-bill-signing",
+   "place": "us",
+   "topic": "Sports",
+   "headline": "Se espera que Trump firme el proyecto de ley de deportes universitarios en la Casa Blanca el 4 de enero",
+   "summary": "El Congreso lo aprobó este mes, pero todavía no es ley.",
+   "photo": {
+    "file": "photos/card-sports.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Sports (Deportes)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "El proyecto de ley Protect College Sports Act fijaría un solo conjunto de reglas nacionales sobre pagos, traslados y cuánto tiempo pueden jugar los atletas.",
+    "Un reportero de Yahoo Sports dice que la firma está prevista para el 4 de enero. OutKick, de Fox News, dice que los planes todavía podrían cambiar.",
+    "A partir de 2029, limitaría qué parte de un equipo puede estar formada por atletas de otros países.",
+    "La senadora Maria Cantwell, demócrata del estado de Washington que apoyó el proyecto, dice que ese límite y una regla sobre los pagos por despido de entrenadores necesitan más trabajo.",
+    "La NCAA, que dirige los deportes universitarios, mantendrá abierto su período de traslados del 4 de enero al 8 de febrero debido al proyecto, informa OutKick."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Los aficionados, jugadores y escuelas deben esperar la firma antes de contar con las nuevas reglas. Senadores de ambos partidos han hablado de cambiar partes del proyecto en enero. Nuestra página de proyectos y leyes explica más sobre lo que hace.",
+   "sources": [
+    {
+     "name": "Tennessee Star",
+     "url": "https://tennesseestar.com/policy/report-trump-to-sign-college-sports-bill-next-week-at-white-house/zschmidt/2026/12/28/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Fox News, OutKick",
+     "url": "https://www.foxnews.com/outkick-sports/playoff-week-chaos-transfer-portal-extended-amid-trumps-college-sports-bill-rose-bowl-storm-cfp-showdowns",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "fbc5e0f2"
+  },
+  {
+   "id": "iran-us-war-of-words",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Irán dice que EE. UU. es una amenaza para la paz mundial; Trump afirma controlar una ruta petrolera clave",
+   "summary": "Los dos países intercambiaron palabras duras tras los ataques de EE. UU. contra Cuba.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Vista en blanco y negro de Teherán y sus montañas",
+    "credit": "Foto de archivo: Julia Maudlin, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El ministro de Relaciones Exteriores de Irán, Abbas Araghchi, dijo que EE. UU. es una “amenaza importante y urgente” para la paz mundial. Lo dijo después de los ataques de EE. UU. contra Cuba.",
+    "El presidente Trump dijo que EE. UU. tiene “control total” del estrecho de Ormuz. También dijo que Irán está en su “período final”.",
+    "Se informó de más barcos alcanzados en el estrecho, dice Al Jazeera. La parte que leímos no decía quién los atacó ni cuántos eran."
+   ],
+   "claims": [
+    {
+     "claim": "EE. UU. tiene “control total” del estrecho de Ormuz",
+     "verdict": "Not proven yet",
+     "why": "Lo dijo Trump. Sigue habiendo barcos alcanzados allí, informa Al Jazeera."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Las dos citas son afirmaciones de líderes de países en guerra. No muestran quién va ganando. Gran parte del petróleo del mundo normalmente pasa por esta vía marítima estrecha, así que los problemas allí pueden subir el precio de la gasolina aquí.",
+   "sources": [
+    {
+     "name": "Al Jazeera live updates",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "75303ed4"
+  },
+  {
+   "id": "dallas-new-years-eve-weather",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Día cálido y noche fresca para la víspera de Año Nuevo, con fuegos artificiales en Reunion Tower y tormentas el fin de semana",
+   "summary": "El jueves debería llegar a poco más de 70 grados, pero la noche será fresca. El viernes podría llegar a unos 75 grados.",
+   "photo": {
+    "file": "photos/dallas-skyline.jpg",
+    "alt": "Horizonte del centro de Dallas en un día despejado",
+    "credit": "Foto de archivo: Michael Barera, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El martes empieza frío, con una máxima cercana a 59 grados, dicen los meteorólogos de FOX 4.",
+    "El día de Año Nuevo, viernes, debería llegar a unos 75 grados.",
+    "Se esperan lluvias y tormentas del sábado por la noche al domingo. Debería secarse para el domingo por la tarde.",
+    "El espectáculo de Reunion Tower en Dallas empieza a las 11:59 p.m. del jueves. Dura unos 10 minutos, con fuegos artificiales, luces y drones.",
+    "Este año también se lanzarán fuegos artificiales desde lo alto del Hyatt Regency, al lado."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Muchas ciudades no permiten que usted lance sus propios fuegos artificiales, así que revise primero las reglas de su ciudad. Si bebe, pida que alguien lo lleve a casa.",
+   "sources": [
+    {
+     "name": "FOX 4 weather",
+     "url": "https://www.fox4news.com/weather/dallas-weather-cold-start-dfw-gives-way-sunny-skies-big-new-years-warm-up-before-weekend-storms",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 on Reunion Tower",
+     "url": "https://www.fox4news.com/news/reunion-tower-adds-new-launch-site-11th-annual-new-years-eve-fireworks-show",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "c16ab12c"
+  }
+ ]
+}

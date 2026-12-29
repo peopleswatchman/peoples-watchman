@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-29",
+ "updated": "5:59 a.m. Central",
+ "stories": [
+  {
+   "id": "cuba-breaks-ties-un-meeting",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Cuba cuts ties with U.S. after strikes; U.N. Security Council meets today",
+   "summary": "The U.S. bombed military sites in Havana early Monday. House Democrats plan to push a measure next week to stop further fighting.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Plain dark blue card with the words War & conflict",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Cuba says it is ending diplomatic relations with the United States.",
+    "The U.N. Security Council, the U.N. group that deals with war and peace, holds an emergency meeting this morning. Cuba asked for it.",
+    "Cuba’s president says one person was hurt. CBS News reported that no American troops were killed.",
+    "U.N. chief António Guterres and French President Emmanuel Macron said the strikes broke international law. Trump said he had not heard that charge, CBS News reports.",
+    "House Democratic leader Hakeem Jeffries said Democrats will bring a war powers resolution next week. It would aim to stop U.S. fighting in Cuba.",
+    "Several Florida Republicans in Congress backed the strikes. But Rep. Brian Fitzpatrick, a Pennsylvania Republican, said the war powers law was broken."
+   ],
+   "claims": [
+    {
+     "claim": "Cuba was a serious threat to the United States",
+     "verdict": "Not proven yet",
+     "why": "CBS reports Trump said intelligence did not show an attack was about to happen, but that “something would have happened at some point.”"
+    }
+   ],
+   "left": "CBS News gave much of its space to questions from Congress. Sen. Mark Warner, a Virginia Democrat, called the threat claim “laughable.”",
+   "right": "Fox News stressed the drone threat and support from Florida Republicans. It also quoted Jeffries, who said America does not need another war.",
+   "bottom": "Both governments agree the strikes happened. They disagree on why. Trump says Cuba was building attack drones that threatened the U.S. Cuba says it has no weapons meant to attack the U.S. We have not found independent proof of the threat or of what was destroyed.",
+   "note": "Update: This follows Monday’s story on the strikes. Cuba’s break in ties and the U.N. meeting are new.",
+   "sources": [
+    {
+     "name": "CBS News live updates",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Security Council Report",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ABC News Australia live updates",
+     "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "tarrant-officials-sworn-in",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Tarrant County’s new leaders take office this week: when and where",
+   "summary": "Six newly elected Democrats will be sworn in on Friday and Saturday.",
+   "photo": {
+    "file": "photos/tarrant-courthouse.jpg",
+    "alt": "Tarrant County Courthouse in Fort Worth under a blue sky",
+    "credit": "File photo: Jruizalvarez, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "County Judge Alisa Simmons: noon Friday, Jan. 1, at the 1895 Courthouse, 100 W. Weatherford St., Fort Worth. If the weather is bad, it moves to Great Commission Baptist Church, 7700 McCart Ave. She will be the first woman and first African American in the job.",
+    "Commissioner Jared Williams, Precinct 2: 9 a.m. Friday at the county building at 700 E. Abram St., Arlington.",
+    "District Clerk Nathan Smith and County Clerk Lydia Bean: 9:30 a.m. Friday at the Vandergriff Civil Courts Building, 100 N. Calhoun St., Fort Worth.",
+    "Commissioner Nydia Cardenas, Precinct 4: 4 p.m. Friday at North Side High School. She will be the first Latina commissioner in the county.",
+    "District Attorney Tiffany Burks: noon Saturday, Jan. 2, at St. Andrews United Methodist Church, 511 Missouri Ave., Fort Worth."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The county judge leads the commissioners court, which sets the county budget and tax rate. The district attorney decides which crimes to charge. Simmons beat Republican Tim O’Hare, the current county judge. Burks beat Republican Phil Sorrells, the current district attorney. Some events ask you to sign up first, so check before you go.",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-senate-seats-empty",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Two Texas Senate seats will likely be empty when lawmakers start work Jan. 12",
+   "summary": "Democrats say Gov. Greg Abbott is delaying special elections in Dallas and Austin.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "These are state Senate seats, not the U.S. Senate.",
+    "Nathan Johnson of Dallas won the race for attorney general. Sarah Eckhardt of Austin won the race for comptroller, the state’s money manager. Both left the Senate Dec. 7, Newsweek reports.",
+    "About 1.9 million people live in the two districts.",
+    "State Rep. Ana-María Rodríguez Ramos, a Democrat running for the Dallas seat, wrote to Abbott demanding that he set the elections.",
+    "Newsweek asked Abbott’s office for comment. Its story includes no response.",
+    "If a governor does not act within 20 days, local election officials may be able to call the election. Newsweek reports that window ended Dec. 27."
+   ],
+   "claims": [
+    {
+     "claim": "Only the governor can call these elections",
+     "verdict": "Needs context",
+     "why": "State law gives him the first chance. After 20 days, local officials may be able to act, Newsweek and Off the Kuff report."
+    }
+   ],
+   "left": "Off the Kuff, a liberal blog, said Abbott should call the elections now, and that local officials can act if he does not.",
+   "right": "The Center Square, in a November report, stressed who is running. It noted that Abbott or Gov.-elect Gina Hinojosa, who takes office Jan. 19, could set the date.",
+   "bottom": "Special elections take weeks, so these seats are likely to be empty on opening day. Republicans will hold the most Senate seats either way. But a Democrat, Vikki Goodwin, will lead the Senate as lieutenant governor. Newsweek reports Abbott set a Feb. 2 election for an open Texas House seat in Tarrant County, District 93. Voters can check dates at VoteTexas.gov.",
+   "links": [
+    {
+     "t": "VoteTexas.gov",
+     "u": "https://www.votetexas.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Newsweek, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/greg-abbott-accused-election-delays-021300711.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Off the Kuff, a Texas politics blog",
+     "url": "https://www.offthekuff.com/wp/?p=126319",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "The Center Square, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/two-texas-senate-seats-grabs-203400370.html",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "medicaid-medically-frail-ruling",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Judge strikes down part of Medicaid work rules for people who are seriously ill",
+   "summary": "The work rules themselves still start Jan. 1 in some states.",
+   "photo": {
+    "file": "photos/stethoscope.jpg",
+    "alt": "Stethoscope on a gray table",
+    "credit": "File photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Medicaid is health coverage for people with low incomes. A 2025 law says many adults must work, study or volunteer 80 hours a month to keep it.",
+    "The law excuses people who are “medically frail,” such as those with serious illnesses.",
+    "The Trump administration added a test. Sick people had to show that their illness limits their ability to work.",
+    "A federal judge in Maryland threw out that test on Monday, along with three other limits. One made it harder for people five or more years into recovery from addiction to be excused.",
+    "It is the second loss. On Oct. 29 a judge in Boston blocked the test in a separate case brought by 25 Democratic-led states and Washington, D.C. The administration has appealed that ruling and says it is appealing this one too, Political.org reports."
+   ],
+   "claims": [
+    {
+     "claim": "The judge ended Medicaid work rules",
+     "verdict": "False",
+     "why": "The judge struck down four limits on who is excused for being sick. The work rules still stand."
+    }
+   ],
+   "left": "States Newsroom, writing before Monday’s ruling, stressed confusion for states and patients. It mostly quoted critics of the test and said the administration did not answer right away.",
+   "right": "Conservative Daily News covered the ruling, but we could not open it.",
+   "bottom": "The work rules are still the law. The ruling is about who is excused for being sick and how they prove it. States Newsroom reports that 31 states have accepted extra time, until June 30, 2027, before enforcement. Twelve are going ahead by January. It is not yet clear how Monday’s ruling applies in every state. If you get a letter about your Medicaid, open it and answer it. Texas never expanded Medicaid to most low-income adults, so these work rules mostly affect other states.",
+   "sources": [
+    {
+     "name": "States Newsroom (Stateline), via Gilmer Mirror",
+     "url": "https://www.gilmermirror.com/2026/12/24/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "GovBrief Today",
+     "url": "https://govbrief.today/what-happened-today-december-28-2026/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/28/maryland-federal-judge-strikes-down-four-medicaid-medically-frail-work-rule-provisions/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Democracy Forward (group that sued)",
+     "url": "https://democracyforward.org/news/press-releases/federal-court-blocks-backdoor-medicaid-work-requirements-for-people-with-disabilities-and-chronic-conditions/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Conservative Daily News",
+     "url": "https://conservativedailynews.com/2026/12/federal-judge-strikes-down-medicaid-medical-exemption-limits-january-1/",
+     "lean": "right",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "ukraine-new-year-truce-warning",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Zelenskyy warns of a big Russian attack before a short New Year truce",
+   "summary": "Ukraine’s president says Russia is preparing about 70 missiles, the news agency ANI reports.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of the strikes: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "President Volodymyr Zelenskyy said Russia is preparing a large attack. ANI says he named power plants, water supplies and other key services as targets.",
+    "He also said shipments of air defense missiles to Ukraine are running late, ANI reports.",
+    "A short New Year truce is planned. Reports differ on the dates. The Kyiv Independent says Dec. 30 to Jan. 1. The news agency ANI says Dec. 31 to Jan. 2.",
+    "Another truce is planned for Jan. 5 to 7, when many Russians celebrate Christmas, the Kyiv Independent reports.",
+    "The 48-hour Christmas truce began Dec. 24. On Dec. 26, after it ended, an attack on Kyiv killed one person and hurt 13, the paper says."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This is a warning, not an attack that has happened. It comes from Ukraine, and we have not seen it confirmed by anyone else. The reports we read have no Russian answer. The U.S. helped arrange the Christmas truce, but people were killed both during it and right after it ended.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ANI, via WebIndia123",
+     "url": "https://news.webindia123.com/news/Articles/World/20261229/4537831.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "san-antonio-ice-warehouse",
+   "place": "texas",
+   "topic": "Immigration",
+   "headline": "ICE says it is not holding people at San Antonio warehouse after video spreads",
+   "summary": "The city is trying to find out what the video shows.",
+   "photo": {
+    "file": "photos/san-antonio-skyline.jpg",
+    "alt": "San Antonio skyline at dusk",
+    "credit": "File photo: Doc Searls, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Activist groups shared a video Sunday. They said ICE, the immigration enforcement agency, had started bringing detainees to the building.",
+    "ICE said Monday that officers made a “brief stop” Sunday to use the building’s facilities. It said no detainees went inside.",
+    "Mayor Gina Ortiz Jones said the city was working to confirm what happened.",
+    "ICE bought the East Side warehouse in January for $66.1 million. It plans a center for up to 1,500 people, Texas Public Radio reports.",
+    "The city sued in October. It says the government skipped a required study of the effect on the environment.",
+    "A judge paused the lawsuit Nov. 30 as the two sides reached a tentative agreement, Texas Public Radio reports. The full terms are not public. The next report to the court is due Jan. 15."
+   ],
+   "claims": [
+    {
+     "claim": "ICE has started holding detainees at the warehouse",
+     "verdict": "Not proven yet",
+     "why": "Activists say so. ICE says no detainee has been inside."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "The video shows ICE officers and vehicles at the building. That alone does not prove anyone was held there, and ICE firmly denies it. No one independent has confirmed either account in the reports we read. A Homeland Security spokesperson criticized the city’s environmental concerns as political, MySA reports.",
+   "sources": [
+    {
+     "name": "Texas Public Radio",
+     "url": "https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "MySA, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/mystery-shrouds-san-antonio-ice-210200966.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "transgender-troops-appeals-order",
+   "place": "us",
+   "topic": "Military",
+   "headline": "Appeals court refuses to pause order protecting transgender troops who sued",
+   "summary": "All three judges agreed, including one named by President Trump.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Wooden judge’s gavel on its stand",
+    "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The appeals court in Washington, D.C., ruled Sunday. Two of the judges were picked by President Obama and one by President Trump.",
+    "The order lets the troops who sued serve under rules in place before Trump’s ban.",
+    "Judge Ana Reyes, picked by President Biden, first blocked the ban for them in March 2025. This month she told the military to follow that order.",
+    "The government said she had changed her order, so it could appeal. The judges said she only repeated what it already required.",
+    "She gave the Pentagon until Thursday, Dec. 31, to start bringing back troops from the case who want to return."
+   ],
+   "claims": [
+    {
+     "claim": "The court struck down the ban for everyone",
+     "verdict": "False",
+     "why": "It only refused to pause an order that covers the people who sued."
+    }
+   ],
+   "left": "The Advocate, an LGBTQ news outlet, stressed that troops are going back to work and that a Trump-picked judge agreed.",
+   "right": "The Daily BS, a conservative site, also stressed the Trump-picked judge. It mocked the government’s lawyers.",
+   "bottom": "This ruling is narrow. It covers the people in the lawsuit, not every transgender service member. It does not decide whether the ban is legal. A trial on that is set to start Jan. 4, The Advocate reports. In a separate case, the Supreme Court let the ban take effect in May 2025 while the fight goes on. In August the government asked it to take up the issue. The reports we read do not quote the Pentagon’s response to this ruling.",
+   "sources": [
+    {
+     "name": "The Advocate",
+     "url": "https://www.advocate.com/politics/national/trans-troops-return-duty",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "The Daily BS",
+     "url": "https://thedailybs.com/2026/12/28/trump-appointed-judge-joins-two-obama-appointees-in-rejecting-pentagons-emergency-appeal-over-transgender-troops",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Mediaite, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/federal-court-panel-including-trump-045807270.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "congo-ebola-7000",
+   "place": "world",
+   "topic": "Health",
+   "headline": "Ebola has killed more than 7,000 people in Congo as fighting blocks health workers",
+   "summary": "It is the second-deadliest Ebola outbreak on record.",
+   "photo": {
+    "file": "photos/card-health.jpg",
+    "alt": "Plain dark blue card with the word Health",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Congo’s Health Ministry reported 7,021 deaths and 13,946 confirmed cases on Saturday, the AP reports. More than 3,900 people have recovered.",
+    "Ebola is a very serious disease. It spreads through contact with the body fluids of someone who is sick.",
+    "There is no approved vaccine or treatment for this type, called Bundibugyo. Tests of some are going on.",
+    "Four of the eight provinces hit have gone 42 days with no new cases. The other four are full of fighting.",
+    "More than 130 attacks on health centers have been reported since May.",
+    "The head of the World Health Organization asked for a truce so health workers can do their jobs safely."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The numbers come from Congo’s government. The disease also reached Kenya, Nigeria and Uganda, but all three have since been declared free of it. The worst outbreak, in West Africa about ten years ago, killed more than 11,000 people. The report we read does not mention any cases in the U.S.",
+   "sources": [
+    {
+     "name": "Associated Press, via PBS News",
+     "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168970",
+     "lean": "official",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "east-lancaster-hit-and-run",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Driver arrested after man is hit and killed on East Lancaster Avenue in Fort Worth",
+   "summary": "Police say the driver left without stopping to help.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Plain dark blue card with the word Crime",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "It happened about 5:40 a.m. on Dec. 22 in the 1800 block of East Lancaster Avenue, the Fort Worth Star-Telegram reports.",
+    "The man, 61, was crossing the street, a police report says. He died at the scene.",
+    "A 39-year-old driver has been arrested, the newspaper reports. It says jail records show a charge of collision involving death.",
+    "The Star-Telegram report has no statement from the driver or a lawyer."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "A charge is not a conviction. The driver has not been found guilty of anything. We are not naming the people involved. In Texas, a driver in a crash that hurts someone must stop and help. If you see a crash, call 911.",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/61-old-man-fatally-struck-020658335.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "college-sports-bill-signing",
+   "place": "us",
+   "topic": "Sports",
+   "headline": "Trump expected to sign college sports bill at the White House on Jan. 4",
+   "summary": "It passed Congress this month but is not law yet.",
+   "photo": {
+    "file": "photos/card-sports.jpg",
+    "alt": "Plain dark blue card with the word Sports",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "The Protect College Sports Act would set one set of national rules on pay, transfers and how long athletes can play.",
+    "A Yahoo Sports reporter says the signing is planned for Jan. 4. Fox News’ OutKick says plans could still change.",
+    "Starting in 2029, it would limit how much of a team can be made up of athletes from other countries.",
+    "Sen. Maria Cantwell, a Washington Democrat who backed the bill, says that limit and a rule on coach buyouts need more work.",
+    "The NCAA, which runs college sports, will keep its transfer window open Jan. 4 to Feb. 8 because of the bill, OutKick reports."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Fans, players and schools should wait for the signing before counting on the new rules. Senators in both parties have talked about changing parts of it in January. Our Bills & Laws page has more on what it does.",
+   "sources": [
+    {
+     "name": "Tennessee Star",
+     "url": "https://tennesseestar.com/policy/report-trump-to-sign-college-sports-bill-next-week-at-white-house/zschmidt/2026/12/28/",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Fox News, OutKick",
+     "url": "https://www.foxnews.com/outkick-sports/playoff-week-chaos-transfer-portal-extended-amid-trumps-college-sports-bill-rose-bowl-storm-cfp-showdowns",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "iran-us-war-of-words",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Iran calls the U.S. a threat to world peace; Trump claims control of key oil route",
+   "summary": "The two countries traded sharp words after the U.S. strikes on Cuba.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Black and white view of Tehran and its mountains",
+    "credit": "File photo: Julia Maudlin, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Iran’s foreign minister, Abbas Araghchi, called the U.S. a “significant and urgent threat” to world peace. He said it after the U.S. strikes on Cuba.",
+    "President Trump said the U.S. has “total control” of the Strait of Hormuz. He also said Iran is in its “final period.”",
+    "More ships were reported hit in the strait, Al Jazeera says. The part we read did not say who hit them or how many there were."
+   ],
+   "claims": [
+    {
+     "claim": "The U.S. has “total control” of the Strait of Hormuz",
+     "verdict": "Not proven yet",
+     "why": "Trump said it. Ships are still being hit there, Al Jazeera reports."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Both quotes are claims by leaders of countries at war. They do not show who is winning. Much of the world’s oil normally goes through this narrow waterway, so trouble there can raise gas prices here.",
+   "sources": [
+    {
+     "name": "Al Jazeera live updates",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "dallas-new-years-eve-weather",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Warm day, chilly night for New Year’s Eve, with Reunion Tower fireworks and weekend storms",
+   "summary": "Thursday should reach the low 70s, but the evening will be chilly. Friday could reach the mid-70s.",
+   "photo": {
+    "file": "photos/dallas-skyline.jpg",
+    "alt": "Downtown Dallas skyline on a clear day",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Tuesday starts cold, with a high near 59, FOX 4 forecasters say.",
+    "New Year’s Day, Friday, should reach the mid-70s.",
+    "Showers and storms are expected Saturday night into Sunday. It should dry out by Sunday afternoon.",
+    "The Reunion Tower show in Dallas starts at 11:59 p.m. Thursday. It lasts about 10 minutes, with fireworks, lights and drones.",
+    "This year, fireworks will also go up from the top of the Hyatt Regency next door."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Many cities do not allow you to set off your own fireworks, so check your city’s rules first. If you drink, get a ride home.",
+   "sources": [
+    {
+     "name": "FOX 4 weather",
+     "url": "https://www.fox4news.com/weather/dallas-weather-cold-start-dfw-gives-way-sunny-skies-big-new-years-warm-up-before-weekend-storms",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 on Reunion Tower",
+     "url": "https://www.fox4news.com/news/reunion-tower-adds-new-launch-site-11th-annual-new-years-eve-fireworks-show",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  }
+ ]
+}
