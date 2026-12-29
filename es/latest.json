@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-28T21:19:12-06:00",
- "h0": "6371de7d",
+ "checked": "2026-12-28T23:19:08-06:00",
+ "h0": "9c79dbe6",
  "items": [
+  {
+   "when": "Hoy, 7:15 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El ejército de Estados Unidos dijo el lunes que destruyó un dron marítimo iraní que, según sospechaba, intentaba colocar minas en el estrecho de Ormuz. No dijo de inmediato si el dron había puesto alguna mina en el agua.",
+   "source": "Fox News, via WWBL",
+   "url": "https://www.wwbl.com/2026/12/28/us-forces-take-out-iranian-sea-drone-suspected-of-attempting-to-plant-mines-in-critical-waterway/",
+   "h": "de37ee8d"
+  },
   {
    "when": "Hoy, 5:41 p.m.",
    "place": "world",
@@ -75,6 +84,15 @@
    "h": "392e37df"
   },
   {
+   "when": "Hoy, 6:01 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "No se espera lluvia en Dallas-Fort Worth hasta el periodo entre el anochecer del sábado y la madrugada del domingo, según el Servicio Meteorológico Nacional en Fort Worth. Las temperaturas deberían subir hacia el final de la semana.",
+   "source": "The Dallas Morning News, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/d-fws-last-week-december-120100323.html",
+   "h": "783ef79"
+  },
+  {
    "when": "Hoy, 5:00 a.m.",
    "place": "texas",
    "status": "Confirmed",
@@ -91,24 +109,6 @@
    "source": "Fort Worth Star-Telegram, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
    "h": "1550dd70"
-  },
-  {
-   "when": "Domingo, 10:50 p.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Los Jacksonville Jaguars les ganaron 30-24 a los Dallas Cowboys el domingo por la noche en el AT&T Stadium, en Arlington. Dallas tuvo una última oportunidad de responder después de un gol de campo de Jacksonville hacia el final del partido, pero su última serie ofensiva terminó con un pase fallido en cuarta oportunidad.",
-   "source": "Dallas Sports Journal",
-   "url": "https://dallassportsjournal.com/cowboys-jaguars-recap-december-27-2026/",
-   "h": "6a9dd059"
-  },
-  {
-   "when": "Domingo, 12:12 p.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "En su pronóstico del domingo al mediodía, el Servicio Nacional de Meteorología en Fort Worth esperaba tiempo seco hasta el final de 2026, con temperaturas máximas muy por encima de lo normal de miércoles a viernes. Es posible que haya lluvias y tormentas eléctricas el próximo fin de semana; los meteorólogos dijeron que la probabilidad de tiempo severo era incierta.",
-   "source": "National Weather Service Fort Worth",
-   "url": "https://forecast.weather.gov/product.php?site=FWD&issuedby=FWD&product=AFD&format=txt&version=1&glossary=0",
-   "h": "3db86159"
   }
  ]
 }
