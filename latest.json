@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-30T11:20:06-06:00",
+ "checked": "2026-12-30T13:16:08-06:00",
  "items": [
+  {
+   "when": "Today, 10:02 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with Cuba’s government. Cuba’s government denies any negotiations have taken place.",
+   "source": "Latin Times",
+   "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705"
+  },
   {
    "when": "Today",
    "place": "texas",
@@ -66,14 +74,6 @@
    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm"
   },
   {
-   "when": "Yesterday evening",
-   "place": "world",
-   "status": "Developing",
-   "text": "President Trump said Tuesday that Secretary of State Marco Rubio is speaking with Cuban officials every day about U.S. terms after Monday’s U.S. strikes. Rubio would not name the Cubans he is talking to, Politico reports.",
-   "source": "Politico, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-having-extremely-031402898.html"
-  },
-  {
    "when": "Yesterday",
    "place": "local",
    "status": "Developing",
@@ -85,17 +85,17 @@
    "when": "Yesterday",
    "place": "us",
    "status": "Confirmed",
+   "text": "President Trump signed a health care law Tuesday that both parties backed. Hospitals must post prices for at least 300 services starting Jan. 1, 2028, and Medicare payments to doctors rise about 2.4% in 2027.",
+   "source": "Becker’s Hospital Review",
+   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
+  },
+  {
+   "when": "Yesterday",
+   "place": "us",
+   "status": "Confirmed",
    "text": "A federal judge in New York ruled Tuesday that selling early access to President Trump’s Truth Social posts likely violates the Constitution. The judge has not ordered it to stop, and more arguments are due Jan. 15.",
    "source": "CBS News",
    "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
-  },
-  {
-   "when": "Yesterday, 12:15 p.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "The Lone Star NYE fireworks and drone show at Reunion Tower in Dallas starts at 11:59 p.m. Thursday, with no public viewing on the tower’s lawn or GeO-Deck. From 10 p.m. to 1 a.m., four lanes will close on Reunion Boulevard East and on parts of the Stemmons Freeway service road; other nearby lane closures start at 7:15 p.m. Dallas police say they are adding officers citywide and will close parks and limit bridge traffic.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety"
   }
  ]
 }

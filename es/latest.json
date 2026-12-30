@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-30T11:20:06-06:00",
- "h0": "3107d276",
+ "checked": "2026-12-30T13:16:08-06:00",
+ "h0": "4cee5eb3",
  "items": [
+  {
+   "when": "Hoy, 10:02 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "El presidente Trump dijo el martes que el secretario de Estado, Marco Rubio, está teniendo “conversaciones sumamente buenas” con el gobierno de Cuba. El gobierno de Cuba niega que haya habido negociaciones.",
+   "source": "Latin Times",
+   "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705",
+   "h": "a24f77d"
+  },
   {
    "when": "Hoy",
    "place": "texas",
@@ -75,15 +84,6 @@
    "h": "b4bab6f0"
   },
   {
-   "when": "Ayer por la noche",
-   "place": "world",
-   "status": "Developing",
-   "text": "El presidente Trump dijo el martes que el secretario de Estado, Marco Rubio, habla todos los días con funcionarios cubanos sobre las condiciones de Estados Unidos, después de los ataques estadounidenses del lunes. Rubio no quiso dar los nombres de los cubanos con quienes habla, informa Politico.",
-   "source": "Politico, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-having-extremely-031402898.html",
-   "h": "1290fd4b"
-  },
-  {
    "when": "Ayer",
    "place": "local",
    "status": "Developing",
@@ -96,19 +96,19 @@
    "when": "Ayer",
    "place": "us",
    "status": "Confirmed",
+   "text": "El presidente Trump firmó el martes una ley de atención médica que ambos partidos apoyaron. Los hospitales deberán publicar los precios de al menos 300 servicios a partir del 1 de enero de 2028, y los pagos de Medicare a los médicos subirán alrededor de 2.4% en 2027.",
+   "source": "Becker’s Hospital Review",
+   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
+   "h": "c130b3ff"
+  },
+  {
+   "when": "Ayer",
+   "place": "us",
+   "status": "Confirmed",
    "text": "Un juez federal de Nueva York determinó el martes que vender acceso anticipado a las publicaciones del presidente Trump en Truth Social probablemente viola la Constitución. El juez no ha ordenado que se detenga, y están previstos más argumentos para el 15 de enero.",
    "source": "CBS News",
    "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
    "h": "75e37615"
-  },
-  {
-   "when": "Ayer, 12:15 p.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "El espectáculo de fuegos artificiales y drones Lone Star NYE en Reunion Tower, en Dallas, empieza a las 11:59 p.m. del jueves, sin acceso del público para verlo desde el césped de la torre ni desde el GeO-Deck. De 10 p.m. a 1 a.m. se cerrarán cuatro carriles en Reunion Boulevard East y en partes de la vía de servicio de la autopista Stemmons; otros cierres de carriles cercanos empiezan a las 7:15 p.m. La policía de Dallas dice que va a sumar agentes en toda la ciudad, y que cerrará parques y limitará el tráfico en los puentes.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety",
-   "h": "b68115ab"
   }
  ]
 }
