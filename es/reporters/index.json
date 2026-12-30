@@ -1,6 +1,6 @@
 {
- "updated": "December 29, 2026",
- "h0": "56c6f5d",
+ "updated": "December 30, 2026",
+ "h0": "c34df973",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -314,56 +314,57 @@
    "side": "Centro",
    "who": "Fundó Tangle, un boletín que toma una noticia grande al día y muestra los mejores puntos de la izquierda y de la derecha. Después da su propia opinión.",
    "channel": "https://www.readtangle.com/",
-   "title": "The U.S. strikes Cuba.",
+   "title": "The Chinese car ban.",
    "kind": "Article",
-   "date": "Dec. 28, 2026",
-   "u": "https://www.readtangle.com/us-strikes-cuba-december-2026/",
-   "says": "Habla del ataque de Estados Unidos contra Cuba que el presidente Trump anunció el lunes. Muestra opiniones de la derecha, de la izquierda y de escritores cubanos. Su propia opinión es que Trump no ha dado una razón suficiente para el ataque, y que el riesgo de un conflicto largo es muy grande.",
+   "date": "Dec. 29, 2026",
+   "u": "https://www.readtangle.com/congress-chinese-car-ban/",
+   "says": "Este artículo de Tangle trata de un proyecto de ley en el Congreso para prohibir en EE. UU. los autos chinos, y también las piezas y el software para autos que estén vinculados a China. Muestra opiniones de la izquierda y de la derecha. Lo escribió el editor sénior Will Kaback, quien da su propia opinión. Dice que los autos chinos son una amenaza real para los fabricantes de autos de EE. UU., pero que una prohibición no resolverá los problemas de la industria automotriz del país.",
    "items": [
     {
-     "claim": "Trump ya ha lanzado ataques contra 11 países, más que cualquier otro presidente moderno.",
+     "claim": "La Cámara de Representantes aprobó la prohibición por 405 votos contra 7, y el Senado la aprobó sin que nadie se opusiera.",
      "verdict": "True",
-     "why": "Esto cuenta sus dos mandatos. PolitiFact contó 10 países en marzo, y con Cuba son 11. Le sigue el presidente Obama, con siete. PolitiFact comparó solo a los presidentes desde los ataques del 11 de septiembre. Un experto con quien habló dijo que las tropas en tierra son una mejor medida, y que los presidentes Bush y Obama enviaron muchas más."
+     "why": "Los medios de noticias dan el mismo conteo de la Cámara. Después, el proyecto de ley se envió al presidente Trump. Los medios dicen que la prohibición duraría al menos 15 años. Hasta el 29 de diciembre, no encontramos ningún informe de que él hubiera firmado o vetado el proyecto de ley. Se convierte en ley si él lo firma. También puede convertirse en ley si él no actúa a tiempo, o si el Congreso anula un veto."
     },
     {
-     "claim": "Trump impuso un embargo petrolero a Cuba en enero de 2026, y desde entonces Cuba ha tenido apagones nacionales con regularidad.",
-     "verdict": "Needs context",
-     "why": "Trump firmó una orden el 29 de enero que amenazaba con aranceles adicionales a los países que suministran petróleo a Cuba. Estados Unidos también había impedido ya que el petróleo de Venezuela llegara a Cuba. La falta de combustible ya causaba apagones diarios cuando la orden tenía solo unos días."
+     "claim": "El precio promedio de un vehículo nuevo en EE. UU. llegó a $51,000 en octubre.",
+     "verdict": "True",
+     "why": "Kelley Blue Book, que sigue los precios de los autos, dice que el promedio se mantuvo por encima de esa cifra en noviembre, en $51,091. Muchos autos cuestan menos. El auto compacto promedio se vendió por $28,066."
     },
     {
-     "claim": "Sin una amenaza inminente, el presidente no tiene autorización del Congreso para iniciar una guerra.",
-     "verdict": "Not settled",
-     "why": "La Constitución le da al Congreso el poder de declarar la guerra. Pero presidentes de ambos partidos han ordenado ataques limitados sin una votación. Trump dijo: “Fue una amenaza directa a nuestra patria”. El senador Chris Coons, demócrata, dice que Trump también dijo que no había información de inteligencia de que Cuba estuviera a punto de atacar. Los demócratas del Senado dicen que presentarán una resolución de poderes de guerra, una medida para hacer que Trump ponga fin a la acción militar contra Cuba."
+     "claim": "China fabrica unos 34.5 millones de vehículos al año, y EE. UU. fabrica unos 10.2 millones.",
+     "verdict": "True",
+     "why": "Son cifras de 2025 de la OICA, un grupo mundial de asociaciones de fabricantes de autos. Cuentan camiones y autobuses además de autos."
     }
    ],
-   "other": "Trump dice que el ataque destruyó un sitio militar y un astillero en el puerto de La Habana. Funcionarios de Estados Unidos dicen que Cuba desarrollaba allí drones de ataque. El presidente de Cuba, Miguel Díaz-Canel, niega tener armas destinadas a atacar a Estados Unidos y calificó el ataque de “completamente injustificado”. Esta noticia es nueva y los detalles pueden cambiar.",
+   "other": "Quienes apoyan la prohibición, en ambos partidos, dicen que protege los empleos y la seguridad. El representante John Moolenaar, republicano, llama a los autos hechos en China “dispositivos rodantes de recopilación de datos”. La senadora Elissa Slotkin, demócrata, dice que el proyecto de ley protege millones de empleos frente a autos pagados injustamente, en parte, por el gobierno de China.",
    "sources": [
     {
      "name": "Tangle’s article",
-     "url": "https://www.readtangle.com/us-strikes-cuba-december-2026/"
+     "url": "https://www.readtangle.com/congress-chinese-car-ban/"
     },
     {
-     "name": "PolitiFact: countries struck",
-     "url": "https://politifact.com/factchecks/2026/mar/20/elizabeth-warren/trump-military-strikes-iran-venezuela/"
+     "name": "Wikipedia: Connected Vehicle Security Act",
+     "url": "https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act"
     },
     {
-     "name": "Al Jazeera: what we know",
-     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+     "name": "Sen. Slotkin’s statement",
+     "url": "https://www.slotkin.senate.gov/2026/12/17/slotkin-moreno-secure-passage-of-bipartisan-bicameral-bill-to-ban-chinese-vehicles-in-america/"
     },
     {
-     "name": "Fox News live updates",
-     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+     "name": "Kelley Blue Book: new car prices",
+     "url": "https://www.kbb.com/car-news/average-new-car-price-stays-over-51000/"
     },
     {
-     "name": "Congressional Research Service: U.S. policy toward Cuba",
-     "url": "https://www.everycrsreport.com/reports/IN12650.html"
+     "name": "OICA table: vehicles built by country, 2025",
+     "url": "https://www.afia.pt/wp-content/uploads/2026/04/prod-total-2025.pdf"
     }
    ],
    "more": [
     {
-     "t": "The Chinese car ban.",
-     "d": "Dec. 29",
-     "u": "https://www.readtangle.com/congress-chinese-car-ban/"
+     "t": "The U.S. strikes Cuba.",
+     "d": "Dec. 28",
+     "u": "https://www.readtangle.com/us-strikes-cuba-december-2026/",
+     "c": "chk-cuba"
     },
     {
      "t": "Howard Lutnick testifies before Congress.",
@@ -393,6 +394,55 @@
     }
    ],
    "checks": [
+    {
+     "id": "chk-cuba",
+     "title": "The U.S. strikes Cuba.",
+     "kind": "Article",
+     "date": "Dec. 28, 2026",
+     "u": "https://www.readtangle.com/us-strikes-cuba-december-2026/",
+     "short": "El conteo de 11 países atacados es correcto. La afirmación sobre el embargo petrolero y los apagones necesita contexto. No está resuelto si el presidente podía ordenar el ataque sin el Congreso.",
+     "says": "Habla del ataque de Estados Unidos contra Cuba que el presidente Trump anunció el lunes. Muestra opiniones de la derecha, de la izquierda y de escritores cubanos. Su propia opinión es que Trump no ha dado una razón suficiente para el ataque, y que el riesgo de un conflicto largo es muy grande.",
+     "items": [
+      {
+       "claim": "Trump ya ha lanzado ataques contra 11 países, más que cualquier otro presidente moderno.",
+       "verdict": "True",
+       "why": "Esto cuenta sus dos mandatos. PolitiFact contó 10 países en marzo, y con Cuba son 11. Le sigue el presidente Obama, con siete. PolitiFact comparó solo a los presidentes desde los ataques del 11 de septiembre. Un experto con quien habló dijo que las tropas en tierra son una mejor medida, y que los presidentes Bush y Obama enviaron muchas más."
+      },
+      {
+       "claim": "Trump impuso un embargo petrolero a Cuba en enero de 2026, y desde entonces Cuba ha tenido apagones nacionales con regularidad.",
+       "verdict": "Needs context",
+       "why": "Trump firmó una orden el 29 de enero que amenazaba con aranceles adicionales a los países que suministran petróleo a Cuba. Estados Unidos también había impedido ya que el petróleo de Venezuela llegara a Cuba. La falta de combustible ya causaba apagones diarios cuando la orden tenía solo unos días."
+      },
+      {
+       "claim": "Sin una amenaza inminente, el presidente no tiene autorización del Congreso para iniciar una guerra.",
+       "verdict": "Not settled",
+       "why": "La Constitución le da al Congreso el poder de declarar la guerra. Pero presidentes de ambos partidos han ordenado ataques limitados sin una votación. Trump dijo: “Fue una amenaza directa a nuestra patria”. El senador Chris Coons, demócrata, dice que Trump también dijo que no había información de inteligencia de que Cuba estuviera a punto de atacar. Los demócratas del Senado dicen que presentarán una resolución de poderes de guerra, una medida para hacer que Trump ponga fin a la acción militar contra Cuba."
+      }
+     ],
+     "other": "Trump dice que el ataque destruyó un sitio militar y un astillero en el puerto de La Habana. Funcionarios de Estados Unidos dicen que Cuba desarrollaba allí drones de ataque. El presidente de Cuba, Miguel Díaz-Canel, niega tener armas destinadas a atacar a Estados Unidos y calificó el ataque de “completamente injustificado”. Esta noticia es nueva y los detalles pueden cambiar.",
+     "sources": [
+      {
+       "name": "Tangle’s article",
+       "url": "https://www.readtangle.com/us-strikes-cuba-december-2026/"
+      },
+      {
+       "name": "PolitiFact: countries struck",
+       "url": "https://politifact.com/factchecks/2026/mar/20/elizabeth-warren/trump-military-strikes-iran-venezuela/"
+      },
+      {
+       "name": "Al Jazeera: what we know",
+       "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+      },
+      {
+       "name": "Fox News live updates",
+       "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+      },
+      {
+       "name": "Congressional Research Service: U.S. policy toward Cuba",
+       "url": "https://www.everycrsreport.com/reports/IN12650.html"
+      }
+     ]
+    },
     {
      "id": "chk-yearend",
      "title": "A year-end economic snapshot",
@@ -431,7 +481,7 @@
      ]
     }
    ],
-   "h": "c4e5dd7c"
+   "h": "e5873f76"
   },
   {
    "id": "rep-nate-friedman",
