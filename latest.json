@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T13:16:08-06:00",
+ "checked": "2026-12-30T15:14:51-06:00",
  "items": [
   {
    "when": "Today, 10:02 a.m.",
@@ -18,6 +18,14 @@
    "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026"
   },
   {
+   "when": "Today, 8:57 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Russia and Ukraine each sent home 350 prisoners of war today in a swap in Belarus, Russia’s Defense Ministry said, and Ukraine’s president confirmed that 350 soldiers returned. More swaps are expected Thursday.",
+   "source": "AP, via PBS News",
+   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+  },
+  {
    "when": "Today, 7:42 a.m.",
    "place": "local",
    "status": "Confirmed",
@@ -34,14 +42,6 @@
    "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
   },
   {
-   "when": "Today, 5:39 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Russia fired missiles at Kyiv and also struck other parts of Ukraine, officials on both sides said. Ukrainian officials said one person was killed in the Kyiv region and at least four were hurt in the city. A 48-hour New Year’s pause in fighting is due to start at 11 p.m. local time today.",
-   "source": "ABC News, via MyFMToday",
-   "url": "https://www.myfmtoday.com/world-news/russia-bombards-kyiv-with-missiles-hours-before-2nd-holiday-ceasefire/"
-  },
-  {
    "when": "Today, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
@@ -56,14 +56,6 @@
    "text": "An unidentified projectile hit a tanker at Saudi Arabia’s Jazan refinery early Wednesday Saudi time (Tuesday evening in Texas), and the crew is safe, said UKMTO, a British navy-run office that tracks ship safety. It did not say who was responsible. Yemen’s Houthis said they had attacked energy sites in Jazan and elsewhere. Saudi authorities have not confirmed that claim. The Saudi-led coalition said today it shot down two Houthi cruise missiles and two drones.",
    "source": "Gulf News",
    "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
-  },
-  {
-   "when": "Today",
-   "place": "world",
-   "status": "Developing",
-   "text": "A new prisoner exchange between Russia and Ukraine began today, Cyprus Inform reports, citing media in Belarus. Each side is due to get back 700 people over two days.",
-   "source": "Cyprus Inform",
-   "url": "https://kiprinform.com/en/news/russia-and-ukraine-begin-new-prisoner-of-war-exchange-in-belarus"
   },
   {
    "when": "Today",

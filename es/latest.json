@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T13:16:08-06:00",
- "h0": "4cee5eb3",
+ "checked": "2026-12-30T15:14:51-06:00",
+ "h0": "a8d2150b",
  "items": [
   {
    "when": "Hoy, 10:02 a.m.",
@@ -21,6 +21,15 @@
    "h": "6e7d6486"
   },
   {
+   "when": "Hoy, 8:57 a.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Rusia y Ucrania enviaron a casa hoy a 350 prisioneros de guerra cada una en un intercambio en Belarús, dijo el Ministerio de Defensa de Rusia, y el presidente de Ucrania confirmó que regresaron 350 soldados. Se esperan más intercambios el jueves.",
+   "source": "AP, via PBS News",
+   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+   "h": "755d7bbd"
+  },
+  {
    "when": "Hoy, 7:42 a.m.",
    "place": "local",
    "status": "Confirmed",
@@ -39,15 +48,6 @@
    "h": "45361f66"
   },
   {
-   "when": "Hoy, 5:39 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Rusia lanzó misiles contra Kiev y también atacó otras partes de Ucrania, dijeron funcionarios de ambos lados. Funcionarios ucranianos dijeron que una persona murió en la región de Kiev y al menos cuatro resultaron heridas en la ciudad. Una pausa de 48 horas en los combates por el Año Nuevo debe comenzar hoy a las 11 p.m., hora local.",
-   "source": "ABC News, via MyFMToday",
-   "url": "https://www.myfmtoday.com/world-news/russia-bombards-kyiv-with-missiles-hours-before-2nd-holiday-ceasefire/",
-   "h": "d67ad348"
-  },
-  {
    "when": "Hoy, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
@@ -64,15 +64,6 @@
    "source": "Gulf News",
    "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
    "h": "c93cfca7"
-  },
-  {
-   "when": "Hoy",
-   "place": "world",
-   "status": "Developing",
-   "text": "Un nuevo intercambio de prisioneros entre Rusia y Ucrania comenzó hoy, informa Cyprus Inform, que cita a medios de Belarús. Está previsto que cada lado reciba de vuelta a 700 personas en dos días.",
-   "source": "Cyprus Inform",
-   "url": "https://kiprinform.com/en/news/russia-and-ukraine-begin-new-prisoner-of-war-exchange-in-belarus",
-   "h": "70e82761"
   },
   {
    "when": "Hoy",
