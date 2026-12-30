@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-30T15:36:22-06:00",
- "h0": "4ca3886f",
+ "checked": "2026-12-30T17:19:26-06:00",
+ "h0": "8b7afc10",
  "items": [
+  {
+   "when": "Esta tarde",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Las bolsas de EE. UU. bajaron hoy. El S&P 500 cerró con una baja del 0.8% y el Dow, con una baja de cerca del 1%. Las actas de la reunión de diciembre de la Reserva Federal, publicadas hoy, dicen que casi todos los funcionarios consideraron que probablemente serían apropiados más aumentos de las tasas de interés si la economía evoluciona como ellos esperan.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "h": "c8f0c723"
+  },
   {
    "when": "Hoy, 10:02 a.m.",
    "place": "world",
@@ -51,10 +60,10 @@
    "when": "Hoy, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El Servicio Nacional de Meteorología pronostica sol hoy en Fort Worth, con una máxima de cerca de 64 grados, y luego máximas de 70 grados o más de jueves a domingo. Es probable que llueva el sábado por la noche, con una probabilidad del 90%, y es posible que haya una tormenta eléctrica después de la medianoche. La página del pronóstico no muestra alertas de tiempo severo.",
+   "text": "En su pronóstico actualizado hoy a las 5:06 a.m., el Servicio Nacional de Meteorología anticipó máximas de entre 70 y 79 grados en Fort Worth de jueves a domingo. Es probable que llueva el sábado por la noche, con una probabilidad del 90%, y es posible que haya una tormenta eléctrica después de la medianoche. La página del pronóstico no mostraba alertas de tiempo severo en ese momento.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "bff83a02"
+   "h": "24c156fa"
   },
   {
    "when": "Esta mañana",
@@ -84,6 +93,15 @@
    "h": "50d00795"
   },
   {
+   "when": "Ayer, 5:30 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "La policía de Fort Worth pide a la gente que no dispare armas al aire en la víspera de Año Nuevo. WFAA informa que, según la ley de Texas, hacerlo puede llevar a un cargo de delito menor de Clase A, aunque nadie resulte herido. El jefe de policía, Eddie Garcia, dijo que habrá agentes adicionales para atender las llamadas por disparos durante el feriado.",
+   "source": "WFAA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/fort-worth-police-urge-years-233056490.html",
+   "h": "c8126a4"
+  },
+  {
    "when": "Ayer",
    "place": "local",
    "status": "Developing",
@@ -91,24 +109,6 @@
    "source": "WFAA, via Yahoo News",
    "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html",
    "h": "f0698124"
-  },
-  {
-   "when": "Ayer",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El presidente Trump firmó el martes una ley de atención médica que ambos partidos apoyaron. Los hospitales deberán publicar los precios de al menos 300 servicios a partir del 1 de enero de 2028, y los pagos de Medicare a los médicos subirán alrededor de 2.4% en 2027.",
-   "source": "Becker’s Hospital Review",
-   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
-   "h": "c130b3ff"
-  },
-  {
-   "when": "Ayer",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Un juez federal de Nueva York determinó el martes que vender acceso anticipado a las publicaciones del presidente Trump en Truth Social probablemente viola la Constitución. El juez no ha ordenado que se detenga, y están previstos más argumentos para el 15 de enero.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
-   "h": "75e37615"
   }
  ]
 }

@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-30T15:36:22-06:00",
+ "checked": "2026-12-30T17:19:26-06:00",
  "items": [
+  {
+   "when": "This afternoon",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "U.S. stocks fell today. The S&P 500 closed down 0.8% and the Dow down about 1%. Minutes of the Federal Reserve’s December meeting, released today, say almost all officials judged that more interest rate increases would likely be appropriate if the economy develops as they expect.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+  },
   {
    "when": "Today, 10:02 a.m.",
    "place": "world",
@@ -45,7 +53,7 @@
    "when": "Today, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service forecasts sun in Fort Worth today with a high near 64, then highs in the 70s Thursday through Sunday. Rain is likely Saturday night, a 90% chance, possibly with a thunderstorm after midnight. The forecast page lists no severe weather alerts.",
+   "text": "In its forecast updated at 5:06 a.m. today, the National Weather Service called for highs in the 70s in Fort Worth Thursday through Sunday. Rain is likely Saturday night, a 90% chance, possibly with a thunderstorm after midnight. The forecast page listed no severe weather alerts at that time.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
   },
@@ -74,28 +82,20 @@
    "url": "https://fox11online.com/news/state/sheboygan-county-church-fire-under-investigation"
   },
   {
+   "when": "Yesterday, 5:30 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Fort Worth police are urging people not to fire guns into the air on New Year’s Eve. WFAA reports it can be charged as a Class A misdemeanor under Texas law, even if no one is hurt. Police Chief Eddie Garcia said extra officers will handle gunfire calls over the holiday.",
+   "source": "WFAA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/fort-worth-police-urge-years-233056490.html"
+  },
+  {
    "when": "Yesterday",
    "place": "local",
    "status": "Developing",
    "text": "Police arrested two juveniles in a traffic stop about 2 p.m. Tuesday after a Dallas officer was shot near Garland Road, WFAA reports. The officer had surgery and is expected to recover, the police union’s president says.",
    "source": "WFAA, via Yahoo News",
    "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html"
-  },
-  {
-   "when": "Yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "President Trump signed a health care law Tuesday that both parties backed. Hospitals must post prices for at least 300 services starting Jan. 1, 2028, and Medicare payments to doctors rise about 2.4% in 2027.",
-   "source": "Becker’s Hospital Review",
-   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "A federal judge in New York ruled Tuesday that selling early access to President Trump’s Truth Social posts likely violates the Constitution. The judge has not ordered it to stop, and more arguments are due Jan. 15.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
   }
  ]
 }
