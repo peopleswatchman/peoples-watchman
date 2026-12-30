@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T15:14:51-06:00",
- "h0": "a8d2150b",
+ "checked": "2026-12-30T15:36:22-06:00",
+ "h0": "4ca3886f",
  "items": [
   {
    "when": "Hoy, 10:02 a.m.",
@@ -73,6 +73,15 @@
    "source": "Bloomberg, via Insurance Journal",
    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm",
    "h": "b4bab6f0"
+  },
+  {
+   "when": "Ayer, 7:55 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Un incendio destruyó el lunes por la noche la iglesia Emmanuel Lutheran Church en Adell, Wisconsin. FOX6 informa que la iglesia se fundó en 1916. No se reportaron heridos. La causa sigue bajo investigación. Una publicación de Instagram con más de 21,000 “me gusta” relaciona el incendio con la “migración islámica”. La parte de la publicación que vimos no presenta pruebas, y los informes de noticias que leímos no mencionan a ningún sospechoso ni esa relación.",
+   "source": "FOX 11 (WLUK)",
+   "url": "https://fox11online.com/news/state/sheboygan-county-church-fire-under-investigation",
+   "h": "50d00795"
   },
   {
    "when": "Ayer",
