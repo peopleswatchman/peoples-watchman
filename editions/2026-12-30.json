@@ -1,0 +1,536 @@
+{
+ "date": "2026-12-30",
+ "updated": "5:55 a.m. Central",
+ "stories": [
+  {
+   "id": "cuba-rubio-talks-un",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Trump says Rubio is talking with Cuba after U.S. strikes; U.N. Security Council meets",
+   "summary": "The U.S. says talks are going well. Cuba calls the strikes illegal and unprovoked.",
+   "photo": {
+    "file": "photos/mar-a-lago.jpg",
+    "alt": "Black and white view of the Mar-a-Lago estate",
+    "credit": "Historic photo: Jack Boucher, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "Trump spoke Tuesday at Mar-a-Lago, his Florida home, at a meeting with leaders from the Americas. He said Secretary of State Marco Rubio is speaking with Cuban officials every day about U.S. terms.",
+    "The reports we read do not say what the terms are. Rubio would not name the Cubans he is talking to, Politico reports.",
+    "The U.N. Security Council met Tuesday about the strikes. Cuba’s ambassador called the strikes illegal and unprovoked.",
+    "U.S. Ambassador Mike Waltz said the strikes were limited and came after many warnings to Cuba.",
+    "Democratic lawmakers said Monday they will challenge the military action. Some Republicans have also questioned the reasons for it, the South China Morning Post reports."
+   ],
+   "claims": [
+    {
+     "claim": "Cuba’s weapons may have come from Iran",
+     "verdict": "Not proven yet",
+     "why": "Trump said it “could have been Iran” and that the U.S. is looking into it. He gave no proof."
+    }
+   ],
+   "left": "Politico stressed Democrats’ anger, criticism from other countries and questions about the reason for the strikes.",
+   "right": "Fox News stressed Cuban Americans celebrating in Miami and an expert from the America First Policy Institute, a pro-Trump group, who said many leftist leaders in the region have a stake in Cuba’s government. It also reported that Mexico, China and Russia opposed the strikes.",
+   "bottom": "Both governments agree the strikes happened Monday. They disagree on whether Cuba was a threat. The drone claims come from U.S. officials, and we have not found independent proof of them. The talks are described only by the U.S. side in the reports we read. Congress has not voted to approve the strikes.",
+   "note": "Update: This follows Tuesday’s story. The U.N. meeting is over, and the talks are new.",
+   "sources": [
+    {
+     "name": "ABC News live updates",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Politico, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-having-extremely-031402898.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "dallas-officer-shot-garland-road",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Two juveniles in custody after Dallas police officer is shot near Garland Road",
+   "summary": "The officer had surgery and is expected to recover, the police union’s president says.",
+   "photo": {
+    "file": "photos/police-car.jpg",
+    "alt": "Parked Dallas police SUV",
+    "credit": "File photo: Brendenmrogers, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "It happened about 2 a.m. Tuesday in northeast Dallas. Officers were called about random gunfire on Flamingo Lane.",
+    "Police Chief Daniel Comeaux said one person was being arrested when a second one opened fire. He said six or seven shots were fired and called it an ambush.",
+    "Police arrested two juveniles in a traffic stop about 2 p.m. Tuesday, WFAA reports.",
+    "Police are not giving their names because they are juveniles.",
+    "Sean Pease, president of the Dallas Police Association, said the officer’s right arm was broken. The officer has been with Dallas police for two years and served 10 years in the Marines."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This account comes from police and the police union. The two juveniles were arrested. They have not been convicted of anything. The reports we read did not list charges or include any response from them.",
+   "sources": [
+    {
+     "name": "WFAA, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/dallas-police-officer-shot-injured-ambush-garland-road-investigation-suspect-search-12-29-26/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-vouchers-100000-year-two",
+   "place": "texas",
+   "topic": "Schools",
+   "headline": "More than 100,000 students seek Texas school vouchers for next year, as the next governor vows to end them",
+   "summary": "The state money can pay for private school or homeschool. Families can apply until March 4.",
+   "photo": {
+    "file": "photos/school-bus.jpg",
+    "alt": "Yellow school bus with its door open",
+    "credit": "File photo: deandisalvo, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "As of Dec. 23, more than 100,000 students had applied or confirmed they want to stay in the program, the state comptroller’s office says. The comptroller is the state’s money manager.",
+    "Applying does not promise a spot. If too many qualify, a lottery with priority groups decides.",
+    "Private school students can get up to $10,673 a year. Students with disabilities can get up to $30,000.",
+    "Governor-elect Gina Hinojosa, a Democrat, has promised to end the program. She says it drains money from public schools and mostly helps families already in private school.",
+    "Supporters say the program gives families, especially those with low incomes or children with special needs, choices public schools do not offer, Political.org reports.",
+    "Outgoing Comptroller Don Huffines, a Republican, asked lawmakers for $2 billion to keep it going for two more years.",
+    "In the first year, about 54% of students taking part were already in private school or homeschool, KSST reports. About 18% came from public school. The rest were new to school."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Nothing has changed yet. A governor cannot end the program alone, because it is state law. Lawmakers would have to repeal it or stop paying for it. The governor can also veto money for it in the state budget. Political.org reports she has not said if she would. Democrats will run the House and Republicans the Senate, so a repeal would need votes from both parties. If you want to apply, the deadline is March 4, 2027.",
+   "sources": [
+    {
+     "name": "KSST Radio",
+     "url": "https://www.ksstradio.com/2026/12/over-100000-students-apply-or-renew-for-year-two-of-texas-school-vouchers-as-incoming-governor-vows-repeal/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/28/texas-democrats-file-bills-to-repeal-1-billion-school-voucher-program/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "truth-social-early-access-ruling",
+   "place": "us",
+   "topic": "Courts",
+   "headline": "Judge: Selling early access to Trump’s Truth Social posts likely breaks the Constitution",
+   "summary": "The judge has not ordered it to stop. More arguments are due Jan. 15.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Wooden judge’s gavel on its stand",
+    "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Truth Social is the president’s social media site. Some companies pay up to $100,000 a month to get posts a split second before everyone else.",
+    "U.S. District Judge J. Paul Oetken in New York ruled Tuesday that this likely violates the Constitution. He refused to throw out the lawsuit.",
+    "The Intercept, a news outlet, and the Freedom of the Press Foundation sued Trump, two of his aides and his White House office.",
+    "The judge said he would not stop Trump from posting. Any order would cover only government announcements.",
+    "Trump Media, the company that owns the site, is not being sued. Its spokesperson said Trump’s information goes out on “countless platforms and news outlets,” CBS News reports."
+   ],
+   "claims": [],
+   "left": "CBS News stressed that Wall Street firms paid for early access. It quoted the Freedom of the Press Foundation praising the ruling, and Trump Media’s answer.",
+   "right": "Fox News stressed the judge’s finding that the service serves no real government purpose. It also made clear that no order to stop has been issued.",
+   "bottom": "“Likely” is the key word. This is an early ruling, not the final one. The case goes on, and the paid service can keep running for now. The judge will next decide whether to limit it, and how.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "ukraine-final-prisoner-swap",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Russia and Ukraine agree to trade 1,400 more prisoners as a short New Year truce nears",
+   "summary": "Both sides confirm the plan: 700 soldiers each, over two days.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of the prisoner swap: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "President Trump announced the swap. It is set for today and Thursday in Belarus, a country that borders both.",
+    "Russian official Vladimir Medinsky and Ukrainian lawmaker Davyd Arakhamia each said 700 of their people are coming home.",
+    "Cyprus Inform, citing media in Belarus, reported that the exchange began today.",
+    "More than 3,400 prisoners have been traded this month. ABC News says this swap will complete the largest exchange since Russia’s full invasion in 2022.",
+    "A 48-hour pause in fighting is planned around New Year’s Day.",
+    "Ukraine’s president, Volodymyr Zelenskyy, warned that Russia may launch a large attack."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The swap is one thing both sides agree on. The war itself is not over. In our earlier reports, each side accused the other of breaking the Christmas truce, and Russian missiles hit Kyiv about an hour after it ended.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Cyprus Inform",
+     "url": "https://kiprinform.com/en/news/russia-and-ukraine-begin-new-prisoner-of-war-exchange-in-belarus",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "AP, via PBS News",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "texas-new-attorney-general",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Texas gets a new attorney general Friday, the first Democrat elected to the job since 1994",
+   "summary": "Nathan Johnson plans to review the lawsuits Ken Paxton started.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The attorney general is the state’s top lawyer. The office defends state laws and can sue companies and the federal government.",
+    "Johnson, 58, is a former state senator from Dallas. He will be sworn in Friday, Jan. 1.",
+    "He replaces Ken Paxton, a Republican, who ran for the U.S. Senate and lost to Democrat James Talarico.",
+    "Johnson says he does not plan to defend the law that puts the Ten Commandments in public school classrooms, because he believes it is unconstitutional, FOX 4 reports. The U.S. Supreme Court declined to hear a challenge to it, so the law is in effect.",
+    "Paxton defended the law in federal court, and a federal appeals court upheld it 9-8, FOX 4 reports.",
+    "Johnson also plans to look at cases by other states that Paxton chose not to join."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The Ten Commandments law stays in place unless lawmakers or a court change it. Johnson choosing not to defend it does not end it. He says he does not see the office as a political tool for a party. His choices on Paxton’s lawsuits will show how much changes.",
+   "sources": [
+    {
+     "name": "Bloomberg, via Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/texas-ag-elect-nathan-johnson-wont-defend-ten-commandments-classroom-law",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Wikipedia, Nathan Johnson",
+     "url": "https://en.wikipedia.org/wiki/Nathan_Johnson_(politician)",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "health-care-law-signed",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Trump signs health care law on hospital prices, rural hospitals and doctor pay",
+   "summary": "Both parties backed it. Most price rules do not start until 2028.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "North front of the White House with a fountain",
+    "credit": "File photo: Nishkid64, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "Trump signed the law Tuesday, the White House said. The House passed it 358–6, and the Senate passed it by voice vote.",
+    "Starting Jan. 1, 2028, hospitals must post prices for at least 300 services patients can shop for. A top hospital official must vouch for the numbers.",
+    "Medicare payments to doctors rise about 2.4% in 2027.",
+    "Extra Medicare payments that help some rural and small hospitals continue through 2027.",
+    "In Medicaid, it bans a practice where drug-plan middlemen charge the plan more than they pay the pharmacy and keep the difference."
+   ],
+   "claims": [
+    {
+     "claim": "The law will cut insurance premiums by up to $381 billion",
+     "verdict": "Not proven yet",
+     "why": "That is a White House estimate over 10 years. It is not a guarantee."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "This law will not change most people’s bills right away. It leaves out a $35 monthly limit on insulin for people with private insurance. It also does not bring back the extra help with Affordable Care Act insurance costs that ran out.",
+   "note": "Update: Our Dec. 22 story said this bill was headed to the president. It is now law.",
+   "sources": [
+    {
+     "name": "Becker’s Hospital Review",
+     "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/29/trump-signs-bipartisan-health-care-extenders-package-into-law/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "houthi-saudi-energy-attacks",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Yemen’s Houthis say they attacked Saudi oil sites and an airport, and warn ships to leave ports",
+   "summary": "Saudi Arabia did not confirm the attacks right away.",
+   "photo": {
+    "file": "photos/sanaa.jpg",
+    "alt": "Old brick tower houses in Sanaa, Yemen",
+    "credit": "File photo of Sanaa’s old city from 2013, not the strike site: Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Houthis are an armed group, backed by Iran, that controls much of northern Yemen.",
+    "The group said Tuesday it hit energy sites in Najran and Jazan, an oil pumping station near Yanbu, and Abha airport.",
+    "It said this was payback for Saudi-led air strikes on oil sites it controls.",
+    "The Saudi-led side said its jets destroyed workshops that put together missiles and drones.",
+    "A Houthi office told ships to leave Saudi ports on the Red Sea and said they could be targets.",
+    "UKMTO, a British navy-run office that tracks ship safety, said a tanker was hit by an unknown projectile, meaning something fired or thrown, at the Jazan refinery. The crew was reported safe."
+   ],
+   "claims": [
+    {
+     "claim": "The Houthis hit all four Saudi sites",
+     "verdict": "Reported, not officially confirmed",
+     "why": "Only the Houthis say so in the reports we read."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Each side’s claims are its own. The one outside report we found is about the tanker, and it does not say who fired. The Red Sea is a major route for oil and goods, so more fighting there could raise shipping and fuel costs.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Xinhua (Chinese state news agency)",
+     "url": "https://english.news.cn/20261230/d14c4079c3a4461b9e95cd94be22f49e/c.html",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "east-coast-storm-five-dead",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "East Coast storm kills at least five people, AP reports; falling trees are blamed",
+   "summary": "Drivers were stuck in snow for hours, and hundreds of thousands lost power.",
+   "photo": {
+    "file": "photos/card-weather.jpg",
+    "alt": "Plain dark blue card with the word Weather",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "The storm hit Monday with rain, wind and heavy snow.",
+    "In Rockbridge County, Virginia, a man and a woman died when a tree fell on them.",
+    "In Clarkstown, New York, a man died when a tree fell on his car.",
+    "AP reports two more deaths from fallen trees, in Campbell and Pendleton counties.",
+    "Snow left drivers stuck for hours on Interstates 81 and 77.",
+    "More than 1,750 U.S. flights were canceled by Monday night, according to the tracking site FlightAware.",
+    "New Jersey Gov. Mikie Sherrill declared a state of emergency."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The death count comes from an AP report and could change. If you are flying this week, check with your airline before you leave. If a tree is down on a road, stay back and call for help, because more branches can fall.",
+   "note": "Update: This follows our Dec. 28 story, when the storm was arriving.",
+   "sources": [
+    {
+     "name": "AP, via The Weather Channel",
+     "url": "https://weather.com/2026/12/29/storms/winter/powerful-noreaster-leaves-at-least-5-dead-in-its-wake",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CNN, via KSL",
+     "url": "https://www.ksl.com/article/51655082/multiple-dead-as-bomb-cyclone-noreaster-hammers-east-coast",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Taipei Times news roundup",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX Weather",
+     "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026",
+     "lean": "right",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "ridglea-theater-stays",
+   "place": "local",
+   "topic": "Business",
+   "headline": "Owners of Fort Worth’s Ridglea Theater say they will keep running it for now",
+   "summary": "The historic theater was up for sale at one point last year.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Downtown Fort Worth buildings under a gray sky",
+    "credit": "File photo: Nicolas Henderson, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The building dates to about 1940. Fort Worth Weekly reports that Jerry Shults bought it in 2010 and saved it from being torn down.",
+    "The Ridglea Room and the Ridglea Lounge next door were also for sale in 2025. The whole complex was expected to sell for more than $10 million, Fort Worth Weekly reports.",
+    "Shults owns it with his daughter, Amy Herrig.",
+    "In a post in late December, they said the family will “continue to operate and manage the venues and properties” until further notice."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "For now, nothing changes for people with tickets or plans there. “Until further notice” leaves room for a sale later. The owners’ words, as reported by Fort Worth Weekly, do not say why it was not sold.",
+   "sources": [
+    {
+     "name": "Fort Worth Weekly",
+     "url": "https://www.fwweekly.com/2026/12/29/news-roundup-27/",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-laws-jan-1-2027",
+   "place": "texas",
+   "topic": "Laws",
+   "headline": "What changes in Texas law on Jan. 1",
+   "summary": "Few new laws start this time. One is about property taxes for businesses and rentals.",
+   "photo": {
+    "file": "photos/dollar-bills.jpg",
+    "alt": "Pile of U.S. dollar bills",
+    "credit": "File photo: Tracy O, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "A limit on tax-value increases ends for many business properties, rental homes and some land. Farm and ranch land taxed under special farm values was not covered. The limit kept most of those values from rising more than 20% a year. It covered properties worth about $5.3 million or less in 2026.",
+    "The separate limit for the home you live in, if you have a homestead exemption, stays.",
+    "Companies that rent out work uniforms and linens can pay a lower state business tax rate, the one stores pay.",
+    "The 522nd District Court gets a new name and a new area, which includes Gonzales and Guadalupe counties."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "If you own a rental house or a small business building, your tax value could go up faster in 2027. You can protest the value with your county appraisal district when the notice comes in the spring. Lawmakers meet again Jan. 12 and could bring the limit back.",
+   "sources": [
+    {
+     "name": "FOX 7 Austin, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-laws-taking-effect-jan-193242199.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "north-korea-crypto-theft",
+   "place": "world",
+   "topic": "Crime",
+   "headline": "South Korea’s spy agency says North Korea stole about $7 billion in digital money this year",
+   "summary": "The number is an estimate. A private firm’s estimate is close to it.",
+   "photo": {
+    "file": "photos/circuit-board.jpg",
+    "alt": "Close-up of a computer circuit board",
+    "credit": "File photo: quapan, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The money is cryptocurrency, digital money such as Bitcoin that is kept online.",
+    "South Korea’s National Intelligence Service put the total at 9.3 trillion won, or about $6.99 billion.",
+    "The Taipei Times carried the report in its world news roundup."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "South Korea and North Korea are enemies, and this figure comes from South Korea’s spy agency. A private research firm, TRM Labs, made its own estimate this month: $7.41 billion, The Korea Times reports. That is close, but it does not prove either number. The reports we read had no answer from North Korea.",
+   "sources": [
+    {
+     "name": "Taipei Times news roundup",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-accounts-for-83-of-global-crypto-theft-by-value-in-2026-report",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "fort-worth-delivery-stabbing",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Fort Worth police: Woman posing as delivery driver stabbed a worker after staff refused to hand over an order",
+   "summary": "She was charged and released on bond, according to jail records cited in news reports.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Plain dark blue card with the word Crime",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "It happened about 4:15 p.m. Saturday, Dec. 26, at a restaurant on Camp Bowie West Boulevard, according to police and news reports.",
+    "Police say the woman, 20, said she was picking up a DoorDash order. Staff asked for proof, an argument started, and staff took the order back.",
+    "Police say she then stabbed a female employee in the forehead and drove away. The employee went to the hospital and is expected to be okay.",
+    "Jail records list one count of aggravated assault with a deadly weapon and two counts of assault causing bodily injury. She was released on bond Dec. 27.",
+    "DoorDash says she was not one of its drivers."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This account comes from police, jail records and the worker’s family, as reported by news outlets. The woman is accused, not convicted. The reports we read did not include a response from her.",
+   "sources": [
+    {
+     "name": "FOX 4, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/woman-pretending-doordash-driver-stabs-152619458.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Wide Open Country, citing WFAA",
+     "url": "https://www.wideopencountry.com/doordash-driver-stabs-restaurant-worker-in-the-face-after-order-dispute/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  }
+ ]
+}

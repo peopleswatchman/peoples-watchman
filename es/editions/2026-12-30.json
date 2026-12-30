@@ -1,0 +1,550 @@
+{
+ "date": "2026-12-30",
+ "updated": "5:55 a.m. Central",
+ "h0": "6c8afa25",
+ "stories": [
+  {
+   "id": "cuba-rubio-talks-un",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Trump dice que Rubio está hablando con Cuba tras los ataques de EE. UU.; se reúne el Consejo de Seguridad de la ONU",
+   "summary": "EE. UU. dice que las conversaciones van bien. Cuba dice que los ataques fueron ilegales y sin provocación.",
+   "photo": {
+    "file": "photos/mar-a-lago.jpg",
+    "alt": "Vista en blanco y negro de la propiedad de Mar-a-Lago",
+    "credit": "Foto histórica: Jack Boucher, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Trump habló el martes en Mar-a-Lago, su casa en Florida, en una reunión con líderes del continente americano. Dijo que el secretario de Estado, Marco Rubio, habla todos los días con funcionarios cubanos sobre las condiciones de EE. UU.",
+    "Los reportes que leímos no dicen cuáles son las condiciones. Rubio no quiso decir los nombres de los cubanos con los que habla, informa Politico.",
+    "El Consejo de Seguridad de la ONU se reunió el martes por los ataques. El embajador de Cuba dijo que los ataques fueron ilegales y sin provocación.",
+    "El embajador de EE. UU., Mike Waltz, dijo que los ataques fueron limitados y llegaron después de muchas advertencias a Cuba.",
+    "Legisladores demócratas dijeron el lunes que van a impugnar la acción militar. Algunos republicanos también han cuestionado las razones, informa el South China Morning Post."
+   ],
+   "claims": [
+    {
+     "claim": "Las armas de Cuba pueden haber venido de Irán",
+     "verdict": "Not proven yet",
+     "why": "Trump dijo que “podría haber sido Irán” y que EE. UU. lo está investigando. No dio pruebas."
+    }
+   ],
+   "left": "Politico destacó el enojo de los demócratas, las críticas de otros países y las preguntas sobre la razón de los ataques.",
+   "right": "Fox News destacó a los cubanoamericanos que celebraban en Miami y a una experta del America First Policy Institute, un grupo a favor de Trump, que dijo que muchos líderes de izquierda de la región tienen mucho en juego en el gobierno de Cuba. También informó que México, China y Rusia se opusieron a los ataques.",
+   "bottom": "Los dos gobiernos están de acuerdo en que los ataques ocurrieron el lunes. No están de acuerdo en si Cuba era una amenaza. Lo que se dice sobre los drones viene de funcionarios de EE. UU., y no hemos encontrado pruebas independientes. En los reportes que leímos, solo el lado de EE. UU. describe las conversaciones. El Congreso no ha votado para aprobar los ataques.",
+   "note": "Actualización: Esto da seguimiento a la noticia del martes. La reunión de la ONU ya terminó, y las conversaciones son algo nuevo.",
+   "sources": [
+    {
+     "name": "ABC News live updates",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Politico, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-having-extremely-031402898.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News live updates",
+     "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "bc8939cc"
+  },
+  {
+   "id": "dallas-officer-shot-garland-road",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Dos menores detenidos después de que un policía de Dallas recibiera un disparo cerca de Garland Road",
+   "summary": "El agente fue operado y se espera que se recupere, dice el presidente del sindicato de policías.",
+   "photo": {
+    "file": "photos/police-car.jpg",
+    "alt": "Camioneta de la policía de Dallas estacionada",
+    "credit": "Foto de archivo: Brendenmrogers, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Ocurrió cerca de las 2 a.m. del martes en el noreste de Dallas. Llamaron a la policía por disparos al azar en Flamingo Lane.",
+    "El jefe de policía, Daniel Comeaux, dijo que estaban arrestando a una persona cuando otra abrió fuego. Dijo que hubo seis o siete disparos y lo llamó una emboscada.",
+    "La policía arrestó a dos menores en una parada de tránsito cerca de las 2 p.m. del martes, informa WFAA.",
+    "La policía no da sus nombres porque son menores de edad.",
+    "Sean Pease, presidente de la Asociación de Policía de Dallas, dijo que el agente tiene el brazo derecho roto. El agente lleva dos años en la policía de Dallas y sirvió 10 años en la Infantería de Marina."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Este relato viene de la policía y del sindicato de policías. Los dos menores fueron arrestados. No han sido condenados por nada. Los reportes que leímos no mencionan cargos ni incluyen una respuesta de ellos.",
+   "sources": [
+    {
+     "name": "WFAA, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/dallas-police-officer-shot-injured-ambush-garland-road-investigation-suspect-search-12-29-26/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "ef37b188"
+  },
+  {
+   "id": "texas-vouchers-100000-year-two",
+   "place": "texas",
+   "topic": "Schools",
+   "headline": "Más de 100,000 estudiantes buscan vales escolares de Texas para el próximo año, mientras la próxima gobernadora promete eliminarlos",
+   "summary": "El dinero del estado puede pagar escuela privada o educación en casa. Las familias pueden solicitarlo hasta el 4 de marzo.",
+   "photo": {
+    "file": "photos/school-bus.jpg",
+    "alt": "Autobús escolar amarillo con la puerta abierta",
+    "credit": "Foto de archivo: deandisalvo, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Hasta el 23 de diciembre, más de 100,000 estudiantes habían hecho la solicitud o confirmado que quieren seguir en el programa, dice la oficina del contralor del estado. El contralor es quien administra el dinero del estado.",
+    "Hacer la solicitud no garantiza un lugar. Si demasiados cumplen los requisitos, decide un sorteo con grupos que tienen prioridad.",
+    "Los estudiantes de escuelas privadas pueden recibir hasta $10,673 al año. Los estudiantes con discapacidades pueden recibir hasta $30,000.",
+    "La gobernadora electa Gina Hinojosa, demócrata, ha prometido terminar el programa. Dice que les quita dinero a las escuelas públicas y ayuda sobre todo a familias que ya están en escuelas privadas.",
+    "Quienes lo apoyan dicen que el programa da a las familias, sobre todo a las de bajos ingresos o con hijos con necesidades especiales, opciones que las escuelas públicas no ofrecen, informa Political.org.",
+    "El contralor saliente Don Huffines, republicano, pidió a los legisladores $2,000 millones para mantenerlo dos años más.",
+    "En el primer año, cerca del 54% de los estudiantes que participaron ya estaban en escuela privada o estudiaban en casa, informa KSST. Cerca del 18% venía de escuelas públicas. Los demás empezaban la escuela por primera vez."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Todavía no ha cambiado nada. Una gobernadora no puede terminar el programa sola, porque es ley estatal. Los legisladores tendrían que derogarla o dejar de pagar el programa. La gobernadora también puede vetar el dinero para el programa en el presupuesto del estado. Political.org informa que ella no ha dicho si lo haría. Los demócratas controlarán la Cámara y los republicanos el Senado, así que para derogar la ley harían falta votos de los dos partidos. Si quiere hacer la solicitud, la fecha límite es el 4 de marzo de 2027.",
+   "sources": [
+    {
+     "name": "KSST Radio",
+     "url": "https://www.ksstradio.com/2026/12/over-100000-students-apply-or-renew-for-year-two-of-texas-school-vouchers-as-incoming-governor-vows-repeal/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/28/texas-democrats-file-bills-to-repeal-1-billion-school-voucher-program/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "4fad1697"
+  },
+  {
+   "id": "truth-social-early-access-ruling",
+   "place": "us",
+   "topic": "Courts",
+   "headline": "Juez: vender acceso anticipado a los mensajes de Trump en Truth Social probablemente viola la Constitución",
+   "summary": "El juez no ha ordenado que pare. Las partes deben presentar más argumentos el 15 de enero.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Mazo de madera de un juez sobre su base",
+    "credit": "Foto de archivo: Blogtrepreneur, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Truth Social es la red social del presidente. Algunas empresas pagan hasta $100,000 al mes para recibir los mensajes una fracción de segundo antes que los demás.",
+    "El juez federal de distrito J. Paul Oetken, de Nueva York, falló el martes que esto probablemente viola la Constitución. Se negó a desechar la demanda.",
+    "The Intercept, un medio de noticias, y la Freedom of the Press Foundation demandaron a Trump, a dos de sus asistentes y a su oficina de la Casa Blanca.",
+    "El juez dijo que no le impediría a Trump publicar. Cualquier orden cubriría solo los anuncios del gobierno.",
+    "Trump Media, la empresa dueña del sitio, no está demandada. Su portavoz dijo que la información de Trump sale en “innumerables plataformas y medios de noticias”, informa CBS News."
+   ],
+   "claims": [],
+   "left": "CBS News destacó que empresas de Wall Street pagaron por el acceso anticipado. Citó a la Freedom of the Press Foundation, que elogió el fallo, y la respuesta de Trump Media.",
+   "right": "Fox News destacó que, según el juez, el servicio no cumple ningún propósito real del gobierno. También dejó claro que no se ha dado ninguna orden de parar.",
+   "bottom": "“Probablemente” es la palabra clave. Este es un fallo inicial, no el final. El caso sigue, y el servicio pagado puede continuar por ahora. Después, el juez decidirá si lo limita y cómo.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "a5472ff4"
+  },
+  {
+   "id": "ukraine-final-prisoner-swap",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Rusia y Ucrania acuerdan intercambiar 1,400 prisioneros más cuando se acerca una breve tregua de Año Nuevo",
+   "summary": "Los dos lados confirman el plan: 700 soldados de cada uno, en dos días.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo antigua del monasterio Pechersk Lavra en Kiev, no es el lugar del intercambio de prisioneros: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El presidente Trump anunció el intercambio. Está previsto para hoy y el jueves en Bielorrusia, un país que tiene frontera con los dos.",
+    "El funcionario ruso Vladimir Medinsky y el legislador ucraniano Davyd Arakhamia dijeron, cada uno, que 700 de los suyos vuelven a casa.",
+    "Cyprus Inform, que cita a medios de Bielorrusia, informó que el intercambio empezó hoy.",
+    "Más de 3,400 prisioneros han sido intercambiados este mes. ABC News dice que con este se completará el intercambio más grande desde la invasión total de Rusia en 2022.",
+    "Está prevista una pausa de 48 horas en los combates alrededor del día de Año Nuevo.",
+    "El presidente de Ucrania, Volodymyr Zelenskyy, advirtió que Rusia podría lanzar un gran ataque."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El intercambio es una cosa en la que los dos lados están de acuerdo. La guerra no ha terminado. En nuestros reportes anteriores, cada lado acusó al otro de romper la tregua de Navidad, y misiles rusos cayeron en Kiev cerca de una hora después de que terminó.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Cyprus Inform",
+     "url": "https://kiprinform.com/en/news/russia-and-ukraine-begin-new-prisoner-of-war-exchange-in-belarus",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "AP, via PBS News",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "632b1d31"
+  },
+  {
+   "id": "texas-new-attorney-general",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Texas tendrá nuevo fiscal general el viernes, el primer demócrata elegido para el puesto desde 1994",
+   "summary": "Nathan Johnson planea revisar las demandas que inició Ken Paxton.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El fiscal general es el principal abogado del estado. Su oficina defiende las leyes estatales y puede demandar a empresas y al gobierno federal.",
+    "Johnson, de 58 años, es un exsenador estatal de Dallas. Tomará juramento el viernes 1 de enero.",
+    "Reemplaza a Ken Paxton, republicano, que se postuló al Senado de EE. UU. y perdió ante el demócrata James Talarico.",
+    "Johnson dice que no piensa defender la ley que pone los Diez Mandamientos en los salones de las escuelas públicas, porque cree que es inconstitucional, informa FOX 4. La Corte Suprema de EE. UU. no aceptó estudiar una impugnación de esa ley, así que está vigente.",
+    "Paxton defendió la ley en la corte federal, y una corte federal de apelaciones la mantuvo por 9-8, informa FOX 4.",
+    "Johnson también planea revisar casos de otros estados a los que Paxton decidió no unirse."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La ley de los Diez Mandamientos sigue vigente a menos que los legisladores o una corte la cambien. Que Johnson decida no defenderla no la elimina. Él dice que no ve la oficina como una herramienta política de un partido. Lo que decida sobre las demandas de Paxton mostrará cuánto cambia.",
+   "sources": [
+    {
+     "name": "Bloomberg, via Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/texas-ag-elect-nathan-johnson-wont-defend-ten-commandments-classroom-law",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Wikipedia, Nathan Johnson",
+     "url": "https://en.wikipedia.org/wiki/Nathan_Johnson_(politician)",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "51afb2e7"
+  },
+  {
+   "id": "health-care-law-signed",
+   "place": "us",
+   "topic": "Health",
+   "headline": "Trump firma una ley de salud sobre precios de hospitales, hospitales rurales y pagos a médicos",
+   "summary": "Los dos partidos la apoyaron. La mayoría de las reglas de precios no empieza hasta 2028.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "Fachada norte de la Casa Blanca con una fuente",
+    "credit": "Foto de archivo: Nishkid64, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Trump firmó la ley el martes, dijo la Casa Blanca. La Cámara la aprobó 358–6, y el Senado la aprobó por voto de viva voz.",
+    "Desde el 1 de enero de 2028, los hospitales deben publicar los precios de al menos 300 servicios que los pacientes pueden comparar. Un alto directivo del hospital debe dar fe de que las cifras son correctas.",
+    "Los pagos de Medicare a los médicos suben cerca de 2.4% en 2027.",
+    "Los pagos adicionales de Medicare que ayudan a algunos hospitales rurales y pequeños siguen hasta el final de 2027.",
+    "En Medicaid, prohíbe una práctica en la que los intermediarios de los planes de medicinas le cobran al plan más de lo que le pagan a la farmacia y se quedan con la diferencia."
+   ],
+   "claims": [
+    {
+     "claim": "La ley reducirá las primas de los seguros hasta en $381,000 millones",
+     "verdict": "Not proven yet",
+     "why": "Es un cálculo de la Casa Blanca para 10 años. No es una garantía."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Esta ley no cambiará de inmediato las cuentas de la mayoría de la gente. Deja fuera un límite de $35 al mes para la insulina de personas con seguro privado. Tampoco devuelve la ayuda adicional para pagar el seguro de la Ley de Cuidado de Salud a Bajo Precio, que ya se terminó.",
+   "note": "Actualización: Nuestra noticia del 22 de diciembre decía que este proyecto de ley iba camino al presidente. Ahora es ley.",
+   "sources": [
+    {
+     "name": "Becker’s Hospital Review",
+     "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/29/trump-signs-bipartisan-health-care-extenders-package-into-law/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "8b672ba0"
+  },
+  {
+   "id": "houthi-saudi-energy-attacks",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Los hutíes de Yemen dicen que atacaron sitios petroleros y un aeropuerto en Arabia Saudita, y advierten a los barcos que dejen los puertos",
+   "summary": "Arabia Saudita no confirmó los ataques de inmediato.",
+   "photo": {
+    "file": "photos/sanaa.jpg",
+    "alt": "Casas torre antiguas de ladrillo en Saná, Yemen",
+    "credit": "Foto de archivo de la ciudad vieja de Saná en 2013, no es el lugar del ataque: Rod Waddington, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Los hutíes son un grupo armado, apoyado por Irán, que controla gran parte del norte de Yemen.",
+    "El grupo dijo el martes que atacó sitios de energía en Najrán y Jazán, una estación de bombeo de petróleo cerca de Yanbu y el aeropuerto de Abha.",
+    "Dijo que fue en represalia por ataques aéreos liderados por Arabia Saudita contra sitios petroleros que el grupo controla.",
+    "El lado liderado por Arabia Saudita dijo que sus aviones destruyeron talleres donde se armaban misiles y drones.",
+    "Una oficina hutí dijo a los barcos que salieran de los puertos sauditas del mar Rojo y que podrían ser blanco de ataques.",
+    "UKMTO, una oficina de la marina británica que vigila la seguridad de los barcos, dijo que un buque petrolero fue alcanzado por un proyectil desconocido, es decir, algo disparado o lanzado, en la refinería de Jazán. Se informó que la tripulación está a salvo."
+   ],
+   "claims": [
+    {
+     "claim": "Los hutíes alcanzaron los cuatro sitios sauditas",
+     "verdict": "Reported, not officially confirmed",
+     "why": "Solo los hutíes lo dicen en los reportes que leímos."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Lo que afirma cada lado es solo su versión. El único reporte externo que encontramos es sobre el buque petrolero, y no dice quién disparó. El mar Rojo es una ruta importante para el petróleo y las mercancías, así que más combates allí podrían subir los costos de envío y de combustible.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Xinhua (Chinese state news agency)",
+     "url": "https://english.news.cn/20261230/d14c4079c3a4461b9e95cd94be22f49e/c.html",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "6f4fd7eb"
+  },
+  {
+   "id": "east-coast-storm-five-dead",
+   "place": "us",
+   "topic": "Weather",
+   "headline": "Una tormenta en la costa este mata al menos a cinco personas, informa AP; se culpa a la caída de árboles",
+   "summary": "Conductores quedaron atrapados en la nieve por horas, y cientos de miles se quedaron sin luz.",
+   "photo": {
+    "file": "photos/card-weather.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Weather",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "La tormenta llegó el lunes con lluvia, viento y mucha nieve.",
+    "En el condado de Rockbridge, Virginia, un hombre y una mujer murieron cuando les cayó un árbol encima.",
+    "En Clarkstown, Nueva York, un hombre murió cuando un árbol cayó sobre su auto.",
+    "AP informa de dos muertes más por árboles caídos, en los condados de Campbell y Pendleton.",
+    "La nieve dejó a conductores atrapados por horas en las carreteras interestatales 81 y 77.",
+    "Más de 1,750 vuelos en EE. UU. habían sido cancelados para el lunes por la noche, según el sitio de seguimiento FlightAware.",
+    "La gobernadora de Nueva Jersey, Mikie Sherrill, declaró estado de emergencia."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La cifra de muertes viene de un reporte de AP y podría cambiar. Si viaja en avión esta semana, consulte con su aerolínea antes de salir. Si hay un árbol caído en un camino, aléjese y pida ayuda, porque pueden caer más ramas.",
+   "note": "Actualización: Esto da seguimiento a nuestra noticia del 28 de diciembre, cuando la tormenta estaba llegando.",
+   "sources": [
+    {
+     "name": "AP, via The Weather Channel",
+     "url": "https://weather.com/2026/12/29/storms/winter/powerful-noreaster-leaves-at-least-5-dead-in-its-wake",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CNN, via KSL",
+     "url": "https://www.ksl.com/article/51655082/multiple-dead-as-bomb-cyclone-noreaster-hammers-east-coast",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Taipei Times news roundup",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX Weather",
+     "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026",
+     "lean": "right",
+     "read": false
+    }
+   ],
+   "h": "6bbb9502"
+  },
+  {
+   "id": "ridglea-theater-stays",
+   "place": "local",
+   "topic": "Business",
+   "headline": "Los dueños del Ridglea Theater de Fort Worth dicen que lo seguirán operando por ahora",
+   "summary": "El teatro histórico estuvo a la venta en algún momento del año pasado.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Edificios del centro de Fort Worth bajo un cielo gris",
+    "credit": "Foto de archivo: Nicolas Henderson, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El edificio es de alrededor de 1940. Fort Worth Weekly informa que Jerry Shults lo compró en 2010 y evitó que lo demolieran.",
+    "El Ridglea Room y el Ridglea Lounge, al lado, también estuvieron a la venta en 2025. Se esperaba que todo el complejo se vendiera por más de $10 millones, informa Fort Worth Weekly.",
+    "Shults es el dueño, junto con su hija, Amy Herrig.",
+    "En un mensaje de finales de diciembre, dijeron que la familia “seguirá operando y administrando los locales y las propiedades” hasta nuevo aviso."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Por ahora, nada cambia para quienes tienen boletos o planes allí. “Hasta nuevo aviso” deja abierta la posibilidad de una venta más adelante. Las palabras de los dueños, según las publicó Fort Worth Weekly, no dicen por qué no se vendió.",
+   "sources": [
+    {
+     "name": "Fort Worth Weekly",
+     "url": "https://www.fwweekly.com/2026/12/29/news-roundup-27/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "3ba20cd0"
+  },
+  {
+   "id": "texas-laws-jan-1-2027",
+   "place": "texas",
+   "topic": "Laws",
+   "headline": "Qué cambia en las leyes de Texas el 1 de enero",
+   "summary": "Esta vez empiezan pocas leyes nuevas. Una trata de los impuestos a la propiedad de negocios y viviendas de alquiler.",
+   "photo": {
+    "file": "photos/dollar-bills.jpg",
+    "alt": "Montón de billetes de dólar",
+    "credit": "Foto de archivo: Tracy O, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Termina un límite a los aumentos del valor fiscal para muchas propiedades comerciales, casas de alquiler y algunos terrenos. No cubría las tierras agrícolas y ganaderas que pagan impuestos según valores agrícolas especiales. El límite evitaba que la mayoría de esos valores subiera más de 20% al año. Cubría propiedades con un valor de cerca de $5.3 millones o menos en 2026.",
+    "Sigue el límite aparte para la casa donde usted vive, si tiene una exención de vivienda (homestead).",
+    "Las empresas que alquilan uniformes de trabajo y ropa blanca pueden pagar una tasa más baja del impuesto estatal a los negocios, la misma que pagan las tiendas.",
+    "La Corte de Distrito 522 recibe un nuevo nombre y una nueva zona, que incluye los condados de Gonzales y Guadalupe."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Si usted es dueño de una casa de alquiler o de un edificio para un negocio pequeño, su valor fiscal podría subir más rápido en 2027. Puede protestar el valor ante el distrito de tasación de su condado cuando llegue el aviso en la primavera. Los legisladores se reúnen de nuevo el 12 de enero y podrían volver a poner el límite.",
+   "sources": [
+    {
+     "name": "FOX 7 Austin, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/texas-laws-taking-effect-jan-193242199.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "193c87a7"
+  },
+  {
+   "id": "north-korea-crypto-theft",
+   "place": "world",
+   "topic": "Crime",
+   "headline": "La agencia de espionaje de Corea del Sur dice que Corea del Norte robó cerca de $7,000 millones en dinero digital este año",
+   "summary": "La cifra es un cálculo. El cálculo de una empresa privada es parecido.",
+   "photo": {
+    "file": "photos/circuit-board.jpg",
+    "alt": "Primer plano de una placa de circuitos de computadora",
+    "credit": "Foto de archivo: quapan, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El dinero son criptomonedas, dinero digital como el Bitcoin que se guarda en línea.",
+    "El Servicio Nacional de Inteligencia de Corea del Sur calculó el total en 9.3 billones de wones, o cerca de $6,990 millones.",
+    "El Taipei Times publicó el reporte en su resumen de noticias del mundo."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Corea del Sur y Corea del Norte son enemigas, y esta cifra viene de la agencia de espionaje de Corea del Sur. Una empresa privada de investigación, TRM Labs, hizo su propio cálculo este mes: $7,410 millones, informa The Korea Times. Es parecido, pero no prueba ninguna de las dos cifras. Los reportes que leímos no tenían respuesta de Corea del Norte.",
+   "sources": [
+    {
+     "name": "Taipei Times news roundup",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-accounts-for-83-of-global-crypto-theft-by-value-in-2026-report",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "d7a8d674"
+  },
+  {
+   "id": "fort-worth-delivery-stabbing",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "Policía de Fort Worth: una mujer que se hizo pasar por repartidora apuñaló a una trabajadora después de que el personal se negó a entregar un pedido",
+   "summary": "Fue acusada formalmente y salió libre bajo fianza, según registros de la cárcel citados en reportes de noticias.",
+   "photo": {
+    "file": "photos/card-crime.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Crime",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Ocurrió cerca de las 4:15 p.m. del sábado 26 de diciembre en un restaurante de Camp Bowie West Boulevard, según la policía y reportes de noticias.",
+    "La policía dice que la mujer, de 20 años, dijo que venía a recoger un pedido de DoorDash. El personal le pidió una prueba, empezó una discusión y el personal le quitó el pedido.",
+    "La policía dice que luego apuñaló en la frente a una empleada y se fue en auto. La empleada fue al hospital y se espera que esté bien.",
+    "Los registros de la cárcel muestran un cargo de agresión agravada con un arma mortal y dos cargos de agresión con lesiones corporales. Salió libre bajo fianza el 27 de diciembre.",
+    "DoorDash dice que ella no era una de sus repartidoras."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Este relato viene de la policía, los registros de la cárcel y la familia de la trabajadora, según medios de noticias. La mujer está acusada, no condenada. Los reportes que leímos no incluían una respuesta de ella.",
+   "sources": [
+    {
+     "name": "FOX 4, via Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/woman-pretending-doordash-driver-stabs-152619458.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Wide Open Country, citing WFAA",
+     "url": "https://www.wideopencountry.com/doordash-driver-stabs-restaurant-worker-in-the-face-after-order-dispute/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "706ecc12"
+  }
+ ]
+}

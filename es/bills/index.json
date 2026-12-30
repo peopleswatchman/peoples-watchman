@@ -1,5 +1,5 @@
 {
- "updated": "December 29, 2026",
+ "updated": "December 30, 2026",
  "dates": [
   [
    "12 de enero",
@@ -30,7 +30,7 @@
    "Se acaba el dinero del gobierno"
   ]
  ],
- "h0": "fd59b0e3",
+ "h0": "30fe27f9",
  "bills": [
   {
    "id": "bill-under-21-rifles",
@@ -1213,19 +1213,31 @@
    "id": "us-health-bill",
    "num": "Health Care Extenders and Improvement Act",
    "topic": "Health",
-   "title": "¿Qué trae el nuevo proyecto de salud?",
-   "short": "El Congreso lo aprobó. Mantiene varios programas de Medicare y Medicaid y agrega reglas sobre precios de hospitales y planes de medicinas.",
+   "title": "¿Qué hay en la nueva ley de salud?",
+   "short": "Mantiene en marcha varios programas de Medicare y Medicaid y agrega reglas sobre precios de hospitales y planes de medicinas.",
    "does": [
     "Extiende los programas de pago de Medicare hasta el final de 2027, incluida la ayuda para hospitales rurales.",
     "Pone en la ley las reglas para mostrar precios de hospitales, desde 2028.",
-    "Prohíbe en Medicaid que los intermediarios de planes de medicinas cobren más de lo que pagan a la farmacia y se queden con la diferencia.",
+    "Prohíbe una práctica en la atención administrada de Medicaid (planes de Medicaid manejados por aseguradoras privadas) en la que los intermediarios de los planes de medicinas cobran más de lo que le pagan a la farmacia y se quedan con la diferencia.",
     "Da $4,600 millones para centros de salud comunitarios."
    ],
    "who": "Personas con Medicare o Medicaid, hospitales rurales, clínicas y farmacias.",
-   "now": "Algunos de estos programas funcionan solo con extensiones cortas.",
+   "now": "Antes de esta ley, algunos de estos programas funcionaban solo con extensiones de corto plazo.",
    "yes": "Miembros de los dos partidos dijeron que mantiene la atención disponible y hace más fácil ver los precios.",
    "no": "Algunos querían más, como un tope de $35 a la insulina en seguros privados, que quedó fuera.",
    "sources": [
+    {
+     "name": "Becker’s Hospital Review",
+     "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/29/trump-signs-bipartisan-health-care-extenders-package-into-law/",
+     "lean": "center",
+     "read": true
+    },
     {
      "name": "Becker’s",
      "url": "https://www.beckerspayer.com/leadership/senate-passes-healthcare-package-7-things-to-know/",
@@ -1246,14 +1258,14 @@
     }
    ],
    "by": "",
-   "eff": "Distintas fechas, una vez firmado",
-   "stage": 4,
-   "status": "Aprobado por el Congreso. Espera la firma del presidente.",
+   "eff": "Firmada el 29 de diciembre de 2026. Las partes empiezan en fechas distintas.",
+   "stage": 5,
+   "status": "Esta es la ley actual.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
    "note": "",
-   "vote": "No. El Congreso ya votó. El voto de la Cámara fue 358–6.",
+   "vote": "No. La Cámara votó 358–6, y el Senado la aprobó por voto de viva voz. El presidente la firmó el 29 de diciembre.",
    "track": [
     {
      "t": "Buscar proyectos federales en Congress.gov",
@@ -1269,9 +1281,9 @@
     ],
     "yes": "Mantiene la atención y le ayuda a ver los precios.",
     "no": "Algunos dicen que debería hacer más para bajar el costo de las medicinas.",
-    "vote": "No. El Congreso ya votó que sí."
+    "vote": "No. Ya es la ley."
    },
-   "h": "50c3a2d9"
+   "h": "997f85fe"
   },
   {
    "id": "us-fisa",

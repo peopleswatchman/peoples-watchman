@@ -1,5 +1,5 @@
 {
- "updated": "December 29, 2026",
+ "updated": "December 30, 2026",
  "dates": [
   [
    "Jan. 12",
@@ -1179,19 +1179,31 @@
    "id": "us-health-bill",
    "num": "Health Care Extenders and Improvement Act",
    "topic": "Health",
-   "title": "What is in the new health care bill?",
-   "short": "Congress passed it. It keeps several Medicare and Medicaid programs going and adds rules on hospital prices and drug plans.",
+   "title": "What is in the new health care law?",
+   "short": "It keeps several Medicare and Medicaid programs going and adds rules on hospital prices and drug plans.",
    "does": [
     "Extends Medicare payment programs through 2027, including help for rural hospitals.",
     "Puts hospital price disclosure rules into law, starting in 2028.",
-    "Bans a practice in Medicaid where drug-plan middlemen charge more than they pay the pharmacy and keep the difference.",
+    "Bans a practice in Medicaid managed care (Medicaid plans run by private insurers) where drug-plan middlemen charge more than they pay the pharmacy and keep the difference.",
     "Provides $4.6 billion for community health centers."
    ],
    "who": "People on Medicare or Medicaid, rural hospitals, clinics and pharmacies.",
-   "now": "Some of these programs run only on short-term extensions.",
+   "now": "Before this law, some of these programs ran only on short-term extensions.",
    "yes": "Members of both parties said it keeps care available and makes prices easier to see.",
    "no": "Some wanted more, such as a $35 insulin cap for private insurance, which was left out.",
    "sources": [
+    {
+     "name": "Becker’s Hospital Review",
+     "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/29/trump-signs-bipartisan-health-care-extenders-package-into-law/",
+     "lean": "center",
+     "read": true
+    },
     {
      "name": "Becker’s",
      "url": "https://www.beckerspayer.com/leadership/senate-passes-healthcare-package-7-things-to-know/",
@@ -1212,14 +1224,14 @@
     }
    ],
    "by": "",
-   "eff": "Different dates, once signed",
-   "stage": 4,
-   "status": "Passed. Waiting for the president to sign.",
+   "eff": "Signed Dec. 29, 2026. Parts start on different dates.",
+   "stage": 5,
+   "status": "This is the law now.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
    "note": "",
-   "vote": "No. Congress has voted. The House vote was 358–6.",
+   "vote": "No. The House vote was 358–6, and the Senate passed it by voice vote. The president signed it Dec. 29.",
    "track": [
     {
      "t": "Look up federal bills at Congress.gov",
@@ -1235,7 +1247,7 @@
     ],
     "yes": "It keeps care going and helps you see prices.",
     "no": "Some say it should do more to cut drug costs.",
-    "vote": "No. Congress already voted yes."
+    "vote": "No. It is already the law."
    }
   },
   {
