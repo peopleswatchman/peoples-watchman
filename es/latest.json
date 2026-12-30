@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T21:19:49-06:00",
- "h0": "12bf1d00",
+ "checked": "2026-12-29T23:19:26-06:00",
+ "h0": "2115c241",
  "items": [
   {
    "when": "Hoy, 4:05 p.m.",
@@ -37,6 +37,15 @@
    "source": "AP and Gray News, via WCAX",
    "url": "https://www.wcax.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba/",
    "h": "b40ddddc"
+  },
+  {
+   "when": "Hoy, 12:25 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Rusia y Ucrania planean intercambiar 700 prisioneros de guerra cada una a partir del miércoles, según funcionarios de ambas partes, y el negociador principal de Rusia, Vladimir Medinsky, dijo que tomará dos días. El presidente Trump dijo que el intercambio se hará en Bielorrusia; hay una pausa de Año Nuevo en los combates planeada del jueves al 2 de enero.",
+   "source": "AP, via PBS News",
+   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+   "h": "a717cabd"
   },
   {
    "when": "Hoy, 12:15 p.m.",
