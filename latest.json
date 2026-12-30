@@ -1,6 +1,46 @@
 {
- "checked": "2026-12-30T05:19:22-06:00",
+ "checked": "2026-12-30T07:19:35-06:00",
  "items": [
+  {
+   "when": "Today, 5:39 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Russia fired missiles at Kyiv and also struck other parts of Ukraine, officials on both sides said. Ukrainian officials said one person was killed in the Kyiv region and at least four were hurt in the city. A 48-hour New Year’s pause in fighting is due to start at 11 p.m. local time today.",
+   "source": "ABC News, via MyFMToday",
+   "url": "https://www.myfmtoday.com/world-news/russia-bombards-kyiv-with-missiles-hours-before-2nd-holiday-ceasefire/"
+  },
+  {
+   "when": "Yesterday, 6:37 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "FOX 4 forecasts highs in the 70s in Dallas-Fort Worth from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms"
+  },
+  {
+   "when": "Today",
+   "place": "world",
+   "status": "Developing",
+   "text": "A new prisoner exchange between Russia and Ukraine began today, Cyprus Inform reports, citing media in Belarus. Each side is due to get back 700 people over two days.",
+   "source": "Cyprus Inform",
+   "url": "https://kiprinform.com/en/news/russia-and-ukraine-begin-new-prisoner-of-war-exchange-in-belarus"
+  },
+  {
+   "when": "Today",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Nathan Johnson will be sworn in Friday as Texas attorney general, the first Democrat elected to the job since 1994. He replaces Republican Ken Paxton and plans to review the lawsuits Paxton started.",
+   "source": "Bloomberg, via Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm"
+  },
+  {
+   "when": "Yesterday evening",
+   "place": "world",
+   "status": "Developing",
+   "text": "President Trump said Tuesday that Secretary of State Marco Rubio is speaking with Cuban officials every day about U.S. terms after Monday’s U.S. strikes. Rubio would not name the Cubans he is talking to, Politico reports.",
+   "source": "Politico, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-having-extremely-031402898.html"
+  },
   {
    "when": "Yesterday evening",
    "place": "world",
@@ -10,12 +50,28 @@
    "url": "https://english.news.cn/20261230/8a75a4a1d25c419792d61784a45f3fa3/c.html"
   },
   {
-   "when": "Yesterday, 4:05 p.m.",
+   "when": "Yesterday",
    "place": "local",
    "status": "Developing",
-   "text": "Dallas police say an officer was shot early Tuesday near Garland Road. KWTX reports he was taken to a hospital for surgery and, citing CBS News, that two juveniles have been arrested.",
-   "source": "KWTX",
-   "url": "https://www.kwtx.com/2026/12/29/2-juveniles-arrested-after-dallas-police-officer-ambushed-shot/"
+   "text": "Police arrested two juveniles in a traffic stop about 2 p.m. Tuesday after a Dallas officer was shot near Garland Road, WFAA reports. The officer had surgery and is expected to recover, the police union’s president says.",
+   "source": "WFAA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html"
+  },
+  {
+   "when": "Yesterday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "A federal judge in New York ruled Tuesday that selling early access to President Trump’s Truth Social posts likely violates the Constitution. The judge has not ordered it to stop, and more arguments are due Jan. 15.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+  },
+  {
+   "when": "Yesterday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "President Trump signed a health care law Tuesday, the White House said. Starting Jan. 1, 2028, hospitals must post prices for at least 300 services patients can shop for. Medicare payments to doctors rise about 2.4% in 2027.",
+   "source": "Becker’s Hospital Review",
+   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
   },
   {
    "when": "Yesterday, 3:13 p.m.",
@@ -34,52 +90,12 @@
    "url": "https://www.yahoo.com/news/politics/articles/house-vote-next-week-cuba-193748657.html"
   },
   {
-   "when": "Yesterday, 12:36 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "The U.N. Security Council met Tuesday on the U.S. strikes on Cuba and took no action. U.N. chief António Guterres said the strikes violated international law and urged all sides to step back from further military action. President Trump defended the strikes, saying Cuba posed a direct threat to the United States. Cuba has cut its remaining diplomatic ties with the U.S. and ordered American diplomats to leave.",
-   "source": "AP and Gray News, via WCAX",
-   "url": "https://www.wcax.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba/"
-  },
-  {
-   "when": "Yesterday, 12:25 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Russia and Ukraine plan to exchange 700 prisoners of war each starting Wednesday, according to officials on both sides, and Russia’s chief negotiator, Vladimir Medinsky, said it will take two days. President Trump said the swap will take place in Belarus; a New Year’s pause in fighting is planned from Thursday to Jan. 2.",
-   "source": "AP, via PBS News",
-   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
-  },
-  {
-   "when": "Yesterday, 12:24 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Ukrainian President Volodymyr Zelenskyy said Ukraine’s intelligence shows Russia is preparing a new massive strike this week.",
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
-  },
-  {
    "when": "Yesterday, 12:15 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "The Lone Star NYE fireworks and drone show at Reunion Tower in Dallas starts at 11:59 p.m. Thursday, with no public viewing on the tower’s lawn or GeO-Deck. From 10 p.m. to 1 a.m., four lanes will close on Reunion Boulevard East and on parts of the Stemmons Freeway service road; other nearby lane closures start at 7:15 p.m. Dallas police say they are adding officers citywide and will close parks and limit bridge traffic.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety"
-  },
-  {
-   "when": "Yesterday, 10:20 a.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Stricter Texas photo ID rules for vehicle title transactions and standard registration renewals begin Jan. 10, 2027, High Plains Public Radio reports. The rules apply online, by mail and in person. Accepted IDs include an unexpired U.S. passport, a REAL ID or a current Permanent Resident Card, and the Texas Department of Motor Vehicles publishes the full list.",
-   "source": "High Plains Public Radio",
-   "url": "https://www.hppr.org/hppr-news/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027"
-  },
-  {
-   "when": "Yesterday, 6:37 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "FOX 4 forecasts highs in the 70s in Dallas-Fort Worth from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms"
   }
  ]
 }

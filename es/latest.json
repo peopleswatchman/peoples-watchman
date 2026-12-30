@@ -1,7 +1,52 @@
 {
- "checked": "2026-12-30T05:19:22-06:00",
- "h0": "a5208dab",
+ "checked": "2026-12-30T07:19:35-06:00",
+ "h0": "9ee204f",
  "items": [
+  {
+   "when": "Hoy, 5:39 a.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Rusia lanzó misiles contra Kiev y también atacó otras partes de Ucrania, dijeron funcionarios de ambos lados. Funcionarios ucranianos dijeron que una persona murió en la región de Kiev y al menos cuatro resultaron heridas en la ciudad. Una pausa de 48 horas en los combates por el Año Nuevo debe comenzar hoy a las 11 p.m., hora local.",
+   "source": "ABC News, via MyFMToday",
+   "url": "https://www.myfmtoday.com/world-news/russia-bombards-kyiv-with-missiles-hours-before-2nd-holiday-ceasefire/",
+   "h": "d67ad348"
+  },
+  {
+   "when": "Ayer, 6:37 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "FOX 4 pronostica máximas de entre 70 y 79 grados en Dallas-Fort Worth de jueves a sábado. Un frente frío podría traer tormentas del sábado por la noche al domingo, y algunas podrían ser severas, con ráfagas de viento dañinas.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms",
+   "h": "241372dc"
+  },
+  {
+   "when": "Hoy",
+   "place": "world",
+   "status": "Developing",
+   "text": "Un nuevo intercambio de prisioneros entre Rusia y Ucrania comenzó hoy, informa Cyprus Inform, que cita a medios de Belarús. Está previsto que cada lado reciba de vuelta a 700 personas en dos días.",
+   "source": "Cyprus Inform",
+   "url": "https://kiprinform.com/en/news/russia-and-ukraine-begin-new-prisoner-of-war-exchange-in-belarus",
+   "h": "70e82761"
+  },
+  {
+   "when": "Hoy",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Nathan Johnson tomará posesión el viernes como fiscal general de Texas. Es el primer demócrata elegido para el cargo desde 1994. Reemplaza al republicano Ken Paxton y planea revisar las demandas que Paxton inició.",
+   "source": "Bloomberg, via Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm",
+   "h": "b4bab6f0"
+  },
+  {
+   "when": "Ayer por la noche",
+   "place": "world",
+   "status": "Developing",
+   "text": "El presidente Trump dijo el martes que el secretario de Estado, Marco Rubio, habla todos los días con funcionarios cubanos sobre las condiciones de Estados Unidos, después de los ataques estadounidenses del lunes. Rubio no quiso dar los nombres de los cubanos con quienes habla, informa Politico.",
+   "source": "Politico, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-having-extremely-031402898.html",
+   "h": "1290fd4b"
+  },
   {
    "when": "Ayer por la noche",
    "place": "world",
@@ -12,13 +57,31 @@
    "h": "45cc343b"
   },
   {
-   "when": "Ayer, 4:05 p.m.",
+   "when": "Ayer",
    "place": "local",
    "status": "Developing",
-   "text": "La policía de Dallas dice que un agente fue baleado temprano el martes cerca de Garland Road. KWTX informa que lo llevaron a un hospital para operarlo y, citando a CBS News, que dos menores de edad han sido arrestados.",
-   "source": "KWTX",
-   "url": "https://www.kwtx.com/2026/12/29/2-juveniles-arrested-after-dallas-police-officer-ambushed-shot/",
-   "h": "e5c5ef66"
+   "text": "La policía arrestó a dos menores de edad en una parada de tráfico cerca de las 2 p.m. del martes, después de que un agente de Dallas recibió un disparo cerca de Garland Road, informa WFAA. El agente fue operado y se espera que se recupere, dice el presidente del sindicato de policías.",
+   "source": "WFAA, via Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html",
+   "h": "f0698124"
+  },
+  {
+   "when": "Ayer",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Un juez federal de Nueva York determinó el martes que vender acceso anticipado a las publicaciones del presidente Trump en Truth Social probablemente viola la Constitución. El juez no ha ordenado que se detenga, y están previstos más argumentos para el 15 de enero.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+   "h": "75e37615"
+  },
+  {
+   "when": "Ayer",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El presidente Trump firmó el martes una ley de atención médica, dijo la Casa Blanca. A partir del 1 de enero de 2028, los hospitales deben publicar los precios de al menos 300 servicios que los pacientes pueden comparar. Los pagos de Medicare a los médicos suben cerca de 2.4% en 2027.",
+   "source": "Becker’s Hospital Review",
+   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
+   "h": "ab19acfa"
   },
   {
    "when": "Ayer, 3:13 p.m.",
@@ -39,33 +102,6 @@
    "h": "772fe356"
   },
   {
-   "when": "Ayer, 12:36 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "El Consejo de Seguridad de la ONU se reunió el martes por los ataques de EE. UU. en Cuba y no tomó ninguna medida. El jefe de la ONU, António Guterres, dijo que los ataques violaron el derecho internacional y pidió a todas las partes que se abstengan de más acciones militares. El presidente Trump defendió los ataques y dijo que Cuba representaba una amenaza directa para Estados Unidos. Cuba rompió los lazos diplomáticos que le quedaban con EE. UU. y ordenó la salida de los diplomáticos estadounidenses.",
-   "source": "AP and Gray News, via WCAX",
-   "url": "https://www.wcax.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba/",
-   "h": "bd5ce51d"
-  },
-  {
-   "when": "Ayer, 12:25 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Rusia y Ucrania planean intercambiar 700 prisioneros de guerra cada una a partir del miércoles, según funcionarios de ambas partes, y el negociador principal de Rusia, Vladimir Medinsky, dijo que tomará dos días. El presidente Trump dijo que el intercambio se hará en Bielorrusia; hay una pausa de Año Nuevo en los combates planeada del jueves al 2 de enero.",
-   "source": "AP, via PBS News",
-   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
-   "h": "91035f9c"
-  },
-  {
-   "when": "Ayer, 12:24 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El presidente de Ucrania, Volodymyr Zelenskyy, dijo que la inteligencia de Ucrania muestra que Rusia prepara un nuevo ataque masivo para esta semana.",
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344",
-   "h": "db3370b8"
-  },
-  {
    "when": "Ayer, 12:15 p.m.",
    "place": "local",
    "status": "Confirmed",
@@ -73,24 +109,6 @@
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety",
    "h": "b68115ab"
-  },
-  {
-   "when": "Ayer, 10:20 a.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Las reglas más estrictas de Texas sobre identificación con foto para los trámites de título de vehículos y las renovaciones estándar de registro empiezan el 10 de enero de 2027, informa High Plains Public Radio. Las reglas se aplican en línea, por correo y en persona. Las identificaciones aceptadas incluyen un pasaporte de Estados Unidos vigente, una REAL ID o una tarjeta de residente permanente vigente, y el Departamento de Vehículos Motorizados de Texas publica la lista completa.",
-   "source": "High Plains Public Radio",
-   "url": "https://www.hppr.org/hppr-news/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027",
-   "h": "f5986df2"
-  },
-  {
-   "when": "Ayer, 6:37 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "FOX 4 pronostica máximas de entre 70 y 79 grados en Dallas-Fort Worth de jueves a sábado. Un frente frío podría traer tormentas del sábado por la noche al domingo, y algunas podrían ser severas, con ráfagas de viento dañinas.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms",
-   "h": "241372dc"
   }
  ]
 }
