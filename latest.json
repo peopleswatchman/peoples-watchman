@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T17:19:17-06:00",
+ "checked": "2026-12-29T19:19:22-06:00",
  "items": [
   {
    "when": "Today, 3:13 p.m.",
@@ -45,7 +45,7 @@
    "when": "Today, 6:37 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 forecasts a mostly cloudy Tuesday in Dallas-Fort Worth with a high of 57 and a low around 38, then highs in the 70s from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
+   "text": "FOX 4 forecasts highs in the 70s in Dallas-Fort Worth from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms"
   },
@@ -66,28 +66,12 @@
    "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
   },
   {
-   "when": "Yesterday, 7:15 p.m.",
+   "when": "Today, 4:00 a.m.",
    "place": "world",
-   "status": "Claim only",
-   "text": "The U.S. military said Monday that it destroyed an Iranian sea drone it suspected of trying to lay mines in the Strait of Hormuz. It did not immediately say whether the drone had put any mines in the water.",
-   "source": "Fox News, via WWBL",
-   "url": "https://www.wwbl.com/2026/12/28/us-forces-take-out-iranian-sea-drone-suspected-of-attempting-to-plant-mines-in-critical-waterway/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "A federal judge in Maryland on Monday struck down four Trump administration limits on who can be excused from Medicaid work rules for being seriously ill. The work rules themselves still stand. The administration says it is appealing, Political.org reports.",
-   "source": "Political.org",
-   "url": "https://political.org/2026/12/28/maryland-federal-judge-strikes-down-four-medicaid-medically-frail-work-rule-provisions/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "texas",
    "status": "Developing",
-   "text": "ICE said Monday that it is not holding people at a San Antonio warehouse it plans to turn into a detention center. Activist groups had shared a video and said detainees were being brought there. ICE said officers made a “brief stop” Sunday and no detainees went inside; the city is working to confirm what happened.",
-   "source": "Texas Public Radio",
-   "url": "https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility"
+   "text": "Asked why Monday’s strike on Cuba was limited, President Trump said the U.S. “may go all the way.” He said Secretary of State Marco Rubio is in contact with top people in Cuba; Cuban Foreign Minister Bruno Rodríguez denied that talks are taking place. Britain said Tuesday it could not support the strikes, and China called on the U.S. to stop its military operations against Cuba.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
   }
  ]
 }

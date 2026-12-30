@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T17:19:17-06:00",
- "h0": "46ec8b48",
+ "checked": "2026-12-29T19:19:22-06:00",
+ "h0": "996a5e4",
  "items": [
   {
    "when": "Hoy, 3:13 p.m.",
@@ -51,10 +51,10 @@
    "when": "Hoy, 6:37 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 pronostica para el martes en Dallas-Fort Worth un cielo mayormente nublado, con una máxima de 57 grados y una mínima de alrededor de 38, y luego máximas de entre 70 y 79 grados de jueves a sábado. Un frente frío podría traer tormentas del sábado por la noche al domingo, y algunas podrían ser severas, con ráfagas de viento dañinas.",
+   "text": "FOX 4 pronostica máximas de entre 70 y 79 grados en Dallas-Fort Worth de jueves a sábado. Un frente frío podría traer tormentas del sábado por la noche al domingo, y algunas podrían ser severas, con ráfagas de viento dañinas.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms",
-   "h": "72d34b50"
+   "h": "c1be447d"
   },
   {
    "when": "Hoy, 4:51 a.m.",
@@ -75,31 +75,13 @@
    "h": "19e917e"
   },
   {
-   "when": "Ayer, 7:15 p.m.",
+   "when": "Hoy, 4:00 a.m.",
    "place": "world",
-   "status": "Claim only",
-   "text": "El ejército de Estados Unidos dijo el lunes que destruyó un dron marítimo iraní que, según sospechaba, intentaba colocar minas en el estrecho de Ormuz. No dijo de inmediato si el dron había puesto alguna mina en el agua.",
-   "source": "Fox News, via WWBL",
-   "url": "https://www.wwbl.com/2026/12/28/us-forces-take-out-iranian-sea-drone-suspected-of-attempting-to-plant-mines-in-critical-waterway/",
-   "h": "5b7bb62c"
-  },
-  {
-   "when": "Ayer",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Un juez federal de Maryland anuló el lunes cuatro límites del gobierno de Trump sobre quiénes pueden quedar exentos de las reglas de trabajo de Medicaid por estar gravemente enfermos. Las reglas de trabajo en sí siguen vigentes. El gobierno dice que está apelando, informa Political.org.",
-   "source": "Political.org",
-   "url": "https://political.org/2026/12/28/maryland-federal-judge-strikes-down-four-medicaid-medically-frail-work-rule-provisions/",
-   "h": "df6eef35"
-  },
-  {
-   "when": "Ayer",
-   "place": "texas",
    "status": "Developing",
-   "text": "ICE dijo el lunes que no tiene personas detenidas en un almacén de San Antonio que planea convertir en un centro de detención. Grupos activistas habían compartido un video y dijeron que estaban llevando detenidos allí. ICE dijo que los agentes hicieron una “parada breve” el domingo y que ningún detenido entró; la ciudad está tratando de confirmar qué pasó.",
-   "source": "Texas Public Radio",
-   "url": "https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility",
-   "h": "1b3f10ca"
+   "text": "Cuando le preguntaron por qué el ataque del lunes contra Cuba fue limitado, el presidente Trump dijo que EE. UU. “puede que llegue hasta el final”. Dijo que el secretario de Estado, Marco Rubio, está en contacto con personas de alto nivel en Cuba; el ministro de Relaciones Exteriores de Cuba, Bruno Rodríguez, negó que haya conversaciones en curso. Gran Bretaña dijo el martes que no podía apoyar los ataques, y China pidió a EE. UU. que detenga sus operaciones militares contra Cuba.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+   "h": "f8ab52b1"
   }
  ]
 }
