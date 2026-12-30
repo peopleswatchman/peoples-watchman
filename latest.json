@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-30T07:19:35-06:00",
+ "checked": "2026-12-30T09:17:42-06:00",
  "items": [
+  {
+   "when": "Today, 7:42 a.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "A 29-year-old man died after several vehicles hit him on southbound U.S. 287 in Mansfield about 10:55 p.m. Monday, officials said. Mansfield police are still investigating, and no charges have been filed.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash"
+  },
   {
    "when": "Today, 5:39 a.m.",
    "place": "world",
@@ -10,12 +18,20 @@
    "url": "https://www.myfmtoday.com/world-news/russia-bombards-kyiv-with-missiles-hours-before-2nd-holiday-ceasefire/"
   },
   {
-   "when": "Yesterday, 6:37 a.m.",
+   "when": "Today, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 forecasts highs in the 70s in Dallas-Fort Worth from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms"
+   "text": "The National Weather Service forecasts sun in Fort Worth today with a high near 64, then highs in the 70s Thursday through Sunday. Rain is likely Saturday night, a 90% chance, possibly with a thunderstorm after midnight. The forecast page lists no severe weather alerts.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
+  {
+   "when": "This morning",
+   "place": "world",
+   "status": "Developing",
+   "text": "An unidentified projectile hit a tanker at Saudi Arabia’s Jazan refinery early Wednesday Saudi time (Tuesday evening in Texas), and the crew is safe, said UKMTO, a British navy-run office that tracks ship safety. It did not say who was responsible. Yemen’s Houthis said they had attacked energy sites in Jazan and elsewhere. Saudi authorities have not confirmed that claim. The Saudi-led coalition said today it shot down two Houthi cruise missiles and two drones.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
   },
   {
    "when": "Today",
@@ -42,14 +58,6 @@
    "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-having-extremely-031402898.html"
   },
   {
-   "when": "Yesterday evening",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Yemen’s Houthis said Tuesday they carried out attacks on energy facilities and Abha International Airport in Saudi Arabia. They said the attacks were a response to Saudi airstrikes on petroleum facilities in Yemen.",
-   "source": "Xinhua (Chinese state news agency)",
-   "url": "https://english.news.cn/20261230/8a75a4a1d25c419792d61784a45f3fa3/c.html"
-  },
-  {
    "when": "Yesterday",
    "place": "local",
    "status": "Developing",
@@ -72,14 +80,6 @@
    "text": "President Trump signed a health care law Tuesday, the White House said. Starting Jan. 1, 2028, hospitals must post prices for at least 300 services patients can shop for. Medicare payments to doctors rise about 2.4% in 2027.",
    "source": "Becker’s Hospital Review",
    "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
-  },
-  {
-   "when": "Yesterday, 3:13 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "U.S. stocks closed lower Tuesday. The Dow slipped 0.05% to 50,455.94, the S&P 500 fell 0.34% to 7,393.40 and the Nasdaq fell 0.61% to 24,936.33. Chip stocks led by Micron declined, and Treasury yields rose.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
    "when": "Yesterday, 1:37 p.m.",

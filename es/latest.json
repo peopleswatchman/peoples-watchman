@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-30T07:19:35-06:00",
- "h0": "9ee204f",
+ "checked": "2026-12-30T09:17:42-06:00",
+ "h0": "e5bdce2f",
  "items": [
+  {
+   "when": "Hoy, 7:42 a.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Un hombre de 29 años murió después de que varios vehículos lo atropellaron en los carriles hacia el sur de la U.S. 287 en Mansfield, cerca de las 10:55 p.m. del lunes, dijeron las autoridades. La policía de Mansfield sigue investigando y no se han presentado cargos.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash",
+   "h": "5950fd31"
+  },
   {
    "when": "Hoy, 5:39 a.m.",
    "place": "world",
@@ -12,13 +21,22 @@
    "h": "d67ad348"
   },
   {
-   "when": "Ayer, 6:37 a.m.",
+   "when": "Hoy, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "FOX 4 pronostica máximas de entre 70 y 79 grados en Dallas-Fort Worth de jueves a sábado. Un frente frío podría traer tormentas del sábado por la noche al domingo, y algunas podrían ser severas, con ráfagas de viento dañinas.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms",
-   "h": "241372dc"
+   "text": "El Servicio Nacional de Meteorología pronostica sol hoy en Fort Worth, con una máxima de cerca de 64 grados, y luego máximas de 70 grados o más de jueves a domingo. Es probable que llueva el sábado por la noche, con una probabilidad del 90%, y es posible que haya una tormenta eléctrica después de la medianoche. La página del pronóstico no muestra alertas de tiempo severo.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+   "h": "bff83a02"
+  },
+  {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Developing",
+   "text": "Un proyectil no identificado golpeó un buque petrolero en la refinería de Jazan, en Arabia Saudita, la madrugada del miércoles, hora saudí (martes por la noche en Texas), y la tripulación está a salvo, dijo UKMTO, una oficina dirigida por la marina británica que vigila la seguridad de los barcos. No dijo quién fue el responsable. Los hutíes de Yemen dijeron que habían atacado sitios de energía en Jazan y en otros lugares. Las autoridades saudíes no han confirmado esa afirmación. La coalición encabezada por Arabia Saudita dijo hoy que derribó dos misiles de crucero y dos drones de los hutíes.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+   "h": "c93cfca7"
   },
   {
    "when": "Hoy",
@@ -48,15 +66,6 @@
    "h": "1290fd4b"
   },
   {
-   "when": "Ayer por la noche",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Los hutíes de Yemen dijeron el martes que llevaron a cabo ataques contra instalaciones de energía y el Aeropuerto Internacional de Abha, en Arabia Saudita. Dijeron que los ataques fueron una respuesta a ataques aéreos sauditas contra instalaciones petroleras en Yemen.",
-   "source": "Xinhua (Chinese state news agency)",
-   "url": "https://english.news.cn/20261230/8a75a4a1d25c419792d61784a45f3fa3/c.html",
-   "h": "45cc343b"
-  },
-  {
    "when": "Ayer",
    "place": "local",
    "status": "Developing",
@@ -82,15 +91,6 @@
    "source": "Becker’s Hospital Review",
    "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
    "h": "ab19acfa"
-  },
-  {
-   "when": "Ayer, 3:13 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Las bolsas de EE. UU. cerraron a la baja el martes. El Dow bajó 0.05%, a 50,455.94; el S&P 500 cayó 0.34%, a 7,393.40, y el Nasdaq cayó 0.61%, a 24,936.33. Bajaron las acciones de fabricantes de chips, encabezadas por Micron, y subieron los rendimientos de los bonos del Tesoro.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-   "h": "82f2ae9f"
   },
   {
    "when": "Ayer, 1:37 p.m.",
