@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-30T09:17:42-06:00",
- "h0": "e5bdce2f",
+ "checked": "2026-12-30T11:20:06-06:00",
+ "h0": "3107d276",
  "items": [
+  {
+   "when": "Hoy",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "NRG Energy dijo hoy que firmó un acuerdo a largo plazo para suministrar aproximadamente 1 gigavatio de electricidad para la nueva demanda de centros de datos en Texas. El informe de Quartz describe al cliente solo como una empresa mundial de computación en la nube e inteligencia artificial. NRG planea una planta de gas natural de $3,200 millones cerca de Donie, y se espera que la primera unidad esté lista a finales de 2029.",
+   "source": "Quartz",
+   "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026",
+   "h": "6e7d6486"
+  },
   {
    "when": "Hoy, 7:42 a.m.",
    "place": "local",
@@ -10,6 +19,15 @@
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash",
    "h": "5950fd31"
+  },
+  {
+   "when": "Hoy, 7:04 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Google dice que un hacker robó código de sus modelos de inteligencia artificial Gemini 4 en Nochebuena y el día de Navidad, usando una falla de seguridad relacionada con la credencial de acceso de un empleado. La empresa dice que el código era de dos modelos que ya estaban abiertos al público y que no vio señales de que se hubiera accedido a modelos que aún no se han lanzado. Dice que está colaborando con las autoridades.",
+   "source": "AP, via WHAV",
+   "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/",
+   "h": "45361f66"
   },
   {
    "when": "Hoy, 5:39 a.m.",
@@ -82,24 +100,6 @@
    "source": "CBS News",
    "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
    "h": "75e37615"
-  },
-  {
-   "when": "Ayer",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El presidente Trump firmó el martes una ley de atención médica, dijo la Casa Blanca. A partir del 1 de enero de 2028, los hospitales deben publicar los precios de al menos 300 servicios que los pacientes pueden comparar. Los pagos de Medicare a los médicos suben cerca de 2.4% en 2027.",
-   "source": "Becker’s Hospital Review",
-   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
-   "h": "ab19acfa"
-  },
-  {
-   "when": "Ayer, 1:37 p.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Se espera que una resolución sobre poderes de guerra relacionada con Cuba llegue al pleno de la Cámara de Representantes el próximo martes, dijo el representante Gregory Meeks, próximo presidente del Comité de Asuntos Exteriores de la Cámara. Prohibiría más hostilidades de EE. UU. contra Cuba sin la aprobación del Congreso. Meeks dijo que prevé que el presidente Trump la vete.",
-   "source": "The Hill, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/house-vote-next-week-cuba-193748657.html",
-   "h": "772fe356"
   },
   {
    "when": "Ayer, 12:15 p.m.",

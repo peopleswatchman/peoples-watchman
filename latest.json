@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-30T09:17:42-06:00",
+ "checked": "2026-12-30T11:20:06-06:00",
  "items": [
+  {
+   "when": "Today",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "NRG Energy said today it signed a long-term deal to supply about 1 gigawatt of power for new data center demand in Texas. Quartz’s report describes the customer only as a global cloud and AI company. NRG plans a $3.2 billion natural gas plant near Donie, with the first unit expected in late 2029.",
+   "source": "Quartz",
+   "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026"
+  },
   {
    "when": "Today, 7:42 a.m.",
    "place": "local",
@@ -8,6 +16,14 @@
    "text": "A 29-year-old man died after several vehicles hit him on southbound U.S. 287 in Mansfield about 10:55 p.m. Monday, officials said. Mansfield police are still investigating, and no charges have been filed.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash"
+  },
+  {
+   "when": "Today, 7:04 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Google says a hacker stole code for its Gemini 4 AI models on Christmas Eve and Christmas Day, using a security weakness that involved an employee’s login credential. The company says the code was for two models already open to the public, and that it saw no sign that unreleased models were accessed. It says it is working with law enforcement.",
+   "source": "AP, via WHAV",
+   "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
   },
   {
    "when": "Today, 5:39 a.m.",
@@ -72,22 +88,6 @@
    "text": "A federal judge in New York ruled Tuesday that selling early access to President Trump’s Truth Social posts likely violates the Constitution. The judge has not ordered it to stop, and more arguments are due Jan. 15.",
    "source": "CBS News",
    "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "President Trump signed a health care law Tuesday, the White House said. Starting Jan. 1, 2028, hospitals must post prices for at least 300 services patients can shop for. Medicare payments to doctors rise about 2.4% in 2027.",
-   "source": "Becker’s Hospital Review",
-   "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
-  },
-  {
-   "when": "Yesterday, 1:37 p.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "A war powers resolution on Cuba is expected to reach the House floor next Tuesday, said Rep. Gregory Meeks, the incoming House Foreign Affairs chair. It would bar further U.S. hostilities against Cuba without approval from Congress. Meeks said he expects President Trump to veto it.",
-   "source": "The Hill, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/house-vote-next-week-cuba-193748657.html"
   },
   {
    "when": "Yesterday, 12:15 p.m.",
