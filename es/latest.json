@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-29T19:19:22-06:00",
- "h0": "996a5e4",
+ "checked": "2026-12-29T21:19:49-06:00",
+ "h0": "12bf1d00",
  "items": [
+  {
+   "when": "Hoy, 4:05 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "La policía de Dallas dice que un agente fue baleado temprano el martes cerca de Garland Road. KWTX informa que lo llevaron a un hospital para operarlo y, citando a CBS News, que dos menores de edad han sido arrestados.",
+   "source": "KWTX",
+   "url": "https://www.kwtx.com/2026/12/29/2-juveniles-arrested-after-dallas-police-officer-ambushed-shot/",
+   "h": "27996a25"
+  },
   {
    "when": "Hoy, 3:13 p.m.",
    "place": "us",

@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-29T19:19:22-06:00",
+ "checked": "2026-12-29T21:19:49-06:00",
  "items": [
+  {
+   "when": "Today, 4:05 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "Dallas police say an officer was shot early Tuesday near Garland Road. KWTX reports he was taken to a hospital for surgery and, citing CBS News, that two juveniles have been arrested.",
+   "source": "KWTX",
+   "url": "https://www.kwtx.com/2026/12/29/2-juveniles-arrested-after-dallas-police-officer-ambushed-shot/"
+  },
   {
    "when": "Today, 3:13 p.m.",
    "place": "us",
