@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T03:19:05-06:00",
- "h0": "c5a423ee",
+ "checked": "2026-12-30T05:19:22-06:00",
+ "h0": "a5208dab",
  "items": [
   {
    "when": "Ayer por la noche",
@@ -57,6 +57,15 @@
    "h": "91035f9c"
   },
   {
+   "when": "Ayer, 12:24 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El presidente de Ucrania, Volodymyr Zelenskyy, dijo que la inteligencia de Ucrania muestra que Rusia prepara un nuevo ataque masivo para esta semana.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344",
+   "h": "db3370b8"
+  },
+  {
    "when": "Ayer, 12:15 p.m.",
    "place": "local",
    "status": "Confirmed",
@@ -82,33 +91,6 @@
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms",
    "h": "241372dc"
-  },
-  {
-   "when": "Ayer, 4:51 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El Ministerio de Salud de Yemen controlado por los hutíes dijo que un ataque el lunes por la noche en la ciudad portuaria de Mokha mató al menos a 28 personas. Culpó a Arabia Saudita, que no respondió de inmediato. The Associated Press dijo que no pudo verificar esas afirmaciones de forma independiente.",
-   "source": "AP, via WBBM Newsradio 780",
-   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
-   "h": "9b818d2c"
-  },
-  {
-   "when": "Ayer, 4:51 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Medios estatales de Irán informaron que tres buques petroleros chocaron con minas navales cuando intentaban pasar por el estrecho de Ormuz. La fuerza naval de la Guardia Revolucionaria de Irán dijo que los barcos habían intentado usar rutas no autorizadas.",
-   "source": "AP, via WBBM Newsradio 780",
-   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
-   "h": "bffd009d"
-  },
-  {
-   "when": "Ayer, 4:00 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Cuando le preguntaron por qué el ataque del lunes contra Cuba fue limitado, el presidente Trump dijo que EE. UU. “puede que llegue hasta el final”. Dijo que el secretario de Estado, Marco Rubio, está en contacto con personas de alto nivel en Cuba; el ministro de Relaciones Exteriores de Cuba, Bruno Rodríguez, negó que haya conversaciones en curso. Gran Bretaña dijo el martes que no podía apoyar los ataques, y China pidió a EE. UU. que detenga sus operaciones militares contra Cuba.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-   "h": "34812090"
   }
  ]
 }

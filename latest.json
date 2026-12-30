@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T03:19:05-06:00",
+ "checked": "2026-12-30T05:19:22-06:00",
  "items": [
   {
    "when": "Yesterday evening",
@@ -50,6 +50,14 @@
    "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
   },
   {
+   "when": "Yesterday, 12:24 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Ukrainian President Volodymyr Zelenskyy said Ukraine’s intelligence shows Russia is preparing a new massive strike this week.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+  },
+  {
    "when": "Yesterday, 12:15 p.m.",
    "place": "local",
    "status": "Confirmed",
@@ -72,30 +80,6 @@
    "text": "FOX 4 forecasts highs in the 70s in Dallas-Fort Worth from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms"
-  },
-  {
-   "when": "Yesterday, 4:51 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Yemen’s Houthi-run health ministry said a strike Monday evening in the port city of Mokha killed at least 28 people. It blamed Saudi Arabia, which did not immediately respond. The Associated Press said it could not independently verify the claims.",
-   "source": "AP, via WBBM Newsradio 780",
-   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
-  },
-  {
-   "when": "Yesterday, 4:51 a.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Iranian state media reported that three oil tankers struck naval mines while trying to pass through the Strait of Hormuz. Iran’s Revolutionary Guard navy said the ships had tried to use unauthorized routes.",
-   "source": "AP, via WBBM Newsradio 780",
-   "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
-  },
-  {
-   "when": "Yesterday, 4:00 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Asked why Monday’s strike on Cuba was limited, President Trump said the U.S. “may go all the way.” He said Secretary of State Marco Rubio is in contact with top people in Cuba; Cuban Foreign Minister Bruno Rodríguez denied that talks are taking place. Britain said Tuesday it could not support the strikes, and China called on the U.S. to stop its military operations against Cuba.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
   }
  ]
 }
