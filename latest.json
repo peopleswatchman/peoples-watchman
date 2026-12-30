@@ -1,8 +1,16 @@
 {
- "checked": "2026-12-29T23:19:26-06:00",
+ "checked": "2026-12-30T01:19:41-06:00",
  "items": [
   {
-   "when": "Today, 4:05 p.m.",
+   "when": "Yesterday evening",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Yemen’s Houthis said Tuesday they carried out attacks on energy facilities and Abha International Airport in Saudi Arabia. They said the attacks were a response to Saudi airstrikes on petroleum facilities in Yemen.",
+   "source": "Xinhua (Chinese state news agency)",
+   "url": "https://english.news.cn/20261230/8a75a4a1d25c419792d61784a45f3fa3/c.html"
+  },
+  {
+   "when": "Yesterday, 4:05 p.m.",
    "place": "local",
    "status": "Developing",
    "text": "Dallas police say an officer was shot early Tuesday near Garland Road. KWTX reports he was taken to a hospital for surgery and, citing CBS News, that two juveniles have been arrested.",
@@ -10,7 +18,7 @@
    "url": "https://www.kwtx.com/2026/12/29/2-juveniles-arrested-after-dallas-police-officer-ambushed-shot/"
   },
   {
-   "when": "Today, 3:13 p.m.",
+   "when": "Yesterday, 3:13 p.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "U.S. stocks closed lower Tuesday. The Dow slipped 0.05% to 50,455.94, the S&P 500 fell 0.34% to 7,393.40 and the Nasdaq fell 0.61% to 24,936.33. Chip stocks led by Micron declined, and Treasury yields rose.",
@@ -18,7 +26,7 @@
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
-   "when": "Today, 1:37 p.m.",
+   "when": "Yesterday, 1:37 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "A war powers resolution on Cuba is expected to reach the House floor next Tuesday, said Rep. Gregory Meeks, the incoming House Foreign Affairs chair. It would bar further U.S. hostilities against Cuba without approval from Congress. Meeks said he expects President Trump to veto it.",
@@ -26,7 +34,7 @@
    "url": "https://www.yahoo.com/news/politics/articles/house-vote-next-week-cuba-193748657.html"
   },
   {
-   "when": "Today, 12:36 p.m.",
+   "when": "Yesterday, 12:36 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "The U.N. Security Council met Tuesday on the U.S. strikes on Cuba and took no action. U.N. chief António Guterres said the strikes violated international law and urged all sides to step back from further military action. President Trump defended the strikes, saying Cuba posed a direct threat to the United States. Cuba has cut its remaining diplomatic ties with the U.S. and ordered American diplomats to leave.",
@@ -34,7 +42,7 @@
    "url": "https://www.wcax.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba/"
   },
   {
-   "when": "Today, 12:25 p.m.",
+   "when": "Yesterday, 12:25 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "Russia and Ukraine plan to exchange 700 prisoners of war each starting Wednesday, according to officials on both sides, and Russia’s chief negotiator, Vladimir Medinsky, said it will take two days. President Trump said the swap will take place in Belarus; a New Year’s pause in fighting is planned from Thursday to Jan. 2.",
@@ -42,7 +50,7 @@
    "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
   },
   {
-   "when": "Today, 12:15 p.m.",
+   "when": "Yesterday, 12:15 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "The Lone Star NYE fireworks and drone show at Reunion Tower in Dallas starts at 11:59 p.m. Thursday, with no public viewing on the tower’s lawn or GeO-Deck. From 10 p.m. to 1 a.m., four lanes will close on Reunion Boulevard East and on parts of the Stemmons Freeway service road; other nearby lane closures start at 7:15 p.m. Dallas police say they are adding officers citywide and will close parks and limit bridge traffic.",
@@ -50,7 +58,7 @@
    "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety"
   },
   {
-   "when": "Today, 10:20 a.m.",
+   "when": "Yesterday, 10:20 a.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Stricter Texas photo ID rules for vehicle title transactions and standard registration renewals begin Jan. 10, 2027, High Plains Public Radio reports. The rules apply online, by mail and in person. Accepted IDs include an unexpired U.S. passport, a REAL ID or a current Permanent Resident Card, and the Texas Department of Motor Vehicles publishes the full list.",
@@ -58,7 +66,7 @@
    "url": "https://www.hppr.org/hppr-news/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027"
   },
   {
-   "when": "Today, 6:37 a.m.",
+   "when": "Yesterday, 6:37 a.m.",
    "place": "local",
    "status": "Forecast",
    "text": "FOX 4 forecasts highs in the 70s in Dallas-Fort Worth from Thursday through Saturday. A cold front could bring storms Saturday night into Sunday, and a few could be severe with damaging wind gusts.",
@@ -66,7 +74,7 @@
    "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms"
   },
   {
-   "when": "Today, 4:51 a.m.",
+   "when": "Yesterday, 4:51 a.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Yemen’s Houthi-run health ministry said a strike Monday evening in the port city of Mokha killed at least 28 people. It blamed Saudi Arabia, which did not immediately respond. The Associated Press said it could not independently verify the claims.",
@@ -74,7 +82,7 @@
    "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
   },
   {
-   "when": "Today, 4:51 a.m.",
+   "when": "Yesterday, 4:51 a.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Iranian state media reported that three oil tankers struck naval mines while trying to pass through the Strait of Hormuz. Iran’s Revolutionary Guard navy said the ships had tried to use unauthorized routes.",
@@ -82,7 +90,7 @@
    "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
   },
   {
-   "when": "Today, 4:00 a.m.",
+   "when": "Yesterday, 4:00 a.m.",
    "place": "world",
    "status": "Developing",
    "text": "Asked why Monday’s strike on Cuba was limited, President Trump said the U.S. “may go all the way.” He said Secretary of State Marco Rubio is in contact with top people in Cuba; Cuban Foreign Minister Bruno Rodríguez denied that talks are taking place. Britain said Tuesday it could not support the strikes, and China called on the U.S. to stop its military operations against Cuba.",

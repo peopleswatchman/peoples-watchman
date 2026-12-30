@@ -1,105 +1,114 @@
 {
- "checked": "2026-12-29T23:19:26-06:00",
- "h0": "2115c241",
+ "checked": "2026-12-30T01:19:41-06:00",
+ "h0": "920157e4",
  "items": [
   {
-   "when": "Hoy, 4:05 p.m.",
+   "when": "Ayer por la noche",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Los hutíes de Yemen dijeron el martes que llevaron a cabo ataques contra instalaciones de energía y el Aeropuerto Internacional de Abha, en Arabia Saudita. Dijeron que los ataques fueron una respuesta a ataques aéreos sauditas contra instalaciones petroleras en Yemen.",
+   "source": "Xinhua (Chinese state news agency)",
+   "url": "https://english.news.cn/20261230/8a75a4a1d25c419792d61784a45f3fa3/c.html",
+   "h": "45cc343b"
+  },
+  {
+   "when": "Ayer, 4:05 p.m.",
    "place": "local",
    "status": "Developing",
    "text": "La policía de Dallas dice que un agente fue baleado temprano el martes cerca de Garland Road. KWTX informa que lo llevaron a un hospital para operarlo y, citando a CBS News, que dos menores de edad han sido arrestados.",
    "source": "KWTX",
    "url": "https://www.kwtx.com/2026/12/29/2-juveniles-arrested-after-dallas-police-officer-ambushed-shot/",
-   "h": "27996a25"
+   "h": "e5c5ef66"
   },
   {
-   "when": "Hoy, 3:13 p.m.",
+   "when": "Ayer, 3:13 p.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "Las bolsas de EE. UU. cerraron a la baja el martes. El Dow bajó 0.05%, a 50,455.94; el S&P 500 cayó 0.34%, a 7,393.40, y el Nasdaq cayó 0.61%, a 24,936.33. Bajaron las acciones de fabricantes de chips, encabezadas por Micron, y subieron los rendimientos de los bonos del Tesoro.",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-   "h": "93d99280"
+   "h": "82f2ae9f"
   },
   {
-   "when": "Hoy, 1:37 p.m.",
+   "when": "Ayer, 1:37 p.m.",
    "place": "us",
    "status": "Developing",
    "text": "Se espera que una resolución sobre poderes de guerra relacionada con Cuba llegue al pleno de la Cámara de Representantes el próximo martes, dijo el representante Gregory Meeks, próximo presidente del Comité de Asuntos Exteriores de la Cámara. Prohibiría más hostilidades de EE. UU. contra Cuba sin la aprobación del Congreso. Meeks dijo que prevé que el presidente Trump la vete.",
    "source": "The Hill, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/house-vote-next-week-cuba-193748657.html",
-   "h": "fb3d0755"
+   "h": "772fe356"
   },
   {
-   "when": "Hoy, 12:36 p.m.",
+   "when": "Ayer, 12:36 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "El Consejo de Seguridad de la ONU se reunió el martes por los ataques de EE. UU. en Cuba y no tomó ninguna medida. El jefe de la ONU, António Guterres, dijo que los ataques violaron el derecho internacional y pidió a todas las partes que se abstengan de más acciones militares. El presidente Trump defendió los ataques y dijo que Cuba representaba una amenaza directa para Estados Unidos. Cuba rompió los lazos diplomáticos que le quedaban con EE. UU. y ordenó la salida de los diplomáticos estadounidenses.",
    "source": "AP and Gray News, via WCAX",
    "url": "https://www.wcax.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba/",
-   "h": "b40ddddc"
+   "h": "bd5ce51d"
   },
   {
-   "when": "Hoy, 12:25 p.m.",
+   "when": "Ayer, 12:25 p.m.",
    "place": "world",
    "status": "Confirmed",
    "text": "Rusia y Ucrania planean intercambiar 700 prisioneros de guerra cada una a partir del miércoles, según funcionarios de ambas partes, y el negociador principal de Rusia, Vladimir Medinsky, dijo que tomará dos días. El presidente Trump dijo que el intercambio se hará en Bielorrusia; hay una pausa de Año Nuevo en los combates planeada del jueves al 2 de enero.",
    "source": "AP, via PBS News",
    "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
-   "h": "a717cabd"
+   "h": "91035f9c"
   },
   {
-   "when": "Hoy, 12:15 p.m.",
+   "when": "Ayer, 12:15 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "El espectáculo de fuegos artificiales y drones Lone Star NYE en Reunion Tower, en Dallas, empieza a las 11:59 p.m. del jueves, sin acceso del público para verlo desde el césped de la torre ni desde el GeO-Deck. De 10 p.m. a 1 a.m. se cerrarán cuatro carriles en Reunion Boulevard East y en partes de la vía de servicio de la autopista Stemmons; otros cierres de carriles cercanos empiezan a las 7:15 p.m. La policía de Dallas dice que va a sumar agentes en toda la ciudad, y que cerrará parques y limitará el tráfico en los puentes.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety",
-   "h": "e7c8df6a"
+   "h": "b68115ab"
   },
   {
-   "when": "Hoy, 10:20 a.m.",
+   "when": "Ayer, 10:20 a.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Las reglas más estrictas de Texas sobre identificación con foto para los trámites de título de vehículos y las renovaciones estándar de registro empiezan el 10 de enero de 2027, informa High Plains Public Radio. Las reglas se aplican en línea, por correo y en persona. Las identificaciones aceptadas incluyen un pasaporte de Estados Unidos vigente, una REAL ID o una tarjeta de residente permanente vigente, y el Departamento de Vehículos Motorizados de Texas publica la lista completa.",
    "source": "High Plains Public Radio",
    "url": "https://www.hppr.org/hppr-news/2026-12-29/new-texas-vehicle-registration-renewal-and-photo-id-requirements-begin-in-2027",
-   "h": "6cf8c4b1"
+   "h": "f5986df2"
   },
   {
-   "when": "Hoy, 6:37 a.m.",
+   "when": "Ayer, 6:37 a.m.",
    "place": "local",
    "status": "Forecast",
    "text": "FOX 4 pronostica máximas de entre 70 y 79 grados en Dallas-Fort Worth de jueves a sábado. Un frente frío podría traer tormentas del sábado por la noche al domingo, y algunas podrían ser severas, con ráfagas de viento dañinas.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/dallas-weather-cool-tuesday-before-70s-new-years-weekend-storms",
-   "h": "c1be447d"
+   "h": "241372dc"
   },
   {
-   "when": "Hoy, 4:51 a.m.",
+   "when": "Ayer, 4:51 a.m.",
    "place": "world",
    "status": "Claim only",
    "text": "El Ministerio de Salud de Yemen controlado por los hutíes dijo que un ataque el lunes por la noche en la ciudad portuaria de Mokha mató al menos a 28 personas. Culpó a Arabia Saudita, que no respondió de inmediato. The Associated Press dijo que no pudo verificar esas afirmaciones de forma independiente.",
    "source": "AP, via WBBM Newsradio 780",
    "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
-   "h": "50d5ad6b"
+   "h": "9b818d2c"
   },
   {
-   "when": "Hoy, 4:51 a.m.",
+   "when": "Ayer, 4:51 a.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Medios estatales de Irán informaron que tres buques petroleros chocaron con minas navales cuando intentaban pasar por el estrecho de Ormuz. La fuerza naval de la Guardia Revolucionaria de Irán dijo que los barcos habían intentado usar rutas no autorizadas.",
    "source": "AP, via WBBM Newsradio 780",
    "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
-   "h": "19e917e"
+   "h": "bffd009d"
   },
   {
-   "when": "Hoy, 4:00 a.m.",
+   "when": "Ayer, 4:00 a.m.",
    "place": "world",
    "status": "Developing",
    "text": "Cuando le preguntaron por qué el ataque del lunes contra Cuba fue limitado, el presidente Trump dijo que EE. UU. “puede que llegue hasta el final”. Dijo que el secretario de Estado, Marco Rubio, está en contacto con personas de alto nivel en Cuba; el ministro de Relaciones Exteriores de Cuba, Bruno Rodríguez, negó que haya conversaciones en curso. Gran Bretaña dijo el martes que no podía apoyar los ataques, y China pidió a EE. UU. que detenga sus operaciones militares contra Cuba.",
    "source": "Euronews",
    "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-   "h": "f8ab52b1"
+   "h": "34812090"
   }
  ]
 }
