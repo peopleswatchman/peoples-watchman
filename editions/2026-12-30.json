@@ -531,6 +531,69 @@
      "read": true
     }
    ]
+  },
+  {
+   "id": "mozambique-chapel-attack",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "34 people killed and 16 missing after attack on chapel in northern Mozambique, police say",
+   "summary": "A Catholic bishop says gunmen took about 50 men during prayers, and 34 were later found beheaded.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Plain dark blue card with the words War & conflict",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Armed men attacked a Catholic chapel on Dec. 20 in Manlia, a community in the Nipepe district of Niassa province.",
+    "Bishop António Juliasse, who is serving as the church’s administrator in Pemba, said the attackers killed two people in front of the congregation. He said they took the men away and let the women go.",
+    "“We found 34 of the men beheaded, we do not know what has happened to the others,” he said.",
+    "Mozambique’s deputy police commander told the AP on Monday that 34 people were killed and 16 were still missing.",
+    "The counts have not all matched. Archbishop Inácio Saúre said last Thursday that 32 people had been killed.",
+    "The fighting in northern Mozambique began in 2017. Aid to the Church in Need, a Catholic charity, estimates it has killed about 6,600 people and forced 1.2 million from their homes.",
+    "In a separate attack on Christmas Day, gunmen killed at least eight people at a market in Cabo Delgado province, police said."
+   ],
+   "claims": [
+    {
+     "claim": "The Islamic State group carried out the chapel attack",
+     "verdict": "Not proven yet",
+     "why": "A security source told Reuters that the group claimed the attack. Reuters could not immediately check that claim."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Police and a Catholic bishop both give the number 34, but they may not be counting the same thing. Police said 34 people were killed. The bishop said 34 of the men who were taken were found beheaded, and that two people were killed in the chapel. The reports we read do not say whether police counted those two, so the full toll could be higher. The 16 missing people had not been found in the latest reports we read.",
+   "sources": [
+    {
+     "name": "AP, via WHEC",
+     "url": "https://www.whec.com/ap-top-news/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/29/mozambique-worshippers-beheaded-niassa/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "TRT World, citing Reuters",
+     "url": "https://trtworld.com/article/bcf19b6b209d",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "AIM, via Club of Mozambique",
+     "url": "https://clubofmozambique.com/news/at-least-34-people-have-reportedly-been-found-beheaded-and-another-16-remain-missing-following-an-armed-raid-on-a-church-in-manlia-nipepe-district-in-the-northern-province-of-niassa/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "MZNews (in Portuguese)",
+     "url": "https://mznews.co.mz/prm-confirma-34-mortos-e-16-desaparecidos-apos-ataque-em-niassa/",
+     "lean": "center",
+     "read": true
+    }
+   ]
   }
  ]
 }
