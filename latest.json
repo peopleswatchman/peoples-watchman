@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-31T11:18:46-06:00",
+ "checked": "2026-12-31T13:15:04-06:00",
  "items": [
+  {
+   "when": "Today, 12:39 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "The National Capital Planning Commission met Thursday to consider several Washington projects backed by President Trump, including a golf course in East Potomac Park and painting the Eisenhower Executive Office Building white. The New York Times reported that votes were planned Thursday but the meeting could run longer. A federal judge on Wednesday declined to block the meeting and did not rule on whether the votes are lawful.",
+   "source": "New York Times, via GV Wire",
+   "url": "https://gvwire.com/2026/12/31/federal-planning-board-meets-to-rush-approval-of-trumps-construction-projects"
+  },
+  {
+   "when": "Today, 12:26 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service’s 12:26 p.m. forecast for Fort Worth calls for mostly sunny skies with a high near 69 this afternoon and a low around 56 tonight. Wind gusts could reach 25 mph this afternoon. Saturday night has an 80% chance of rain, possibly with a thunderstorm, and Sunday has a 70% chance. The forecast page showed no weather alerts early this afternoon.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
   {
    "when": "Today, 10:07 a.m.",
    "place": "world",
@@ -10,28 +26,12 @@
    "url": "https://www.cp24.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/"
   },
   {
-   "when": "Today, 8:56 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "The National Capital Planning Commission was scheduled to meet Thursday to consider several Washington projects backed by President Trump, including plans for the East Potomac Park golf course and the Eisenhower Executive Office Building, the AP reports. A federal judge on Wednesday denied the District of Columbia’s request to delay the meeting. She did not rule on whether the projects are lawful.",
-   "source": "AP, via PBS News",
-   "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
-  },
-  {
    "when": "Today, 6:17 a.m.",
    "place": "local",
    "status": "Forecast",
    "text": "Smoke from fireworks may linger near the ground tonight in North Texas because of light winds, CBS News Texas forecasts. Temperatures should fall into the upper 50s close to midnight. Rain is expected Saturday night into Sunday, and the station says the severe weather threat is low.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/"
-  },
-  {
-   "when": "Today, 5:06 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service’s 5:06 a.m. forecast for Fort Worth calls for mostly sunny skies with a high near 71 today and a low around 55 tonight. Wind gusts could reach 25 mph today and 20 mph tonight. Saturday night has an 80% chance of rain, possibly with a thunderstorm after midnight, and Sunday has a 70% chance. The forecast page showed no weather alerts late this morning.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
   },
   {
    "when": "Today, 4:52 a.m.",
@@ -58,6 +58,22 @@
    "url": "https://kdhnews.com/news/local/new-laws-impacting-vehicle-registration-taxes-and-more-kick-in-on-jan-1/article_88b668cd-6d05-4c74-960f-1f1c880c0ce0.html"
   },
   {
+   "when": "Last night",
+   "place": "world",
+   "status": "Developing",
+   "text": "President Trump called senior national security advisers to Mar-a-Lago on Wednesday to discuss the Iran conflict, including possible new military strikes, Gulf News reports, citing U.S. media. Last week, Trump said he was considering renewed military operations but that nothing was urgent or imminent.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+  },
+  {
+   "when": "Last night",
+   "place": "world",
+   "status": "Developing",
+   "text": "An AFP journalist heard an explosion in Riyadh early Thursday, local time, after Saudi authorities briefly issued an aerial threat warning, Gulf News reports. The warning reached people near a tower that Yemen’s Houthis had threatened. The report gave no cause and no word of casualties.",
+   "source": "AFP, via Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+  },
+  {
    "when": "Yesterday afternoon",
    "place": "us",
    "status": "Confirmed",
@@ -72,22 +88,6 @@
    "text": "Parts of I-30 and I-35E in Dallas are set to close at 11:45 p.m. tonight for the New Year’s Eve fireworks, which are scheduled to start at 11:59 p.m. The Margaret Hunt Hill Bridge is scheduled to close to vehicles at 10 p.m. Roads will begin reopening after the show.",
    "source": "NBC 5 Dallas-Fort Worth",
    "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "President Trump signed 103 bills and vetoed three, according to a list the White House released Wednesday. One bill keeps a surveillance program running until June 17, 2027. It lets the government collect messages of foreigners overseas without a warrant. Messages from Americans who talk with them can be picked up too.",
-   "source": "White House",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Yemen’s Houthis said Wednesday that they hit a power plant in Riyadh, the ports of Jeddah and Jazan, and Abha airport in Saudi Arabia, Hurriyet Daily News reports. The Saudi-led side said one Houthi projectile landed in Jazan province near the border. It did not confirm the four attacks.",
-   "source": "Hurriyet Daily News",
-   "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218"
   },
   {
    "when": "Yesterday",
