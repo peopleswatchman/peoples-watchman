@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-31T05:19:17-06:00",
+ "checked": "2026-12-31T07:19:34-06:00",
  "items": [
+  {
+   "when": "Today, 6:17 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "Smoke from fireworks may linger near the ground tonight in North Texas because of light winds, CBS News Texas forecasts. Temperatures should fall into the upper 50s close to midnight. Rain is expected Saturday night into Sunday, and the station says the severe weather threat is low.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/"
+  },
   {
    "when": "Today, 4:52 a.m.",
    "place": "us",
@@ -58,12 +66,20 @@
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   },
   {
-   "when": "Yesterday, 1:30 p.m.",
+   "when": "Yesterday",
    "place": "local",
    "status": "Confirmed",
-   "text": "Dallas police scheduled a 2 p.m. briefing Wednesday on New Year’s Eve safety, CBS News Texas reported. The city’s plan includes traffic and crowd management in several areas, including Trinity Overlook Park and around the Ronald Kirk Pedestrian Bridge, and more resources in Deep Ellum, according to the station.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/new-years-eve-safety-dallas-12-30-2026/"
+   "text": "Parts of I-30 and I-35E in Dallas are set to close at 11:45 p.m. tonight for the New Year’s Eve fireworks, which are scheduled to start at 11:59 p.m. The Margaret Hunt Hill Bridge is scheduled to close to vehicles at 10 p.m. Roads will begin reopening after the show.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/"
+  },
+  {
+   "when": "Yesterday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "President Trump signed 103 bills and vetoed three, according to a list the White House released Wednesday. One bill keeps a surveillance program running until June 17, 2027. It lets the government collect messages of foreigners overseas without a warrant. Messages from Americans who talk with them can be picked up too.",
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
   },
   {
    "when": "Yesterday, 10:02 a.m.",
@@ -72,22 +88,6 @@
    "text": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with Cuba’s government. Cuba’s government denies any negotiations have taken place.",
    "source": "Latin Times",
    "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705"
-  },
-  {
-   "when": "Yesterday, 7:42 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "A 29-year-old man died after several vehicles hit him on southbound U.S. 287 in Mansfield about 10:55 p.m. Monday, officials said. Mansfield police are still investigating, and no charges have been filed.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash"
-  },
-  {
-   "when": "Yesterday, 7:04 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Google says a hacker stole code for its Gemini 4 AI models on Christmas Eve and Christmas Day, using a security weakness that involved an employee’s login credential. The company says the code was for two models already open to the public, and that it saw no sign that unreleased models were accessed. It says it is working with law enforcement.",
-   "source": "AP, via WHAV",
-   "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
   },
   {
    "when": "Yesterday",

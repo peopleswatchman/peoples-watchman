@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-31T05:19:17-06:00",
- "h0": "5abf29b0",
+ "checked": "2026-12-31T07:19:34-06:00",
+ "h0": "3a3b936d",
  "items": [
+  {
+   "when": "Hoy, 6:17 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El humo de los fuegos artificiales podría quedarse cerca del suelo esta noche en el norte de Texas debido a los vientos ligeros, según el pronóstico de CBS News Texas. Las temperaturas deberían bajar a poco menos de 60 grados cerca de la medianoche. Se espera lluvia del sábado por la noche al domingo, y la estación dice que el riesgo de tiempo severo es bajo.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/",
+   "h": "4d8ee77a"
+  },
   {
    "when": "Hoy, 4:52 a.m.",
    "place": "us",
@@ -66,13 +75,22 @@
    "h": "60af4a35"
   },
   {
-   "when": "Ayer, 1:30 p.m.",
+   "when": "Ayer",
    "place": "local",
    "status": "Confirmed",
-   "text": "La policía de Dallas programó para el miércoles a las 2 p.m. una sesión informativa sobre la seguridad en la víspera de Año Nuevo, informó CBS News Texas. El plan de la ciudad incluye el control del tráfico y de las multitudes en varias zonas, entre ellas Trinity Overlook Park y los alrededores del puente peatonal Ronald Kirk, y más recursos en Deep Ellum, según la emisora.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/new-years-eve-safety-dallas-12-30-2026/",
-   "h": "6d23f41"
+   "text": "Está previsto que partes de la I-30 y la I-35E en Dallas cierren a las 11:45 p.m. de esta noche por los fuegos artificiales de Nochevieja, que están programados para empezar a las 11:59 p.m. Está previsto que el puente Margaret Hunt Hill cierre a los vehículos a las 10 p.m. Las vías comenzarán a reabrir después del espectáculo.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/",
+   "h": "a6c3020"
+  },
+  {
+   "when": "Ayer",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El presidente Trump firmó 103 proyectos de ley y vetó tres, según una lista que la Casa Blanca publicó el miércoles. Un proyecto de ley mantiene en marcha un programa de vigilancia hasta el 17 de junio de 2027. El programa permite que el gobierno recopile, sin una orden judicial, mensajes de extranjeros que están en otros países. También se pueden recopilar mensajes de estadounidenses que hablan con ellos.",
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+   "h": "ba777697"
   },
   {
    "when": "Ayer, 10:02 a.m.",
@@ -82,24 +100,6 @@
    "source": "Latin Times",
    "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705",
    "h": "fced695c"
-  },
-  {
-   "when": "Ayer, 7:42 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Un hombre de 29 años murió después de que varios vehículos lo atropellaron en los carriles hacia el sur de la U.S. 287 en Mansfield, cerca de las 10:55 p.m. del lunes, dijeron las autoridades. La policía de Mansfield sigue investigando y no se han presentado cargos.",
-   "source": "FOX 4 Dallas-Fort Worth",
-   "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash",
-   "h": "b9a356b2"
-  },
-  {
-   "when": "Ayer, 7:04 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Google dice que un hacker robó código de sus modelos de inteligencia artificial Gemini 4 en Nochebuena y el día de Navidad, usando una falla de seguridad relacionada con la credencial de acceso de un empleado. La empresa dice que el código era de dos modelos que ya estaban abiertos al público y que no vio señales de que se hubiera accedido a modelos que aún no se han lanzado. Dice que está colaborando con las autoridades.",
-   "source": "AP, via WHAV",
-   "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/",
-   "h": "4aad6f05"
   },
   {
    "when": "Ayer",
