@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-31T13:15:04-06:00",
+ "checked": "2026-12-31T15:14:50-06:00",
  "items": [
+  {
+   "when": "Today, 2:46 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service’s 2:46 p.m. forecast for Fort Worth calls for partly cloudy skies tonight with a low around 56 and wind gusts up to 20 mph. New Year’s Day should be mostly sunny with a high near 74. Saturday night has an 80% chance of rain, possibly with a thunderstorm, and Sunday has a 70% chance. The forecast page showed no weather alerts this afternoon.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
+  {
+   "when": "Today, 1:13 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Iran’s foreign minister, Abbas Araqchi, said Thursday that his country is ready for war, Reuters reports. President Trump told Axios that no decision has been made on new strikes, after national security officials discussed options at Mar-a-Lago on Wednesday, according to two people familiar with the talks. Qatar said it and Oman are holding new talks to ease tensions.",
+   "source": "Reuters, via GV Wire",
+   "url": "https://gvwire.com/2026/12/31/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
+  },
   {
    "when": "Today, 12:39 p.m.",
    "place": "us",
@@ -11,11 +27,11 @@
   },
   {
    "when": "Today, 12:26 p.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service’s 12:26 p.m. forecast for Fort Worth calls for mostly sunny skies with a high near 69 this afternoon and a low around 56 tonight. Wind gusts could reach 25 mph this afternoon. Saturday night has an 80% chance of rain, possibly with a thunderstorm, and Sunday has a 70% chance. The forecast page showed no weather alerts early this afternoon.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Residents who had to leave because of a crude oil tank fire near Kurten, in Brazos County, can return home, and all roads affected by the fire have reopened, KWTX reports, citing an incident update Thursday. The incident remains active and the cause is still under investigation. People are asked to avoid the immediate area.",
+   "source": "KWTX",
+   "url": "https://www.kwtx.com/2026/12/31/roads-reopen-evacuations-lifted-after-kurten-tank-fire/"
   },
   {
    "when": "Today, 10:07 a.m.",
@@ -43,11 +59,11 @@
   },
   {
    "when": "Last night",
-   "place": "texas",
+   "place": "world",
    "status": "Developing",
-   "text": "Officials said residents on some Brazos County streets could return home late Wednesday after a fire at crude oil tanks near Kurten, but the City of Kurten’s evacuation order was still in place, FOX 26 Houston reports. Officials reported three minor injuries and said the cause was not yet known.",
-   "source": "FOX 26 Houston, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/brazos-county-fire-evacuation-orders-224450729.html"
+   "text": "An AFP journalist heard an explosion in Riyadh early Thursday, local time, after Saudi authorities briefly issued an aerial threat warning, Gulf News reports. The warning reached people near a tower that Yemen’s Houthis had threatened. The report gave no cause and no word of casualties.",
+   "source": "AFP, via Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
   },
   {
    "when": "Yesterday, 9:00 p.m.",
@@ -58,36 +74,20 @@
    "url": "https://kdhnews.com/news/local/new-laws-impacting-vehicle-registration-taxes-and-more-kick-in-on-jan-1/article_88b668cd-6d05-4c74-960f-1f1c880c0ce0.html"
   },
   {
-   "when": "Last night",
-   "place": "world",
-   "status": "Developing",
-   "text": "President Trump called senior national security advisers to Mar-a-Lago on Wednesday to discuss the Iran conflict, including possible new military strikes, Gulf News reports, citing U.S. media. Last week, Trump said he was considering renewed military operations but that nothing was urgent or imminent.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
-  },
-  {
-   "when": "Last night",
-   "place": "world",
-   "status": "Developing",
-   "text": "An AFP journalist heard an explosion in Riyadh early Thursday, local time, after Saudi authorities briefly issued an aerial threat warning, Gulf News reports. The warning reached people near a tower that Yemen’s Houthis had threatened. The report gave no cause and no word of casualties.",
-   "source": "AFP, via Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
-  },
-  {
-   "when": "Yesterday afternoon",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "U.S. stocks fell Wednesday. The S&P 500 closed down 0.8% and the Dow down about 1%. Minutes of the Federal Reserve’s December meeting, released Wednesday, say almost all officials judged that more interest rate increases would likely be appropriate if the economy develops as they expect.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-  },
-  {
    "when": "Yesterday",
    "place": "local",
    "status": "Confirmed",
    "text": "Parts of I-30 and I-35E in Dallas are set to close at 11:45 p.m. tonight for the New Year’s Eve fireworks, which are scheduled to start at 11:59 p.m. The Margaret Hunt Hill Bridge is scheduled to close to vehicles at 10 p.m. Roads will begin reopening after the show.",
    "source": "NBC 5 Dallas-Fort Worth",
    "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/"
+  },
+  {
+   "when": "Yesterday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "President Trump signed 103 bills and vetoed three, according to a list the White House released Wednesday. One new law extends a program under the Foreign Intelligence Surveillance Act until June 17, 2027. The program lets the government collect messages of foreigners overseas without a warrant, and messages from Americans who talk with them can be picked up too.",
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
   },
   {
    "when": "Yesterday",

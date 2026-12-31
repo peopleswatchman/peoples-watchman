@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-31T13:15:04-06:00",
- "h0": "b8bcdf6f",
+ "checked": "2026-12-31T15:14:50-06:00",
+ "h0": "d91f8829",
  "items": [
+  {
+   "when": "Hoy, 2:46 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El pronóstico de las 2:46 p.m. del Servicio Meteorológico Nacional para Fort Worth prevé cielo parcialmente nublado esta noche, con una mínima de alrededor de 56 grados y ráfagas de viento de hasta 20 mph. El día de Año Nuevo debería ser mayormente soleado, con una máxima cercana a 74. La noche del sábado hay 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica, y el domingo hay 70%. La página del pronóstico no mostraba alertas del tiempo esta tarde.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+   "h": "eb031087"
+  },
+  {
+   "when": "Hoy, 1:13 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "El ministro de Relaciones Exteriores de Irán, Abbas Araqchi, dijo el jueves que su país está listo para la guerra, informa Reuters. El presidente Trump le dijo a Axios que no se ha tomado ninguna decisión sobre nuevos ataques, después de que funcionarios de seguridad nacional hablaron de las opciones en Mar-a-Lago el miércoles, según dos personas que conocen las conversaciones. Qatar dijo que ese país y Omán mantienen nuevas conversaciones para reducir las tensiones.",
+   "source": "Reuters, via GV Wire",
+   "url": "https://gvwire.com/2026/12/31/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/",
+   "h": "40be9b58"
+  },
   {
    "when": "Hoy, 12:39 p.m.",
    "place": "us",
@@ -13,12 +31,12 @@
   },
   {
    "when": "Hoy, 12:26 p.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El pronóstico de las 12:26 p.m. del Servicio Nacional de Meteorología para Fort Worth prevé cielo mayormente soleado, con una máxima cercana a 69 grados esta tarde y una mínima de alrededor de 56 esta noche. Las ráfagas de viento podrían alcanzar 25 mph esta tarde. El sábado por la noche hay un 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica, y el domingo hay un 70%. La página del pronóstico no mostraba alertas del tiempo a primera hora de esta tarde.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "9c33e48c"
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Los residentes que tuvieron que irse por un incendio en tanques de petróleo crudo cerca de Kurten, en el condado de Brazos, pueden regresar a casa, y todas las carreteras afectadas por el incendio han reabierto, informa KWTX, que cita un informe actualizado del jueves sobre el incidente. El incidente sigue activo y la causa aún se investiga. Se pide a la gente que evite la zona inmediata.",
+   "source": "KWTX",
+   "url": "https://www.kwtx.com/2026/12/31/roads-reopen-evacuations-lifted-after-kurten-tank-fire/",
+   "h": "f5b3328a"
   },
   {
    "when": "Hoy, 10:07 a.m.",
@@ -49,12 +67,12 @@
   },
   {
    "when": "Anoche",
-   "place": "texas",
+   "place": "world",
    "status": "Developing",
-   "text": "Las autoridades dijeron que los residentes de algunas calles del condado de Brazos podían volver a casa a última hora del miércoles, tras un incendio de tanques de petróleo crudo cerca de Kurten, pero la orden de evacuación emitida por la Ciudad de Kurten seguía vigente, informa FOX 26 Houston. Las autoridades reportaron tres lesiones leves y dijeron que aún no se conocía la causa.",
-   "source": "FOX 26 Houston, via Yahoo News",
-   "url": "https://www.yahoo.com/news/weather-news/articles/brazos-county-fire-evacuation-orders-224450729.html",
-   "h": "bbd94dcf"
+   "text": "Un periodista de la AFP oyó una explosión en Riad en la madrugada del jueves, hora local, después de que las autoridades sauditas emitieran brevemente una advertencia de amenaza aérea, informa Gulf News. La advertencia llegó a personas que estaban cerca de una torre que los hutíes de Yemen habían amenazado. El informe no indicó la causa ni mencionó si hubo víctimas.",
+   "source": "AFP, via Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+   "h": "3b75308"
   },
   {
    "when": "Ayer, 9:00 p.m.",
@@ -66,33 +84,6 @@
    "h": "1c3d2862"
   },
   {
-   "when": "Anoche",
-   "place": "world",
-   "status": "Developing",
-   "text": "El presidente Trump convocó el miércoles a altos asesores de seguridad nacional en Mar-a-Lago para hablar del conflicto con Irán, incluidos posibles nuevos ataques militares, informa Gulf News, que cita a medios estadounidenses. La semana pasada, Trump dijo que estaba considerando reanudar las operaciones militares, pero que nada era urgente ni inminente.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-   "h": "fdff2dd6"
-  },
-  {
-   "when": "Anoche",
-   "place": "world",
-   "status": "Developing",
-   "text": "Un periodista de la AFP oyó una explosión en Riad en la madrugada del jueves, hora local, después de que las autoridades sauditas emitieran brevemente una advertencia de amenaza aérea, informa Gulf News. La advertencia llegó a personas que estaban cerca de una torre que los hutíes de Yemen habían amenazado. El informe no indicó la causa ni mencionó si hubo víctimas.",
-   "source": "AFP, via Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-   "h": "3b75308"
-  },
-  {
-   "when": "Ayer por la tarde",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Las bolsas de EE. UU. bajaron el miércoles. El S&P 500 cerró con una baja del 0.8% y el Dow, con una baja de cerca del 1%. Las actas de la reunión de diciembre de la Reserva Federal, publicadas el miércoles, dicen que casi todos los funcionarios consideraron que probablemente serían apropiados más aumentos de las tasas de interés si la economía evoluciona como ellos esperan.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "h": "60af4a35"
-  },
-  {
    "when": "Ayer",
    "place": "local",
    "status": "Confirmed",
@@ -100,6 +91,15 @@
    "source": "NBC 5 Dallas-Fort Worth",
    "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/",
    "h": "a6c3020"
+  },
+  {
+   "when": "Ayer",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El presidente Trump firmó 103 proyectos de ley y vetó tres, según una lista que la Casa Blanca publicó el miércoles. Una de las nuevas leyes extiende hasta el 17 de junio de 2027 un programa de la Ley de Vigilancia de Inteligencia Extranjera. El programa permite que el gobierno recoja mensajes de extranjeros en otros países sin una orden judicial, y también se pueden captar mensajes de estadounidenses que hablan con ellos.",
+   "source": "White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+   "h": "911f56e5"
   },
   {
    "when": "Ayer",
