@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-31T03:19:30-06:00",
- "h0": "81bc2e65",
+ "checked": "2026-12-31T05:19:17-06:00",
+ "h0": "5abf29b0",
  "items": [
+  {
+   "when": "Hoy, 4:52 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Snap, la empresa dueña de Snapchat, aceptó un acuerdo para resolver los reclamos de 39 fiscales generales de que su aplicación fue diseñada para ser adictiva para niños y adolescentes y de que engañó a los usuarios sobre la seguridad, informa ABC News. ABC, que cita un documento de Snap ante los reguladores de valores, dice que la empresa pagará unos $350 millones, cifra que subiría a $500 millones si se suman más jurisdicciones que cumplan los requisitos. Snap no admitió haber actuado mal.",
+   "source": "ABC News, via 6abc",
+   "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/",
+   "h": "53a6676e"
+  },
+  {
+   "when": "Hoy, 1:45 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Un alto el fuego de dos días por el Año Nuevo entre Rusia y Ucrania comenzó a la medianoche, hora de Moscú, informa AP. Cada lado intercambió 350 prisioneros de guerra el miércoles, y está previsto que se intercambie la misma cantidad el jueves en Bielorrusia. Ambos lados se acusaron mutuamente de violar el alto el fuego de Navidad de la semana pasada.",
+   "source": "AP, via Click2Houston",
+   "url": "https://www.click2houston.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
+   "h": "cf3644ca"
+  },
   {
    "when": "Hoy, 12:26 a.m.",
    "place": "local",
@@ -21,13 +39,13 @@
    "h": "7080398c"
   },
   {
-   "when": "Ayer, 7:04 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Un cese al fuego de Año Nuevo de 48 horas entre Rusia y Ucrania, que comenzó a las 3:01 p.m., hora del Centro, del miércoles, no había registrado ataques importantes, informó la AFP, pero cada parte acusó a la otra de violaciones a lo largo de la línea del frente. Cada parte liberó a 350 prisioneros de guerra el miércoles, y el presidente Trump dijo que el intercambio continuaría hoy.",
-   "source": "AFP, via Malay Mail",
-   "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020",
-   "h": "f3d69c2b"
+   "when": "Ayer, 9:00 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Varios cambios en Texas entran en vigor el viernes 1 de enero, informa el Killeen Daily Herald. Para renovar el registro de un vehículo se exigirá una identificación válida con foto, y vencerá un límite temporal del 20% al aumento anual del valor tasado de las propiedades que no son residencia principal y valen menos de $5.32 millones. El límite del 10% para las residencias principales se mantiene.",
+   "source": "Killeen Daily Herald",
+   "url": "https://kdhnews.com/news/local/new-laws-impacting-vehicle-registration-taxes-and-more-kick-in-on-jan-1/article_88b668cd-6d05-4c74-960f-1f1c880c0ce0.html",
+   "h": "1c3d2862"
   },
   {
    "when": "Ayer, 5:21 p.m.",
@@ -66,15 +84,6 @@
    "h": "fced695c"
   },
   {
-   "when": "Ayer",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "NRG Energy dijo el miércoles que firmó un acuerdo a largo plazo para suministrar aproximadamente 1 gigavatio de electricidad para la nueva demanda de centros de datos en Texas. El informe de Quartz describe al cliente solo como una empresa mundial de computación en la nube e inteligencia artificial. NRG planea una planta de gas natural de $3,200 millones cerca de Donie, y se espera que la primera unidad esté lista a finales de 2029.",
-   "source": "Quartz",
-   "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026",
-   "h": "a5533f3c"
-  },
-  {
    "when": "Ayer, 7:42 a.m.",
    "place": "local",
    "status": "Confirmed",
@@ -91,15 +100,6 @@
    "source": "AP, via WHAV",
    "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/",
    "h": "4aad6f05"
-  },
-  {
-   "when": "Ayer por la mañana",
-   "place": "world",
-   "status": "Developing",
-   "text": "Un proyectil no identificado golpeó un buque petrolero en la refinería de Jazan, en Arabia Saudita, la madrugada del miércoles, hora saudí (martes por la noche en Texas), y la tripulación está a salvo, dijo UKMTO, una oficina dirigida por la marina británica que vigila la seguridad de los barcos. No dijo quién fue el responsable. Los hutíes de Yemen dijeron que habían atacado sitios de energía en Jazan y en otros lugares. Las autoridades saudíes no han confirmado esa afirmación. La coalición encabezada por Arabia Saudita dijo el miércoles que derribó dos misiles de crucero y dos drones de los hutíes.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-   "h": "b909b20e"
   },
   {
    "when": "Ayer",

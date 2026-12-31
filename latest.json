@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-31T03:19:30-06:00",
+ "checked": "2026-12-31T05:19:17-06:00",
  "items": [
+  {
+   "when": "Today, 4:52 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Snap, the company behind Snapchat, agreed to settle claims by 39 attorneys general that its app was designed to be addictive for children and teens and that it misled users about safety, ABC News reports. ABC, citing a Snap securities filing, says the company will pay about $350 million, rising to $500 million if more eligible jurisdictions join. Snap did not admit wrongdoing.",
+   "source": "ABC News, via 6abc",
+   "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/"
+  },
+  {
+   "when": "Today, 1:45 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "A two-day New Year ceasefire between Russia and Ukraine began at midnight Moscow time, the AP reports. Each side exchanged 350 prisoners of war on Wednesday, and the same number is set to be exchanged Thursday in Belarus. Both sides accused each other of violating last week’s Christmas ceasefire.",
+   "source": "AP, via Click2Houston",
+   "url": "https://www.click2houston.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
+  },
   {
    "when": "Today, 12:26 a.m.",
    "place": "local",
@@ -18,12 +34,12 @@
    "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
   },
   {
-   "when": "Yesterday, 7:04 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "A 48-hour New Year ceasefire between Russia and Ukraine that began at 3:01 p.m. Central on Wednesday had seen no major attacks, AFP reported, but each side accused the other of violations along the front line. Each side released 350 prisoners of war on Wednesday, and President Trump said the swap would continue today.",
-   "source": "AFP, via Malay Mail",
-   "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020"
+   "when": "Yesterday, 9:00 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Several Texas changes take effect Friday, Jan. 1, the Killeen Daily Herald reports. Vehicle registration renewals will require a valid photo ID, and a temporary 20% appraisal cap on non-homestead properties valued under $5.32 million will expire. The 10% cap on primary residences stays in place.",
+   "source": "Killeen Daily Herald",
+   "url": "https://kdhnews.com/news/local/new-laws-impacting-vehicle-registration-taxes-and-more-kick-in-on-jan-1/article_88b668cd-6d05-4c74-960f-1f1c880c0ce0.html"
   },
   {
    "when": "Yesterday, 5:21 p.m.",
@@ -58,14 +74,6 @@
    "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705"
   },
   {
-   "when": "Yesterday",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "NRG Energy said Wednesday it signed a long-term deal to supply about 1 gigawatt of power for new data center demand in Texas. Quartz’s report describes the customer only as a global cloud and AI company. NRG plans a $3.2 billion natural gas plant near Donie, with the first unit expected in late 2029.",
-   "source": "Quartz",
-   "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026"
-  },
-  {
    "when": "Yesterday, 7:42 a.m.",
    "place": "local",
    "status": "Confirmed",
@@ -80,14 +88,6 @@
    "text": "Google says a hacker stole code for its Gemini 4 AI models on Christmas Eve and Christmas Day, using a security weakness that involved an employee’s login credential. The company says the code was for two models already open to the public, and that it saw no sign that unreleased models were accessed. It says it is working with law enforcement.",
    "source": "AP, via WHAV",
    "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
-  },
-  {
-   "when": "Yesterday morning",
-   "place": "world",
-   "status": "Developing",
-   "text": "An unidentified projectile hit a tanker at Saudi Arabia’s Jazan refinery early Wednesday Saudi time (Tuesday evening in Texas), and the crew is safe, said UKMTO, a British navy-run office that tracks ship safety. It did not say who was responsible. Yemen’s Houthis said they had attacked energy sites in Jazan and elsewhere. Saudi authorities have not confirmed that claim. The Saudi-led coalition said Wednesday it shot down two Houthi cruise missiles and two drones.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
   },
   {
    "when": "Yesterday",
