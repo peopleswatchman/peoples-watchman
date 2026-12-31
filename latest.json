@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-31T15:14:50-06:00",
+ "checked": "2026-12-31T17:19:04-06:00",
  "items": [
   {
-   "when": "Today, 2:46 p.m.",
+   "when": "Today, 5:06 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service’s 2:46 p.m. forecast for Fort Worth calls for partly cloudy skies tonight with a low around 56 and wind gusts up to 20 mph. New Year’s Day should be mostly sunny with a high near 74. Saturday night has an 80% chance of rain, possibly with a thunderstorm, and Sunday has a 70% chance. The forecast page showed no weather alerts this afternoon.",
+   "text": "The National Weather Service’s 5:06 p.m. forecast for Fort Worth calls for partly cloudy skies tonight with a low around 56 and wind gusts up to 20 mph. New Year’s Day should be mostly sunny with a high near 74. Saturday night has an 80% chance of rain, possibly with a thunderstorm, and Sunday has a 70% chance. The forecast page showed no weather alerts this evening.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
   },
@@ -50,20 +50,20 @@
    "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/"
   },
   {
+   "when": "This morning",
+   "place": "world",
+   "status": "Claim only",
+   "text": "The Saudi-led coalition said it intercepted a missile aimed at Riyadh, Khaleej Times reported Thursday. Separately, Gulf News reported that an AFP journalist heard an explosion in the city early Thursday, local time, after authorities briefly issued an aerial threat warning.",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026"
+  },
+  {
    "when": "Today, 4:52 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "Snap, the company behind Snapchat, agreed to settle claims by 39 attorneys general that its app was designed to be addictive for children and teens and that it misled users about safety, ABC News reports. ABC, citing a Snap securities filing, says the company will pay about $350 million, rising to $500 million if more eligible jurisdictions join. Snap did not admit wrongdoing.",
    "source": "ABC News, via 6abc",
    "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/"
-  },
-  {
-   "when": "Last night",
-   "place": "world",
-   "status": "Developing",
-   "text": "An AFP journalist heard an explosion in Riyadh early Thursday, local time, after Saudi authorities briefly issued an aerial threat warning, Gulf News reports. The warning reached people near a tower that Yemen’s Houthis had threatened. The report gave no cause and no word of casualties.",
-   "source": "AFP, via Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
   },
   {
    "when": "Yesterday, 9:00 p.m.",

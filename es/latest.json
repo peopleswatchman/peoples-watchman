@@ -1,15 +1,15 @@
 {
- "checked": "2026-12-31T15:14:50-06:00",
- "h0": "d91f8829",
+ "checked": "2026-12-31T17:19:04-06:00",
+ "h0": "3ef11def",
  "items": [
   {
-   "when": "Hoy, 2:46 p.m.",
+   "when": "Hoy, 5:06 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El pronóstico de las 2:46 p.m. del Servicio Meteorológico Nacional para Fort Worth prevé cielo parcialmente nublado esta noche, con una mínima de alrededor de 56 grados y ráfagas de viento de hasta 20 mph. El día de Año Nuevo debería ser mayormente soleado, con una máxima cercana a 74. La noche del sábado hay 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica, y el domingo hay 70%. La página del pronóstico no mostraba alertas del tiempo esta tarde.",
+   "text": "El pronóstico de las 5:06 p.m. del Servicio Meteorológico Nacional para Fort Worth prevé cielo parcialmente nublado esta noche, con una mínima de alrededor de 56 grados y ráfagas de viento de hasta 20 mph. El día de Año Nuevo debería ser mayormente soleado, con una máxima cercana a 74. La noche del sábado hay 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica, y el domingo hay 70%. La página del pronóstico no mostraba alertas del tiempo al anochecer.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "eb031087"
+   "h": "4eb1b311"
   },
   {
    "when": "Hoy, 1:13 p.m.",
@@ -57,6 +57,15 @@
    "h": "4d8ee77a"
   },
   {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Claim only",
+   "text": "La coalición liderada por Arabia Saudita dijo que interceptó un misil dirigido a Riad, informó Khaleej Times el jueves. Por separado, Gulf News informó que un periodista de AFP oyó una explosión en la ciudad temprano el jueves, hora local, después de que las autoridades emitieran brevemente un aviso de amenaza aérea.",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026",
+   "h": "8550e2d7"
+  },
+  {
    "when": "Hoy, 4:52 a.m.",
    "place": "us",
    "status": "Developing",
@@ -64,15 +73,6 @@
    "source": "ABC News, via 6abc",
    "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/",
    "h": "53a6676e"
-  },
-  {
-   "when": "Anoche",
-   "place": "world",
-   "status": "Developing",
-   "text": "Un periodista de la AFP oyó una explosión en Riad en la madrugada del jueves, hora local, después de que las autoridades sauditas emitieran brevemente una advertencia de amenaza aérea, informa Gulf News. La advertencia llegó a personas que estaban cerca de una torre que los hutíes de Yemen habían amenazado. El informe no indicó la causa ni mencionó si hubo víctimas.",
-   "source": "AFP, via Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-   "h": "3b75308"
   },
   {
    "when": "Ayer, 9:00 p.m.",
