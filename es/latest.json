@@ -1,15 +1,33 @@
 {
- "checked": "2026-12-30T21:19:05-06:00",
- "h0": "d5110b2a",
+ "checked": "2026-12-30T23:19:30-06:00",
+ "h0": "804e0804",
  "items": [
   {
-   "when": "Esta noche",
+   "when": "Hoy, 9:57 p.m.",
    "place": "world",
    "status": "Confirmed",
-   "text": "El Ministerio de Defensa de Rusia dice que un alto el fuego de Año Nuevo de 48 horas con Ucrania entró en vigor el miércoles a las 3 p.m., hora del Centro. Ocurrió después de un intercambio de prisioneros en el que cada parte devolvió a 350 personas.",
-   "source": "Virgin Radio Dubai",
-   "url": "https://www.virginradiodubai.com/trending/international-news/48-hour-new-year-ceasefire-between-russia-ukraine-takes-effect/",
-   "h": "be5a3452"
+   "text": "Un alto el fuego de Año Nuevo de 48 horas entre Rusia y Ucrania entró en vigor el miércoles a las 3:01 p.m., hora del Centro, sin reportes inmediatos de violaciones. Ocurrió después de un intercambio de prisioneros en el que cada parte liberó a 350 personas.",
+   "source": "Reuters, via AnewZ",
+   "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news",
+   "h": "9a769bee"
+  },
+  {
+   "when": "Hoy, 9:57 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Antes de que comenzara el alto el fuego, el gobernador de la región rusa de Kursk dijo que un ataque ucraniano con drones mató a 18 personas e hirió a 40. El presidente de Ucrania, Volodymyr Zelenskyy, dijo que Rusia lanzó unos 55 misiles y casi 350 drones contra Ucrania durante la noche. Ambas partes niegan tener como blanco a civiles.",
+   "source": "Reuters, via AnewZ",
+   "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news",
+   "h": "dae2f34b"
+  },
+  {
+   "when": "Hoy, 5:21 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "Una jueza federal se negó el miércoles a bloquear una reunión del jueves en la que se espera que la Comisión Nacional de Planificación de la Capital tome decisiones sobre varios proyectos en Washington respaldados por el presidente Trump, informó Associated Press. La jueza Ana Reyes determinó que el Distrito de Columbia no había demostrado, en esta etapa, que tiene legitimación para demandar, según la AP.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/politics/2026/12/30/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/",
+   "h": "56bca773"
   },
   {
    "when": "Esta tarde",
@@ -24,10 +42,10 @@
    "when": "Hoy, 1:30 p.m.",
    "place": "local",
    "status": "Confirmed",
-   "text": "La policía de Dallas programó para hoy a las 2 p.m. una sesión informativa sobre la seguridad en la víspera de Año Nuevo. El plan de la ciudad incluye el control del tráfico y de las multitudes alrededor de Trinity Overlook Park y del puente peatonal Ronald Kirk. Deep Ellum también recibirá más recursos.",
+   "text": "La policía de Dallas programó para el miércoles a las 2 p.m. una sesión informativa sobre la seguridad en la víspera de Año Nuevo, informó CBS News Texas. El plan de la ciudad incluye el control del tráfico y de las multitudes en varias zonas, entre ellas Trinity Overlook Park y los alrededores del puente peatonal Ronald Kirk, y más recursos en Deep Ellum, según la emisora.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/new-years-eve-safety-dallas-12-30-2026/",
-   "h": "c3ef19f5"
+   "h": "5c34f5e2"
   },
   {
    "when": "Hoy, 10:02 a.m.",

@@ -1,13 +1,29 @@
 {
- "checked": "2026-12-30T21:19:05-06:00",
+ "checked": "2026-12-30T23:19:30-06:00",
  "items": [
   {
-   "when": "This evening",
+   "when": "Today, 9:57 p.m.",
    "place": "world",
    "status": "Confirmed",
-   "text": "Russia’s Defense Ministry says a 48-hour New Year ceasefire with Ukraine took effect at 3 p.m. Central on Wednesday. It followed a prisoner swap in which each side returned 350 people.",
-   "source": "Virgin Radio Dubai",
-   "url": "https://www.virginradiodubai.com/trending/international-news/48-hour-new-year-ceasefire-between-russia-ukraine-takes-effect/"
+   "text": "A 48-hour New Year ceasefire between Russia and Ukraine took effect at 3:01 p.m. Central on Wednesday, with no immediate reports of violations. It followed a prisoner swap in which each side released 350 people.",
+   "source": "Reuters, via AnewZ",
+   "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
+  },
+  {
+   "when": "Today, 9:57 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Before the ceasefire began, the governor of Russia’s Kursk region said a Ukrainian drone attack killed 18 people and injured 40. Ukrainian President Volodymyr Zelenskyy said Russia launched about 55 missiles and nearly 350 drones at Ukraine overnight. Both sides deny targeting civilians.",
+   "source": "Reuters, via AnewZ",
+   "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
+  },
+  {
+   "when": "Today, 5:21 p.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "A federal judge on Wednesday refused to block a Thursday meeting where the National Capital Planning Commission is expected to act on several Washington projects backed by President Trump, the Associated Press reported. Judge Ana Reyes found the District of Columbia had not shown at this stage that it has standing to sue, according to the AP.",
+   "source": "AP, via KSAT",
+   "url": "https://www.ksat.com/news/politics/2026/12/30/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/"
   },
   {
    "when": "This afternoon",
@@ -21,7 +37,7 @@
    "when": "Today, 1:30 p.m.",
    "place": "local",
    "status": "Confirmed",
-   "text": "Dallas police scheduled a 2 p.m. briefing today on New Year’s Eve safety. The city’s plan includes traffic and crowd management around Trinity Overlook Park and the Ronald Kirk Pedestrian Bridge. Deep Ellum will also get more resources.",
+   "text": "Dallas police scheduled a 2 p.m. briefing Wednesday on New Year’s Eve safety, CBS News Texas reported. The city’s plan includes traffic and crowd management in several areas, including Trinity Overlook Park and around the Ronald Kirk Pedestrian Bridge, and more resources in Deep Ellum, according to the station.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/new-years-eve-safety-dallas-12-30-2026/"
   },
