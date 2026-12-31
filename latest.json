@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T07:19:34-06:00",
+ "checked": "2026-12-31T09:20:14-06:00",
  "items": [
   {
    "when": "Today, 6:17 a.m.",
@@ -29,17 +29,17 @@
    "when": "Today, 12:26 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service’s 12:26 a.m. forecast for Fort Worth calls for patchy fog before 9 a.m., then mostly sunny skies with a high near 70 today, and highs in the 70s Friday through Sunday. Saturday night has an 80% chance of rain, possibly with a thunderstorm after midnight, and Sunday has a 70% chance. The forecast page showed no weather alerts.",
+   "text": "The National Weather Service’s 12:26 a.m. forecast for Fort Worth calls for mostly sunny skies with a high near 70 today, and highs in the 70s Friday through Sunday. Saturday night has an 80% chance of rain, possibly with a thunderstorm after midnight, and Sunday has a 70% chance. The forecast page showed no weather alerts.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?CityName=Fort+Worth&state=TX&site=FWD&lat=32.7539&lon=-97.3362"
   },
   {
-   "when": "Yesterday, 9:57 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Before the ceasefire began, the governor of Russia’s Kursk region said a Ukrainian drone attack killed 18 people and injured 40. Ukrainian President Volodymyr Zelenskyy said Russia launched about 55 missiles and nearly 350 drones at Ukraine overnight. Both sides deny targeting civilians.",
-   "source": "Reuters, via AnewZ",
-   "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
+   "when": "Last night",
+   "place": "texas",
+   "status": "Developing",
+   "text": "Officials said residents on some Brazos County streets could return home late Wednesday after a fire at crude oil tanks near Kurten, but the City of Kurten’s evacuation order was still in place, FOX 26 Houston reports. Officials reported three minor injuries and said the cause was not yet known.",
+   "source": "FOX 26 Houston, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/brazos-county-fire-evacuation-orders-224450729.html"
   },
   {
    "when": "Yesterday, 9:00 p.m.",
