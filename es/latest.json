@@ -1,114 +1,114 @@
 {
- "checked": "2026-12-30T23:19:30-06:00",
- "h0": "804e0804",
+ "checked": "2026-12-31T01:19:26-06:00",
+ "h0": "535682ca",
  "items": [
   {
-   "when": "Hoy, 9:57 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Un alto el fuego de Año Nuevo de 48 horas entre Rusia y Ucrania entró en vigor el miércoles a las 3:01 p.m., hora del Centro, sin reportes inmediatos de violaciones. Ocurrió después de un intercambio de prisioneros en el que cada parte liberó a 350 personas.",
-   "source": "Reuters, via AnewZ",
-   "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news",
-   "h": "9a769bee"
+   "when": "Hoy, 12:26 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El pronóstico de las 12:26 a.m. del Servicio Nacional de Meteorología para Fort Worth prevé niebla dispersa antes de las 9 a.m., luego cielo mayormente soleado con una máxima cercana a los 70 grados hoy, y máximas de 70 a 79 grados de viernes a domingo. El sábado por la noche hay un 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica después de la medianoche, y el domingo, un 70% de probabilidad. La página del pronóstico no mostraba alertas del tiempo.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?CityName=Fort+Worth&state=TX&site=FWD&lat=32.7539&lon=-97.3362",
+   "h": "753287b8"
   },
   {
-   "when": "Hoy, 9:57 p.m.",
+   "when": "Ayer, 9:57 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Antes de que comenzara el alto el fuego, el gobernador de la región rusa de Kursk dijo que un ataque ucraniano con drones mató a 18 personas e hirió a 40. El presidente de Ucrania, Volodymyr Zelenskyy, dijo que Rusia lanzó unos 55 misiles y casi 350 drones contra Ucrania durante la noche. Ambas partes niegan tener como blanco a civiles.",
    "source": "Reuters, via AnewZ",
    "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news",
-   "h": "dae2f34b"
+   "h": "7080398c"
   },
   {
-   "when": "Hoy, 5:21 p.m.",
+   "when": "Ayer, 7:04 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Un cese al fuego de Año Nuevo de 48 horas entre Rusia y Ucrania, que comenzó a las 3:01 p.m., hora del Centro, del miércoles, no había registrado ataques importantes, informó la AFP, pero cada parte acusó a la otra de violaciones a lo largo de la línea del frente. Cada parte liberó a 350 prisioneros de guerra el miércoles, y el presidente Trump dijo que el intercambio continuaría hoy.",
+   "source": "AFP, via Malay Mail",
+   "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020",
+   "h": "f3d69c2b"
+  },
+  {
+   "when": "Ayer, 5:21 p.m.",
    "place": "us",
    "status": "Developing",
-   "text": "Una jueza federal se negó el miércoles a bloquear una reunión del jueves en la que se espera que la Comisión Nacional de Planificación de la Capital tome decisiones sobre varios proyectos en Washington respaldados por el presidente Trump, informó Associated Press. La jueza Ana Reyes determinó que el Distrito de Columbia no había demostrado, en esta etapa, que tiene legitimación para demandar, según la AP.",
+   "text": "Una jueza federal se negó el miércoles a bloquear una reunión prevista para hoy en la que se espera que la Comisión Nacional de Planificación de la Capital tome decisiones sobre varios proyectos en Washington respaldados por el presidente Trump, informó Associated Press. La jueza Ana Reyes determinó que el Distrito de Columbia no había demostrado, en esta etapa, que tiene legitimación para demandar, según la AP.",
    "source": "AP, via KSAT",
    "url": "https://www.ksat.com/news/politics/2026/12/30/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/",
-   "h": "56bca773"
+   "h": "4611532e"
   },
   {
-   "when": "Esta tarde",
+   "when": "Ayer por la tarde",
    "place": "us",
    "status": "Confirmed",
-   "text": "Las bolsas de EE. UU. bajaron hoy. El S&P 500 cerró con una baja del 0.8% y el Dow, con una baja de cerca del 1%. Las actas de la reunión de diciembre de la Reserva Federal, publicadas hoy, dicen que casi todos los funcionarios consideraron que probablemente serían apropiados más aumentos de las tasas de interés si la economía evoluciona como ellos esperan.",
+   "text": "Las bolsas de EE. UU. bajaron el miércoles. El S&P 500 cerró con una baja del 0.8% y el Dow, con una baja de cerca del 1%. Las actas de la reunión de diciembre de la Reserva Federal, publicadas el miércoles, dicen que casi todos los funcionarios consideraron que probablemente serían apropiados más aumentos de las tasas de interés si la economía evoluciona como ellos esperan.",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "h": "c8f0c723"
+   "h": "60af4a35"
   },
   {
-   "when": "Hoy, 1:30 p.m.",
+   "when": "Ayer, 1:30 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "La policía de Dallas programó para el miércoles a las 2 p.m. una sesión informativa sobre la seguridad en la víspera de Año Nuevo, informó CBS News Texas. El plan de la ciudad incluye el control del tráfico y de las multitudes en varias zonas, entre ellas Trinity Overlook Park y los alrededores del puente peatonal Ronald Kirk, y más recursos en Deep Ellum, según la emisora.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/new-years-eve-safety-dallas-12-30-2026/",
-   "h": "5c34f5e2"
+   "h": "6d23f41"
   },
   {
-   "when": "Hoy, 10:02 a.m.",
+   "when": "Ayer, 10:02 a.m.",
    "place": "world",
    "status": "Developing",
    "text": "El presidente Trump dijo el martes que el secretario de Estado, Marco Rubio, está teniendo “conversaciones sumamente buenas” con el gobierno de Cuba. El gobierno de Cuba niega que haya habido negociaciones.",
    "source": "Latin Times",
    "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705",
-   "h": "a24f77d"
+   "h": "fced695c"
   },
   {
-   "when": "Hoy",
+   "when": "Ayer",
    "place": "texas",
    "status": "Confirmed",
-   "text": "NRG Energy dijo hoy que firmó un acuerdo a largo plazo para suministrar aproximadamente 1 gigavatio de electricidad para la nueva demanda de centros de datos en Texas. El informe de Quartz describe al cliente solo como una empresa mundial de computación en la nube e inteligencia artificial. NRG planea una planta de gas natural de $3,200 millones cerca de Donie, y se espera que la primera unidad esté lista a finales de 2029.",
+   "text": "NRG Energy dijo el miércoles que firmó un acuerdo a largo plazo para suministrar aproximadamente 1 gigavatio de electricidad para la nueva demanda de centros de datos en Texas. El informe de Quartz describe al cliente solo como una empresa mundial de computación en la nube e inteligencia artificial. NRG planea una planta de gas natural de $3,200 millones cerca de Donie, y se espera que la primera unidad esté lista a finales de 2029.",
    "source": "Quartz",
    "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026",
-   "h": "6e7d6486"
+   "h": "a5533f3c"
   },
   {
-   "when": "Hoy, 7:42 a.m.",
+   "when": "Ayer, 7:42 a.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Un hombre de 29 años murió después de que varios vehículos lo atropellaron en los carriles hacia el sur de la U.S. 287 en Mansfield, cerca de las 10:55 p.m. del lunes, dijeron las autoridades. La policía de Mansfield sigue investigando y no se han presentado cargos.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash",
-   "h": "5950fd31"
+   "h": "b9a356b2"
   },
   {
-   "when": "Hoy, 7:04 a.m.",
+   "when": "Ayer, 7:04 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "Google dice que un hacker robó código de sus modelos de inteligencia artificial Gemini 4 en Nochebuena y el día de Navidad, usando una falla de seguridad relacionada con la credencial de acceso de un empleado. La empresa dice que el código era de dos modelos que ya estaban abiertos al público y que no vio señales de que se hubiera accedido a modelos que aún no se han lanzado. Dice que está colaborando con las autoridades.",
    "source": "AP, via WHAV",
    "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/",
-   "h": "45361f66"
+   "h": "4aad6f05"
   },
   {
-   "when": "Hoy, 5:06 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "En su pronóstico actualizado hoy a las 5:06 a.m., el Servicio Nacional de Meteorología anticipó máximas de entre 70 y 79 grados en Fort Worth de jueves a domingo. Es probable que llueva el sábado por la noche, con una probabilidad del 90%, y es posible que haya una tormenta eléctrica después de la medianoche. La página del pronóstico no mostraba alertas de tiempo severo en ese momento.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "24c156fa"
-  },
-  {
-   "when": "Esta mañana",
+   "when": "Ayer por la mañana",
    "place": "world",
    "status": "Developing",
-   "text": "Un proyectil no identificado golpeó un buque petrolero en la refinería de Jazan, en Arabia Saudita, la madrugada del miércoles, hora saudí (martes por la noche en Texas), y la tripulación está a salvo, dijo UKMTO, una oficina dirigida por la marina británica que vigila la seguridad de los barcos. No dijo quién fue el responsable. Los hutíes de Yemen dijeron que habían atacado sitios de energía en Jazan y en otros lugares. Las autoridades saudíes no han confirmado esa afirmación. La coalición encabezada por Arabia Saudita dijo hoy que derribó dos misiles de crucero y dos drones de los hutíes.",
+   "text": "Un proyectil no identificado golpeó un buque petrolero en la refinería de Jazan, en Arabia Saudita, la madrugada del miércoles, hora saudí (martes por la noche en Texas), y la tripulación está a salvo, dijo UKMTO, una oficina dirigida por la marina británica que vigila la seguridad de los barcos. No dijo quién fue el responsable. Los hutíes de Yemen dijeron que habían atacado sitios de energía en Jazan y en otros lugares. Las autoridades saudíes no han confirmado esa afirmación. La coalición encabezada por Arabia Saudita dijo el miércoles que derribó dos misiles de crucero y dos drones de los hutíes.",
    "source": "Gulf News",
    "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-   "h": "c93cfca7"
+   "h": "b909b20e"
   },
   {
-   "when": "Hoy",
+   "when": "Ayer",
    "place": "texas",
    "status": "Confirmed",
    "text": "Nathan Johnson tomará posesión el viernes como fiscal general de Texas. Es el primer demócrata elegido para el cargo desde 1994. Reemplaza al republicano Ken Paxton y planea revisar las demandas que Paxton inició.",
    "source": "Bloomberg, via Insurance Journal",
    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm",
-   "h": "b4bab6f0"
+   "h": "b9f26b31"
   }
  ]
 }

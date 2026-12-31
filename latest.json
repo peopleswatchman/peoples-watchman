@@ -1,16 +1,16 @@
 {
- "checked": "2026-12-30T23:19:30-06:00",
+ "checked": "2026-12-31T01:19:26-06:00",
  "items": [
   {
-   "when": "Today, 9:57 p.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "A 48-hour New Year ceasefire between Russia and Ukraine took effect at 3:01 p.m. Central on Wednesday, with no immediate reports of violations. It followed a prisoner swap in which each side released 350 people.",
-   "source": "Reuters, via AnewZ",
-   "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
+   "when": "Today, 12:26 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service’s 12:26 a.m. forecast for Fort Worth calls for patchy fog before 9 a.m., then mostly sunny skies with a high near 70 today, and highs in the 70s Friday through Sunday. Saturday night has an 80% chance of rain, possibly with a thunderstorm after midnight, and Sunday has a 70% chance. The forecast page showed no weather alerts.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?CityName=Fort+Worth&state=TX&site=FWD&lat=32.7539&lon=-97.3362"
   },
   {
-   "when": "Today, 9:57 p.m.",
+   "when": "Yesterday, 9:57 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "Before the ceasefire began, the governor of Russia’s Kursk region said a Ukrainian drone attack killed 18 people and injured 40. Ukrainian President Volodymyr Zelenskyy said Russia launched about 55 missiles and nearly 350 drones at Ukraine overnight. Both sides deny targeting civilians.",
@@ -18,23 +18,31 @@
    "url": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
   },
   {
-   "when": "Today, 5:21 p.m.",
+   "when": "Yesterday, 7:04 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "A 48-hour New Year ceasefire between Russia and Ukraine that began at 3:01 p.m. Central on Wednesday had seen no major attacks, AFP reported, but each side accused the other of violations along the front line. Each side released 350 prisoners of war on Wednesday, and President Trump said the swap would continue today.",
+   "source": "AFP, via Malay Mail",
+   "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020"
+  },
+  {
+   "when": "Yesterday, 5:21 p.m.",
    "place": "us",
    "status": "Developing",
-   "text": "A federal judge on Wednesday refused to block a Thursday meeting where the National Capital Planning Commission is expected to act on several Washington projects backed by President Trump, the Associated Press reported. Judge Ana Reyes found the District of Columbia had not shown at this stage that it has standing to sue, according to the AP.",
+   "text": "A federal judge on Wednesday refused to block a meeting set for today where the National Capital Planning Commission is expected to act on several Washington projects backed by President Trump, the Associated Press reported. Judge Ana Reyes found the District of Columbia had not shown at this stage that it has standing to sue, according to the AP.",
    "source": "AP, via KSAT",
    "url": "https://www.ksat.com/news/politics/2026/12/30/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/"
   },
   {
-   "when": "This afternoon",
+   "when": "Yesterday afternoon",
    "place": "us",
    "status": "Confirmed",
-   "text": "U.S. stocks fell today. The S&P 500 closed down 0.8% and the Dow down about 1%. Minutes of the Federal Reserve’s December meeting, released today, say almost all officials judged that more interest rate increases would likely be appropriate if the economy develops as they expect.",
+   "text": "U.S. stocks fell Wednesday. The S&P 500 closed down 0.8% and the Dow down about 1%. Minutes of the Federal Reserve’s December meeting, released Wednesday, say almost all officials judged that more interest rate increases would likely be appropriate if the economy develops as they expect.",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   },
   {
-   "when": "Today, 1:30 p.m.",
+   "when": "Yesterday, 1:30 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Dallas police scheduled a 2 p.m. briefing Wednesday on New Year’s Eve safety, CBS News Texas reported. The city’s plan includes traffic and crowd management in several areas, including Trinity Overlook Park and around the Ronald Kirk Pedestrian Bridge, and more resources in Deep Ellum, according to the station.",
@@ -42,7 +50,7 @@
    "url": "https://www.cbsnews.com/texas/news/new-years-eve-safety-dallas-12-30-2026/"
   },
   {
-   "when": "Today, 10:02 a.m.",
+   "when": "Yesterday, 10:02 a.m.",
    "place": "world",
    "status": "Developing",
    "text": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with Cuba’s government. Cuba’s government denies any negotiations have taken place.",
@@ -50,15 +58,15 @@
    "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705"
   },
   {
-   "when": "Today",
+   "when": "Yesterday",
    "place": "texas",
    "status": "Confirmed",
-   "text": "NRG Energy said today it signed a long-term deal to supply about 1 gigawatt of power for new data center demand in Texas. Quartz’s report describes the customer only as a global cloud and AI company. NRG plans a $3.2 billion natural gas plant near Donie, with the first unit expected in late 2029.",
+   "text": "NRG Energy said Wednesday it signed a long-term deal to supply about 1 gigawatt of power for new data center demand in Texas. Quartz’s report describes the customer only as a global cloud and AI company. NRG plans a $3.2 billion natural gas plant near Donie, with the first unit expected in late 2029.",
    "source": "Quartz",
    "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026"
   },
   {
-   "when": "Today, 7:42 a.m.",
+   "when": "Yesterday, 7:42 a.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "A 29-year-old man died after several vehicles hit him on southbound U.S. 287 in Mansfield about 10:55 p.m. Monday, officials said. Mansfield police are still investigating, and no charges have been filed.",
@@ -66,7 +74,7 @@
    "url": "https://www.fox4news.com/news/tarrant-county-medical-examiner-identifies-29-year-old-pedestrian-killed-mansfield-crash"
   },
   {
-   "when": "Today, 7:04 a.m.",
+   "when": "Yesterday, 7:04 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "Google says a hacker stole code for its Gemini 4 AI models on Christmas Eve and Christmas Day, using a security weakness that involved an employee’s login credential. The company says the code was for two models already open to the public, and that it saw no sign that unreleased models were accessed. It says it is working with law enforcement.",
@@ -74,23 +82,15 @@
    "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
   },
   {
-   "when": "Today, 5:06 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "In its forecast updated at 5:06 a.m. today, the National Weather Service called for highs in the 70s in Fort Worth Thursday through Sunday. Rain is likely Saturday night, a 90% chance, possibly with a thunderstorm after midnight. The forecast page listed no severe weather alerts at that time.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
-  },
-  {
-   "when": "This morning",
+   "when": "Yesterday morning",
    "place": "world",
    "status": "Developing",
-   "text": "An unidentified projectile hit a tanker at Saudi Arabia’s Jazan refinery early Wednesday Saudi time (Tuesday evening in Texas), and the crew is safe, said UKMTO, a British navy-run office that tracks ship safety. It did not say who was responsible. Yemen’s Houthis said they had attacked energy sites in Jazan and elsewhere. Saudi authorities have not confirmed that claim. The Saudi-led coalition said today it shot down two Houthi cruise missiles and two drones.",
+   "text": "An unidentified projectile hit a tanker at Saudi Arabia’s Jazan refinery early Wednesday Saudi time (Tuesday evening in Texas), and the crew is safe, said UKMTO, a British navy-run office that tracks ship safety. It did not say who was responsible. Yemen’s Houthis said they had attacked energy sites in Jazan and elsewhere. Saudi authorities have not confirmed that claim. The Saudi-led coalition said Wednesday it shot down two Houthi cruise missiles and two drones.",
    "source": "Gulf News",
    "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
   },
   {
-   "when": "Today",
+   "when": "Yesterday",
    "place": "texas",
    "status": "Confirmed",
    "text": "Nathan Johnson will be sworn in Friday as Texas attorney general, the first Democrat elected to the job since 1994. He replaces Republican Ken Paxton and plans to review the lawsuits Paxton started.",
