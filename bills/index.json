@@ -1,5 +1,5 @@
 {
- "updated": "December 30, 2026",
+ "updated": "December 31, 2026",
  "dates": [
   [
    "Jan. 12",
@@ -1252,17 +1252,17 @@
   },
   {
    "id": "us-fisa",
-   "num": "Spying program extension (FISA)",
+   "num": "S. 1353",
    "topic": "Privacy",
    "title": "Can the government search your messages without a warrant?",
    "short": "It keeps a spying program going until June 17, 2027. The program targets foreigners overseas, but it can also pick up messages from Americans who talk to them.",
    "does": [
-    "The FBI would still not need a warrant to search for Americans’ messages in what was collected.",
-    "The government would have to release a secret court ruling about the program.",
+    "The FBI still does not need a warrant to search for Americans’ messages in what was collected.",
+    "The director of national intelligence has 45 days to review and release a secret March 2026 court ruling about the program.",
     "The next Congress will have to decide what to do by June."
    ],
    "who": "Anyone who calls, texts or emails people in other countries.",
-   "now": "The law behind the program ran out in June, but spying went on under court orders already in place.",
+   "now": "The law behind the program ran out in June. Spying kept going under court approvals that were set to end March 17.",
    "yes": "Supporters say it has stopped terrorist attacks.",
    "no": "Critics in both parties say searching Americans’ messages should take a warrant.",
    "sources": [
@@ -1283,17 +1283,35 @@
      "url": "https://www.dailysignal.com/2026/12/20/senate-passes-extension-of-warrantless-spying-tool/",
      "lean": "right",
      "read": false
+    },
+    {
+     "name": "White House list of signed and vetoed bills",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/white-house/president-trump-signs-103-congressional-bills-law-vetoes-three-bills",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Nextgov",
+     "url": "https://www.nextgov.com/policy/2026/12/house-passes-bill-extend-key-fisa-program-through-june/417854/",
+     "lean": "center",
+     "read": true
     }
    ],
    "by": "",
-   "eff": "Until June 17, 2027, once signed",
-   "stage": 4,
-   "status": "Passed. Waiting for the president to sign.",
+   "eff": "Signed Dec. 30, 2026. Lasts until June 17, 2027",
+   "stage": 5,
+   "status": "This is the law now.",
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "",
-   "vote": "No. Congress has voted. The House vote was 333–88 and the Senate vote was 73–25.",
+   "note": "It extends a part of the Foreign Intelligence Surveillance Act, called FISA.",
+   "vote": "No. The House vote was 333–88 and the Senate vote was 73–25. The president signed it Dec. 30.",
    "track": [
     {
      "t": "Look up federal bills at Congress.gov",
@@ -1303,13 +1321,13 @@
    "easy": {
     "what": "It keeps a spying program going until June 17, 2027. The program targets foreigners overseas, but it can also pick up messages from Americans who talk to them.",
     "points": [
-     "The FBI would still not need a warrant to search for Americans’ messages in what was collected.",
-     "The government would have to release a secret court ruling about the program.",
+     "The FBI still does not need a warrant to search for Americans’ messages in what was collected.",
+     "The director of national intelligence has 45 days to review and release a secret March 2026 court ruling about the program.",
      "The next Congress will have to decide what to do by June."
     ],
     "yes": "Supporters say it has stopped terrorist attacks.",
     "no": "Critics in both parties say searching Americans’ messages should take a warrant.",
-    "vote": "No. Congress already voted yes."
+    "vote": "No. It is already the law."
    }
   },
   {
@@ -1691,6 +1709,24 @@
      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
      "lean": "center",
      "read": false
+    },
+    {
+     "name": "White House list of signed and vetoed bills",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/trump-vetoes-bill-that-modified-bipartisan-permitting-package",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Native News Online, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-vetoes-bipartisan-amendments-aimed-021813659.html",
+     "lean": "center",
+     "read": true
     }
    ],
    "by": "",
@@ -1700,7 +1736,7 @@
    "scope": "U.S.",
    "nott": [],
    "claims": [],
-   "note": "Its full name is the Bipartisan American Affordability and Jobs Act.",
+   "note": "Its full name is the Bipartisan American Affordability and Jobs Act. On Dec. 30 the White House said the president vetoed a second bill, S. 5848, that would have changed parts of this law, including rules on historic sites and data centers. It would have required more talks with tribes, Native News Online reports. The president said it “substantially weakens” the law. This law stays in place.",
    "vote": "No. The House vote was 249–176. The president signed it Dec. 3.",
    "track": [
     {

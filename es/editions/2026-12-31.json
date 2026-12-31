@@ -1,0 +1,493 @@
+{
+ "date": "2026-12-31",
+ "updated": "5:57 a.m. Central",
+ "h0": "ad8671e4",
+ "stories": [
+  {
+   "id": "ukraine-new-year-truce-begins",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Comienza la tregua de Año Nuevo en Ucrania tras ataques mortales; liberan a 700 prisioneros en la primera parte de un nuevo canje",
+   "summary": "La pausa de 48 horas empezó a medianoche, hora de Moscú. Está previsto que hoy se intercambien más prisioneros.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo antigua del monasterio Pechersk Lavra en Kyiv, no el lugar de ningún ataque: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La tregua empezó a las 3:01 p.m., hora del Centro, del miércoles, que eran las 12:01 a.m. del jueves en Moscú. Está previsto que dure 48 horas.",
+    "Cada lado liberó a unos 350 prisioneros de guerra el miércoles. Los reportes difieren sobre el canje completo: Al Jazeera dice que son 700 de cada lado, mientras que CBS News dice que son unos 1,400 de cada lado.",
+    "Justo antes de la tregua, Rusia disparó unos 55 misiles y casi 350 drones, dijo el presidente de Ucrania. Más de 420,000 hogares se quedaron sin luz.",
+    "Una persona murió en Boryspil, cerca de Kyiv, dijo un funcionario ucraniano.",
+    "En Rusia, el gobernador de la región de Kursk dijo que drones ucranianos mataron al menos a 18 personas e hirieron a 40 en el pueblo de Lgov. CBS News dice que no pudo comprobarlo por su cuenta.",
+    "Otras dos personas murieron en la región rusa de Belgorod, dijeron funcionarios locales."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La pausa es real, pero es corta y frágil. Cada lado dice que el otro rompió la tregua de Navidad miles de veces. Las muertes de cada lado las reportan los propios funcionarios de ese lado. Al Jazeera informa que está prevista otra tregua de 48 horas a partir del 5 de enero, cerca de la Navidad ortodoxa. No se ha firmado ningún acuerdo de paz duradero.",
+   "note": "Actualización: Esta noticia sigue a la del miércoles sobre el canje de prisioneros.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "1f1aae18"
+  },
+  {
+   "id": "dallas-nye-road-closures",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "¿Va a Dallas esta noche? Cerrarán partes de la I-30 y la I-35E antes de los fuegos artificiales",
+   "summary": "La policía dice que no puede detenerse en una autopista ni en un puente para ver el espectáculo.",
+   "photo": {
+    "file": "photos/dallas-skyline.jpg",
+    "alt": "Horizonte del centro de Dallas en un día despejado",
+    "credit": "Foto de archivo: Michael Barera, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Los fuegos artificiales de Reunion Tower empiezan a las 11:59 p.m. y duran hasta cerca de las 12:10 a.m.",
+    "2 p.m.: Empiezan los límites al tráfico alrededor de Trammell Crow Park, Trinity Overlook Park y el puente peatonal Ronald Kirk.",
+    "6 p.m.: Empiezan a cerrar carriles en el puente Margaret Hunt Hill. El puente cierra a todos los vehículos a las 10 p.m.",
+    "9 p.m.: Cierran más carriles y rampas en el centro.",
+    "11:45 p.m.: La I-35E cierra en ambos sentidos entre Woodall Rodgers Freeway y Colorado Boulevard. La I-30 cierra al oeste del centro, y la I-30 hacia el oeste cierra en el centro entre la I-45 y la I-35E. Las vías vuelven a abrir después del espectáculo.",
+    "Es ilegal lanzar sus propios fuegos artificiales dentro de Dallas. Las multas pueden llegar a $2,000.",
+    "El jefe de policía Daniel Comeaux dijo que quien dispare un arma al aire podría ser arrestado. La policía dice que se encontraron unas 100 balas en el puente de la I-30 la pasada víspera de Año Nuevo."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Si va a manejar por Dallas esta noche tarde, planee otra ruta o salga temprano. Los planes pueden cambiar, así que consulte con la ciudad antes de salir. El espectáculo no tiene zona para el público en el césped de Reunion Tower ni en su GeO-Deck, informa FOX 4.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "fd3f54e7"
+  },
+  {
+   "id": "texas-registration-photo-id",
+   "place": "texas",
+   "topic": "Laws",
+   "headline": "Desde el viernes, la mayoría de las renovaciones de registro de autos en Texas pedirán una identificación con foto",
+   "summary": "Se aplica en línea, por correo y en persona.",
+   "photo": {
+    "file": "photos/card-driving.jpg",
+    "alt": "Tarjeta sencilla azul oscuro con la palabra Driving (manejar)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "La regla empieza el 1 de enero de 2027, dice el Departamento de Vehículos Motorizados de Texas.",
+    "Sirve una licencia de manejar o identificación estatal de Texas vigente. También sirve un pasaporte de EE. UU. vigente o una licencia de Texas para portar una pistola.",
+    "Muchas licencias de otros estados también sirven, pero algunas necesitan un documento más, como un acta de nacimiento.",
+    "Un pasaporte extranjero también puede servir, pero solo con ciertos documentos de inmigración de EE. UU.",
+    "Si el auto tiene más de un dueño, solo el dueño que lo registra tiene que mostrar identificación.",
+    "Algunos vehículos de gobiernos, de ciertas organizaciones sin fines de lucro y de grupos religiosos no necesitan identificación."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Si su calcomanía vence pronto, revise su identificación ahora. La página del estado indica identificaciones no vencidas para quienes renuevan, pero otra parte dice que una identificación puede tener hasta 12 meses de vencida. Si la suya ya venció, llame a la oficina de impuestos de su condado antes de ir. La página del estado muestra todas las identificaciones que acepta.",
+   "links": [
+    {
+     "t": "Vea la lista del estado de identificaciones aceptadas",
+     "u": "https://www.txdmv.gov/tax-assessor-collectors/photo-id-requirements"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Texas Department of Motor Vehicles",
+     "url": "https://www.txdmv.gov/tax-assessor-collectors/photo-id-requirements",
+     "lean": "official",
+     "read": true
+    }
+   ],
+   "h": "50fad386"
+  },
+  {
+   "id": "trump-signs-103-bills-fisa",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump firma 103 proyectos de ley, incluido uno que mantiene un discutido programa de vigilancia",
+   "summary": "También vetó, es decir, rechazó, tres proyectos de ley. El Congreso cambia de manos el domingo.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "Fachada norte de la Casa Blanca con una fuente",
+    "credit": "Foto de archivo: Nishkid64, dominio público, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La Casa Blanca publicó la lista el miércoles.",
+    "Uno de ellos, S. 1353, extiende partes de una ley llamada Ley de Vigilancia de Inteligencia Extranjera, o FISA. Permite que el gobierno recoja mensajes de extranjeros en otros países sin una orden judicial. También se pueden captar mensajes de estadounidenses que hablan con ellos.",
+    "El programa ahora sigue hasta el 17 de junio de 2027. El Senado aprobó la extensión 73–25 y la Cámara de Representantes 333–88.",
+    "El gobierno también debe publicar dentro de 45 días una decisión judicial secreta de marzo sobre el programa, informa Military.com.",
+    "Otra ley nueva mantiene hasta 2034 un programa federal que respalda a las aseguradoras después de un ataque terrorista, informa Just the News.",
+    "Otras convierten la antigua Ruta 66 en un Sendero Histórico Nacional y dan nombre a unas dos docenas de oficinas de correos.",
+    "El nuevo Congreso empieza el 3 de enero, con los demócratas al frente de la Cámara de Representantes y del Senado."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La ley FISA es la que hay que seguir de cerca. Quienes la apoyan dicen que el programa detiene ataques. Los críticos dicen que el FBI debería necesitar una orden judicial antes de buscar mensajes de estadounidenses. Esta ley no agrega esa regla. El próximo Congreso debe decidir qué hacer a más tardar en junio.",
+   "sources": [
+    {
+     "name": "White House list of signed and vetoed bills",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/white-house/president-trump-signs-103-congressional-bills-law-vetoes-three-bills",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Military.com",
+     "url": "https://www.military.com/senate-passes-fisa-extension-without-new-warrant-requirements",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Nextgov",
+     "url": "https://www.nextgov.com/policy/2026/12/house-passes-bill-extend-key-fisa-program-through-june/417854/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "86513d9c"
+  },
+  {
+   "id": "cuba-war-powers-letter",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Trump le dice al Congreso por qué atacó a Cuba; los demócratas planean una votación la próxima semana para frenar más ataques",
+   "summary": "Él dice que tenía el poder como comandante en jefe. Algunos legisladores de ambos partidos no están de acuerdo.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "Fachada oeste del Capitolio de Estados Unidos",
+    "credit": "Foto de archivo: Arquitecto del Capitolio, dominio público"
+   },
+   "facts": [
+    "Trump envió una carta de dos páginas con fecha del martes, informa NBC News. Dice que ninguna tropa terrestre de EE. UU. participó en los ataques del lunes contra un astillero naval en La Habana.",
+    "La carta dice que los ataques respondieron a amenazas de los drones de Cuba. El embajador de Cuba ante la ONU dijo que no tiene “armas ofensivas con las que atacar territorio de Estados Unidos”.",
+    "Una ley de 1973, la Resolución de Poderes de Guerra, dice que un presidente debe informar al Congreso dentro de las 48 horas de haber usado la fuerza. También dice que las fuerzas deben retirarse en 60 días, a menos que el Congreso lo apruebe.",
+    "El representante Hakeem Jeffries, demócrata que está por convertirse en presidente de la Cámara de Representantes, dijo que la Cámara tratará la próxima semana una medida para detener la acción militar.",
+    "El representante Brian Fitzpatrick, republicano de Pennsylvania, dijo que la ley de 1973 ya se había violado. El senador John Thune, de South Dakota, líder republicano saliente, dijo que frenar las amenazas de Cuba es una necesidad de seguridad nacional."
+   ],
+   "claims": [
+    {
+     "claim": "El presidente puede ordenar ataques como este sin un voto del Congreso",
+     "verdict": "Disputed",
+     "why": "Los expertos legales citados por Fox News no están de acuerdo entre sí. La Constitución le da al Congreso el poder de declarar la guerra y hace al presidente comandante en jefe."
+    }
+   ],
+   "left": "NBC News destacó el momento de la carta, justo antes de que los demócratas tomen el control del Congreso, y a los legisladores que dicen que no les avisaron con anticipación.",
+   "right": "Fox News destacó la pelea legal. Citó a expertos que dicen que los presidentes tienen amplio poder para actuar, y a otros que dicen que no se demostró una amenaza inmediata.",
+   "bottom": "La carta da las razones del presidente, pero no es prueba de que Cuba estuviera por atacar. No hemos encontrado pruebas independientes de lo que se afirma sobre los drones. Aunque la Cámara de Representantes y el Senado aprueben una medida para frenar los ataques, el presidente podría vetarla.",
+   "note": "Actualización: Esta noticia sigue a la del miércoles sobre la reunión de la ONU.",
+   "sources": [
+    {
+     "name": "NBC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-sends-formal-war-powers-021609161.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "8e8fae30"
+  },
+  {
+   "id": "mansfield-287-pedestrian",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "Un hombre a pie muere atropellado en la U.S. 287 en Mansfield",
+   "summary": "Testigos dijeron a la policía que tres vehículos lo golpearon.",
+   "photo": {
+    "file": "photos/card-safety.jpg",
+    "alt": "Tarjeta sencilla azul oscuro con la palabra Safety (seguridad)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Ocurrió cerca de las 11 p.m. del lunes en los carriles hacia el sur de la U.S. 287, dijo la policía de Mansfield.",
+    "La policía dijo que el hombre entró caminando a los carriles que van al sur, informa NBC 5.",
+    "La carretera estuvo cerrada varias horas.",
+    "Hasta el martes no se habían presentado cargos penales."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La policía sigue investigando. El reporte que leímos no dice por qué el hombre estaba en la carretera ni si los conductores se detuvieron. Si su auto se descompone en una carretera, quédese con el cinturón puesto, encienda las luces intermitentes y llame al 911 si no puede salir de la vía con seguridad.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/pedestrian-killed-on-mansfield-highway-monday-night/4122567/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "WFAA",
+     "url": "https://www.wfaa.com/article/news/crime/traffic-alert-mansfield-highway-us-287-one-person-killed-hit-mutliple-times/287-276a147c-c53c-445c-8899-347aaab1b580",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "4de70e9f"
+  },
+  {
+   "id": "trump-vetoes-permitting-fixes",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump rechaza cambios a la nueva ley de permisos de construcción; el Congreso había aprobado esos cambios sin votos en contra registrados",
+   "summary": "El veto frena protecciones adicionales para las tribus y los dueños de tierras. La ley principal se firmó a principios de este mes.",
+   "photo": {
+    "file": "photos/texas-power-lines.jpg",
+    "alt": "Torre de transmisión eléctrica en un rancho de Texas",
+    "credit": "Foto de archivo de líneas eléctricas en el condado de Clay, Texas: Jphill19, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La ley principal acelera la aprobación federal de proyectos como líneas eléctricas y tuberías.",
+    "El proyecto de ley vetado, S. 5848, le habría hecho cambios. Habría exigido más consultas con las tribus sobre lugares históricos y sagrados.",
+    "También habría agregado protecciones para los dueños de tierras afectados por proyectos de líneas eléctricas, informa Native News Online.",
+    "Se aprobó por unanimidad en el Senado y por voto de voz en la Cámara de Representantes, informa Bloomberg Government.",
+    "Trump escribió que el proyecto “debilita sustancialmente” la ley de permisos. También escribió que “destruiría totalmente” la ley.",
+    "El senador Martin Heinrich, demócrata de New Mexico, dijo que el veto es “una bofetada a las tribus” que se habrían beneficiado. Quiere que el Congreso lo anule.",
+    "Trump también vetó un proyecto de ley sobre tierras para la tribu Pechanga Band of Indians en California y otro sobre el Arkansas Valley Conduit, un proyecto de agua."
+   ],
+   "claims": [],
+   "left": "Raw Story destacó el enojo de Heinrich y la falta de votos en contra.",
+   "right": "Just the News empezó con los 103 proyectos que Trump firmó y mencionó los vetos después.",
+   "bottom": "La ley principal sigue vigente, sin estos cambios. Para anular un veto, dos tercios de la Cámara de Representantes y dos tercios del Senado deben votar que sí. El Congreso solo tiene hasta el domingo para hacerlo antes de que entre uno nuevo. Después de eso, el proyecto tendría que empezar de nuevo.",
+   "sources": [
+    {
+     "name": "White House list of signed and vetoed bills",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/trump-vetoes-bill-that-modified-bipartisan-permitting-package",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Native News Online, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-vetoes-bipartisan-amendments-aimed-021813659.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Raw Story",
+     "url": "https://rawstory.com/trump-veto-2678897906",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/white-house/president-trump-signs-103-congressional-bills-law-vetoes-three-bills",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "6647cc54"
+  },
+  {
+   "id": "san-antonio-ice-shooting-stroke",
+   "place": "texas",
+   "topic": "Immigration",
+   "headline": "Un hombre baleado por un agente de ICE en San Antonio sufrió un derrame cerebral, dice su abogada a un juez",
+   "summary": "ICE y los testigos describen de forma distinta el tiroteo del 4 de diciembre. Dos agencias investigan.",
+   "photo": {
+    "file": "photos/san-antonio-skyline.jpg",
+    "alt": "Horizonte de San Antonio al anochecer",
+    "credit": "Foto de archivo: Doc Searls, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "José Marcos Izaguirre Cardoza, de 44 años, es de Honduras. Le dispararon el 4 de diciembre en el lado norte de San Antonio y sigue en el hospital, bajo custodia de ICE.",
+    "Su abogada le habló a un juez federal el martes sobre el derrame cerebral. No está claro si el tiroteo lo causó.",
+    "ICE dijo que un agente le disparó a un hombre en el hombro durante un “altercado físico”, o pelea, con otro agente.",
+    "Los testigos dijeron que le dispararon por la espalda mientras huía corriendo. Los documentos judiciales dicen que no tenía ningún arma.",
+    "ICE dice que ya había sido deportado antes, que regresó ilegalmente y que tenía una orden final de salida. Su demanda decía que ICE no había mostrado prueba de esa orden. Desde entonces, sus abogados recibieron documentos que incluyen una orden de expulsión de 2006, informa Texas Public Radio.",
+    "ICE dice que está recibiendo la atención médica adecuada."
+   ],
+   "claims": [
+    {
+     "claim": "Le dispararon durante una pelea con un agente",
+     "verdict": "Disputed",
+     "why": "Esa es la versión de ICE. Los testigos dicen que huía corriendo. En los reportes que leímos, ninguna investigación ha publicado conclusiones."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Todavía no sabemos cuál versión es la correcta. La policía de San Antonio y Seguridad Nacional investigan por separado. Los reportes que leímos no mencionan cargos penales contra él ni contra el agente. El gobierno no ha decidido si lo acusará de haber regresado ilegalmente. Su estatus migratorio y si el disparo fue justificado son dos preguntas distintas.",
+   "sources": [
+    {
+     "name": "AP, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/man-shot-ice-officer-san-132708774.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Texas Public Radio, via The Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/30/san-antonio-ice-shooting-jose-marcos-izaguirre-stroke/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "3a948380"
+  },
+  {
+   "id": "snapchat-settlement-teens",
+   "place": "us",
+   "topic": "Technology",
+   "headline": "Snapchat limitaría el tiempo de los adolescentes en la aplicación en un acuerdo de $350 millones con 39 fiscales generales",
+   "summary": "La empresa no admitió haber hecho nada malo. Está previsto que el acuerdo empiece el 1 de febrero.",
+   "photo": {
+    "file": "photos/card-technology.jpg",
+    "alt": "Tarjeta sencilla azul oscuro con la palabra Technology (tecnología)",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Snap, la empresa dueña de Snapchat, llegó a un acuerdo con 39 fiscales generales, los principales abogados de estados y territorios.",
+    "Ellos dijeron que la aplicación se hizo para ser adictiva para niños y adolescentes y que Snap engañó a la gente sobre la seguridad.",
+    "Snap pagaría unos $350 millones. Eso podría subir a $500 millones si se suman más lugares, informa ABC News. El dinero se pagaría a lo largo de ocho años, informa The Record.",
+    "Los usuarios menores de 18 años tendrían un límite diario de 90 minutos de forma predeterminada. La aplicación también estaría bloqueada para ellos de medianoche a 6 a.m. de forma predeterminada, informa The Record. ClaimMoney, un sitio para consumidores, dice que solo un padre o madre que supervise la cuenta podría aflojar los límites.",
+    "Snap también tendría que hacer borrosas de forma predeterminada, para los adolescentes, las fotos que puedan mostrar desnudez. Tendría 18 meses después de que empiece el acuerdo para hacerlo.",
+    "Un tribunal todavía tiene que aprobar el acuerdo, informa The Record."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Los cambios todavía no han llegado. Texas no está en la lista de estados publicada por ClaimMoney, que dice que Texas tiene su propia demanda contra Snap. Todavía se podrían sumar más estados. Snap dice que el acuerdo agrega protecciones más fuertes para los adolescentes. Fairplay, un grupo que defiende a los niños, lo llamó “decepcionante y con pocas probabilidades de cambiar de forma significativa la experiencia de los jóvenes en Snap”. Los padres pueden poner sus propios límites al teléfono desde ahora.",
+   "sources": [
+    {
+     "name": "ABC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/snap-settles-states-over-child-152720412.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ClaimMoney",
+     "url": "https://claimmoney.com/news/2026/12/snapchat-settlement/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Texas Tribune",
+     "url": "https://www.texastribune.org/2026/02/11/texas-ken-paxton-snapchat-lawsuit/",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "33c3a7d5"
+  },
+  {
+   "id": "houthi-new-saudi-attack-claims",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Los hutíes de Yemen dicen que hicieron nuevos ataques contra Arabia Saudita, incluido el puerto de Jeddah",
+   "summary": "El lado encabezado por Arabia Saudita confirmó solo un proyectil, que cayó cerca de la frontera. También se reportó que un buque petrolero fue alcanzado.",
+   "photo": {
+    "file": "photos/sanaa.jpg",
+    "alt": "Casas torre antiguas de ladrillo en Saná, Yemen",
+    "credit": "Foto de archivo de la ciudad vieja de Saná de 2013, no el lugar de ningún ataque: Rod Waddington, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Los hutíes son un grupo armado, apoyado por Irán, que controla gran parte del norte de Yemen.",
+    "El miércoles dijeron que alcanzaron una planta eléctrica en Riad, los puertos de Jeddah y Jazan, y el aeropuerto de Abha, informa Hurriyet Daily News.",
+    "El lado encabezado por Arabia Saudita dijo que un proyectil hutí, es decir, algo disparado o lanzado, cayó en la provincia de Jazan, cerca de la frontera. No confirmó los cuatro ataques.",
+    "Una agencia británica de seguridad marítima informó que un proyectil alcanzó un buque petrolero en una refinería en Jazan. La tripulación estaba a salvo. No está claro si era el barco que los hutíes dicen que incendiaron.",
+    "Los hutíes dicen que responden a ataques sauditas contra sitios civiles en Yemen. Dicen que seguirán hasta que pare la acción militar saudita y se levante lo que ellos llaman un bloqueo.",
+    "Los combates volvieron a crecer en julio, después de unos cuatro años más tranquilos que empezaron con una tregua en 2022."
+   ],
+   "claims": [
+    {
+     "claim": "Los hutíes alcanzaron los cuatro sitios sauditas el miércoles",
+     "verdict": "Reported, not officially confirmed",
+     "why": "Solo los hutíes dicen que alcanzaron los cuatro. Una agencia británica reportó por separado que un buque petrolero fue alcanzado en Jazan, pero el lado de Arabia Saudita no ha confirmado los cuatro ataques."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "El lado de Arabia Saudita no ha confirmado ninguno de los cuatro ataques que se afirman. El reporte que leímos no menciona muertos ni heridos en los supuestos ataques del miércoles. El Mar Rojo es una ruta importante para el petróleo y las mercancías, así que un daño real a estos puertos podría subir los precios en lugares lejanos.",
+   "note": "Actualización: Esta noticia sigue a la del miércoles sobre cuatro ataques anteriores que afirmaron los hutíes.",
+   "sources": [
+    {
+     "name": "Hurriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "911651d9"
+  },
+  {
+   "id": "texas-private-school-accreditor",
+   "place": "texas",
+   "topic": "Schools",
+   "headline": "Reporte: La fundadora de una red de escuelas privadas también creó el grupo que acredita a sus escuelas",
+   "summary": "Las escuelas pueden recibir dinero estatal de los vales escolares. El reporte no dice que se haya violado ninguna ley.",
+   "photo": {
+    "file": "photos/school-bus.jpg",
+    "alt": "Autobús escolar amarillo con la puerta abierta",
+    "credit": "Foto de archivo: deandisalvo, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "The Texas Tribune y ProPublica examinaron Acton Academies, una red de escuelas privadas que Laura y Jeff Sandefer empezaron en 2009. Registros públicos muestran que la pareja dejó de dirigirla en enero de 2025.",
+    "Hace alrededor de una década, Laura Sandefer formó un grupo que acredita escuelas. Acreditar significa revisar una escuela y decir que cumple con ciertas normas.",
+    "Texas exige que las escuelas privadas estén acreditadas para recibir dinero de los vales. La agencia de educación del estado aprobó a este grupo.",
+    "El grupo tiene en su lista 264 escuelas acreditadas. Todas menos 10 son escuelas Acton, dice el reporte.",
+    "Más de dos docenas de escuelas Acton de Texas han recibido más de $2 millones en dinero de vales, dice el reporte, que cita datos del estado."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La pregunta es qué tan independiente es la revisión. Christopher Lubienski, profesor de Indiana University, preguntó: “¿A eso lo llamamos acreditación o control de calidad interno?”. Jeff Sandefer dijo que el grupo acreditador es una organización separada y que él es su asesor sin sueldo. Laura Sandefer no respondió a los reporteros. Una declaración de impuestos reciente la nombra como la funcionaria principal del grupo acreditador. El grupo dijo que ella no recibe sueldo y se comparó con acreditadores Montessori y religiosos. La agencia estatal no respondió las preguntas de los reporteros. Si está eligiendo una escuela privada, pregunte quién la acreditó y qué revisó.",
+   "sources": [
+    {
+     "name": "The Texas Tribune and ProPublica",
+     "url": "https://www.texastribune.org/2026/12/30/private-schools-accreditation-conflicts-acton-academies/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "f952c4d8"
+  }
+ ]
+}

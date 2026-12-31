@@ -1,0 +1,481 @@
+{
+ "date": "2026-12-31",
+ "updated": "5:57 a.m. Central",
+ "stories": [
+  {
+   "id": "ukraine-new-year-truce-begins",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "New Year truce begins in Ukraine after deadly attacks; 700 prisoners freed in first part of new trade",
+   "summary": "The 48-hour pause started at midnight Moscow time. More prisoners are due to be traded today.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of any attack: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The truce began at 3:01 p.m. Central time Wednesday, which was 12:01 a.m. Thursday in Moscow. It is planned to last 48 hours.",
+    "Each side freed about 350 prisoners of war Wednesday. Reports differ on the full trade: Al Jazeera says 700 from each side, while CBS News says about 1,400 from each side.",
+    "Just before the truce, Russia fired about 55 missiles and nearly 350 drones, Ukraine’s president said. More than 420,000 homes lost power.",
+    "One person was killed in Boryspil, near Kyiv, a Ukrainian official said.",
+    "In Russia, the governor of the Kursk region said Ukrainian drones killed at least 18 people and wounded 40 in the town of Lgov. CBS News says it could not check that on its own.",
+    "Two other people were killed in Russia’s Belgorod region, local officials said."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The pause is real, but it is short and shaky. Each side says the other broke the Christmas truce thousands of times. The deaths on each side are reported by that side’s own officials. Al Jazeera reports that another 48-hour truce is planned to start Jan. 5, near Orthodox Christmas. No lasting peace deal has been signed.",
+   "note": "Update: This follows Wednesday’s story about the prisoner trade.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "dallas-nye-road-closures",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "Going to Dallas tonight? Parts of I-30 and I-35E will close before the fireworks",
+   "summary": "Police say you cannot stop on a freeway or bridge to watch the show.",
+   "photo": {
+    "file": "photos/dallas-skyline.jpg",
+    "alt": "Downtown Dallas skyline on a clear day",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Reunion Tower fireworks start at 11:59 p.m. and run until about 12:10 a.m.",
+    "2 p.m.: Traffic limits begin around Trammell Crow Park, Trinity Overlook Park and the Ronald Kirk Pedestrian Bridge.",
+    "6 p.m.: Lanes start closing on the Margaret Hunt Hill Bridge. The bridge closes to all vehicles at 10 p.m.",
+    "9 p.m.: More lanes and ramps close downtown.",
+    "11:45 p.m.: I-35E closes both ways between Woodall Rodgers Freeway and Colorado Boulevard. I-30 closes west of downtown, and westbound I-30 closes through downtown between I-45 and I-35E. Roads reopen after the show.",
+    "Setting off your own fireworks inside Dallas is illegal. Fines can reach $2,000.",
+    "Police Chief Daniel Comeaux said anyone who shoots a gun into the air could be arrested. Police say about 100 rounds were found on the I-30 bridge last New Year’s Eve."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "If you are driving through Dallas late tonight, plan another route or leave early. Plans can change, so check with the city before you go. The show has no public viewing on the Reunion Tower lawn or its GeO-Deck, FOX 4 reports.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/new-years-eve-dallas-fireworks-street-closures-safety",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-registration-photo-id",
+   "place": "texas",
+   "topic": "Laws",
+   "headline": "Starting Friday, most Texas car registration renewals will need a photo ID",
+   "summary": "It applies online, by mail and in person.",
+   "photo": {
+    "file": "photos/card-driving.jpg",
+    "alt": "Plain dark blue card with the word Driving",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "The rule starts Jan. 1, 2027, the Texas Department of Motor Vehicles says.",
+    "A current Texas driver license or state ID works. So does a current U.S. passport or a Texas license to carry a handgun.",
+    "Many licenses from other states work too, but some need an extra paper, such as a birth certificate.",
+    "A foreign passport can work too, but only with certain U.S. immigration papers.",
+    "If more than one person owns the car, only the owner who is registering it needs to show ID.",
+    "Some vehicles owned by governments, certain nonprofits and religious groups do not need an ID."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "If your sticker runs out soon, check your ID now. The state’s page lists unexpired IDs for people renewing, but another part says an ID may be expired up to 12 months. If yours has expired, call your county tax office before you go. The state’s page lists every ID it takes.",
+   "links": [
+    {
+     "t": "See the state’s list of accepted IDs",
+     "u": "https://www.txdmv.gov/tax-assessor-collectors/photo-id-requirements"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Texas Department of Motor Vehicles",
+     "url": "https://www.txdmv.gov/tax-assessor-collectors/photo-id-requirements",
+     "lean": "official",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "trump-signs-103-bills-fisa",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump signs 103 bills, including one that keeps a disputed surveillance program going",
+   "summary": "He also vetoed, or rejected, three bills. Congress changes hands Sunday.",
+   "photo": {
+    "file": "photos/white-house.jpg",
+    "alt": "North front of the White House with a fountain",
+    "credit": "File photo: Nishkid64, public domain, via Wikimedia Commons"
+   },
+   "facts": [
+    "The White House released the list Wednesday.",
+    "One bill, S. 1353, extends parts of a law called the Foreign Intelligence Surveillance Act, or FISA. It lets the government collect messages of foreigners overseas without a warrant. Messages from Americans who talk with them can be picked up too.",
+    "The program now runs until June 17, 2027. The Senate passed the extension 73–25 and the House 333–88.",
+    "The government must also release a secret March court ruling about the program within 45 days, Military.com reports.",
+    "Another new law keeps a federal program that backs up insurers after a terrorist attack going through 2034, Just the News reports.",
+    "Others make old Route 66 a National Historic Trail and name about two dozen post offices.",
+    "The new Congress starts Jan. 3, with Democrats running both the House and the Senate."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The FISA law is the one to watch. Supporters say the program stops attacks. Critics say the FBI should need a warrant before searching for Americans’ messages. This law does not add that rule. The next Congress must decide what to do by June.",
+   "sources": [
+    {
+     "name": "White House list of signed and vetoed bills",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/white-house/president-trump-signs-103-congressional-bills-law-vetoes-three-bills",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Military.com",
+     "url": "https://www.military.com/senate-passes-fisa-extension-without-new-warrant-requirements",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Nextgov",
+     "url": "https://www.nextgov.com/policy/2026/12/house-passes-bill-extend-key-fisa-program-through-june/417854/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "cuba-war-powers-letter",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Trump tells Congress why he struck Cuba; Democrats plan a vote next week to stop more attacks",
+   "summary": "He says he had the power as commander in chief. Some lawmakers in both parties disagree.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "West front of the U.S. Capitol",
+    "credit": "File photo: Architect of the Capitol, public domain"
+   },
+   "facts": [
+    "Trump sent a two-page letter dated Tuesday, NBC News reports. It says no U.S. ground troops took part in Monday’s strikes on a navy shipyard in Havana.",
+    "The letter says the strikes answered threats from Cuba’s drones. Cuba’s U.N. ambassador said it has no “offensive weapons with which to attack United States territory.”",
+    "A 1973 law, the War Powers Resolution, says a president must report to Congress within 48 hours of using force. It also says forces must leave within 60 days unless Congress approves.",
+    "Rep. Hakeem Jeffries, a Democrat set to become House speaker, said the House will take up a measure next week to halt the military action.",
+    "Rep. Brian Fitzpatrick, a Pennsylvania Republican, said the 1973 law was already broken. Sen. John Thune of South Dakota, the outgoing Republican leader, called stopping threats from Cuba a national security need."
+   ],
+   "claims": [
+    {
+     "claim": "The president can order strikes like this without a vote of Congress",
+     "verdict": "Disputed",
+     "why": "Legal experts quoted by Fox News do not agree. The Constitution gives Congress the power to declare war and makes the president commander in chief."
+    }
+   ],
+   "left": "NBC News stressed the letter’s timing, just before Democrats take over Congress, and lawmakers who say they were not told ahead of time.",
+   "right": "Fox News stressed the legal fight. It quoted experts who say presidents have wide power to act, and others who say no immediate threat was shown.",
+   "bottom": "The letter gives the president’s reasons, but it is not proof that Cuba was about to attack. We have not found independent proof of the drone claims. Even if the House and the Senate pass a measure to stop the strikes, the president could veto it.",
+   "note": "Update: This follows Wednesday’s story on the U.N. meeting.",
+   "sources": [
+    {
+     "name": "NBC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-sends-formal-war-powers-021609161.html",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "mansfield-287-pedestrian",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "Man on foot is hit and killed on U.S. 287 in Mansfield",
+   "summary": "Witnesses told police that three vehicles hit him.",
+   "photo": {
+    "file": "photos/card-safety.jpg",
+    "alt": "Plain dark blue card with the word Safety",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "It happened about 11 p.m. Monday in the southbound lanes of U.S. 287, Mansfield police said.",
+    "Police said the man walked onto the southbound lanes, NBC 5 reports.",
+    "The highway was closed for several hours.",
+    "No criminal charges had been filed as of Tuesday."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Police are still investigating. The report we read does not say why the man was on the highway or whether the drivers stopped. If your car breaks down on a highway, stay buckled up, turn on your flashers and call 911 if you cannot get off the road safely.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/pedestrian-killed-on-mansfield-highway-monday-night/4122567/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "WFAA",
+     "url": "https://www.wfaa.com/article/news/crime/traffic-alert-mansfield-highway-us-287-one-person-killed-hit-mutliple-times/287-276a147c-c53c-445c-8899-347aaab1b580",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "trump-vetoes-permitting-fixes",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Trump rejects changes to the new building-permit law; the changes passed Congress with no recorded “no” votes",
+   "summary": "The veto blocks added protections for tribes and landowners. The main law was signed earlier this month.",
+   "photo": {
+    "file": "photos/texas-power-lines.jpg",
+    "alt": "Electric transmission tower on Texas ranch land",
+    "credit": "File photo of power lines in Clay County, Texas: Jphill19, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The main law speeds up federal approval for projects such as power lines and pipelines.",
+    "The vetoed bill, S. 5848, would have made changes to it. It would have required more talks with tribes about historic and sacred places.",
+    "It also would have added protections for landowners affected by power line projects, Native News Online reports.",
+    "It passed the Senate unanimously and the House by voice vote, Bloomberg Government reports.",
+    "Trump wrote that the bill “substantially weakens” the permit law. He also wrote that it would “totally destroy” the law.",
+    "Sen. Martin Heinrich, a New Mexico Democrat, called the veto “a slap in the face to the Tribes” that stood to benefit. He wants Congress to override it.",
+    "Trump also vetoed a land bill for the Pechanga Band of Indians in California and a bill about the Arkansas Valley Conduit, a water project."
+   ],
+   "claims": [],
+   "left": "Raw Story stressed Heinrich’s anger and the lack of any “no” votes.",
+   "right": "Just the News led with the 103 bills Trump signed and listed the vetoes after that.",
+   "bottom": "The main law is still in place, without these changes. To override a veto, two-thirds of both the House and the Senate must vote yes. Congress has only until Sunday to do that before a new one takes over. After that, the bill would have to start over.",
+   "sources": [
+    {
+     "name": "White House list of signed and vetoed bills",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/trump-vetoes-bill-that-modified-bipartisan-permitting-package",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Native News Online, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-vetoes-bipartisan-amendments-aimed-021813659.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Raw Story",
+     "url": "https://rawstory.com/trump-veto-2678897906",
+     "lean": "left",
+     "read": true
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/white-house/president-trump-signs-103-congressional-bills-law-vetoes-three-bills",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "san-antonio-ice-shooting-stroke",
+   "place": "texas",
+   "topic": "Immigration",
+   "headline": "Man shot by ICE officer in San Antonio has had a stroke, his lawyer tells a judge",
+   "summary": "ICE and witnesses describe the Dec. 4 shooting differently. Two agencies are investigating.",
+   "photo": {
+    "file": "photos/san-antonio-skyline.jpg",
+    "alt": "San Antonio skyline at dusk",
+    "credit": "File photo: Doc Searls, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "José Marcos Izaguirre Cardoza, 44, is from Honduras. He was shot Dec. 4 on San Antonio’s North Side and is still in the hospital, in ICE custody.",
+    "His lawyer told a federal judge Tuesday about the stroke. It is not clear if the shooting caused it.",
+    "ICE said an officer shot a man in the shoulder during a “physical altercation,” or fight, with another officer.",
+    "Witnesses said he was shot in the back while running away. Court records say he had no weapon.",
+    "ICE says he had been deported before, came back illegally and had a final order to leave. His lawsuit said ICE had not shown proof of that order. His lawyers have since received records that include a 2006 removal order, Texas Public Radio reports.",
+    "ICE says he is getting proper medical care."
+   ],
+   "claims": [
+    {
+     "claim": "He was shot during a fight with an officer",
+     "verdict": "Disputed",
+     "why": "That is ICE’s account. Witnesses say he was running away. No investigation has released findings in the reports we read."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "We do not know yet which account is right. San Antonio police and Homeland Security are each looking into it. The reports we read list no criminal charges against him or the officer. The government has not decided whether to charge him with coming back illegally. His immigration status and whether the shooting was justified are two separate questions.",
+   "sources": [
+    {
+     "name": "AP, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/man-shot-ice-officer-san-132708774.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Texas Public Radio, via The Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/30/san-antonio-ice-shooting-jose-marcos-izaguirre-stroke/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "snapchat-settlement-teens",
+   "place": "us",
+   "topic": "Technology",
+   "headline": "Snapchat would limit teens’ time on the app under a $350 million deal with 39 attorneys general",
+   "summary": "The company did not admit doing anything wrong. The deal is set to start Feb. 1.",
+   "photo": {
+    "file": "photos/card-technology.jpg",
+    "alt": "Plain dark blue card with the word Technology",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "Snap, the company that owns Snapchat, settled with 39 attorneys general, the top lawyers for states and territories.",
+    "They said the app was built to be addictive for kids and teens and that Snap misled people about safety.",
+    "Snap would pay about $350 million. That could rise to $500 million if more places join, ABC News reports. The money would be paid over eight years, The Record reports.",
+    "Users under 18 would get a 90-minute daily limit by default. The app would also be blocked for them from midnight to 6 a.m. by default, The Record reports. ClaimMoney, a consumer site, says only a parent who supervises the account could loosen the limits.",
+    "Snap would also have to blur photos that may show nudity for teens by default. It would have 18 months after the deal starts to do that.",
+    "A court still has to approve the deal, The Record reports."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The changes are not here yet. Texas is not on the list of states published by ClaimMoney, which says Texas has its own lawsuit against Snap. More states could still join. Snap says the deal adds stronger protections for teens. A children’s advocacy group, Fairplay, called it “disappointing and unlikely to significantly change young people’s experience on Snap.” Parents can set their own phone limits now.",
+   "sources": [
+    {
+     "name": "ABC News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/snap-settles-states-over-child-152720412.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ClaimMoney",
+     "url": "https://claimmoney.com/news/2026/12/snapchat-settlement/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Texas Tribune",
+     "url": "https://www.texastribune.org/2026/02/11/texas-ken-paxton-snapchat-lawsuit/",
+     "lean": "center",
+     "read": false
+    }
+   ]
+  },
+  {
+   "id": "houthi-new-saudi-attack-claims",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Yemen’s Houthis claim new attacks on Saudi Arabia, including Jeddah’s port",
+   "summary": "The Saudi-led side confirmed only one projectile, which landed near the border. A tanker was also reported hit.",
+   "photo": {
+    "file": "photos/sanaa.jpg",
+    "alt": "Old brick tower houses in Sanaa, Yemen",
+    "credit": "File photo of Sanaa’s old city from 2013, not the scene of any attack: Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Houthis are an armed group, backed by Iran, that controls much of northern Yemen.",
+    "On Wednesday they said they hit a power plant in Riyadh, the ports of Jeddah and Jazan, and Abha airport, Hurriyet Daily News reports.",
+    "The Saudi-led side said a Houthi projectile, meaning something fired or thrown, landed in Jazan province near the border. It did not confirm the four attacks.",
+    "A British shipping-safety agency reported that a projectile hit a tanker at a refinery in Jazan. The crew was safe. It is not clear if this was the ship the Houthis say they set on fire.",
+    "The Houthis say they are answering Saudi strikes on civilian sites in Yemen. They say they will keep going until Saudi military action stops and what they call a blockade is lifted.",
+    "Fighting grew again in July after about four calmer years that began with a 2022 truce."
+   ],
+   "claims": [
+    {
+     "claim": "The Houthis hit all four Saudi sites on Wednesday",
+     "verdict": "Reported, not officially confirmed",
+     "why": "Only the Houthis say they hit all four. A British agency separately reported a tanker hit at Jazan, but Saudi Arabia’s side has not confirmed the four attacks."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Saudi Arabia’s side has not confirmed any of the four claimed attacks. The report we read gives no deaths or injuries from Wednesday’s claimed attacks. The Red Sea is a major route for oil and goods, so real damage to these ports could raise prices far away.",
+   "note": "Update: This follows Wednesday’s story about four earlier claimed attacks.",
+   "sources": [
+    {
+     "name": "Hurriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-private-school-accreditor",
+   "place": "texas",
+   "topic": "Schools",
+   "headline": "Report: Founder of a private school network also started the group that accredits its schools",
+   "summary": "The schools can take state voucher money. The report does not say any law was broken.",
+   "photo": {
+    "file": "photos/school-bus.jpg",
+    "alt": "Yellow school bus with its door open",
+    "credit": "File photo: deandisalvo, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The Texas Tribune and ProPublica looked at Acton Academies, a private school network started in 2009 by Laura and Jeff Sandefer. Public records show the couple stepped away from running it in January 2025.",
+    "About a decade ago, Laura Sandefer formed a group that accredits schools. Accredit means to check a school and say it meets standards.",
+    "Texas requires private schools to be accredited to get voucher money. The state education agency approved this group.",
+    "The group lists 264 accredited schools. All but 10 are Acton schools, the report says.",
+    "More than two dozen Texas Acton schools have received over $2 million in voucher money, the report says, citing state data."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The question is how independent the check is. Christopher Lubienski, an Indiana University professor, asked, “Do we label that accreditation or internal quality control?” Jeff Sandefer said the accreditor is a separate organization and that he is an unpaid adviser to it. Laura Sandefer did not respond to the reporters. A recent tax filing lists her as the accreditor’s principal officer. The accreditor said she is not paid, and compared itself to Montessori and faith-based accreditors. The state agency did not answer the reporters’ questions. If you are choosing a private school, ask who accredited it and what they looked at.",
+   "sources": [
+    {
+     "name": "The Texas Tribune and ProPublica",
+     "url": "https://www.texastribune.org/2026/12/30/private-schools-accreditation-conflicts-acton-academies/",
+     "lean": "left",
+     "read": true
+    }
+   ]
+  }
+ ]
+}

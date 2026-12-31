@@ -342,6 +342,18 @@
    "alt": "Plain dark blue card with the word Health",
    "credit": "No photo: we did not have one that fits this story.",
    "use": "Health stories when no real photo fits"
+  },
+  {
+   "file": "photos/card-driving.jpg",
+   "alt": "Plain dark blue card with the word Driving",
+   "credit": "No photo: we did not have one that fits this story.",
+   "use": "Car, license and registration stories when no real photo fits"
+  },
+  {
+   "file": "photos/card-technology.jpg",
+   "alt": "Plain dark blue card with the word Technology",
+   "credit": "No photo: we did not have one that fits this story.",
+   "use": "Technology and app stories when no real photo fits"
   }
  ]
 }
