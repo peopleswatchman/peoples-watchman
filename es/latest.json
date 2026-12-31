@@ -1,7 +1,16 @@
 {
- "checked": "2026-12-30T19:14:41-06:00",
- "h0": "1bf64cf0",
+ "checked": "2026-12-30T21:19:05-06:00",
+ "h0": "d5110b2a",
  "items": [
+  {
+   "when": "Esta noche",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El Ministerio de Defensa de Rusia dice que un alto el fuego de Año Nuevo de 48 horas con Ucrania entró en vigor el miércoles a las 3 p.m., hora del Centro. Ocurrió después de un intercambio de prisioneros en el que cada parte devolvió a 350 personas.",
+   "source": "Virgin Radio Dubai",
+   "url": "https://www.virginradiodubai.com/trending/international-news/48-hour-new-year-ceasefire-between-russia-ukraine-takes-effect/",
+   "h": "be5a3452"
+  },
   {
    "when": "Esta tarde",
    "place": "us",
@@ -37,15 +46,6 @@
    "source": "Quartz",
    "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026",
    "h": "6e7d6486"
-  },
-  {
-   "when": "Hoy, 8:57 a.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Rusia y Ucrania enviaron a casa hoy a 350 prisioneros de guerra cada una en un intercambio en Belarús, dijo el Ministerio de Defensa de Rusia, y el presidente de Ucrania confirmó que regresaron 350 soldados. Se esperan más intercambios el jueves.",
-   "source": "AP, via PBS News",
-   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-   "h": "755d7bbd"
   },
   {
    "when": "Hoy, 7:42 a.m.",
@@ -91,15 +91,6 @@
    "source": "Bloomberg, via Insurance Journal",
    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm",
    "h": "b4bab6f0"
-  },
-  {
-   "when": "Ayer",
-   "place": "local",
-   "status": "Developing",
-   "text": "La policía arrestó a dos menores de edad en una parada de tráfico cerca de las 2 p.m. del martes, después de que un agente de Dallas recibió un disparo cerca de Garland Road, informa WFAA. El agente fue operado y se espera que se recupere, dice el presidente del sindicato de policías.",
-   "source": "WFAA, via Yahoo News",
-   "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html",
-   "h": "f0698124"
   }
  ]
 }

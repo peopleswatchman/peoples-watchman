@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-30T19:14:41-06:00",
+ "checked": "2026-12-30T21:19:05-06:00",
  "items": [
+  {
+   "when": "This evening",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "Russia’s Defense Ministry says a 48-hour New Year ceasefire with Ukraine took effect at 3 p.m. Central on Wednesday. It followed a prisoner swap in which each side returned 350 people.",
+   "source": "Virgin Radio Dubai",
+   "url": "https://www.virginradiodubai.com/trending/international-news/48-hour-new-year-ceasefire-between-russia-ukraine-takes-effect/"
+  },
   {
    "when": "This afternoon",
    "place": "us",
@@ -32,14 +40,6 @@
    "text": "NRG Energy said today it signed a long-term deal to supply about 1 gigawatt of power for new data center demand in Texas. Quartz’s report describes the customer only as a global cloud and AI company. NRG plans a $3.2 billion natural gas plant near Donie, with the first unit expected in late 2029.",
    "source": "Quartz",
    "url": "https://qz.com/nrg-energy-texas-gas-plant-ai-data-center-123026"
-  },
-  {
-   "when": "Today, 8:57 a.m.",
-   "place": "world",
-   "status": "Confirmed",
-   "text": "Russia and Ukraine each sent home 350 prisoners of war today in a swap in Belarus, Russia’s Defense Ministry said, and Ukraine’s president confirmed that 350 soldiers returned. More swaps are expected Thursday.",
-   "source": "AP, via PBS News",
-   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
   },
   {
    "when": "Today, 7:42 a.m.",
@@ -80,14 +80,6 @@
    "text": "Nathan Johnson will be sworn in Friday as Texas attorney general, the first Democrat elected to the job since 1994. He replaces Republican Ken Paxton and plans to review the lawsuits Paxton started.",
    "source": "Bloomberg, via Insurance Journal",
    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm"
-  },
-  {
-   "when": "Yesterday",
-   "place": "local",
-   "status": "Developing",
-   "text": "Police arrested two juveniles in a traffic stop about 2 p.m. Tuesday after a Dallas officer was shot near Garland Road, WFAA reports. The officer had surgery and is expected to recover, the police union’s president says.",
-   "source": "WFAA, via Yahoo News",
-   "url": "https://www.yahoo.com/news/us/articles/arrests-made-dallas-police-officer-103710261.html"
   }
  ]
 }
