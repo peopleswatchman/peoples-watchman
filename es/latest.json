@@ -1,7 +1,25 @@
 {
- "checked": "2026-12-31T09:20:14-06:00",
- "h0": "aea3bbdb",
+ "checked": "2026-12-31T11:18:46-06:00",
+ "h0": "15c99d88",
  "items": [
+  {
+   "when": "Hoy, 10:07 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Rusia y Ucrania intercambiaron 350 prisioneros de guerra cada una el jueves, el primer día de un alto el fuego de dos días por el Año Nuevo, dijeron funcionarios de ambos países, según la AP. Las dos partes intercambiaron la misma cantidad el miércoles. El Ministerio de Defensa de Rusia acusó a Ucrania de disparar durante la nueva tregua, una afirmación que la AP no pudo confirmar de forma independiente, y cada parte acusó a la otra de violar el alto el fuego de Navidad de la semana pasada.",
+   "source": "AP, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/",
+   "h": "e184673"
+  },
+  {
+   "when": "Hoy, 8:56 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "La Comisión Nacional de Planificación de la Capital tenía previsto reunirse el jueves para considerar varios proyectos en Washington respaldados por el presidente Trump, incluidos los planes para el campo de golf de East Potomac Park y el edificio de oficinas ejecutivas Eisenhower, informa la AP. Una jueza federal rechazó el miércoles la solicitud del Distrito de Columbia de aplazar la reunión. La jueza no decidió si los proyectos son legales.",
+   "source": "AP, via PBS News",
+   "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
+   "h": "5d2598b9"
+  },
   {
    "when": "Hoy, 6:17 a.m.",
    "place": "local",
@@ -12,6 +30,15 @@
    "h": "4d8ee77a"
   },
   {
+   "when": "Hoy, 5:06 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El pronóstico de las 5:06 a.m. del Servicio Nacional de Meteorología para Fort Worth prevé cielo mayormente soleado con una máxima cercana a los 71 grados hoy y una mínima de alrededor de 55 grados esta noche. Las ráfagas de viento podrían alcanzar 25 mph hoy y 20 mph esta noche. El sábado por la noche hay un 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica después de la medianoche, y el domingo, un 70% de probabilidad. La página del pronóstico no mostraba alertas del tiempo a última hora de esta mañana.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+   "h": "428088a2"
+  },
+  {
    "when": "Hoy, 4:52 a.m.",
    "place": "us",
    "status": "Developing",
@@ -19,24 +46,6 @@
    "source": "ABC News, via 6abc",
    "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/",
    "h": "53a6676e"
-  },
-  {
-   "when": "Hoy, 1:45 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Un alto el fuego de dos días por el Año Nuevo entre Rusia y Ucrania comenzó a la medianoche, hora de Moscú, informa AP. Cada lado intercambió 350 prisioneros de guerra el miércoles, y está previsto que se intercambie la misma cantidad el jueves en Bielorrusia. Ambos lados se acusaron mutuamente de violar el alto el fuego de Navidad de la semana pasada.",
-   "source": "AP, via Click2Houston",
-   "url": "https://www.click2houston.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
-   "h": "cf3644ca"
-  },
-  {
-   "when": "Hoy, 12:26 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El pronóstico de las 12:26 a.m. del Servicio Nacional de Meteorología para Fort Worth prevé cielo mayormente soleado con una máxima cercana a los 70 grados hoy, y máximas de 70 a 79 grados de viernes a domingo. El sábado por la noche hay un 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica después de la medianoche, y el domingo, un 70% de probabilidad. La página del pronóstico no mostraba alertas del tiempo.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?CityName=Fort+Worth&state=TX&site=FWD&lat=32.7539&lon=-97.3362",
-   "h": "ef9e0928"
   },
   {
    "when": "Anoche",
@@ -55,15 +64,6 @@
    "source": "Killeen Daily Herald",
    "url": "https://kdhnews.com/news/local/new-laws-impacting-vehicle-registration-taxes-and-more-kick-in-on-jan-1/article_88b668cd-6d05-4c74-960f-1f1c880c0ce0.html",
    "h": "1c3d2862"
-  },
-  {
-   "when": "Ayer, 5:21 p.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Una jueza federal se negó el miércoles a bloquear una reunión prevista para hoy en la que se espera que la Comisión Nacional de Planificación de la Capital tome decisiones sobre varios proyectos en Washington respaldados por el presidente Trump, informó Associated Press. La jueza Ana Reyes determinó que el Distrito de Columbia no había demostrado, en esta etapa, que tiene legitimación para demandar, según la AP.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/politics/2026/12/30/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/",
-   "h": "4611532e"
   },
   {
    "when": "Ayer por la tarde",
@@ -93,13 +93,13 @@
    "h": "ba777697"
   },
   {
-   "when": "Ayer, 10:02 a.m.",
+   "when": "Ayer",
    "place": "world",
-   "status": "Developing",
-   "text": "El presidente Trump dijo el martes que el secretario de Estado, Marco Rubio, está teniendo “conversaciones sumamente buenas” con el gobierno de Cuba. El gobierno de Cuba niega que haya habido negociaciones.",
-   "source": "Latin Times",
-   "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705",
-   "h": "fced695c"
+   "status": "Claim only",
+   "text": "Los hutíes de Yemen dijeron el miércoles que alcanzaron una planta eléctrica en Riad, los puertos de Jeddah y Jazan, y el aeropuerto de Abha, en Arabia Saudita, informa Hurriyet Daily News. La parte liderada por Arabia Saudita dijo que un proyectil hutí cayó en la provincia de Jazan, cerca de la frontera. No confirmó los cuatro ataques.",
+   "source": "Hurriyet Daily News",
+   "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218",
+   "h": "fe4d5c18"
   },
   {
    "when": "Ayer",

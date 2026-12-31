@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-31T09:20:14-06:00",
+ "checked": "2026-12-31T11:18:46-06:00",
  "items": [
+  {
+   "when": "Today, 10:07 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Russia and Ukraine each exchanged 350 prisoners of war on Thursday, the first day of a two-day New Year ceasefire, officials in both countries said, according to the AP. The two sides swapped the same number on Wednesday. Russia’s Defense Ministry accused Ukraine of firing during the new truce, a claim the AP could not independently confirm, and each side accused the other of violating last week’s Christmas ceasefire.",
+   "source": "AP, via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/"
+  },
+  {
+   "when": "Today, 8:56 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "The National Capital Planning Commission was scheduled to meet Thursday to consider several Washington projects backed by President Trump, including plans for the East Potomac Park golf course and the Eisenhower Executive Office Building, the AP reports. A federal judge on Wednesday denied the District of Columbia’s request to delay the meeting. She did not rule on whether the projects are lawful.",
+   "source": "AP, via PBS News",
+   "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
+  },
   {
    "when": "Today, 6:17 a.m.",
    "place": "local",
@@ -10,28 +26,20 @@
    "url": "https://www.cbsnews.com/texas/news/new-years-eve-weather-dallas-texas-celebrations-temperature-fort-worth-clima12-31-26/"
   },
   {
+   "when": "Today, 5:06 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service’s 5:06 a.m. forecast for Fort Worth calls for mostly sunny skies with a high near 71 today and a low around 55 tonight. Wind gusts could reach 25 mph today and 20 mph tonight. Saturday night has an 80% chance of rain, possibly with a thunderstorm after midnight, and Sunday has a 70% chance. The forecast page showed no weather alerts late this morning.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
+  {
    "when": "Today, 4:52 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "Snap, the company behind Snapchat, agreed to settle claims by 39 attorneys general that its app was designed to be addictive for children and teens and that it misled users about safety, ABC News reports. ABC, citing a Snap securities filing, says the company will pay about $350 million, rising to $500 million if more eligible jurisdictions join. Snap did not admit wrongdoing.",
    "source": "ABC News, via 6abc",
    "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/"
-  },
-  {
-   "when": "Today, 1:45 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "A two-day New Year ceasefire between Russia and Ukraine began at midnight Moscow time, the AP reports. Each side exchanged 350 prisoners of war on Wednesday, and the same number is set to be exchanged Thursday in Belarus. Both sides accused each other of violating last week’s Christmas ceasefire.",
-   "source": "AP, via Click2Houston",
-   "url": "https://www.click2houston.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
-  },
-  {
-   "when": "Today, 12:26 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service’s 12:26 a.m. forecast for Fort Worth calls for mostly sunny skies with a high near 70 today, and highs in the 70s Friday through Sunday. Saturday night has an 80% chance of rain, possibly with a thunderstorm after midnight, and Sunday has a 70% chance. The forecast page showed no weather alerts.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?CityName=Fort+Worth&state=TX&site=FWD&lat=32.7539&lon=-97.3362"
   },
   {
    "when": "Last night",
@@ -48,14 +56,6 @@
    "text": "Several Texas changes take effect Friday, Jan. 1, the Killeen Daily Herald reports. Vehicle registration renewals will require a valid photo ID, and a temporary 20% appraisal cap on non-homestead properties valued under $5.32 million will expire. The 10% cap on primary residences stays in place.",
    "source": "Killeen Daily Herald",
    "url": "https://kdhnews.com/news/local/new-laws-impacting-vehicle-registration-taxes-and-more-kick-in-on-jan-1/article_88b668cd-6d05-4c74-960f-1f1c880c0ce0.html"
-  },
-  {
-   "when": "Yesterday, 5:21 p.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "A federal judge on Wednesday refused to block a meeting set for today where the National Capital Planning Commission is expected to act on several Washington projects backed by President Trump, the Associated Press reported. Judge Ana Reyes found the District of Columbia had not shown at this stage that it has standing to sue, according to the AP.",
-   "source": "AP, via KSAT",
-   "url": "https://www.ksat.com/news/politics/2026/12/30/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/"
   },
   {
    "when": "Yesterday afternoon",
@@ -82,12 +82,12 @@
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
   },
   {
-   "when": "Yesterday, 10:02 a.m.",
+   "when": "Yesterday",
    "place": "world",
-   "status": "Developing",
-   "text": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with Cuba’s government. Cuba’s government denies any negotiations have taken place.",
-   "source": "Latin Times",
-   "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705"
+   "status": "Claim only",
+   "text": "Yemen’s Houthis said Wednesday that they hit a power plant in Riyadh, the ports of Jeddah and Jazan, and Abha airport in Saudi Arabia, Hurriyet Daily News reports. The Saudi-led side said one Houthi projectile landed in Jazan province near the border. It did not confirm the four attacks.",
+   "source": "Hurriyet Daily News",
+   "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218"
   },
   {
    "when": "Yesterday",
