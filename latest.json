@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T03:19:19-06:00",
+ "checked": "2027-01-01T05:19:19-06:00",
  "items": [
   {
    "when": "Today, 12:26 a.m.",
@@ -10,14 +10,6 @@
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
   },
   {
-   "when": "Today, 12:10 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "A U.S.-brokered 48-hour New Year truce between Russia and Ukraine largely appeared to hold overnight, France 24 reports, with some reports of violations on both sides. It is due to end at 9:01 p.m. Kyiv time Friday (1:01 p.m. Central). Each side returned 350 prisoners of war on Thursday, according to a Russian Defense Ministry outlet cited in the report.",
-   "source": "France 24, via Yahoo News UK",
-   "url": "https://uk.news.yahoo.com/live-russia-ukraine-mark-truce-061028131.html"
-  },
-  {
    "when": "Today, 12:00 a.m.",
    "place": "us",
    "status": "Developing",
@@ -26,20 +18,20 @@
    "url": "https://www.cbs58.com/news/PNXRmEXuPPYMOIy5"
   },
   {
+   "when": "Yesterday, 9:54 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "A major fire at a pool supply facility in Fort Worth on New Year’s Eve brought a three-alarm response, WFAA reports. The cause is under investigation.",
+   "source": "WFAA, via NewsBreak",
+   "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve"
+  },
+  {
    "when": "Yesterday, 7:26 p.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "A temporary 20% cap on yearly appraisal increases for many Texas properties that are not primary homes, such as second homes and commercial buildings, expired Dec. 31, KSAT reports. The 10% cap for homesteads is not affected.",
    "source": "KSAT",
    "url": "https://www.ksat.com/news/local/2027/01/01/what-texas-laws-are-changing-in-2027-appraisal-cap-expires-business-tax-and-other-updates-take-effect/"
-  },
-  {
-   "when": "Yesterday, 4:20 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "Firefighters were battling a large business fire Thursday afternoon near Southwest Boulevard in the Bomber Heights neighborhood of southwest Fort Worth, NBC 5 reports. The Fort Worth Fire Department called in extra crews. No injuries or evacuations had been reported as of that report, and the cause was not known.",
-   "source": "NBC 5 Dallas-Fort Worth",
-   "url": "https://www.nbcdfw.com/news/local/firefighters-battle-large-business-fire-in-southwest-fort-worth/4123510/"
   },
   {
    "when": "Yesterday, 1:13 p.m.",

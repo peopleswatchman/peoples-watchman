@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T03:19:19-06:00",
- "h0": "cf74ecac",
+ "checked": "2027-01-01T05:19:19-06:00",
+ "h0": "832bc12e",
  "items": [
   {
    "when": "Hoy, 12:26 a.m.",
@@ -12,15 +12,6 @@
    "h": "aff1ba67"
   },
   {
-   "when": "Hoy, 12:10 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Una tregua de Año Nuevo de 48 horas entre Rusia y Ucrania, negociada con la mediación de Estados Unidos, en gran parte parecía mantenerse durante la noche, informa France 24, con algunos reportes de violaciones de ambos lados. Está previsto que termine a las 9:01 p.m. del viernes, hora de Kiev (1:01 p.m., hora del Centro). Cada lado devolvió 350 prisioneros de guerra el jueves, según un medio del Ministerio de Defensa ruso citado en el reporte.",
-   "source": "France 24, via Yahoo News UK",
-   "url": "https://uk.news.yahoo.com/live-russia-ukraine-mark-truce-061028131.html",
-   "h": "195188f9"
-  },
-  {
    "when": "Hoy, 12:00 a.m.",
    "place": "us",
    "status": "Developing",
@@ -30,6 +21,15 @@
    "h": "6f91f015"
   },
   {
+   "when": "Ayer, 9:54 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "Un gran incendio en un local de suministros para piscinas en Fort Worth, en la víspera de Año Nuevo, provocó una respuesta de tres alarmas, informa WFAA. La causa está bajo investigación.",
+   "source": "WFAA, via NewsBreak",
+   "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve",
+   "h": "43941e0"
+  },
+  {
    "when": "Ayer, 7:26 p.m.",
    "place": "texas",
    "status": "Confirmed",
@@ -37,15 +37,6 @@
    "source": "KSAT",
    "url": "https://www.ksat.com/news/local/2027/01/01/what-texas-laws-are-changing-in-2027-appraisal-cap-expires-business-tax-and-other-updates-take-effect/",
    "h": "b487b385"
-  },
-  {
-   "when": "Ayer, 4:20 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "Los bomberos combatían un gran incendio en un negocio el jueves por la tarde cerca de Southwest Boulevard, en el vecindario Bomber Heights del suroeste de Fort Worth, informa NBC 5. El Departamento de Bomberos de Fort Worth llamó a más equipos de bomberos. Hasta ese informe no se habían reportado heridos ni evacuaciones, y no se conocía la causa.",
-   "source": "NBC 5 Dallas-Fort Worth",
-   "url": "https://www.nbcdfw.com/news/local/firefighters-battle-large-business-fire-in-southwest-fort-worth/4123510/",
-   "h": "d056e0aa"
   },
   {
    "when": "Ayer, 1:13 p.m.",
