@@ -1,7 +1,16 @@
 {
- "checked": "2027-01-01T15:19:22-06:00",
- "h0": "4b280725",
+ "checked": "2027-01-01T17:19:23-06:00",
+ "h0": "93234aa8",
  "items": [
+  {
+   "when": "Hoy, 3:19 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Un tornado débil dañó casas en un parque de casas móviles en Oxnard, California, el viernes temprano, el segundo tornado de la tormenta que azota el estado, informa The Weather Channel. Los Ángeles ordenó a la gente salir de al menos 227 propiedades, la mayoría en la zona quemada por el incendio Palisades. El Desfile de las Rosas y el partido del Rose Bowl se aplazaron hasta el sábado.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day",
+   "h": "4b82d2ec"
+  },
   {
    "when": "Hoy, 1:47 p.m.",
    "place": "local",
@@ -10,15 +19,6 @@
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/",
    "h": "c603e4cc"
-  },
-  {
-   "when": "Hoy, 1:35 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Una tormenta trae fuertes lluvias al sur de California y una ventisca a las montañas, informa Associated Press. Unas 18,000 casas y negocios seguían sin electricidad, y la nieve cerró la autopista interestatal 80 en ambos sentidos desde Donner Summit hasta el límite con el estado de Nevada. El Desfile de las Rosas y el partido Rose Bowl entre Texas y Wake Forest se aplazaron hasta el sábado.",
-   "source": "Associated Press, via WHIO",
-   "url": "https://www.whio.com/news/national/new-year-starts/LBGDYTMA6Y2R3FPAVE3HPW6IHY/",
-   "h": "76308471"
   },
   {
    "when": "Hoy, 12:26 p.m.",
@@ -39,6 +39,15 @@
    "h": "b984498e"
   },
   {
+   "when": "Hoy, 11:35 a.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Jared Williams prestó juramento el viernes por la mañana como comisionado del Precinto 2 del condado de Tarrant en la subsede del tribunal del condado (Sub-Courthouse) en Arlington, informa el Star-Telegram. También estaba previsto que la jueza del condado recién elegida, Alisa Simmons, y la comisionada del Precinto 4 recién elegida, Nydia Cardenas, prestaran juramento antes de que terminara el día.",
+   "source": "Fort Worth Star-Telegram, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/let-tarrant-officials-sworn-commissioner-173537574.html",
+   "h": "1074a3e6"
+  },
+  {
    "when": "Hoy, 10:53 a.m.",
    "place": "us",
    "status": "Developing",
@@ -46,15 +55,6 @@
    "source": "Associated Press, via PBS News",
    "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
    "h": "9baf5f10"
-  },
-  {
-   "when": "Eventos de hoy",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Nuevos líderes del condado de Tarrant tenían programado prestar juramento hoy. Según el programa, el comisionado del Precinto 2, Jared Williams, lo haría a las 9 a.m. en Arlington, y la jueza del condado, Alisa Simmons, al mediodía en Fort Worth. La comisionada del Precinto 4, Nydia Cardenas, tiene su juramento programado para las 4 p.m. en North Side High School, en Fort Worth. Los horarios vienen de un reportaje del Star-Telegram publicado el lunes, así que confirme antes de salir.",
-   "source": "Fort Worth Star-Telegram, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
-   "h": "127800ee"
   },
   {
    "when": "Evento de hoy",

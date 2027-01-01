@@ -1,6 +1,14 @@
 {
- "checked": "2027-01-01T15:19:22-06:00",
+ "checked": "2027-01-01T17:19:23-06:00",
  "items": [
+  {
+   "when": "Today, 3:19 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "A weak tornado damaged homes in a mobile home park in Oxnard, California, early Friday, the second tornado from the storm hitting the state, The Weather Channel reports. Los Angeles ordered people to leave at least 227 properties, mostly in the area burned by the Palisades Fire. The Rose Parade and the Rose Bowl game were postponed until Saturday.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day"
+  },
   {
    "when": "Today, 1:47 p.m.",
    "place": "local",
@@ -8,14 +16,6 @@
    "text": "Fort Worth police broke up a New Year’s Eve party of about 500 people, mostly teens, in a shopping center lot in the 3400 block of Altamesa Boulevard. Police say people threw fireworks into the crowd and toward officers, and that guns were fired in the crowd. Officers used pepper balls to break up fights, and police said no arrests had been made, CBS News Texas reports.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/"
-  },
-  {
-   "when": "Today, 1:35 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "A storm is bringing heavy rain to Southern California and a blizzard to the mountains, the Associated Press reports. About 18,000 homes and businesses remained without power, and snow closed Interstate 80 in both directions from Donner Summit to the Nevada state line. The Rose Parade and the Rose Bowl game between Texas and Wake Forest were postponed until Saturday.",
-   "source": "Associated Press, via WHIO",
-   "url": "https://www.whio.com/news/national/new-year-starts/LBGDYTMA6Y2R3FPAVE3HPW6IHY/"
   },
   {
    "when": "Today, 12:26 p.m.",
@@ -34,20 +34,20 @@
    "url": "https://abc7.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/"
   },
   {
+   "when": "Today, 11:35 a.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Jared Williams was sworn in Friday morning as Tarrant County’s Precinct 2 commissioner at the county’s Sub-Courthouse in Arlington, the Star-Telegram reports. Newly elected County Judge Alisa Simmons and Precinct 4 Commissioner Nydia Cardenas were also due to be sworn in by the end of the day.",
+   "source": "Fort Worth Star-Telegram, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/let-tarrant-officials-sworn-commissioner-173537574.html"
+  },
+  {
    "when": "Today, 10:53 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "A shooting at a shopping plaza in Aberdeen, Maryland, shortly after midnight killed one person and injured several others, the Harford County Sheriff’s Office said. Authorities also reported six people wounded by gunfire in Houston, five in Pittsburgh and one in Nashville.",
    "source": "Associated Press, via PBS News",
    "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations"
-  },
-  {
-   "when": "Events today",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "New Tarrant County leaders were scheduled to take their oaths today. The schedule listed Precinct 2 Commissioner Jared Williams at 9 a.m. in Arlington and County Judge Alisa Simmons at noon in Fort Worth. Precinct 4 Commissioner Nydia Cardenas is set for 4 p.m. at North Side High School in Fort Worth. The times come from a Star-Telegram report published Monday, so check before you drive.",
-   "source": "Fort Worth Star-Telegram, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html"
   },
   {
    "when": "Event today",
