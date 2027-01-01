@@ -1,13 +1,13 @@
 {
- "checked": "2027-01-01T07:19:30-06:00",
+ "checked": "2027-01-01T09:15:26-06:00",
  "items": [
   {
-   "when": "Today, 12:26 a.m.",
+   "when": "Today, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service’s 12:26 a.m. forecast for Dallas/Fort Worth International Airport calls for clouds giving way to sun on New Year’s Day, with a high near 76 and wind gusts up to 25 mph. Showers and thunderstorms are likely after midnight Saturday night (60% chance) and before noon Sunday (90%). The forecast page showed no weather alerts.",
+   "text": "The National Weather Service’s 5:06 a.m. forecast for Fort Worth calls for mostly sunny skies on New Year’s Day, with a high near 78. Saturday’s high is near 77. Showers and thunderstorms are likely after midnight Saturday night (60% chance) and before noon Sunday (90%). The forecast page showed no weather alerts.",
    "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
   },
   {
    "when": "This morning",
@@ -21,7 +21,7 @@
    "when": "Events today",
    "place": "local",
    "status": "Confirmed",
-   "text": "New Tarrant County leaders are set to take their oaths today. Precinct 2 Commissioner Jared Williams is at 9 a.m. in Arlington, County Judge Alisa Simmons at noon at the 1895 Courthouse in Fort Worth, and Precinct 4 Commissioner Nydia Cardenas at 4 p.m. at North Side High School. The times come from a Star-Telegram report published Monday, so check before you drive.",
+   "text": "New Tarrant County leaders are set to take their oaths today. Precinct 2 Commissioner Jared Williams was scheduled for 9 a.m. in Arlington, County Judge Alisa Simmons is at noon at the 1895 Courthouse in Fort Worth, and Precinct 4 Commissioner Nydia Cardenas at 4 p.m. at North Side High School. The times come from a Star-Telegram report published Monday, so check before you drive.",
    "source": "Fort Worth Star-Telegram, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html"
   },

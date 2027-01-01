@@ -1,15 +1,15 @@
 {
- "checked": "2027-01-01T07:19:30-06:00",
- "h0": "e90d90e5",
+ "checked": "2027-01-01T09:15:26-06:00",
+ "h0": "34ef8d2",
  "items": [
   {
-   "when": "Hoy, 12:26 a.m.",
+   "when": "Hoy, 5:06 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El pronóstico de las 12:26 a.m. del National Weather Service para el Aeropuerto Internacional de Dallas/Fort Worth prevé nubes que darán paso al sol el día de Año Nuevo, con una máxima cercana a 76 grados y ráfagas de viento de hasta 25 mph. Es probable que haya lluvias y tormentas eléctricas después de la medianoche del sábado por la noche (60% de probabilidad) y antes del mediodía del domingo (90%). La página del pronóstico no mostraba alertas del tiempo.",
+   "text": "El pronóstico de las 5:06 a.m. del National Weather Service para Fort Worth prevé cielos mayormente soleados el día de Año Nuevo, con una máxima cercana a 78 grados. La máxima del sábado será cercana a 77 grados. Es probable que haya lluvias y tormentas eléctricas después de la medianoche del sábado por la noche (60% de probabilidad) y antes del mediodía del domingo (90%). La página del pronóstico no mostraba alertas del tiempo.",
    "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03",
-   "h": "aff1ba67"
+   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
+   "h": "4022abce"
   },
   {
    "when": "Esta mañana",
@@ -24,10 +24,10 @@
    "when": "Eventos de hoy",
    "place": "local",
    "status": "Confirmed",
-   "text": "Está previsto que los nuevos líderes del condado de Tarrant presten juramento hoy. El comisionado del Precinto 2, Jared Williams, lo hará a las 9 a.m. en Arlington; la jueza del condado, Alisa Simmons, al mediodía en el palacio de justicia de 1895 en Fort Worth; y la comisionada del Precinto 4, Nydia Cardenas, a las 4 p.m. en North Side High School. Los horarios vienen de un reportaje del Star-Telegram publicado el lunes, así que confirme antes de salir.",
+   "text": "Está previsto que los nuevos líderes del condado de Tarrant presten juramento hoy. La ceremonia del comisionado del Precinto 2, Jared Williams, estaba programada para las 9 a.m. en Arlington; la de la jueza del condado, Alisa Simmons, es al mediodía en el palacio de justicia de 1895 en Fort Worth; y la de la comisionada del Precinto 4, Nydia Cardenas, a las 4 p.m. en North Side High School. Los horarios vienen de un reportaje del Star-Telegram publicado el lunes, así que confirme antes de salir.",
    "source": "Fort Worth Star-Telegram, via Yahoo News",
    "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
-   "h": "cef608d5"
+   "h": "fe6f0dc3"
   },
   {
    "when": "Evento de hoy",
