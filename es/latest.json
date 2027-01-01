@@ -1,7 +1,25 @@
 {
- "checked": "2027-01-01T13:14:45-06:00",
- "h0": "16592709",
+ "checked": "2027-01-01T15:19:22-06:00",
+ "h0": "4b280725",
  "items": [
+  {
+   "when": "Hoy, 1:47 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "La policía de Fort Worth dispersó una fiesta de Nochevieja de unas 500 personas, en su mayoría adolescentes, en el estacionamiento de un centro comercial en la cuadra 3400 de Altamesa Boulevard. La policía dice que hubo personas que lanzaron fuegos artificiales hacia la multitud y en dirección a los agentes, y que se hicieron disparos entre la multitud. Los agentes usaron bolas de pimienta para detener peleas, y la policía dijo que no se había arrestado a nadie, informa CBS News Texas.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/",
+   "h": "c603e4cc"
+  },
+  {
+   "when": "Hoy, 1:35 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Una tormenta trae fuertes lluvias al sur de California y una ventisca a las montañas, informa Associated Press. Unas 18,000 casas y negocios seguían sin electricidad, y la nieve cerró la autopista interestatal 80 en ambos sentidos desde Donner Summit hasta el límite con el estado de Nevada. El Desfile de las Rosas y el partido Rose Bowl entre Texas y Wake Forest se aplazaron hasta el sábado.",
+   "source": "Associated Press, via WHIO",
+   "url": "https://www.whio.com/news/national/new-year-starts/LBGDYTMA6Y2R3FPAVE3HPW6IHY/",
+   "h": "76308471"
+  },
   {
    "when": "Hoy, 12:26 p.m.",
    "place": "local",
@@ -12,6 +30,15 @@
    "h": "f22b8e7f"
   },
   {
+   "when": "Hoy, 12:06 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Ataques israelíes en distintas partes de Gaza mataron el viernes al menos a 18 personas, entre ellas un niño de 4 años, informa Associated Press, que cita a personal de hospitales y a funcionarios de salud de allí. El ejército de Israel dijo que los ataques iban dirigidos contra militantes. Dijo que estaba investigando un ataque posterior en Deir al-Balah y que se estaban examinando los informes de daños a civiles no involucrados por fuego de artillería.",
+   "source": "Associated Press, via ABC7 Los Angeles",
+   "url": "https://abc7.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/",
+   "h": "b984498e"
+  },
+  {
    "when": "Hoy, 10:53 a.m.",
    "place": "us",
    "status": "Developing",
@@ -19,15 +46,6 @@
    "source": "Associated Press, via PBS News",
    "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
    "h": "9baf5f10"
-  },
-  {
-   "when": "Esta mañana",
-   "place": "world",
-   "status": "Developing",
-   "text": "Ataques israelíes en distintas partes de Gaza la madrugada del viernes mataron al menos a 14 personas, entre ellas niños, informa Associated Press, que cita a autoridades de salud. El ejército de Israel dijo que los ataques en Deir al-Balah y la Ciudad de Gaza alcanzaron a militantes de Hamás, y que todavía estaba verificando los resultados y examinando los otros ataques.",
-   "source": "Associated Press, via WSLS 10",
-   "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
-   "h": "5e8824f8"
   },
   {
    "when": "Eventos de hoy",
@@ -42,10 +60,10 @@
    "when": "Evento de hoy",
    "place": "texas",
    "status": "Confirmed",
-   "text": "Está previsto que Nathan Johnson preste juramento como fiscal general de Texas hoy a las 3 p.m. en Austin, en reemplazo de Ken Paxton. Dijo a NBC 5 que quiere examinar más de cerca a las grandes empresas de tecnología, y planea revisar cómo la oficina maneja la aplicación de las leyes de inmigración.",
+   "text": "Estaba previsto que Nathan Johnson prestara juramento como fiscal general de Texas hoy a las 3 p.m. en Austin, en reemplazo de Ken Paxton. Dijo a NBC 5 que quiere examinar más de cerca a las grandes empresas de tecnología, y planea revisar cómo la oficina maneja la aplicación de las leyes de inmigración.",
    "source": "NBC 5 Dallas-Fort Worth",
    "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/incoming-attorney-general-nathan-johnson-outlines-administration-priorities/4123251/",
-   "h": "390deae6"
+   "h": "6536de6e"
   },
   {
    "when": "Hoy, 1:22 a.m.",
@@ -75,15 +93,6 @@
    "h": "db154483"
   },
   {
-   "when": "Desde ayer",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "El Desfile de las Rosas (Rose Parade), en California, se aplazó por mal tiempo severo y ahora está previsto para el sábado a las 10 a.m., hora de Texas. American Airlines no le cobrará a la banda Timber Creek Falcon Band, del Keller ISD, cargos por cambiar sus vuelos, informa NBC 5.",
-   "source": "NBC 5 Dallas-Fort Worth",
-   "url": "https://www.nbcdfw.com/news/local/american-airlines-waive-fees-timber-creek-band-rose-parade/4123575/",
-   "h": "4f7be6a5"
-  },
-  {
    "when": "Ayer, 9:54 p.m.",
    "place": "local",
    "status": "Developing",
@@ -91,15 +100,6 @@
    "source": "WFAA, via NewsBreak",
    "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve",
    "h": "51097036"
-  },
-  {
-   "when": "Ayer",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Un bombero de DeSoto murió el jueves en un choque de auto cuando no estaba de servicio, informa NBC 5. DeSoto Fire Rescue dijo en un comunicado que se le extrañará profundamente.",
-   "source": "NBC 5 Dallas-Fort Worth",
-   "url": "https://www.nbcdfw.com/news/local/desoto-firefighter-killed-in-off-duty-crash/4123595/",
-   "h": "2fce68fa"
   },
   {
    "when": "Ayer, 7:26 p.m.",
