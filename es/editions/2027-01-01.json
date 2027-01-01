@@ -1,0 +1,514 @@
+{
+ "date": "2027-01-01",
+ "updated": "5:59 a.m. Central",
+ "h0": "fa64cca6",
+ "stories": [
+  {
+   "id": "iran-strikes-no-decision",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Trump dice que no ha decidido si lanzará nuevos ataques contra Irán; Irán dice que responderá a cualquier ataque",
+   "summary": "Se reunió con su equipo de seguridad en Mar-a-Lago el miércoles.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Vista en blanco y negro de Teherán y sus montañas",
+    "credit": "Foto de archivo: Julia Maudlin, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Trump le dijo a Axios el jueves: “No hemos tomado una decisión”.",
+    "Dos funcionarios de EE. UU. le dijeron a Axios que él estudió sus opciones el miércoles, pero no eligió ninguna.",
+    "El ministro de Relaciones Exteriores de Irán, Abbas Araghchi, escribió que las fuerzas de Irán están “listas para disparar” y que responderán a cualquier ataque.",
+    "Dos ciudades israelíes, Ramat Gan y Herzliya, tomaron medidas para abrir refugios públicos contra bombas, informa Breitbart.",
+    "El representante Hakeem Jeffries, el demócrata que está por convertirse en presidente de la Cámara de Representantes, llamó a la guerra con Irán “un completo desastre”."
+   ],
+   "claims": [
+    {
+     "claim": "Trump decidirá en los próximos días",
+     "verdict": "Reported, not officially confirmed",
+     "why": "The Jerusalem Post lo informó citando a dos fuentes sin nombre, según Breitbart. Trump mismo no dio ninguna fecha."
+    }
+   ],
+   "left": "No encontramos un reportaje de tendencia de izquierda sobre esto que pudiéramos abrir.",
+   "right": "Breitbart destacó las amenazas de Irán, cómo se prepara Israel y el informe de que una decisión podría llegar en cuestión de días.",
+   "bottom": "No se habían anunciado nuevos ataques en los reportajes que leímos. Axios señala que Trump también dijo que no había decidido antes de que empezara la guerra en febrero, cuando ya había dado la orden. Así que sus palabras no aclaran el asunto en ningún sentido. Actualizaremos esto si cambia.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/31/report-trump-to-decide-within-days-on-iran-strikes-tehran-warns-its-forces-are-locked-and-loaded/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "7f8e441"
+  },
+  {
+   "id": "fort-worth-pool-company-fire",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "Un incendio de tres alarmas quema una empresa de piscinas de Fort Worth en la víspera de Año Nuevo",
+   "summary": "Los primeros informes no mencionan heridos. Todavía no se conoce la causa.",
+   "photo": {
+    "file": "photos/fire-truck.jpg",
+    "alt": "Camión de bomberos rojo y blanco en Waxahachie, Texas",
+    "credit": "Foto de archivo de un camión de bomberos de Waxahachie, no del lugar del incendio: Paul O’Rear, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El incendio ocurrió el jueves por la tarde cerca de Southwest Boulevard, en el vecindario Bomber Heights, informa NBC 5.",
+    "Llegó a tres alarmas. Eso significa que el departamento de bomberos llamó a muchos más equipos de bomberos.",
+    "El incendio quedó bajo control después de unas tres horas, informa BenbrookLife. Dice que el edificio tiene daños extensos.",
+    "El primer informe de NBC 5 dijo que nadie resultó herido y que nadie tuvo que salir de la zona.",
+    "WFAA también informa de una respuesta de tres alarmas y dice que se está investigando la causa."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "BenbrookLife identifica el negocio como Pulliam Pools, en la cuadra 3800 de Southwest Boulevard. Los reportajes que leímos no dan el valor de las pérdidas ni dicen si se quemaron productos químicos para piscinas. Si usted vive cerca y huele humo o químicos, quédese adentro, cierre las ventanas y consulte con el Departamento de Bomberos de Fort Worth.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/firefighters-battle-large-business-fire-in-southwest-fort-worth/4123510/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "WFAA, via NewsBreak",
+     "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "BenbrookLife",
+     "url": "https://benbrooklife.com/three-alarm-fire-at-pulliam-pools-under-control/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/fort-worth-firefighters-battling-two-alarm-fire-pool-supply-company-southwest-boulevard-benbrook-smoke/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "9c4f7d9"
+  },
+  {
+   "id": "nathan-johnson-takes-office",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Texas tiene nuevo fiscal general desde hoy: lo que Nathan Johnson dice que hará",
+   "summary": "Está previsto que preste juramento a las 3 p.m. en Austin. Reemplaza a Ken Paxton.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El fiscal general es el principal abogado del estado. Su oficina presenta demandas en nombre de Texas y defiende sus leyes en los tribunales.",
+    "Johnson, un demócrata de Dallas, le ganó al senador estatal republicano Mayes Middleton 52% a 46%.",
+    "Le dijo a NBC 5 que quiere vigilar más de cerca a las grandes empresas de tecnología.",
+    "Planea revisar cómo su oficina maneja la aplicación de las leyes de inmigración.",
+    "Podría abandonar la parte del estado en la pelea por colocar los Diez Mandamientos en los salones de clase.",
+    "Revisará el acuerdo entre Texas y el gobierno de Trump que puso fin a la Ley Dream de Texas. Esa ley permitía que algunos estudiantes sin estatus legal pagaran la matrícula universitaria para residentes del estado."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Estos son planes, todavía no acciones. Hereda los casos abiertos de Paxton y tendrá que decidir cuáles mantiene. Puede cambiar lo que su oficina argumenta en los tribunales. No puede borrar una ley estatal. Solo los legisladores o un tribunal pueden hacerlo. El reportaje de NBC 5 no incluyó una respuesta de los republicanos.",
+   "note": "Actualización: Esto da seguimiento a la noticia del miércoles sobre el cambio en esta oficina.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/incoming-attorney-general-nathan-johnson-outlines-administration-priorities/4123251/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "USA Today, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hinojosa-texas-democrats-office-2027-191929528.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "35f33121"
+  },
+  {
+   "id": "judge-pauses-ice-fines-rule",
+   "place": "us",
+   "topic": "Immigration",
+   "headline": "Un juez pone en pausa las nuevas reglas de ICE sobre grandes multas diarias",
+   "summary": "Las multas pueden llegar a $998 por día. El fallo es temporal y no cancela las multas ya impuestas.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Mazo de madera de un juez sobre su base",
+    "credit": "Foto de archivo: Blogtrepreneur, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El juez federal de distrito George O’Toole Jr., de Massachusetts, emitió la orden el jueves, informa Lawyer Monthly.",
+    "Las multas son para personas que a propósito no obedecen una orden de salir del país. Pueden ser de hasta $998 por cada día.",
+    "La orden suspende reglas que quedaron definitivas en octubre. También mantiene una pausa de septiembre sobre una versión anterior, informa Lawyer Monthly.",
+    "Una de las personas que demandaron dice que le impusieron multas por cerca de $1.8 millones. El tribunal no ha decidido que ella deba ese dinero.",
+    "El juez negó otras medidas que habían pedido los demandantes, informa Lawyer Monthly."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El fallo trata de cómo ICE impone las multas. No cancela la orden de salir del país de nadie. ICE todavía puede imponer multas con sus pasos anteriores, dice Lawyer Monthly. El caso no ha terminado. Los reportajes que leímos no incluyeron una respuesta del gobierno. Cualquier persona que reciba una de estas multas debe hablar de inmediato con un abogado de inmigración.",
+   "sources": [
+    {
+     "name": "Lawyer Monthly",
+     "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/immigration-fines-stayed",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "60cf9b2"
+  },
+  {
+   "id": "tarrant-oaths-today",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Los nuevos líderes del condado de Tarrant prestan juramento hoy: horas y lugares",
+   "summary": "Los demócratas ganaron los principales cargos del condado en noviembre. La ceremonia de la nueva fiscal de distrito es el sábado.",
+   "photo": {
+    "file": "photos/tarrant-courthouse.jpg",
+    "alt": "Palacio de justicia del condado de Tarrant en Fort Worth bajo un cielo azul",
+    "credit": "Foto de archivo: Jruizalvarez, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "9 a.m.: Jared Williams, comisionado del Precinto 2, en el Sub-Courthouse de Arlington.",
+    "9:30 a.m.: Nathan Smith, secretario del tribunal de distrito, y Lydia Bean, secretaria del condado, en el edificio Vandergriff Civil Courts, Fort Worth.",
+    "Mediodía: Alisa Simmons, jueza del condado, en el palacio de justicia de 1895, 100 W. Weatherford St., Fort Worth. Si hace mal tiempo, será en la iglesia Great Commission Baptist Church, 7700 McCart Ave. Ella le ganó al republicano Tim O’Hare.",
+    "4 p.m.: Nydia Cardenas, comisionada del Precinto 4, en el auditorio de la escuela North Side High School, Fort Worth.",
+    "Sábado al mediodía: Tiffany Burks, fiscal de distrito, en la iglesia St. Andrew’s United Methodist Church, 511 Missouri Ave., Fort Worth. Ella le ganó al republicano Phil Sorrells."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El juez del condado no dirige un tribunal la mayoría de los días. El cargo encabeza la Corte de Comisionados, que fija el presupuesto y la tasa de impuestos del condado. Sus mandatos duran cuatro años, hasta el final de 2030. Estas horas vienen de un reportaje del Star-Telegram publicado el lunes, así que confirme antes de salir.",
+   "note": "Publicamos este horario por primera vez en la edición del martes.",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f38e8fcc"
+  },
+  {
+   "id": "ukraine-truce-violations-claimed",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Ucrania y Rusia se acusan mutuamente de romper la tregua de Año Nuevo, mientras más prisioneros vuelven a casa",
+   "summary": "Ucrania dice que murieron tres personas. Un comando militar de EE. UU. dice que la tregua sigue en pie.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo antigua del monasterio Pechersk Lavra en Kyiv, no el lugar de ningún ataque: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El ejército de Ucrania dice que Rusia rompió la tregua 3,940 veces, en su mayoría con drones. Dice que murieron tres personas y 11 resultaron heridas.",
+    "El Ministerio de Defensa de Rusia dice que Ucrania la rompió 420 veces.",
+    "Radio Free Europe dice que las afirmaciones no se pudieron comprobar de inmediato. Ninguna de las partes respondió a las afirmaciones de la otra.",
+    "Cada parte liberó a 350 prisioneros más el jueves.",
+    "Desde mediados de diciembre, cada parte ha liberado a 1,702 prisioneros, informa Radio Free Europe.",
+    "Las dos partes tienen un acuerdo preliminar para otro intercambio el 7 de enero, informa ABC News Australia."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Las cifras vienen de los dos ejércitos, así que tómelas como afirmaciones. Los intercambios de prisioneros son reales y grandes. Está previsto que la tregua termine hoy cerca de las 3 p.m., hora de Texas. Hay otra pausa planeada del 6 al 8 de enero, cerca de la Navidad ortodoxa. Todavía no hay un acuerdo de paz duradero.",
+   "note": "Actualización: Ayer dijimos que la próxima tregua estaba planeada para empezar el 5 de enero, citando a Al Jazeera. ABC News Australia da las fechas del 6 al 8 de enero. Radio Free Europe la describe como una tregua de 48 horas el 6 y 7 de enero.",
+   "sources": [
+    {
+     "name": "Radio Free Europe/Radio Liberty",
+     "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "25845b5a"
+  },
+  {
+   "id": "roberts-year-end-report",
+   "place": "us",
+   "topic": "Courts",
+   "headline": "El presidente de la Corte Suprema advierte contra las “críticas desmedidas” a los jueces",
+   "summary": "John Roberts dice que hay una diferencia entre “las críticas constructivas y las desmedidas”.",
+   "photo": {
+    "file": "photos/supreme-court.jpg",
+    "alt": "Escalones de la entrada del edificio de la Corte Suprema de EE. UU.",
+    "credit": "Foto de archivo: Jarek Tuszyński, CC BY-SA 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Roberts encabeza la Corte Suprema de EE. UU. Publica un informe sobre los tribunales federales cada 31 de diciembre.",
+    "Desmedidas significa fuera de control o demasiado duras.",
+    "Roberts no nombró a nadie, informa SCOTUSblog.",
+    "SCOTUSblog señaló palabras duras de ambos partidos. El presidente Trump, republicano, llamó a algunos magistrados “una vergüenza para nuestra nación”. El senador Richard Blumenthal, demócrata de Connecticut, les dijo a los magistrados que “habrá sangre en sus manos” si anulan las prohibiciones estatales de los rifles AR-15.",
+    "El informe dice que los tribunales usan el 0.13% del presupuesto federal."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "El informe es un mensaje, no un fallo. No cambia ninguna ley. Los jueces han enfrentado enojo tanto de la izquierda como de la derecha. La gente es libre de no estar de acuerdo con un fallo y decirlo. Roberts traza una línea entre la crítica justa y las palabras que él considera demasiado duras.",
+   "links": [
+    {
+     "t": "Lea el informe del presidente de la Corte Suprema (PDF, en inglés)",
+     "u": "https://www.supremecourt.gov/publicinfo/year-end/2026year-endreport.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SCOTUSblog, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/chief-justice-end-report-warns-230000276.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "U.S. Courts",
+     "url": "https://www.uscourts.gov/data-news/judiciary-news/2026/12/31/chief-justice-roberts-issues-2026-year-end-report",
+     "lean": "official",
+     "read": true
+    }
+   ],
+   "h": "f2ff0713"
+  },
+  {
+   "id": "gaza-strikes-new-years-day",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Ataques israelíes matan al menos a 14 personas en Gaza en el día de Año Nuevo, informa AP",
+   "summary": "El ejército de Israel dice que los ataques en dos ciudades alcanzaron a militantes de Hamás. Está revisando los otros.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con las palabras War & conflict",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Los ataques ocurrieron en distintas partes de Gaza el viernes temprano, informa Associated Press, citando a funcionarios de salud. Había niños entre los muertos.",
+    "Entre los muertos está el hijo del alcalde de Deir al-Balah, una ciudad del centro de Gaza, dijo el personal del hospital.",
+    "El ejército de Israel dijo que los ataques en Deir al-Balah y la Ciudad de Gaza alcanzaron a militantes de Hamás. Dijo que todavía estaba comprobando los resultados y revisando los otros ataques.",
+    "El Ministerio de Salud de Gaza dice que al menos 1,820 palestinos han muerto desde que empezó un alto el fuego en octubre de 2025, informa AP.",
+    "En Yemen, el ministerio de salud controlado por los hutíes culpó a Arabia Saudita de seis muertes. AP no pudo confirmarlo, y los funcionarios sauditas no respondieron de inmediato. La coalición encabezada por Arabia Saudita dijo que detuvo ataques hutíes esa noche."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Hay un alto el fuego en el papel, pero sigue muriendo gente. Todavía no sabemos cuántos de los 14 eran combatientes y cuántos no. Israel no ha terminado su revisión.",
+   "sources": [
+    {
+     "name": "Associated Press, via WSLS 10",
+     "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "7dc3617c"
+  },
+  {
+   "id": "arlington-mayor-ethics-fine",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Agencia estatal de ética multa con $1,000 al alcalde de Arlington por publicaciones y préstamos de campaña",
+   "summary": "Jim Ross aceptó la multa. Llama a la queja una “maldad” de campaña.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Politics",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "La Comisión de Ética de Texas hace cumplir las reglas de campaña. Su orden tiene fecha del 15 de diciembre, informa NBC 5. Ross la firmó el 20 de octubre.",
+    "Un empleado de la ciudad tomó fotos en horas de trabajo. KERA informa que esa persona trabajaba como asistente ejecutivo de Ross y que las fotos eran de dos eventos. Se publicaron en la página de campaña de Ross.",
+    "En un video, el concejal Mauricio Galante apoyó a Ross para alcalde. NBC 5 informa que se grabó en la oficina de Galante en la ciudad. Ross lo publicó en marzo.",
+    "La comisión también halló que él reportó $50,000 en préstamos de campaña cuando el total debía haber sido $173,000. Ross le dijo a KERA que había perdonado el préstamo y que no reportó que lo había perdonado. Presentó informes corregidos en 2026.",
+    "Ross dijo sobre el video: “Yo no estaba ahí cuando se hizo el video”. Dijo que no sabía dónde se grabó."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Esta es una multa de una agencia estatal, no un cargo penal. La regla detrás de esto es sencilla: las oficinas públicas y el tiempo de trabajo pagado por la ciudad no se deben usar para campañas. Ross ganó un tercer mandato en mayo. Los reportajes que leímos no dicen quién presentó la queja. Ross quitó las fotos y el video como parte del acuerdo.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/arlington-mayor-fined-ethics-commission-campaign-nastiness/4123474/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "KERA",
+     "url": "https://www.kera.org/2026/12/30/arlington-mayor-hit-with-campaign-finance-ethics-violations/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "a152c6f8"
+  },
+  {
+   "id": "texas-democrats-inauguration-dates",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Los nuevos líderes estatales de Texas: quién asume el cargo y cuándo",
+   "summary": "El gran día de la nueva gobernadora es el 19 de enero en el Capitolio.",
+   "photo": {
+    "file": "photos/vote-here-sign.jpg",
+    "alt": "Letrero de “Vote Here” (vote aquí) con una bandera estadounidense",
+    "credit": "Foto de archivo: Tony Webster, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Gobernadora electa Gina Hinojosa y vicegobernadora electa Vikki Goodwin: 19 de enero en el Capitolio de Texas.",
+    "Fiscal general Nathan Johnson: hoy a las 3 p.m. en Austin.",
+    "Comisionado de Agricultura Clayton Tucker: 12:01 a.m. de hoy en Auditorium Shores, en Austin. Le ganó al republicano Nate Sheets 51% a 46%.",
+    "Contralora electa Sarah Eckhardt: lunes a las 6 p.m. en el Museo Bullock, en Austin. Le ganó al republicano Don Huffines 51% a 46%. La contraloría cobra los impuestos estatales y administra el programa de vales escolares.",
+    "Comisionado electo de Tierras Benjamin Flores: 8 de enero al mediodía en la sala de la Cámara de Representantes.",
+    "Jon Rosenthal, elegido para la Comisión de Ferrocarriles, que supervisa el petróleo y el gas, no había dado una fecha."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Todos son demócratas que ganaron en noviembre. Los republicanos todavía controlan el Senado de Texas, así que las nuevas leyes necesitarán votos de ambos partidos. Los legisladores empiezan a trabajar el 12 de enero. Greg Abbott sigue como gobernador hasta el 19 de enero.",
+   "sources": [
+    {
+     "name": "USA Today, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hinojosa-texas-democrats-office-2027-191929528.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Daily Signal (who controls the Texas Senate)",
+     "url": "https://www.dailysignal.com/2026/12/27/texas-legislature-2027-political-showdown/",
+     "lean": "right",
+     "read": true
+    }
+   ],
+   "h": "d2eb1592"
+  },
+  {
+   "id": "timber-creek-band-rose-parade",
+   "place": "local",
+   "topic": "Schools",
+   "headline": "El Desfile de las Rosas pasa al sábado por tormentas; aerolínea ayuda a una banda de Keller ISD a quedarse para marchar",
+   "summary": "American Airlines no cobrará sus cargos por cambio de vuelo a la banda Timber Creek Falcon Band.",
+   "photo": {
+    "file": "photos/dfw-airport-plane.jpg",
+    "alt": "Avión de pasajeros en tierra en el Aeropuerto DFW",
+    "credit": "Foto de archivo: Alan Wilson, CC BY-SA 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El desfile en Pasadena, California, se aplazó por el mal tiempo severo.",
+    "Ahora está previsto para el sábado a las 8 a.m., hora del Pacífico. Eso es las 10 a.m. en Texas.",
+    "American Airlines no le cobrará a la banda por cambiar sus vuelos, informa NBC 5. Keller ISD dio la noticia el jueves.",
+    "La aerolínea escribió: “¡Sigan volando alto, Falcons!”",
+    "En una entrevista anterior, el director de la banda, Brad McCann, dijo que los estudiantes marcharían con cualquier clima. “Vamos a estar en uniforme”, dijo."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La banda todavía podrá marchar, un día después. Antes de la oferta de la aerolínea, la banda pedía donaciones para cubrir los gastos adicionales de una estadía más larga. El reportaje no dice cuántos miembros de la banda están en el viaje ni de cuánto son esos gastos. El clima puede cambiar los planes otra vez, así que confirme antes de encender la televisión.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/american-airlines-waive-fees-timber-creek-band-rose-parade/4123575/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "ce5d3bbc"
+  },
+  {
+   "id": "cuba-drone-threat-doubts",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Reportajes: las agencias de espionaje de EE. UU. no habían determinado que las armas de Cuba pudieran llegar al territorio continental de EE. UU.",
+   "summary": "Trump dijo que atacó a Cuba para detener una amenaza. Cuba dice que no está negociando con EE. UU.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con las palabras War & conflict",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "Las agencias de espionaje de EE. UU. no han determinado que Cuba esté probando misiles que podrían alcanzar el territorio continental de EE. UU., informa Reuters. Cita a tres fuentes sin nombre.",
+    "CNN y CBS News informan que la CIA halló que los drones de Cuba no podían llegar al territorio continental de EE. UU. CBS cita a dos funcionarios de EE. UU. sin nombre.",
+    "Trump ha defendido el ataque. “Algo habría pasado en algún momento”, dijo.",
+    "Trump dice que el secretario de Estado, Marco Rubio, ha tenido “muy buenas conversaciones” con Cuba.",
+    "El viceministro de Relaciones Exteriores de Cuba, Carlos Fernández de Cossío, dice que no hay “ninguna negociación ni proceso de diálogo estructurado”, aunque las dos partes han estado en contacto."
+   ],
+   "claims": [
+    {
+     "claim": "Los drones de Cuba eran una amenaza para el territorio continental de EE. UU.",
+     "verdict": "Not proven yet",
+     "why": "El presidente dice que había una amenaza. CNN y CBS News informan que una revisión de la CIA halló que los drones no podían llegar hasta allí. Trump publicó fotos de armas cubanas. Reuters dice que ninguna mostraba misiles."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Trump ha compartido fotos de armas, pero los reportajes que leímos no muestran ninguna prueba pública de que pudieran llegar al territorio continental de EE. UU. Los reportajes que plantean dudas se basan en personas sin nombre, así que tampoco son prueba. Los legisladores del nuevo Congreso pueden pedir las pruebas. Los próximos líderes demócratas planean una votación la próxima semana sobre una medida para limitar los poderes de guerra de Trump.",
+   "note": "Actualización: Esto da seguimiento a la noticia del jueves sobre la carta de Trump al Congreso.",
+   "sources": [
+    {
+     "name": "Yahoo News live updates",
+     "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "4b5125b2"
+  },
+  {
+   "id": "pope-leo-new-year-message",
+   "place": "world",
+   "topic": "Religion",
+   "headline": "Mensaje de Año Nuevo del papa León: el poder y la tecnología no pueden salvar al mundo",
+   "summary": "Habló en una misa en la Basílica de San Pedro por la Jornada Mundial de la Paz de la Iglesia católica.",
+   "photo": {
+    "file": "photos/st-peters.jpg",
+    "alt": "Basílica de San Pedro en la Ciudad del Vaticano",
+    "credit": "Foto de archivo: Alvesgaspar, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El papa León XIV dijo que el mundo necesita una salvación que “ni la adoración del poder ni la aceleración del progreso tecnológico pueden garantizar de ninguna manera”, informa Associated Press.",
+    "Fue la 60.ª Jornada Mundial de la Paz de la Iglesia, que se celebra cada 1 de enero.",
+    "En un mensaje escrito publicado en diciembre, pidió prohibir las armas que pueden matar sin que una persona las controle.",
+    "También pidió reglas mundiales sobre la inteligencia artificial, o IA, que los países deban cumplir y que se puedan verificar, informa AP."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Este es un mensaje religioso, no una nueva regla de la Iglesia. Su llamado a una prohibición no tiene fuerza legal por sí mismo. Los países tendrían que aceptarlo.",
+   "sources": [
+    {
+     "name": "Associated Press, via ABC News",
+     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Vatican press office (the written message)",
+     "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215a.html",
+     "lean": "official",
+     "read": true
+    }
+   ],
+   "h": "65adbbf0"
+  }
+ ]
+}

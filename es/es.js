@@ -195,6 +195,7 @@ Government money|Dinero del gobierno
 Guns|Armas
 Housing|Vivienda
 Immigration|Inmigración
+Courts|Tribunales
 Kids|Niños
 Military|Fuerzas armadas
 Open records|Registros públicos

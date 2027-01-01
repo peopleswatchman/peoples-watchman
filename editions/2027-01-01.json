@@ -1,0 +1,500 @@
+{
+ "date": "2027-01-01",
+ "updated": "5:59 a.m. Central",
+ "stories": [
+  {
+   "id": "iran-strikes-no-decision",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Trump says he has not decided on new strikes against Iran; Iran says it will answer any attack",
+   "summary": "He met with his security team at Mar-a-Lago on Wednesday.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Black and white view of Tehran and its mountains",
+    "credit": "File photo: Julia Maudlin, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Trump told Axios on Thursday, “We haven’t made a decision.”",
+    "Two U.S. officials told Axios he looked at his options Wednesday but did not choose one.",
+    "Iran’s foreign minister, Abbas Araghchi, wrote that Iran’s forces are “locked and loaded” and will respond to any attack.",
+    "Two Israeli cities, Ramat Gan and Herzliya, moved to open public bomb shelters, Breitbart reports.",
+    "Rep. Hakeem Jeffries, the Democrat set to become House speaker, called the Iran war “a complete disaster.”"
+   ],
+   "claims": [
+    {
+     "claim": "Trump will decide within days",
+     "verdict": "Reported, not officially confirmed",
+     "why": "The Jerusalem Post reported this from two unnamed sources, according to Breitbart. Trump himself gave no date."
+    }
+   ],
+   "left": "We did not find a left-leaning report on this that we could open.",
+   "right": "Breitbart stressed Iran’s threats, how Israel is getting ready, and the report that a decision could come within days.",
+   "bottom": "No new strikes had been announced in the reports we read. Axios points out that Trump also said he was undecided before the war began in February, when he had already given the order. So his words do not settle it either way. We will update this if it changes.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Breitbart",
+     "url": "https://www.breitbart.com/politics/2026/12/31/report-trump-to-decide-within-days-on-iran-strikes-tehran-warns-its-forces-are-locked-and-loaded/",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "fort-worth-pool-company-fire",
+   "place": "local",
+   "topic": "Safety",
+   "headline": "Three-alarm fire burns Fort Worth pool company on New Year’s Eve",
+   "summary": "No injuries were reported in early reports. The cause is not known yet.",
+   "photo": {
+    "file": "photos/fire-truck.jpg",
+    "alt": "Red and white fire engine in Waxahachie, Texas",
+    "credit": "File photo of a Waxahachie fire engine, not the scene: Paul O’Rear, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The fire was Thursday afternoon near Southwest Boulevard in the Bomber Heights neighborhood, NBC 5 reports.",
+    "It grew to three alarms. That means the fire department called in many more crews.",
+    "The fire was brought under control after about three hours, BenbrookLife reports. It says the building has extensive damage.",
+    "NBC 5’s early report said no one was hurt and no one had to leave the area.",
+    "WFAA also reports a three-alarm response and says the cause is being investigated."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "BenbrookLife names the business as Pulliam Pools, in the 3800 block of Southwest Boulevard. The reports we read do not give a dollar loss or say if pool chemicals burned. If you live nearby and smell smoke or chemicals, stay inside, close the windows and check with the Fort Worth Fire Department.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/firefighters-battle-large-business-fire-in-southwest-fort-worth/4123510/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "WFAA, via NewsBreak",
+     "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "BenbrookLife",
+     "url": "https://benbrooklife.com/three-alarm-fire-at-pulliam-pools-under-control/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/fort-worth-firefighters-battling-two-alarm-fire-pool-supply-company-southwest-boulevard-benbrook-smoke/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "nathan-johnson-takes-office",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Texas gets a new attorney general today: what Nathan Johnson says he will do",
+   "summary": "He is set to be sworn in at 3 p.m. in Austin. He replaces Ken Paxton.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Texas State Capitol in Austin",
+    "credit": "File photo: Alex Garrido, CC BY 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The attorney general is the state’s top lawyer. The office sues for Texas and defends its laws in court.",
+    "Johnson, a Dallas Democrat, beat Republican state Sen. Mayes Middleton 52% to 46%.",
+    "He told NBC 5 he wants to look harder at big technology companies.",
+    "He plans to review how the office handles immigration enforcement.",
+    "He may drop the state’s side of the fight over posting the Ten Commandments in classrooms.",
+    "He will review the deal between Texas and the Trump administration that ended the Texas Dream Act. That law let some students without legal status pay in-state college tuition."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "These are plans, not actions yet. He inherits Paxton’s open cases and will have to decide which ones to keep. He can change what the office argues in court. He cannot erase a state law. Only lawmakers or a court can do that. The NBC 5 report did not include a response from Republicans.",
+   "note": "Update: This follows Wednesday’s story about the change in this office.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/incoming-attorney-general-nathan-johnson-outlines-administration-priorities/4123251/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "USA Today, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hinojosa-texas-democrats-office-2027-191929528.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "judge-pauses-ice-fines-rule",
+   "place": "us",
+   "topic": "Immigration",
+   "headline": "Judge puts ICE’s new rules for big daily fines on hold",
+   "summary": "The fines can reach $998 a day. The ruling is temporary and does not cancel fines already given.",
+   "photo": {
+    "file": "photos/gavel.jpg",
+    "alt": "Wooden judge’s gavel on its stand",
+    "credit": "File photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "U.S. District Judge George O’Toole Jr. in Massachusetts issued the order Thursday, Lawyer Monthly reports.",
+    "The fines are for people who willfully do not obey an order to leave the country. They can be up to $998 for each day.",
+    "The order suspends rules made final in October. It also keeps in place a September pause on an earlier version, Lawyer Monthly reports.",
+    "One person who sued says she was fined about $1.8 million. The court has not ruled that she owes it.",
+    "The judge turned down other help the people suing had asked for, Lawyer Monthly reports."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The ruling is about how ICE gives out the fines. It does not cancel anyone’s order to leave the country. ICE can still give fines under its older steps, Lawyer Monthly says. The case is not over. The reports we read did not include a response from the government. Anyone who gets one of these fines should talk with an immigration lawyer right away.",
+   "sources": [
+    {
+     "name": "Lawyer Monthly",
+     "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/immigration-fines-stayed",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "tarrant-oaths-today",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Tarrant County’s new leaders take their oaths today: times and places",
+   "summary": "Democrats won the top county jobs in November. The new district attorney’s ceremony is Saturday.",
+   "photo": {
+    "file": "photos/tarrant-courthouse.jpg",
+    "alt": "Tarrant County Courthouse in Fort Worth under a blue sky",
+    "credit": "File photo: Jruizalvarez, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "9 a.m.: Precinct 2 Commissioner Jared Williams, Sub-Courthouse in Arlington.",
+    "9:30 a.m.: District Clerk Nathan Smith and County Clerk Lydia Bean, Vandergriff Civil Courts Building, Fort Worth.",
+    "Noon: County Judge Alisa Simmons, 1895 Courthouse, 100 W. Weatherford St., Fort Worth. In bad weather it moves to Great Commission Baptist Church, 7700 McCart Ave. She beat Republican Tim O’Hare.",
+    "4 p.m.: Precinct 4 Commissioner Nydia Cardenas, North Side High School auditorium, Fort Worth.",
+    "Saturday at noon: District Attorney Tiffany Burks, St. Andrew’s United Methodist Church, 511 Missouri Ave., Fort Worth. She beat Republican Phil Sorrells."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The county judge does not run a courtroom most days. The job leads the Commissioners Court, which sets the county budget and tax rate. Their terms run four years, through the end of 2030. These times come from a Star-Telegram report published Monday, so check before you drive.",
+   "note": "We first listed this schedule in Tuesday’s edition.",
+   "sources": [
+    {
+     "name": "Fort Worth Star-Telegram, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "ukraine-truce-violations-claimed",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Ukraine and Russia each say the other is breaking the New Year truce, as more prisoners go home",
+   "summary": "Ukraine says three people were killed. A U.S. military command says the truce is still on.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "White church with green and gold domes in Kyiv",
+    "credit": "Older file photo of the Pechersk Lavra monastery in Kyiv, not the scene of any attack: Jorge Láscar, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Ukraine’s military says Russia broke the truce 3,940 times, mostly with drones. It says three people were killed and 11 hurt.",
+    "Russia’s Defense Ministry says Ukraine broke it 420 times.",
+    "Radio Free Europe says the claims could not be checked right away. Neither side answered the other’s claims.",
+    "Each side freed 350 more prisoners Thursday.",
+    "Since mid-December, each side has freed 1,702 prisoners, Radio Free Europe reports.",
+    "The two sides have a preliminary deal for another trade on Jan. 7, ABC News Australia reports."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The counts come from the two armies, so treat them as claims. The prisoner trades are real and large. The truce is due to end about 3 p.m. today, Texas time. Another pause is planned for Jan. 6 to 8, around Orthodox Christmas. There is still no lasting peace deal.",
+   "note": "Update: Yesterday we said the next truce was planned to start Jan. 5, citing Al Jazeera. ABC News Australia gives the dates as Jan. 6 to 8. Radio Free Europe lists it as a 48-hour truce on Jan. 6 and 7.",
+   "sources": [
+    {
+     "name": "Radio Free Europe/Radio Liberty",
+     "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "roberts-year-end-report",
+   "place": "us",
+   "topic": "Courts",
+   "headline": "Chief justice warns against “intemperate criticism” of judges",
+   "summary": "John Roberts says there is a difference between “constructive and intemperate criticism.”",
+   "photo": {
+    "file": "photos/supreme-court.jpg",
+    "alt": "Front steps of the U.S. Supreme Court building",
+    "credit": "File photo: Jarek Tuszyński, CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Roberts leads the U.S. Supreme Court. He puts out a report on the federal courts every Dec. 31.",
+    "Intemperate means out of control or too harsh.",
+    "Roberts did not name anyone, SCOTUSblog reports.",
+    "SCOTUSblog pointed to harsh words from both parties. President Trump, a Republican, called some justices “a disgrace to our nation.” Sen. Richard Blumenthal, a Connecticut Democrat, told justices “there will be blood on your hands” if they strike down state bans on AR-15 rifles.",
+    "The report says the courts use 0.13% of the federal budget."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The report is a message, not a ruling. It changes no law. Judges have faced anger from both the left and the right. People are free to disagree with a court ruling and say so. Roberts is drawing a line between fair criticism and words he sees as too harsh.",
+   "links": [
+    {
+     "t": "Read the chief justice’s report (PDF)",
+     "u": "https://www.supremecourt.gov/publicinfo/year-end/2026year-endreport.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SCOTUSblog, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/chief-justice-end-report-warns-230000276.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "U.S. Courts",
+     "url": "https://www.uscourts.gov/data-news/judiciary-news/2026/12/31/chief-justice-roberts-issues-2026-year-end-report",
+     "lean": "official",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "gaza-strikes-new-years-day",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Israeli strikes kill at least 14 people in Gaza on New Year’s Day, AP reports",
+   "summary": "Israel’s military says strikes in two cities hit Hamas militants. It is looking into the others.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Plain dark blue card with the words War & conflict",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "The strikes hit across Gaza early Friday, the Associated Press reports, citing health officials. Children were among the dead.",
+    "The dead include the son of the mayor of Deir al-Balah, a city in central Gaza, hospital staff said.",
+    "Israel’s military said strikes in Deir al-Balah and Gaza City hit Hamas militants. It said it was still checking the results and looking into the other strikes.",
+    "Gaza’s Health Ministry says at least 1,820 Palestinians have been killed since a ceasefire began in October 2025, AP reports.",
+    "In Yemen, the Houthi-run health ministry blamed Saudi Arabia for six deaths. AP could not confirm that, and Saudi officials did not answer right away. The Saudi-led coalition said it stopped Houthi attacks that evening."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "A ceasefire is in place on paper, but people are still being killed. We do not know yet how many of the 14 were fighters and how many were not. Israel has not finished its review.",
+   "sources": [
+    {
+     "name": "Associated Press, via WSLS 10",
+     "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "arlington-mayor-ethics-fine",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Arlington mayor fined $1,000 by state ethics agency over campaign posts and loans",
+   "summary": "Jim Ross agreed to the fine. He calls the complaint campaign “nastiness.”",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Plain dark blue card with the word Politics",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "The Texas Ethics Commission enforces campaign rules. Its order is dated Dec. 15, NBC 5 reports. Ross signed it Oct. 20.",
+    "A city employee took photos during work hours. KERA reports the employee was Ross’s executive assistant and the photos were from two events. They were posted on Ross’s campaign page.",
+    "In a video, council member Mauricio Galante backed Ross for mayor. NBC 5 reports it was filmed in Galante’s city office. Ross posted it in March.",
+    "The commission also found he reported $50,000 in campaign loans when the total should have been $173,000. Ross told KERA he had forgiven the loan and did not report that. He filed corrected reports in 2026.",
+    "Ross said of the video, “I wasn’t there when the video was made.” He said he did not know where it was filmed."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This is a fine from a state agency, not a criminal charge. The rule behind it is simple: public offices and paid city work time are not supposed to be used for campaigns. Ross won a third term in May. The reports we read do not say who filed the complaint. Ross took down the photos and video as part of the deal.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/arlington-mayor-fined-ethics-commission-campaign-nastiness/4123474/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "KERA",
+     "url": "https://www.kera.org/2026/12/30/arlington-mayor-hit-with-campaign-finance-ethics-violations/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "texas-democrats-inauguration-dates",
+   "place": "texas",
+   "topic": "Politics",
+   "headline": "Texas’ new statewide leaders: who takes office when",
+   "summary": "The new governor’s big day is Jan. 19 at the Capitol.",
+   "photo": {
+    "file": "photos/vote-here-sign.jpg",
+    "alt": "Vote Here sign with an American flag",
+    "credit": "File photo: Tony Webster, CC BY 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Gov.-elect Gina Hinojosa and Lt. Gov.-elect Vikki Goodwin: Jan. 19 at the Texas Capitol.",
+    "Attorney General Nathan Johnson: today at 3 p.m. in Austin.",
+    "Agriculture Commissioner Clayton Tucker: 12:01 a.m. today at Auditorium Shores in Austin. He beat Republican Nate Sheets 51% to 46%.",
+    "Comptroller-elect Sarah Eckhardt: Monday at 6 p.m. at the Bullock Museum in Austin. She beat Republican Don Huffines 51% to 46%. The comptroller collects state taxes and runs the school voucher program.",
+    "Land Commissioner-elect Benjamin Flores: Jan. 8 at noon in the House Chamber.",
+    "Jon Rosenthal, elected to the Railroad Commission, which oversees oil and gas, had not given a date."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "All of them are Democrats who won in November. Republicans still control the Texas Senate, so new laws will need votes from both parties. Lawmakers start work Jan. 12. Greg Abbott stays governor until Jan. 19.",
+   "sources": [
+    {
+     "name": "USA Today, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/hinojosa-texas-democrats-office-2027-191929528.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "The Daily Signal (who controls the Texas Senate)",
+     "url": "https://www.dailysignal.com/2026/12/27/texas-legislature-2027-political-showdown/",
+     "lean": "right",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "timber-creek-band-rose-parade",
+   "place": "local",
+   "topic": "Schools",
+   "headline": "Rose Parade moved to Saturday by storms; airline helps Keller ISD band stay to march",
+   "summary": "American Airlines is dropping its change fees for the Timber Creek Falcon Band.",
+   "photo": {
+    "file": "photos/dfw-airport-plane.jpg",
+    "alt": "Airliner on the ground at DFW Airport",
+    "credit": "File photo: Alan Wilson, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "The parade in Pasadena, California, was put off because of severe weather.",
+    "It is now set for Saturday at 8 a.m. Pacific time. That is 10 a.m. in Texas.",
+    "American Airlines will not charge the band fees to change its flights, NBC 5 reports. Keller ISD shared the news Thursday.",
+    "The airline wrote, “Keep soaring, Falcons!”",
+    "In an earlier interview, band director Brad McCann said students would march in any weather. “We’re going to be in uniform,” he said."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "The band still gets to march, one day later. Before the airline’s offer, the band was asking for donations to cover the extra costs of a longer stay. The report does not say how many band members are on the trip or how much those costs are. Weather can change plans again, so check before you turn on the TV.",
+   "sources": [
+    {
+     "name": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/local/american-airlines-waive-fees-timber-creek-band-rose-parade/4123575/",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "cuba-drone-threat-doubts",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Reports: U.S. spy agencies had not found that Cuba’s weapons could reach the U.S. mainland",
+   "summary": "Trump said he struck Cuba to stop a threat. Cuba says it is not negotiating with the U.S.",
+   "photo": {
+    "file": "photos/card-war-conflict.jpg",
+    "alt": "Plain dark blue card with the words War & conflict",
+    "credit": "No photo: we did not have one that fits this story."
+   },
+   "facts": [
+    "U.S. spy agencies have not determined that Cuba is testing missiles that could hit the U.S. mainland, Reuters reports. It cites three unnamed sources.",
+    "CNN and CBS News report that the CIA found Cuba’s drones could not reach the continental U.S. CBS cites two unnamed U.S. officials.",
+    "Trump has defended the attack. “Something would have happened at some point,” he said.",
+    "Trump says Secretary of State Marco Rubio has had “very good talks” with Cuba.",
+    "Cuba’s deputy foreign minister, Carlos Fernández de Cossío, says there is “no negotiation or structured dialogue process,” though the two sides have been in contact."
+   ],
+   "claims": [
+    {
+     "claim": "Cuba’s drones were a threat to the U.S. mainland",
+     "verdict": "Not proven yet",
+     "why": "The president says there was a threat. CNN and CBS News report that a CIA review found the drones could not reach it. Trump posted photos of Cuban weapons. Reuters says none of them showed missiles."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Trump has shared photos of weapons, but the reports we read show no public proof that they could reach the U.S. mainland. The reports of doubt come from unnamed people, so they are not proof either. Lawmakers in the new Congress can ask for the evidence. Incoming Democratic leaders plan a vote next week on a measure to limit Trump’s war powers.",
+   "note": "Update: This follows Thursday’s story about Trump’s letter to Congress.",
+   "sources": [
+    {
+     "name": "Yahoo News live updates",
+     "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+     "lean": "center",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "pope-leo-new-year-message",
+   "place": "world",
+   "topic": "Religion",
+   "headline": "Pope Leo’s New Year message: power and technology cannot save the world",
+   "summary": "He spoke at a Mass in St. Peter’s Basilica for the Catholic Church’s World Day of Peace.",
+   "photo": {
+    "file": "photos/st-peters.jpg",
+    "alt": "St. Peter’s Basilica in Vatican City",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "facts": [
+    "Pope Leo XIV said the world needs a salvation that “neither the worship of power nor the acceleration of technological progress can in any way guarantee,” the Associated Press reports.",
+    "It was the church’s 60th World Day of Peace, held each Jan. 1.",
+    "In a written message released in December, he asked for a ban on weapons that can kill without a person in control.",
+    "He also asked for world rules on artificial intelligence, or AI, that countries must follow and that can be checked, AP reports."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "This is a religious message, not a new church rule. His call for a ban has no legal force by itself. Countries would have to agree to it.",
+   "sources": [
+    {
+     "name": "Associated Press, via ABC News",
+     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Vatican press office (the written message)",
+     "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215a.html",
+     "lean": "official",
+     "read": true
+    }
+   ]
+  }
+ ]
+}
