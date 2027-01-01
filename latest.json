@@ -1,13 +1,21 @@
 {
- "checked": "2027-01-01T09:15:26-06:00",
+ "checked": "2027-01-01T11:16:33-06:00",
  "items": [
   {
-   "when": "Today, 5:06 a.m.",
+   "when": "Today, 10:56 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service’s 5:06 a.m. forecast for Fort Worth calls for mostly sunny skies on New Year’s Day, with a high near 78. Saturday’s high is near 77. Showers and thunderstorms are likely after midnight Saturday night (60% chance) and before noon Sunday (90%). The forecast page showed no weather alerts.",
+   "text": "The National Weather Service’s 10:56 a.m. forecast for Fort Worth calls for a sunny New Year’s Day, with a high near 78. Saturday’s high is near 77, with gusts up to 30 mph. Showers and thunderstorms are expected Saturday night, mainly after 3 a.m. (80% chance), and are likely before noon Sunday (60%). The forecast page showed no weather alerts.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
+  {
+   "when": "Today, 10:53 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "A shooting at a shopping plaza in Aberdeen, Maryland, shortly after midnight killed one person and injured several others, the Harford County Sheriff’s Office said. Authorities also reported six people wounded by gunfire in Houston, five in Pittsburgh and one in Nashville.",
+   "source": "Associated Press, via PBS News",
+   "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations"
   },
   {
    "when": "This morning",
@@ -42,18 +50,10 @@
    "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving-"
   },
   {
-   "when": "Today, 12:00 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "The National Capital Planning Commission, a federal board, voted Thursday to approve President Trump’s plan to renovate the East Potomac public golf course in Washington, according to CNN and other news outlets. CNN reports the board also approved repainting the Eisenhower Executive Office Building. Most public testimony was opposed, CNN reports. A judge’s order in December halted the golf course work, and the paint project also faces legal challenges, according to CNN. The chairman said he wanted to vote before the new Congress takes over.",
-   "source": "CNN, via CBS 58",
-   "url": "https://www.cbs58.com/news/PNXRmEXuPPYMOIy5"
-  },
-  {
    "when": "Since yesterday",
    "place": "world",
    "status": "Claim only",
-   "text": "Ukraine and Russia each say the other is breaking the New Year truce. Ukraine’s military claims 3,940 Russian violations, with three people killed and 11 hurt. Russia’s Defense Ministry claims 420 Ukrainian violations. Radio Free Europe says the claims could not be checked right away. Each side freed 350 more prisoners Thursday.",
+   "text": "Ukraine and Russia each say the other is breaking the New Year truce. Radio Free Europe says the claims could not be checked right away. Each side freed 350 more prisoners Thursday.",
    "source": "Radio Free Europe/Radio Liberty",
    "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
   },
@@ -66,6 +66,14 @@
    "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/"
   },
   {
+   "when": "Since yesterday",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "The Rose Parade in California was put off because of severe weather and is now set for Saturday at 10 a.m. Texas time. American Airlines will not charge Keller ISD’s Timber Creek Falcon Band fees to change its flights, NBC 5 reports.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/local/american-airlines-waive-fees-timber-creek-band-rose-parade/4123575/"
+  },
+  {
    "when": "Yesterday, 9:54 p.m.",
    "place": "local",
    "status": "Developing",
@@ -74,28 +82,20 @@
    "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve"
   },
   {
+   "when": "Yesterday",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "A DeSoto firefighter was killed Thursday in an off-duty car crash, NBC 5 reports. DeSoto Fire Rescue said in a statement that the firefighter will be deeply missed.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/local/desoto-firefighter-killed-in-off-duty-crash/4123595/"
+  },
+  {
    "when": "Yesterday, 7:26 p.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "A temporary 20% cap on yearly appraisal increases for many Texas properties that are not primary homes, such as second homes and commercial buildings, expired Dec. 31, KSAT reports. The 10% cap for homesteads is not affected.",
    "source": "KSAT",
    "url": "https://www.ksat.com/news/local/2027/01/01/what-texas-laws-are-changing-in-2027-appraisal-cap-expires-business-tax-and-other-updates-take-effect/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Chief Justice John Roberts, in his yearly report on the federal courts, drew a line between “constructive and intemperate criticism” of judges. He did not name anyone, SCOTUSblog reports. The report is a message, not a ruling.",
-   "source": "SCOTUSblog, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/chief-justice-end-report-warns-230000276.html"
-  },
-  {
-   "when": "Yesterday, 12:26 p.m.",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Residents who had to leave because of a crude oil tank fire near Kurten, in Brazos County, can return home, and all roads affected by the fire have reopened, KWTX reports, citing an incident update Thursday. The incident remains active and the cause is still under investigation. People are asked to avoid the immediate area.",
-   "source": "KWTX",
-   "url": "https://www.kwtx.com/2026/12/31/roads-reopen-evacuations-lifted-after-kurten-tank-fire/"
   }
  ]
 }
