@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T05:19:19-06:00",
+ "checked": "2027-01-01T07:19:30-06:00",
  "items": [
   {
    "when": "Today, 12:26 a.m.",
@@ -10,6 +10,38 @@
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
   },
   {
+   "when": "This morning",
+   "place": "world",
+   "status": "Developing",
+   "text": "Israeli strikes across Gaza early Friday killed at least 14 people, including children, the Associated Press reports, citing health officials. Israel’s military said strikes in Deir al-Balah and Gaza City hit Hamas militants, and that it was still checking the results and looking into the other strikes.",
+   "source": "Associated Press, via WSLS 10",
+   "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+  },
+  {
+   "when": "Events today",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "New Tarrant County leaders are set to take their oaths today. Precinct 2 Commissioner Jared Williams is at 9 a.m. in Arlington, County Judge Alisa Simmons at noon at the 1895 Courthouse in Fort Worth, and Precinct 4 Commissioner Nydia Cardenas at 4 p.m. at North Side High School. The times come from a Star-Telegram report published Monday, so check before you drive.",
+   "source": "Fort Worth Star-Telegram, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html"
+  },
+  {
+   "when": "Event today",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Nathan Johnson is set to be sworn in as Texas attorney general at 3 p.m. today in Austin, replacing Ken Paxton. He told NBC 5 he wants to look harder at big technology companies, and he plans to review how the office handles immigration enforcement.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/incoming-attorney-general-nathan-johnson-outlines-administration-priorities/4123251/"
+  },
+  {
+   "when": "Today, 1:22 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "President Trump told reporters late Thursday there was “nothing imminent” but that “Iran is misbehaving,” AFP reports. He added, “I wouldn’t tell you I was going to be doing it.” Asked about reports of explosions in Iran near the Strait of Hormuz, he said he had not heard that. A U.S. official told AFP the United States was not attacking Iran on Thursday night. Trump told Axios on Thursday that no decision had been made, and Iran’s foreign minister says its forces will respond to any attack.",
+   "source": "AFP, via Al Arabiya English",
+   "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving-"
+  },
+  {
    "when": "Today, 12:00 a.m.",
    "place": "us",
    "status": "Developing",
@@ -18,10 +50,26 @@
    "url": "https://www.cbs58.com/news/PNXRmEXuPPYMOIy5"
   },
   {
+   "when": "Since yesterday",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Ukraine and Russia each say the other is breaking the New Year truce. Ukraine’s military claims 3,940 Russian violations, with three people killed and 11 hurt. Russia’s Defense Ministry claims 420 Ukrainian violations. Radio Free Europe says the claims could not be checked right away. Each side freed 350 more prisoners Thursday.",
+   "source": "Radio Free Europe/Radio Liberty",
+   "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+  },
+  {
+   "when": "Since yesterday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "A federal judge in Massachusetts on Thursday put on hold ICE rules for fines of up to $998 a day for people who willfully do not obey an order to leave the country, Lawyer Monthly reports. The order is temporary and does not cancel fines already given. ICE can still give fines under its older steps, Lawyer Monthly says.",
+   "source": "Lawyer Monthly",
+   "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/"
+  },
+  {
    "when": "Yesterday, 9:54 p.m.",
    "place": "local",
    "status": "Developing",
-   "text": "A major fire at a pool supply facility in Fort Worth on New Year’s Eve brought a three-alarm response, WFAA reports. The cause is under investigation.",
+   "text": "A three-alarm fire burned a pool company near Southwest Boulevard in Fort Worth on New Year’s Eve. BenbrookLife reports it was under control after about three hours, and NBC 5’s early report said no one was hurt. WFAA reports the cause is being investigated.",
    "source": "WFAA, via NewsBreak",
    "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve"
   },
@@ -34,12 +82,12 @@
    "url": "https://www.ksat.com/news/local/2027/01/01/what-texas-laws-are-changing-in-2027-appraisal-cap-expires-business-tax-and-other-updates-take-effect/"
   },
   {
-   "when": "Yesterday, 1:13 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Iran’s foreign minister, Abbas Araqchi, said Thursday that his country is ready for war, Reuters reports. President Trump told Axios that no decision has been made on new strikes, after national security officials discussed options at Mar-a-Lago on Wednesday, according to two people familiar with the talks. Qatar said it and Oman are holding new talks to ease tensions.",
-   "source": "Reuters, via GV Wire",
-   "url": "https://gvwire.com/2026/12/31/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
+   "when": "Yesterday",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Chief Justice John Roberts, in his yearly report on the federal courts, drew a line between “constructive and intemperate criticism” of judges. He did not name anyone, SCOTUSblog reports. The report is a message, not a ruling.",
+   "source": "SCOTUSblog, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/chief-justice-end-report-warns-230000276.html"
   },
   {
    "when": "Yesterday, 12:26 p.m.",
@@ -48,22 +96,6 @@
    "text": "Residents who had to leave because of a crude oil tank fire near Kurten, in Brazos County, can return home, and all roads affected by the fire have reopened, KWTX reports, citing an incident update Thursday. The incident remains active and the cause is still under investigation. People are asked to avoid the immediate area.",
    "source": "KWTX",
    "url": "https://www.kwtx.com/2026/12/31/roads-reopen-evacuations-lifted-after-kurten-tank-fire/"
-  },
-  {
-   "when": "Yesterday morning",
-   "place": "world",
-   "status": "Claim only",
-   "text": "The Saudi-led coalition said it intercepted a missile aimed at Riyadh, Khaleej Times reported Thursday. Separately, Gulf News reported that an AFP journalist heard an explosion in the city early Thursday, local time, after authorities briefly issued an aerial threat warning.",
-   "source": "Khaleej Times",
-   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026"
-  },
-  {
-   "when": "Yesterday, 4:52 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Snap, the company behind Snapchat, agreed to settle claims by 39 attorneys general that its app was designed to be addictive for children and teens and that it misled users about safety, ABC News reports. ABC, citing a Snap securities filing, says the company will pay about $350 million, rising to $500 million if more eligible jurisdictions join. Snap did not admit wrongdoing.",
-   "source": "ABC News, via 6abc",
-   "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/"
   }
  ]
 }

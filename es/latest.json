@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T05:19:19-06:00",
- "h0": "832bc12e",
+ "checked": "2027-01-01T07:19:30-06:00",
+ "h0": "e90d90e5",
  "items": [
   {
    "when": "Hoy, 12:26 a.m.",
@@ -12,6 +12,42 @@
    "h": "aff1ba67"
   },
   {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Developing",
+   "text": "Ataques israelíes en distintas partes de Gaza la madrugada del viernes mataron al menos a 14 personas, entre ellas niños, informa Associated Press, que cita a autoridades de salud. El ejército de Israel dijo que los ataques en Deir al-Balah y la Ciudad de Gaza alcanzaron a militantes de Hamás, y que todavía estaba verificando los resultados y examinando los otros ataques.",
+   "source": "Associated Press, via WSLS 10",
+   "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+   "h": "5e8824f8"
+  },
+  {
+   "when": "Eventos de hoy",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Está previsto que los nuevos líderes del condado de Tarrant presten juramento hoy. El comisionado del Precinto 2, Jared Williams, lo hará a las 9 a.m. en Arlington; la jueza del condado, Alisa Simmons, al mediodía en el palacio de justicia de 1895 en Fort Worth; y la comisionada del Precinto 4, Nydia Cardenas, a las 4 p.m. en North Side High School. Los horarios vienen de un reportaje del Star-Telegram publicado el lunes, así que confirme antes de salir.",
+   "source": "Fort Worth Star-Telegram, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/top-tarrant-county-officials-sworn-105500418.html",
+   "h": "cef608d5"
+  },
+  {
+   "when": "Evento de hoy",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Está previsto que Nathan Johnson preste juramento como fiscal general de Texas hoy a las 3 p.m. en Austin, en reemplazo de Ken Paxton. Dijo a NBC 5 que quiere examinar más de cerca a las grandes empresas de tecnología, y planea revisar cómo la oficina maneja la aplicación de las leyes de inmigración.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/incoming-attorney-general-nathan-johnson-outlines-administration-priorities/4123251/",
+   "h": "390deae6"
+  },
+  {
+   "when": "Hoy, 1:22 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "El presidente Trump dijo a reporteros el jueves por la noche que no había “nada inminente”, pero que “Irán se está portando mal”, informa AFP. Agregó: “No les diría que lo voy a hacer”. Cuando le preguntaron sobre reportes de explosiones en Irán cerca del estrecho de Ormuz, dijo que no había oído eso. Un funcionario estadounidense dijo a AFP que Estados Unidos no estaba atacando a Irán el jueves por la noche. Trump dijo a Axios el jueves que no se había tomado ninguna decisión, y el ministro de Relaciones Exteriores de Irán dice que sus fuerzas responderán a cualquier ataque.",
+   "source": "AFP, via Al Arabiya English",
+   "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving-",
+   "h": "5e3edb08"
+  },
+  {
    "when": "Hoy, 12:00 a.m.",
    "place": "us",
    "status": "Developing",
@@ -21,13 +57,31 @@
    "h": "6f91f015"
   },
   {
+   "when": "Desde ayer",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Ucrania y Rusia dicen, cada una, que la otra está violando la tregua de Año Nuevo. El ejército de Ucrania afirma que hubo 3,940 violaciones rusas, con tres personas muertas y 11 heridas. El Ministerio de Defensa de Rusia afirma que hubo 420 violaciones ucranianas. Radio Free Europe dice que las afirmaciones no se pudieron verificar de inmediato. Cada lado liberó a 350 prisioneros más el jueves.",
+   "source": "Radio Free Europe/Radio Liberty",
+   "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+   "h": "ea791356"
+  },
+  {
+   "when": "Desde ayer",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Un juez federal de Massachusetts suspendió el jueves las reglas de ICE para multas de hasta $998 por día a personas que intencionalmente no obedecen una orden de salir del país, informa Lawyer Monthly. La orden es temporal y no cancela las multas ya impuestas. ICE todavía puede imponer multas con sus procedimientos anteriores, dice Lawyer Monthly.",
+   "source": "Lawyer Monthly",
+   "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/",
+   "h": "db154483"
+  },
+  {
    "when": "Ayer, 9:54 p.m.",
    "place": "local",
    "status": "Developing",
-   "text": "Un gran incendio en un local de suministros para piscinas en Fort Worth, en la víspera de Año Nuevo, provocó una respuesta de tres alarmas, informa WFAA. La causa está bajo investigación.",
+   "text": "Un incendio de tres alarmas quemó una empresa de piscinas cerca de Southwest Boulevard en Fort Worth en la víspera de Año Nuevo. BenbrookLife informa que quedó bajo control después de unas tres horas, y el primer reporte de NBC 5 decía que nadie resultó herido. WFAA informa que se investiga la causa.",
    "source": "WFAA, via NewsBreak",
    "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve",
-   "h": "43941e0"
+   "h": "51097036"
   },
   {
    "when": "Ayer, 7:26 p.m.",
@@ -39,13 +93,13 @@
    "h": "b487b385"
   },
   {
-   "when": "Ayer, 1:13 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "El ministro de Relaciones Exteriores de Irán, Abbas Araqchi, dijo el jueves que su país está listo para la guerra, informa Reuters. El presidente Trump le dijo a Axios que no se ha tomado ninguna decisión sobre nuevos ataques, después de que funcionarios de seguridad nacional hablaron de las opciones en Mar-a-Lago el miércoles, según dos personas que conocen las conversaciones. Qatar dijo que ese país y Omán mantienen nuevas conversaciones para reducir las tensiones.",
-   "source": "Reuters, via GV Wire",
-   "url": "https://gvwire.com/2026/12/31/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/",
-   "h": "664d1a59"
+   "when": "Ayer",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "El presidente de la Corte Suprema, John Roberts, en su informe anual sobre los tribunales federales, marcó una diferencia entre “las críticas constructivas y las desmedidas” a los jueces. No nombró a nadie, informa SCOTUSblog. El informe es un mensaje, no un fallo.",
+   "source": "SCOTUSblog, via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/chief-justice-end-report-warns-230000276.html",
+   "h": "daf18b5d"
   },
   {
    "when": "Ayer, 12:26 p.m.",
@@ -55,24 +109,6 @@
    "source": "KWTX",
    "url": "https://www.kwtx.com/2026/12/31/roads-reopen-evacuations-lifted-after-kurten-tank-fire/",
    "h": "c453f30b"
-  },
-  {
-   "when": "Ayer por la mañana",
-   "place": "world",
-   "status": "Claim only",
-   "text": "La coalición liderada por Arabia Saudita dijo que interceptó un misil dirigido a Riad, informó Khaleej Times el jueves. Por separado, Gulf News informó que un periodista de AFP oyó una explosión en la ciudad temprano el jueves, hora local, después de que las autoridades emitieran brevemente un aviso de amenaza aérea.",
-   "source": "Khaleej Times",
-   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026",
-   "h": "53e74cc9"
-  },
-  {
-   "when": "Ayer, 4:52 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Snap, la empresa dueña de Snapchat, aceptó un acuerdo para resolver los reclamos de 39 fiscales generales de que su aplicación fue diseñada para ser adictiva para niños y adolescentes y de que engañó a los usuarios sobre la seguridad, informa ABC News. ABC, que cita un documento de Snap ante los reguladores de valores, dice que la empresa pagará unos $350 millones, cifra que subiría a $500 millones si se suman más jurisdicciones que cumplan los requisitos. Snap no admitió haber actuado mal.",
-   "source": "ABC News, via 6abc",
-   "url": "https://6abc.com/story/snap-settles-states-child-safety-claims/20208301/",
-   "h": "99b125af"
   }
  ]
 }
