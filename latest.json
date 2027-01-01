@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T01:19:47-06:00",
+ "checked": "2027-01-01T03:19:19-06:00",
  "items": [
   {
    "when": "Today, 12:26 a.m.",
@@ -8,6 +8,14 @@
    "text": "The National Weather Service’s 12:26 a.m. forecast for Dallas/Fort Worth International Airport calls for clouds giving way to sun on New Year’s Day, with a high near 76 and wind gusts up to 25 mph. Showers and thunderstorms are likely after midnight Saturday night (60% chance) and before noon Sunday (90%). The forecast page showed no weather alerts.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
+  },
+  {
+   "when": "Today, 12:10 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "A U.S.-brokered 48-hour New Year truce between Russia and Ukraine largely appeared to hold overnight, France 24 reports, with some reports of violations on both sides. It is due to end at 9:01 p.m. Kyiv time Friday (1:01 p.m. Central). Each side returned 350 prisoners of war on Thursday, according to a Russian Defense Ministry outlet cited in the report.",
+   "source": "France 24, via Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/live-russia-ukraine-mark-truce-061028131.html"
   },
   {
    "when": "Today, 12:00 a.m.",
@@ -24,14 +32,6 @@
    "text": "A temporary 20% cap on yearly appraisal increases for many Texas properties that are not primary homes, such as second homes and commercial buildings, expired Dec. 31, KSAT reports. The 10% cap for homesteads is not affected.",
    "source": "KSAT",
    "url": "https://www.ksat.com/news/local/2027/01/01/what-texas-laws-are-changing-in-2027-appraisal-cap-expires-business-tax-and-other-updates-take-effect/"
-  },
-  {
-   "when": "Yesterday, 4:58 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "A 48-hour New Year truce between Russia and Ukraine appeared to be largely holding on Thursday, AFP reported, though each side accused the other of violations. Russia and Ukraine each exchanged 350 prisoners of war on Thursday.",
-   "source": "AFP, via Arab News",
-   "url": "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462"
   },
   {
    "when": "Yesterday, 4:20 p.m.",

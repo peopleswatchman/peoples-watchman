@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T01:19:47-06:00",
- "h0": "d0118d85",
+ "checked": "2027-01-01T03:19:19-06:00",
+ "h0": "cf74ecac",
  "items": [
   {
    "when": "Hoy, 12:26 a.m.",
@@ -10,6 +10,15 @@
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03",
    "h": "aff1ba67"
+  },
+  {
+   "when": "Hoy, 12:10 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Una tregua de Año Nuevo de 48 horas entre Rusia y Ucrania, negociada con la mediación de Estados Unidos, en gran parte parecía mantenerse durante la noche, informa France 24, con algunos reportes de violaciones de ambos lados. Está previsto que termine a las 9:01 p.m. del viernes, hora de Kiev (1:01 p.m., hora del Centro). Cada lado devolvió 350 prisioneros de guerra el jueves, según un medio del Ministerio de Defensa ruso citado en el reporte.",
+   "source": "France 24, via Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/live-russia-ukraine-mark-truce-061028131.html",
+   "h": "195188f9"
   },
   {
    "when": "Hoy, 12:00 a.m.",
@@ -28,15 +37,6 @@
    "source": "KSAT",
    "url": "https://www.ksat.com/news/local/2027/01/01/what-texas-laws-are-changing-in-2027-appraisal-cap-expires-business-tax-and-other-updates-take-effect/",
    "h": "b487b385"
-  },
-  {
-   "when": "Ayer, 4:58 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Una tregua de Año Nuevo de 48 horas entre Rusia y Ucrania parecía mantenerse en gran medida el jueves, informó la AFP, aunque cada parte acusó a la otra de violar la tregua. Rusia y Ucrania intercambiaron 350 prisioneros de guerra cada una el jueves.",
-   "source": "AFP, via Arab News",
-   "url": "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462",
-   "h": "1d11838d"
   },
   {
    "when": "Ayer, 4:20 p.m.",
