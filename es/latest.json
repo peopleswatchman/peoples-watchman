@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-31T17:19:04-06:00",
- "h0": "3ef11def",
+ "checked": "2026-12-31T19:19:17-06:00",
+ "h0": "a3beb093",
  "items": [
   {
    "when": "Hoy, 5:06 p.m.",
@@ -10,6 +10,15 @@
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
    "h": "4eb1b311"
+  },
+  {
+   "when": "Hoy, 4:20 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "Los bomberos combatían un gran incendio en un negocio el jueves por la tarde cerca de Southwest Boulevard, en el vecindario Bomber Heights del suroeste de Fort Worth, informa NBC 5. El Departamento de Bomberos de Fort Worth llamó a más equipos de bomberos. Hasta ese informe no se habían reportado heridos ni evacuaciones, y no se conocía la causa.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/local/firefighters-battle-large-business-fire-in-southwest-fort-worth/4123510/",
+   "h": "a41ae9cb"
   },
   {
    "when": "Hoy, 1:13 p.m.",
@@ -91,24 +100,6 @@
    "source": "NBC 5 Dallas-Fort Worth",
    "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/",
    "h": "a6c3020"
-  },
-  {
-   "when": "Ayer",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El presidente Trump firmó 103 proyectos de ley y vetó tres, según una lista que la Casa Blanca publicó el miércoles. Una de las nuevas leyes extiende hasta el 17 de junio de 2027 un programa de la Ley de Vigilancia de Inteligencia Extranjera. El programa permite que el gobierno recoja mensajes de extranjeros en otros países sin una orden judicial, y también se pueden captar mensajes de estadounidenses que hablan con ellos.",
-   "source": "White House",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
-   "h": "911f56e5"
-  },
-  {
-   "when": "Ayer",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Nathan Johnson tomará posesión el viernes como fiscal general de Texas. Es el primer demócrata elegido para el cargo desde 1994. Reemplaza al republicano Ken Paxton y planea revisar las demandas que Paxton inició.",
-   "source": "Bloomberg, via Insurance Journal",
-   "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm",
-   "h": "b9f26b31"
   }
  ]
 }

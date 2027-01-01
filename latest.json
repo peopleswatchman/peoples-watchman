@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:19:04-06:00",
+ "checked": "2026-12-31T19:19:17-06:00",
  "items": [
   {
    "when": "Today, 5:06 p.m.",
@@ -8,6 +8,14 @@
    "text": "The National Weather Service’s 5:06 p.m. forecast for Fort Worth calls for partly cloudy skies tonight with a low around 56 and wind gusts up to 20 mph. New Year’s Day should be mostly sunny with a high near 74. Saturday night has an 80% chance of rain, possibly with a thunderstorm, and Sunday has a 70% chance. The forecast page showed no weather alerts this evening.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
+  },
+  {
+   "when": "Today, 4:20 p.m.",
+   "place": "local",
+   "status": "Developing",
+   "text": "Firefighters were battling a large business fire Thursday afternoon near Southwest Boulevard in the Bomber Heights neighborhood of southwest Fort Worth, NBC 5 reports. The Fort Worth Fire Department called in extra crews. No injuries or evacuations had been reported as of that report, and the cause was not known.",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "url": "https://www.nbcdfw.com/news/local/firefighters-battle-large-business-fire-in-southwest-fort-worth/4123510/"
   },
   {
    "when": "Today, 1:13 p.m.",
@@ -80,22 +88,6 @@
    "text": "Parts of I-30 and I-35E in Dallas are set to close at 11:45 p.m. tonight for the New Year’s Eve fireworks, which are scheduled to start at 11:59 p.m. The Margaret Hunt Hill Bridge is scheduled to close to vehicles at 10 p.m. Roads will begin reopening after the show.",
    "source": "NBC 5 Dallas-Fort Worth",
    "url": "https://www.nbcdfw.com/news/local/dallas-officials-discuss-new-years-eve-safety-plan-what-to-know/4123122/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "President Trump signed 103 bills and vetoed three, according to a list the White House released Wednesday. One new law extends a program under the Foreign Intelligence Surveillance Act until June 17, 2027. The program lets the government collect messages of foreigners overseas without a warrant, and messages from Americans who talk with them can be picked up too.",
-   "source": "White House",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
-  },
-  {
-   "when": "Yesterday",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Nathan Johnson will be sworn in Friday as Texas attorney general, the first Democrat elected to the job since 1994. He replaces Republican Ken Paxton and plans to review the lawsuits Paxton started.",
-   "source": "Bloomberg, via Insurance Journal",
-   "url": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897398.htm"
   }
  ]
 }
