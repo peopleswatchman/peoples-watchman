@@ -1,15 +1,24 @@
 {
- "checked": "2026-12-31T21:19:09-06:00",
- "h0": "eab4a94d",
+ "checked": "2026-12-31T23:19:24-06:00",
+ "h0": "a1a83508",
  "items": [
   {
    "when": "Hoy, 5:06 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El pronóstico de las 5:06 p.m. del Servicio Meteorológico Nacional para Fort Worth prevé cielo parcialmente nublado esta noche, con una mínima de alrededor de 56 grados y ráfagas de viento de hasta 20 mph. El día de Año Nuevo debería ser mayormente soleado, con una máxima cercana a 74. La noche del sábado hay 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica, y el domingo hay 70%. La página del pronóstico no mostraba alertas del tiempo al anochecer.",
+   "text": "El pronóstico de las 5:06 p.m. del Servicio Meteorológico Nacional para Fort Worth prevé cielo mayormente despejado esta noche, con una mínima de alrededor de 56 grados. El día de Año Nuevo debería ser mayormente soleado, con una máxima cercana a 74 y ráfagas de viento de hasta 20 mph. La noche del sábado hay 80% de probabilidad de lluvia, posiblemente con una tormenta eléctrica, y el domingo hay 70%. La página del pronóstico no mostraba alertas del tiempo esta noche.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "4eb1b311"
+   "h": "463180e9"
+  },
+  {
+   "when": "Hoy, 4:58 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Una tregua de Año Nuevo de 48 horas entre Rusia y Ucrania parecía mantenerse en gran medida el jueves, informó la AFP, aunque cada parte acusó a la otra de violar la tregua. Rusia y Ucrania intercambiaron 350 prisioneros de guerra cada una el jueves.",
+   "source": "AFP, via Arab News",
+   "url": "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462",
+   "h": "d6318eee"
   },
   {
    "when": "Hoy, 4:20 p.m.",
@@ -37,15 +46,6 @@
    "source": "KWTX",
    "url": "https://www.kwtx.com/2026/12/31/roads-reopen-evacuations-lifted-after-kurten-tank-fire/",
    "h": "f5b3328a"
-  },
-  {
-   "when": "Hoy, 10:07 a.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Rusia y Ucrania intercambiaron 350 prisioneros de guerra cada una el jueves, el primer día de un alto el fuego de dos días por el Año Nuevo, dijeron funcionarios de ambos países, según la AP. Las dos partes intercambiaron la misma cantidad el miércoles. El Ministerio de Defensa de Rusia acusó a Ucrania de disparar durante la nueva tregua, una afirmación que la AP no pudo confirmar de forma independiente, y cada parte acusó a la otra de violar el alto el fuego de Navidad de la semana pasada.",
-   "source": "AP, via CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/",
-   "h": "e184673"
   },
   {
    "when": "Hoy, 6:17 a.m.",
