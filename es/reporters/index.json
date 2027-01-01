@@ -1,6 +1,6 @@
 {
- "updated": "December 30, 2026",
- "h0": "c34df973",
+ "updated": "December 31, 2026",
+ "h0": "57926874",
  "people": [
   {
    "id": "rep-nick-shirley",
@@ -361,6 +361,11 @@
    ],
    "more": [
     {
+     "t": "Why My 2026 Prediction Aged Terribly",
+     "d": "Dec. 31",
+     "u": "https://www.readtangle.com/why-my-2026-prediction-aged-terribly/"
+    },
+    {
      "t": "A better economy won’t save us. What will?",
      "d": "Dec. 30",
      "u": "https://www.readtangle.com/escaping-americas-era-of-bad-feelings/"
@@ -380,11 +385,6 @@
      "t": "Corporate America’s secret plan to make you pay more",
      "d": "Dec. 22",
      "u": "https://www.readtangle.com/corporate-americas-secret-plan-to-make-you-pay-more/"
-    },
-    {
-     "t": "Look at what you’ve built.",
-     "d": "Dec. 22",
-     "u": "https://www.readtangle.com/look-at-what-youve-built/"
     },
     {
      "t": "A year-end economic snapshot",
@@ -481,7 +481,7 @@
      ]
     }
    ],
-   "h": "fa7c2b12"
+   "h": "58cce34a"
   },
   {
    "id": "rep-nate-friedman",
