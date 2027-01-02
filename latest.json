@@ -1,24 +1,16 @@
 {
- "checked": "2027-01-01T23:20:24-06:00",
+ "checked": "2027-01-02T01:19:35-06:00",
  "items": [
   {
-   "when": "Today, 9:50 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "House Democratic leader Hakeem Jeffries said the House will take up binding legislation early next week to end the war with Iran. Senate Democratic leader Chuck Schumer said his party’s new majority will use “every constitutional tool at our disposal” to rein in President Trump. Democrats have also threatened to block funding for the fighting.",
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
-  },
-  {
-   "when": "Today, 6:12 p.m.",
+   "when": "Today, 12:26 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service forecast for DFW Airport calls for a low around 61 tonight and a high near 75 Saturday, with gusts up to 30 mph. Showers and thunderstorms are likely Saturday night, mainly after 3 a.m. Sunday (70% chance), and before noon Sunday (70%). The Fort Worth office said a few storms could be strong, with hail and gusty winds; no weather alerts were showing for the airport late Friday.",
+   "text": "The National Weather Service forecast for DFW Airport calls for a high near 75 Saturday, with gusts up to 30 mph. Showers and thunderstorms are likely Saturday night, mainly after 3 a.m. Sunday (70% chance), and expected Sunday, mainly before 9 a.m. (90%). On Friday the Fort Worth office said a few storms could be strong, with hail and gusty winds; no weather alerts were showing for the airport early Saturday.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
   },
   {
-   "when": "Today, 9:23 p.m.",
+   "when": "Yesterday, 9:23 p.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Nathan Johnson was sworn in Friday as Texas attorney general, the first Democrat in the job since 1999, CBS Austin reports. On his first day he announced the state is withdrawing its motion to void DACA, the program for immigrants brought to the country as children, and dropping an appeal defending Gov. Greg Abbott’s COVID-era order limiting transportation of some migrants.",
@@ -26,15 +18,15 @@
    "url": "https://cbsaustin.com/news/local/new-texas-ag-nathan-johnson-makes-significant-moves-on-day-one-says-more-to-come"
   },
   {
-   "when": "Today, 9:21 p.m.",
+   "when": "Yesterday, 9:21 p.m.",
    "place": "world",
    "status": "Developing",
-   "text": "U.S. and Israeli strikes on Iran continued Friday night, and the U.S. military said major combat operations were ongoing. Israel’s military said Iran fired missiles at Israel, and sirens sounded in Jerusalem. Iranian state TV said the Fordow nuclear site was hit, and cited Iran’s nuclear authority as saying there was no risk of radioactive contamination.",
+   "text": "U.S. and Israeli strikes on Iran continued Friday night, and the U.S. military said major combat operations were ongoing. Israel’s military said Iran fired missiles at Israel, and an ABC correspondent in Jerusalem reported hearing explosions overhead. Iranian state TV said the Fordow nuclear site was hit, and cited Iran’s nuclear authority as saying there was no risk of radioactive contamination.",
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   },
   {
-   "when": "Today, 9:07 p.m.",
+   "when": "Yesterday, 9:07 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "President Trump told The New York Times that a U.S. strike hit a meeting believed to include Iran’s supreme leader and the head of the Revolutionary Guard. He put the chance that both were killed at “50-50, maybe 70-30.” Their deaths have not been confirmed.",
@@ -42,7 +34,15 @@
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   },
   {
-   "when": "Today, 7:48 p.m.",
+   "when": "Yesterday, 8:26 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Democrats are preparing war powers resolutions to halt President Trump’s military actions in Iran and Cuba once the new Congress convenes Sunday, the Associated Press reports. The House is expected to vote in its first 100 hours on a measure directing the removal of U.S. forces from all hostilities against Iran. Senate Democrats plan similar action. Top Republicans did not immediately comment on the renewed strikes, the AP reported Friday night.",
+   "source": "Associated Press, via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/"
+  },
+  {
+   "when": "Yesterday, 7:48 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Alisa Simmons was sworn in Friday as Tarrant County judge, FOX 4 reports. She is the first Democrat elected to the post since 1986 and the first woman and first African American to hold it. Her first Commissioners Court meeting as judge is January 12.",
@@ -50,7 +50,7 @@
    "url": "https://www.fox4news.com/news/alisa-simmons-officially-sworn-first-democratic-tarrant-county-judge-40-years"
   },
   {
-   "when": "Today, 3:19 p.m.",
+   "when": "Yesterday, 3:19 p.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "A weak tornado damaged homes in a mobile home park in Oxnard, California, early Friday, the second tornado from the storm hitting the state, The Weather Channel reports. Los Angeles ordered people to leave at least 227 properties, mostly in the area burned by the Palisades Fire. The Rose Parade and the Rose Bowl game were postponed until Saturday.",
@@ -58,7 +58,7 @@
    "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day"
   },
   {
-   "when": "Today, 1:47 p.m.",
+   "when": "Yesterday, 1:47 p.m.",
    "place": "local",
    "status": "Developing",
    "text": "Fort Worth police broke up a New Year’s Eve party of about 500 people, mostly teens, in a shopping center lot in the 3400 block of Altamesa Boulevard. Police say people threw fireworks into the crowd and toward officers, and that guns were fired in the crowd. Officers used pepper balls to break up fights, and police said no arrests had been made, CBS News Texas reports.",
@@ -66,7 +66,7 @@
    "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/"
   },
   {
-   "when": "Today, 12:06 p.m.",
+   "when": "Yesterday, 12:06 p.m.",
    "place": "world",
    "status": "Developing",
    "text": "Israeli strikes across Gaza on Friday killed at least 18 people, including a 4-year-old boy, the Associated Press reports, citing hospital staff and health officials there. Israel’s military said the strikes targeted militants. It said it was looking into a later strike in Deir al-Balah and that reports of harm to uninvolved civilians from artillery fire were being examined.",
@@ -74,7 +74,7 @@
    "url": "https://abc7.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/"
   },
   {
-   "when": "Today, 10:53 a.m.",
+   "when": "Yesterday, 10:53 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "A shooting at a shopping plaza in Aberdeen, Maryland, shortly after midnight killed one person and injured several others, the Harford County Sheriff’s Office said. Authorities also reported six people wounded by gunfire in Houston, five in Pittsburgh and one in Nashville.",

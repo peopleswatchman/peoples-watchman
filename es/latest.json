@@ -1,96 +1,96 @@
 {
- "checked": "2027-01-01T23:20:24-06:00",
- "h0": "4ad024ae",
+ "checked": "2027-01-02T01:19:35-06:00",
+ "h0": "77d12083",
  "items": [
   {
-   "when": "Hoy, 9:50 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "El líder demócrata de la Cámara de Representantes, Hakeem Jeffries, dijo que la Cámara considerará a principios de la próxima semana una legislación vinculante para poner fin a la guerra con Irán. El líder demócrata del Senado, Chuck Schumer, dijo que la nueva mayoría de su partido usará “todas las herramientas constitucionales a nuestra disposición” para frenar al presidente Trump. Los demócratas también han amenazado con bloquear los fondos para los combates.",
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-   "h": "2eec2541"
-  },
-  {
-   "when": "Hoy, 6:12 p.m.",
+   "when": "Hoy, 12:26 a.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El pronóstico del National Weather Service para el aeropuerto DFW prevé una mínima de alrededor de 61 grados esta noche y una máxima de cerca de 75 el sábado, con ráfagas de hasta 30 mph. Es probable que haya lluvias y tormentas eléctricas el sábado por la noche, sobre todo después de las 3 a.m. del domingo (70% de probabilidad), y antes del mediodía del domingo (70%). La oficina de Fort Worth dijo que algunas tormentas podrían ser fuertes, con granizo y ráfagas de viento; no aparecían alertas del tiempo para el aeropuerto a última hora del viernes.",
+   "text": "El pronóstico del National Weather Service para el aeropuerto DFW prevé una máxima de cerca de 75 grados el sábado, con ráfagas de hasta 30 mph. Es probable que haya lluvias y tormentas eléctricas el sábado por la noche, sobre todo después de las 3 a.m. del domingo (70% de probabilidad), y se esperan el domingo, sobre todo antes de las 9 a.m. (90%). El viernes, la oficina de Fort Worth dijo que algunas tormentas podrían ser fuertes, con granizo y ráfagas de viento; no aparecían alertas del tiempo para el aeropuerto en la madrugada del sábado.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03",
-   "h": "119af2c8"
+   "h": "44d49912"
   },
   {
-   "when": "Hoy, 9:23 p.m.",
+   "when": "Ayer, 9:23 p.m.",
    "place": "texas",
    "status": "Confirmed",
    "text": "Nathan Johnson prestó juramento el viernes como fiscal general de Texas, el primer demócrata en el cargo desde 1999, informa CBS Austin. En su primer día anunció que el estado retira su petición de anular DACA, el programa para inmigrantes traídos al país cuando eran niños, y que abandona una apelación que defendía la orden del gobernador Greg Abbott, de la época del COVID, que limitaba el transporte de algunos migrantes.",
    "source": "CBS Austin",
    "url": "https://cbsaustin.com/news/local/new-texas-ag-nathan-johnson-makes-significant-moves-on-day-one-says-more-to-come",
-   "h": "73826938"
+   "h": "22dbe379"
   },
   {
-   "when": "Hoy, 9:21 p.m.",
+   "when": "Ayer, 9:21 p.m.",
    "place": "world",
    "status": "Developing",
-   "text": "Los ataques de Estados Unidos e Israel contra Irán continuaron el viernes por la noche, y el ejército de Estados Unidos dijo que seguían en curso operaciones de combate de gran escala. El ejército de Israel dijo que Irán lanzó misiles contra Israel, y sonaron las sirenas en Jerusalén. La televisión estatal iraní dijo que el sitio nuclear de Fordow fue atacado, y citó a la autoridad nuclear de Irán, que dijo que no había riesgo de contaminación radiactiva.",
+   "text": "Los ataques de Estados Unidos e Israel contra Irán continuaron el viernes por la noche, y el ejército de Estados Unidos dijo que seguían en curso operaciones de combate de gran escala. El ejército de Israel dijo que Irán lanzó misiles contra Israel, y un corresponsal de ABC en Jerusalén informó que oyó explosiones en el cielo. La televisión estatal iraní dijo que el sitio nuclear de Fordow fue atacado, y citó a la autoridad nuclear de Irán, que dijo que no había riesgo de contaminación radiactiva.",
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-   "h": "aa81d176"
+   "h": "be29dacd"
   },
   {
-   "when": "Hoy, 9:07 p.m.",
+   "when": "Ayer, 9:07 p.m.",
    "place": "world",
    "status": "Claim only",
    "text": "El presidente Trump le dijo a The New York Times que un ataque de Estados Unidos alcanzó una reunión en la que se cree que estaban el líder supremo de Irán y el jefe de la Guardia Revolucionaria. Calculó la probabilidad de que ambos hayan muerto en “50-50, quizás 70-30”. Sus muertes no se han confirmado.",
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-   "h": "ef260b5"
+   "h": "4bd4cf94"
   },
   {
-   "when": "Hoy, 7:48 p.m.",
+   "when": "Ayer, 8:26 p.m.",
+   "place": "us",
+   "status": "Confirmed",
+   "text": "Los demócratas preparan resoluciones sobre poderes de guerra para detener las acciones militares del presidente Trump en Irán y Cuba una vez que el nuevo Congreso inicie sesiones el domingo, informa Associated Press. Se espera que la Cámara de Representantes vote en sus primeras 100 horas una medida que ordena retirar a las fuerzas de Estados Unidos de todas las hostilidades contra Irán. Los demócratas del Senado planean una acción similar. Los principales republicanos no comentaron de inmediato sobre los nuevos ataques, informó AP el viernes por la noche.",
+   "source": "Associated Press, via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/",
+   "h": "7e0242e4"
+  },
+  {
+   "when": "Ayer, 7:48 p.m.",
    "place": "local",
    "status": "Confirmed",
    "text": "Alisa Simmons prestó juramento el viernes como jueza del condado de Tarrant, informa FOX 4. Es la primera persona demócrata elegida para el cargo desde 1986, y la primera mujer y la primera persona afroamericana en ocuparlo. Su primera reunión de la Corte de Comisionados como jueza es el 12 de enero.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/alisa-simmons-officially-sworn-first-democratic-tarrant-county-judge-40-years",
-   "h": "4791c2c1"
+   "h": "a6fd2fc2"
   },
   {
-   "when": "Hoy, 3:19 p.m.",
+   "when": "Ayer, 3:19 p.m.",
    "place": "us",
    "status": "Confirmed",
    "text": "Un tornado débil dañó casas en un parque de casas móviles en Oxnard, California, el viernes temprano, el segundo tornado de la tormenta que azota el estado, informa The Weather Channel. Los Ángeles ordenó a la gente salir de al menos 227 propiedades, la mayoría en la zona quemada por el incendio Palisades. El Desfile de las Rosas y el partido del Rose Bowl se aplazaron hasta el sábado.",
    "source": "The Weather Channel",
    "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day",
-   "h": "4b82d2ec"
+   "h": "f59288ad"
   },
   {
-   "when": "Hoy, 1:47 p.m.",
+   "when": "Ayer, 1:47 p.m.",
    "place": "local",
    "status": "Developing",
    "text": "La policía de Fort Worth dispersó una fiesta de Nochevieja de unas 500 personas, en su mayoría adolescentes, en el estacionamiento de un centro comercial en la cuadra 3400 de Altamesa Boulevard. La policía dice que hubo personas que lanzaron fuegos artificiales hacia la multitud y en dirección a los agentes, y que se hicieron disparos entre la multitud. Los agentes usaron bolas de pimienta para detener peleas, y la policía dijo que no se había arrestado a nadie, informa CBS News Texas.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/",
-   "h": "c603e4cc"
+   "h": "47717a2b"
   },
   {
-   "when": "Hoy, 12:06 p.m.",
+   "when": "Ayer, 12:06 p.m.",
    "place": "world",
    "status": "Developing",
    "text": "Ataques israelíes en distintas partes de Gaza mataron el viernes al menos a 18 personas, entre ellas un niño de 4 años, informa Associated Press, que cita a personal de hospitales y a funcionarios de salud de allí. El ejército de Israel dijo que los ataques iban dirigidos contra militantes. Dijo que estaba investigando un ataque posterior en Deir al-Balah y que se estaban examinando los informes de daños a civiles no involucrados por fuego de artillería.",
    "source": "Associated Press, via ABC7 Los Angeles",
    "url": "https://abc7.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/",
-   "h": "b984498e"
+   "h": "6506aecf"
   },
   {
-   "when": "Hoy, 10:53 a.m.",
+   "when": "Ayer, 10:53 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "Un tiroteo en una plaza comercial de Aberdeen, Maryland, poco después de la medianoche dejó una persona muerta y varias más heridas, dijo la Oficina del Sheriff del condado de Harford. Las autoridades también informaron de seis personas heridas de bala en Houston, cinco en Pittsburgh y una en Nashville.",
    "source": "Associated Press, via PBS News",
    "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
-   "h": "9baf5f10"
+   "h": "e7fe8811"
   }
  ]
 }
