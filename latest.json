@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T03:19:46-06:00",
+ "checked": "2027-01-02T05:20:10-06:00",
  "items": [
   {
    "when": "Today, 2:33 a.m.",
@@ -40,6 +40,14 @@
    "text": "President Trump told The New York Times that a U.S. strike hit a meeting believed to include Iran’s supreme leader and the head of the Revolutionary Guard. He put the chance that both were killed at “50-50, maybe 70-30.” Their deaths have not been confirmed.",
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+  },
+  {
+   "when": "Yesterday, 8:57 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Iraq’s military said four sites in the country were attacked, including a headquarters of the Popular Mobilization Forces in Baghdad’s Green Zone, The Times of Israel reports. Jordan said it was responding to missiles that breached its airspace; it was not immediately clear whether they were aimed at Jordan or heading toward Israel. Saudi Arabia called for a return to diplomacy, and Britain’s prime minister, in a Friday evening call with President Trump, pressed for alternatives to military action to be considered.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/"
   },
   {
    "when": "Yesterday, 8:26 p.m.",

@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-02T03:19:46-06:00",
- "h0": "b415d525",
+ "checked": "2027-01-02T05:20:10-06:00",
+ "h0": "ba99f26e",
  "items": [
   {
    "when": "Hoy, 2:33 a.m.",
@@ -46,6 +46,15 @@
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
    "h": "4bd4cf94"
+  },
+  {
+   "when": "Ayer, 8:57 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "El ejército de Irak dijo que cuatro lugares del país fueron atacados, entre ellos una sede de las Fuerzas de Movilización Popular en la Zona Verde de Bagdad, informa The Times of Israel. Jordania dijo que estaba respondiendo a misiles que violaron su espacio aéreo; no estaba claro de inmediato si iban dirigidos a Jordania o se dirigían hacia Israel. Arabia Saudita pidió volver a la diplomacia, y el primer ministro británico, en una llamada con el presidente Trump el viernes por la noche, insistió en que se consideraran alternativas a la acción militar.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/",
+   "h": "12db02a5"
   },
   {
    "when": "Ayer, 8:26 p.m.",
