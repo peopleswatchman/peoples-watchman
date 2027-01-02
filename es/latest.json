@@ -1,7 +1,16 @@
 {
- "checked": "2027-01-02T01:19:35-06:00",
- "h0": "77d12083",
+ "checked": "2027-01-02T03:19:46-06:00",
+ "h0": "b415d525",
  "items": [
+  {
+   "when": "Hoy, 2:33 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "El ejército de Israel dijo que sus ataques nocturnos contra Irán tuvieron como objetivo al líder supremo del país, Mojtaba Jamenei. Su portavoz dijo que los resultados todavía se estaban revisando y no dijo si Jamenei había muerto en los ataques.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear",
+   "h": "6d2440ef"
+  },
   {
    "when": "Hoy, 12:26 a.m.",
    "place": "local",

@@ -1,6 +1,14 @@
 {
- "checked": "2027-01-02T01:19:35-06:00",
+ "checked": "2027-01-02T03:19:46-06:00",
  "items": [
+  {
+   "when": "Today, 2:33 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Israel’s military said its overnight strikes on Iran targeted the country’s supreme leader, Mojtaba Khamenei. Its spokesman said the results were still under review and did not say whether he was killed.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear"
+  },
   {
    "when": "Today, 12:26 a.m.",
    "place": "local",
