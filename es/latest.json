@@ -1,7 +1,25 @@
 {
- "checked": "2027-01-02T05:20:10-06:00",
- "h0": "ba99f26e",
+ "checked": "2027-01-02T07:19:22-06:00",
+ "h0": "e1dedfe7",
  "items": [
+  {
+   "when": "Hoy, 6:37 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "CBS News Texas pronostica temperaturas máximas de 70 y tantos grados para el sábado, con tormentas y un frente de rápido movimiento que llegarán al área metropolitana el domingo por la mañana. Dice que el Centro de Predicción de Tormentas (Storm Prediction Center) ubica la mitad este de sus condados en un riesgo de nivel 1 de tiempo severo, con posibles ráfagas de viento y granizo pequeño.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/north-texas-dfw-dallas-weather-forecast-1-2-2027/",
+   "h": "fe9c9b01"
+  },
+  {
+   "when": "Hoy, 4:56 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Kuwait dijo que los restos de misiles y drones iraníes que derribó mataron a tres egipcios e hirieron a tres personas. Funcionarios de Dubái dijeron que la caída de restos mató a una persona de la India e hirió a 12.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "h": "ff9e19f8"
+  },
   {
    "when": "Hoy, 2:33 a.m.",
    "place": "world",
@@ -37,15 +55,6 @@
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
    "h": "be29dacd"
-  },
-  {
-   "when": "Ayer, 9:07 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "El presidente Trump le dijo a The New York Times que un ataque de Estados Unidos alcanzó una reunión en la que se cree que estaban el líder supremo de Irán y el jefe de la Guardia Revolucionaria. Calculó la probabilidad de que ambos hayan muerto en “50-50, quizás 70-30”. Sus muertes no se han confirmado.",
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-   "h": "4bd4cf94"
   },
   {
    "when": "Ayer, 8:57 p.m.",
@@ -100,15 +109,6 @@
    "source": "Associated Press, via ABC7 Los Angeles",
    "url": "https://abc7.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/",
    "h": "6506aecf"
-  },
-  {
-   "when": "Ayer, 10:53 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "Un tiroteo en una plaza comercial de Aberdeen, Maryland, poco después de la medianoche dejó una persona muerta y varias más heridas, dijo la Oficina del Sheriff del condado de Harford. Las autoridades también informaron de seis personas heridas de bala en Houston, cinco en Pittsburgh y una en Nashville.",
-   "source": "Associated Press, via PBS News",
-   "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
-   "h": "e7fe8811"
   }
  ]
 }

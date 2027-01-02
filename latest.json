@@ -1,6 +1,22 @@
 {
- "checked": "2027-01-02T05:20:10-06:00",
+ "checked": "2027-01-02T07:19:22-06:00",
  "items": [
+  {
+   "when": "Today, 6:37 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "CBS News Texas forecasts highs in the 70s Saturday, with storms and a fast-moving front reaching the metroplex Sunday morning. It says the Storm Prediction Center puts the eastern half of its counties at a Level 1 risk for severe weather, with gusty winds and small hail possible.",
+   "source": "CBS News Texas",
+   "url": "https://www.cbsnews.com/texas/news/north-texas-dfw-dallas-weather-forecast-1-2-2027/"
+  },
+  {
+   "when": "Today, 4:56 a.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Kuwait said debris from Iranian missiles and drones it shot down killed three Egyptians and injured three people. Dubai officials said falling debris killed one person from India and injured 12.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+  },
   {
    "when": "Today, 2:33 a.m.",
    "place": "world",
@@ -30,14 +46,6 @@
    "place": "world",
    "status": "Developing",
    "text": "U.S. and Israeli strikes on Iran continued Friday night, and the U.S. military said major combat operations were ongoing. Israel’s military said Iran fired missiles at Israel, and an ABC correspondent in Jerusalem reported hearing explosions overhead. Iranian state TV said the Fordow nuclear site was hit, and cited Iran’s nuclear authority as saying there was no risk of radioactive contamination.",
-   "source": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
-  },
-  {
-   "when": "Yesterday, 9:07 p.m.",
-   "place": "world",
-   "status": "Claim only",
-   "text": "President Trump told The New York Times that a U.S. strike hit a meeting believed to include Iran’s supreme leader and the head of the Revolutionary Guard. He put the chance that both were killed at “50-50, maybe 70-30.” Their deaths have not been confirmed.",
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   },
@@ -88,14 +96,6 @@
    "text": "Israeli strikes across Gaza on Friday killed at least 18 people, including a 4-year-old boy, the Associated Press reports, citing hospital staff and health officials there. Israel’s military said the strikes targeted militants. It said it was looking into a later strike in Deir al-Balah and that reports of harm to uninvolved civilians from artillery fire were being examined.",
    "source": "Associated Press, via ABC7 Los Angeles",
    "url": "https://abc7.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/"
-  },
-  {
-   "when": "Yesterday, 10:53 a.m.",
-   "place": "us",
-   "status": "Developing",
-   "text": "A shooting at a shopping plaza in Aberdeen, Maryland, shortly after midnight killed one person and injured several others, the Harford County Sheriff’s Office said. Authorities also reported six people wounded by gunfire in Houston, five in Pittsburgh and one in Nashville.",
-   "source": "Associated Press, via PBS News",
-   "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations"
   }
  ]
 }
