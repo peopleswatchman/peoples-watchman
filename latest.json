@@ -1,6 +1,22 @@
 {
- "checked": "2027-01-01T19:14:59-06:00",
+ "checked": "2027-01-01T21:19:47-06:00",
  "items": [
+  {
+   "when": "Today, 5:43 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "President Trump said Friday that the United States and Israel launched new joint strikes on Iran, and Israel’s military said it had resumed strikes there. Associated Press journalists in Tehran heard repeated explosions. Iran’s state broadcaster said Iran fired missiles at Israel, and Israel’s military confirmed the launches.",
+   "source": "Associated Press, via WGCU",
+   "url": "https://www.wgcu.org/top-story/2027-01-01/us-and-israel-have-launched-joint-campaign-against-iran"
+  },
+  {
+   "when": "Today, 5:06 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service’s 5:06 p.m. forecast for DFW Airport calls for more clouds tonight, with a low around 61. Saturday’s high is near 75, with gusts up to 30 mph. Showers and thunderstorms are likely Saturday night, mainly after 3 a.m. Sunday (70% chance), and before noon Sunday (70%). The forecast page showed no weather alerts Friday evening.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
+  },
   {
    "when": "Today, 3:19 p.m.",
    "place": "us",
@@ -16,14 +32,6 @@
    "text": "Fort Worth police broke up a New Year’s Eve party of about 500 people, mostly teens, in a shopping center lot in the 3400 block of Altamesa Boulevard. Police say people threw fireworks into the crowd and toward officers, and that guns were fired in the crowd. Officers used pepper balls to break up fights, and police said no arrests had been made, CBS News Texas reports.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/"
-  },
-  {
-   "when": "Today, 12:26 p.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service’s 12:26 p.m. forecast for Fort Worth calls for more clouds tonight, with a low around 61. Saturday’s high is near 77, with gusts up to 30 mph. Showers and thunderstorms are expected Saturday night, mainly after 3 a.m. (80% chance), and are likely before noon Sunday (60%). The forecast page showed no weather alerts as of early Friday afternoon.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35"
   },
   {
    "when": "Today, 12:06 p.m.",
@@ -72,14 +80,6 @@
    "text": "A federal judge in Massachusetts on Thursday put on hold ICE rules for fines of up to $998 a day for people who willfully do not obey an order to leave the country, Lawyer Monthly reports. The order is temporary and does not cancel fines already given. ICE can still give fines under its older steps, Lawyer Monthly says.",
    "source": "Lawyer Monthly",
    "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/"
-  },
-  {
-   "when": "Yesterday, 9:54 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "A three-alarm fire burned a pool company near Southwest Boulevard in Fort Worth on New Year’s Eve. BenbrookLife reports it was under control after about three hours, and NBC 5’s early report said no one was hurt. WFAA reports the cause is being investigated.",
-   "source": "WFAA, via NewsBreak",
-   "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve"
   }
  ]
 }

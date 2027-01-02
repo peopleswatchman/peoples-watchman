@@ -1,7 +1,25 @@
 {
- "checked": "2027-01-01T19:14:59-06:00",
- "h0": "76d8d1b2",
+ "checked": "2027-01-01T21:19:47-06:00",
+ "h0": "93354943",
  "items": [
+  {
+   "when": "Hoy, 5:43 p.m.",
+   "place": "world",
+   "status": "Confirmed",
+   "text": "El presidente Trump dijo el viernes que Estados Unidos e Israel lanzaron nuevos ataques conjuntos contra Irán, y el ejército de Israel dijo que había reanudado los ataques allí. Periodistas de Associated Press en Teherán oyeron explosiones repetidas. La emisora estatal de Irán dijo que Irán disparó misiles contra Israel, y el ejército de Israel confirmó los lanzamientos.",
+   "source": "Associated Press, via WGCU",
+   "url": "https://www.wgcu.org/top-story/2027-01-01/us-and-israel-have-launched-joint-campaign-against-iran",
+   "h": "746713a1"
+  },
+  {
+   "when": "Hoy, 5:06 p.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El pronóstico de las 5:06 p.m. del National Weather Service para el aeropuerto DFW indica más nubes esta noche, con una mínima de alrededor de 61 grados. La máxima del sábado será de cerca de 75, con ráfagas de hasta 30 mph. Es probable que haya lluvias y tormentas eléctricas el sábado por la noche, principalmente después de las 3 a.m. del domingo (70% de probabilidad), y antes del mediodía del domingo (70%). La página del pronóstico no mostraba alertas del tiempo el viernes por la noche.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03",
+   "h": "79cbeaad"
+  },
   {
    "when": "Hoy, 3:19 p.m.",
    "place": "us",
@@ -19,15 +37,6 @@
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/",
    "h": "c603e4cc"
-  },
-  {
-   "when": "Hoy, 12:26 p.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El pronóstico de las 12:26 p.m. del National Weather Service para Fort Worth prevé más nubes esta noche, con una mínima de alrededor de 61 grados. La máxima del sábado será cercana a 77 grados, con ráfagas de hasta 30 mph. Se esperan lluvias y tormentas eléctricas el sábado por la noche, principalmente después de las 3 a.m. (80% de probabilidad), y son probables antes del mediodía del domingo (60%). Hasta las primeras horas de la tarde del viernes, la página del pronóstico no mostraba alertas del tiempo.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=32.78&lon=-97.35",
-   "h": "65a2c698"
   },
   {
    "when": "Hoy, 12:06 p.m.",
@@ -82,15 +91,6 @@
    "source": "Lawyer Monthly",
    "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/",
    "h": "db154483"
-  },
-  {
-   "when": "Ayer, 9:54 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "Un incendio de tres alarmas quemó una empresa de piscinas cerca de Southwest Boulevard en Fort Worth en la víspera de Año Nuevo. BenbrookLife informa que quedó bajo control después de unas tres horas, y el primer reporte de NBC 5 decía que nadie resultó herido. WFAA informa que se investiga la causa.",
-   "source": "WFAA, via NewsBreak",
-   "url": "https://www.newsbreak.com/wfaa-509901/5101898280367-a-major-fire-burned-at-a-fort-worth-pool-supply-facility-on-new-year-s-eve",
-   "h": "51097036"
   }
  ]
 }
