@@ -1,6 +1,22 @@
 {
- "checked": "2027-01-02T09:19:50-06:00",
+ "checked": "2027-01-02T11:19:42-06:00",
  "items": [
+  {
+   "when": "This morning",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service in Fort Worth expects a line of showers and storms to move from west to east across North and Central Texas late Saturday night into Sunday morning. It says a few storms may bring small hail and gusty winds, and rainfall should average about 0.25 to 0.75 inches across most of the region.",
+   "source": "National Weather Service",
+   "url": "https://www.weather.gov/fwd/?n=gettheword"
+  },
+  {
+   "when": "Today, 10:25 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "The Rose Parade was underway Saturday in Pasadena, California, after a storm postponed it and the Rose Bowl game, which was set for later in the day, USA TODAY reports. Parts of Pasadena got more than 6 inches of rain in 48 hours, by preliminary reports, and the National Weather Service says another storm will bring a renewed risk of flooding to California this weekend into early next week. A man is missing after floodwaters swept his car away in Apple Valley on Friday, according to the Victorville Daily Press, and the San Bernardino County sheriff’s department says searches have not found him.",
+   "source": "USA TODAY, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/rose-parade-underway-amid-lull-162553450.html"
+  },
   {
    "when": "Today, 6:37 a.m.",
    "place": "local",
@@ -8,14 +24,6 @@
    "text": "CBS News Texas forecasts highs in the 70s Saturday, with storms and a fast-moving front reaching the metroplex Sunday morning. It says the Storm Prediction Center puts the eastern half of its counties at a Level 1 risk for severe weather, with gusty winds and small hail possible.",
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/north-texas-dfw-dallas-weather-forecast-1-2-2027/"
-  },
-  {
-   "when": "Today, 5:08 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service forecast for Tarrant County calls for a high in the mid 70s Saturday, with gusts up to 30 mph in the afternoon. Showers and thunderstorms are expected after midnight and Sunday morning (90% chance), with clearing Sunday afternoon. No watches or warnings were shown with the 5:08 a.m. forecast.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?zoneid=TXZ118&FcstType=text&TextType=2"
   },
   {
    "when": "Today, 4:56 a.m.",
@@ -80,14 +88,6 @@
    "text": "Alisa Simmons was sworn in Friday as Tarrant County judge, FOX 4 reports. She is the first Democrat elected to the post since 1986 and the first woman and first African American to hold it. Her first Commissioners Court meeting as judge is January 12.",
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/alisa-simmons-officially-sworn-first-democratic-tarrant-county-judge-40-years"
-  },
-  {
-   "when": "Yesterday, 3:19 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "A weak tornado damaged homes in a mobile home park in Oxnard, California, early Friday, the second tornado from the storm hitting the state, The Weather Channel reports. Los Angeles ordered people to leave at least 227 properties, mostly in the area burned by the Palisades Fire. The Rose Parade and the Rose Bowl game were postponed until Saturday.",
-   "source": "The Weather Channel",
-   "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day"
   },
   {
    "when": "Yesterday, 12:06 p.m.",

@@ -1,7 +1,25 @@
 {
- "checked": "2027-01-02T09:19:50-06:00",
- "h0": "49e929c4",
+ "checked": "2027-01-02T11:19:42-06:00",
+ "h0": "90df227e",
  "items": [
+  {
+   "when": "Esta mañana",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El Servicio Meteorológico Nacional en Fort Worth pronostica que una línea de lluvias y tormentas avanzará de oeste a este por el norte y el centro de Texas desde tarde en la noche del sábado hasta la mañana del domingo. Dice que algunas tormentas pueden traer granizo pequeño y ráfagas de viento, y que la lluvia debería promediar entre 0.25 y 0.75 pulgadas, aproximadamente, en la mayor parte de la región.",
+   "source": "National Weather Service",
+   "url": "https://www.weather.gov/fwd/?n=gettheword",
+   "h": "3f2eda13"
+  },
+  {
+   "when": "Hoy, 10:25 a.m.",
+   "place": "us",
+   "status": "Developing",
+   "text": "El Desfile de las Rosas estaba en marcha el sábado en Pasadena, California, después de que una tormenta obligó a posponer el desfile y el partido del Rose Bowl, que estaba previsto para más tarde ese día, informa USA TODAY. Partes de Pasadena recibieron más de 6 pulgadas de lluvia en 48 horas, según informes preliminares, y el Servicio Meteorológico Nacional dice que otra tormenta traerá un nuevo riesgo de inundaciones a California este fin de semana y hasta principios de la próxima semana. Un hombre está desaparecido después de que las aguas de una inundación arrastraron su auto en Apple Valley el viernes, según el Victorville Daily Press, y el departamento del sheriff del condado de San Bernardino dice que las búsquedas no lo han encontrado.",
+   "source": "USA TODAY, via Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/articles/rose-parade-underway-amid-lull-162553450.html",
+   "h": "9bd14d8e"
+  },
   {
    "when": "Hoy, 6:37 a.m.",
    "place": "local",
@@ -10,15 +28,6 @@
    "source": "CBS News Texas",
    "url": "https://www.cbsnews.com/texas/news/north-texas-dfw-dallas-weather-forecast-1-2-2027/",
    "h": "fe9c9b01"
-  },
-  {
-   "when": "Hoy, 5:08 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El pronóstico del Servicio Nacional de Meteorología para el condado de Tarrant prevé una máxima de alrededor de 75 grados el sábado, con ráfagas de viento de hasta 30 mph por la tarde. Se esperan lluvias y tormentas eléctricas después de la medianoche y el domingo por la mañana (90% de probabilidad), y que el cielo se despeje el domingo por la tarde. No aparecían avisos ni alertas de vigilancia con el pronóstico de las 5:08 a.m.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?zoneid=TXZ118&FcstType=text&TextType=2",
-   "h": "f6b710a3"
   },
   {
    "when": "Hoy, 4:56 a.m.",
@@ -91,15 +100,6 @@
    "source": "FOX 4 Dallas-Fort Worth",
    "url": "https://www.fox4news.com/news/alisa-simmons-officially-sworn-first-democratic-tarrant-county-judge-40-years",
    "h": "a6fd2fc2"
-  },
-  {
-   "when": "Ayer, 3:19 p.m.",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Un tornado débil dañó casas en un parque de casas móviles en Oxnard, California, el viernes temprano, el segundo tornado de la tormenta que azota el estado, informa The Weather Channel. Los Ángeles ordenó a la gente salir de al menos 227 propiedades, la mayoría en la zona quemada por el incendio Palisades. El Desfile de las Rosas y el partido del Rose Bowl se aplazaron hasta el sábado.",
-   "source": "The Weather Channel",
-   "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day",
-   "h": "f59288ad"
   },
   {
    "when": "Ayer, 12:06 p.m.",
