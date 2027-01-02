@@ -1,24 +1,60 @@
 {
- "checked": "2027-01-01T21:19:47-06:00",
- "h0": "93354943",
+ "checked": "2027-01-01T23:20:24-06:00",
+ "h0": "4ad024ae",
  "items": [
   {
-   "when": "Hoy, 5:43 p.m.",
-   "place": "world",
+   "when": "Hoy, 9:50 p.m.",
+   "place": "us",
    "status": "Confirmed",
-   "text": "El presidente Trump dijo el viernes que Estados Unidos e Israel lanzaron nuevos ataques conjuntos contra Irán, y el ejército de Israel dijo que había reanudado los ataques allí. Periodistas de Associated Press en Teherán oyeron explosiones repetidas. La emisora estatal de Irán dijo que Irán disparó misiles contra Israel, y el ejército de Israel confirmó los lanzamientos.",
-   "source": "Associated Press, via WGCU",
-   "url": "https://www.wgcu.org/top-story/2027-01-01/us-and-israel-have-launched-joint-campaign-against-iran",
-   "h": "746713a1"
+   "text": "El líder demócrata de la Cámara de Representantes, Hakeem Jeffries, dijo que la Cámara considerará a principios de la próxima semana una legislación vinculante para poner fin a la guerra con Irán. El líder demócrata del Senado, Chuck Schumer, dijo que la nueva mayoría de su partido usará “todas las herramientas constitucionales a nuestra disposición” para frenar al presidente Trump. Los demócratas también han amenazado con bloquear los fondos para los combates.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "h": "2eec2541"
   },
   {
-   "when": "Hoy, 5:06 p.m.",
+   "when": "Hoy, 6:12 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "El pronóstico de las 5:06 p.m. del National Weather Service para el aeropuerto DFW indica más nubes esta noche, con una mínima de alrededor de 61 grados. La máxima del sábado será de cerca de 75, con ráfagas de hasta 30 mph. Es probable que haya lluvias y tormentas eléctricas el sábado por la noche, principalmente después de las 3 a.m. del domingo (70% de probabilidad), y antes del mediodía del domingo (70%). La página del pronóstico no mostraba alertas del tiempo el viernes por la noche.",
+   "text": "El pronóstico del National Weather Service para el aeropuerto DFW prevé una mínima de alrededor de 61 grados esta noche y una máxima de cerca de 75 el sábado, con ráfagas de hasta 30 mph. Es probable que haya lluvias y tormentas eléctricas el sábado por la noche, sobre todo después de las 3 a.m. del domingo (70% de probabilidad), y antes del mediodía del domingo (70%). La oficina de Fort Worth dijo que algunas tormentas podrían ser fuertes, con granizo y ráfagas de viento; no aparecían alertas del tiempo para el aeropuerto a última hora del viernes.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03",
-   "h": "79cbeaad"
+   "h": "119af2c8"
+  },
+  {
+   "when": "Hoy, 9:23 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Nathan Johnson prestó juramento el viernes como fiscal general de Texas, el primer demócrata en el cargo desde 1999, informa CBS Austin. En su primer día anunció que el estado retira su petición de anular DACA, el programa para inmigrantes traídos al país cuando eran niños, y que abandona una apelación que defendía la orden del gobernador Greg Abbott, de la época del COVID, que limitaba el transporte de algunos migrantes.",
+   "source": "CBS Austin",
+   "url": "https://cbsaustin.com/news/local/new-texas-ag-nathan-johnson-makes-significant-moves-on-day-one-says-more-to-come",
+   "h": "73826938"
+  },
+  {
+   "when": "Hoy, 9:21 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "Los ataques de Estados Unidos e Israel contra Irán continuaron el viernes por la noche, y el ejército de Estados Unidos dijo que seguían en curso operaciones de combate de gran escala. El ejército de Israel dijo que Irán lanzó misiles contra Israel, y sonaron las sirenas en Jerusalén. La televisión estatal iraní dijo que el sitio nuclear de Fordow fue atacado, y citó a la autoridad nuclear de Irán, que dijo que no había riesgo de contaminación radiactiva.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "h": "aa81d176"
+  },
+  {
+   "when": "Hoy, 9:07 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El presidente Trump le dijo a The New York Times que un ataque de Estados Unidos alcanzó una reunión en la que se cree que estaban el líder supremo de Irán y el jefe de la Guardia Revolucionaria. Calculó la probabilidad de que ambos hayan muerto en “50-50, quizás 70-30”. Sus muertes no se han confirmado.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "h": "ef260b5"
+  },
+  {
+   "when": "Hoy, 7:48 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Alisa Simmons prestó juramento el viernes como jueza del condado de Tarrant, informa FOX 4. Es la primera persona demócrata elegida para el cargo desde 1986, y la primera mujer y la primera persona afroamericana en ocuparlo. Su primera reunión de la Corte de Comisionados como jueza es el 12 de enero.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/alisa-simmons-officially-sworn-first-democratic-tarrant-county-judge-40-years",
+   "h": "4791c2c1"
   },
   {
    "when": "Hoy, 3:19 p.m.",
@@ -48,15 +84,6 @@
    "h": "b984498e"
   },
   {
-   "when": "Hoy, 11:35 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Jared Williams prestó juramento el viernes por la mañana como comisionado del Precinto 2 del condado de Tarrant en la subsede del tribunal del condado (Sub-Courthouse) en Arlington, informa el Star-Telegram. También estaba previsto que la jueza del condado recién elegida, Alisa Simmons, y la comisionada del Precinto 4 recién elegida, Nydia Cardenas, prestaran juramento antes de que terminara el día.",
-   "source": "Fort Worth Star-Telegram, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/let-tarrant-officials-sworn-commissioner-173537574.html",
-   "h": "1074a3e6"
-  },
-  {
    "when": "Hoy, 10:53 a.m.",
    "place": "us",
    "status": "Developing",
@@ -64,33 +91,6 @@
    "source": "Associated Press, via PBS News",
    "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
    "h": "9baf5f10"
-  },
-  {
-   "when": "Evento de hoy",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Estaba previsto que Nathan Johnson prestara juramento como fiscal general de Texas hoy a las 3 p.m. en Austin, en reemplazo de Ken Paxton. Dijo a NBC 5 que quiere examinar más de cerca a las grandes empresas de tecnología, y planea revisar cómo la oficina maneja la aplicación de las leyes de inmigración.",
-   "source": "NBC 5 Dallas-Fort Worth",
-   "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/incoming-attorney-general-nathan-johnson-outlines-administration-priorities/4123251/",
-   "h": "6536de6e"
-  },
-  {
-   "when": "Desde ayer",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Ucrania y Rusia dicen, cada una, que la otra está violando la tregua de Año Nuevo. Radio Free Europe dice que las afirmaciones no se pudieron verificar de inmediato. Cada lado liberó a 350 prisioneros más el jueves.",
-   "source": "Radio Free Europe/Radio Liberty",
-   "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
-   "h": "b0977a71"
-  },
-  {
-   "when": "Desde ayer",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "Un juez federal de Massachusetts suspendió el jueves las reglas de ICE para multas de hasta $998 por día a personas que intencionalmente no obedecen una orden de salir del país, informa Lawyer Monthly. La orden es temporal y no cancela las multas ya impuestas. ICE todavía puede imponer multas con sus procedimientos anteriores, dice Lawyer Monthly.",
-   "source": "Lawyer Monthly",
-   "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/",
-   "h": "db154483"
   }
  ]
 }

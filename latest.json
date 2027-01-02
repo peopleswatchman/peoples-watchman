@@ -1,21 +1,53 @@
 {
- "checked": "2027-01-01T21:19:47-06:00",
+ "checked": "2027-01-01T23:20:24-06:00",
  "items": [
   {
-   "when": "Today, 5:43 p.m.",
-   "place": "world",
+   "when": "Today, 9:50 p.m.",
+   "place": "us",
    "status": "Confirmed",
-   "text": "President Trump said Friday that the United States and Israel launched new joint strikes on Iran, and Israel’s military said it had resumed strikes there. Associated Press journalists in Tehran heard repeated explosions. Iran’s state broadcaster said Iran fired missiles at Israel, and Israel’s military confirmed the launches.",
-   "source": "Associated Press, via WGCU",
-   "url": "https://www.wgcu.org/top-story/2027-01-01/us-and-israel-have-launched-joint-campaign-against-iran"
+   "text": "House Democratic leader Hakeem Jeffries said the House will take up binding legislation early next week to end the war with Iran. Senate Democratic leader Chuck Schumer said his party’s new majority will use “every constitutional tool at our disposal” to rein in President Trump. Democrats have also threatened to block funding for the fighting.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   },
   {
-   "when": "Today, 5:06 p.m.",
+   "when": "Today, 6:12 p.m.",
    "place": "local",
    "status": "Forecast",
-   "text": "The National Weather Service’s 5:06 p.m. forecast for DFW Airport calls for more clouds tonight, with a low around 61. Saturday’s high is near 75, with gusts up to 30 mph. Showers and thunderstorms are likely Saturday night, mainly after 3 a.m. Sunday (70% chance), and before noon Sunday (70%). The forecast page showed no weather alerts Friday evening.",
+   "text": "The National Weather Service forecast for DFW Airport calls for a low around 61 tonight and a high near 75 Saturday, with gusts up to 30 mph. Showers and thunderstorms are likely Saturday night, mainly after 3 a.m. Sunday (70% chance), and before noon Sunday (70%). The Fort Worth office said a few storms could be strong, with hail and gusty winds; no weather alerts were showing for the airport late Friday.",
    "source": "National Weather Service",
    "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
+  },
+  {
+   "when": "Today, 9:23 p.m.",
+   "place": "texas",
+   "status": "Confirmed",
+   "text": "Nathan Johnson was sworn in Friday as Texas attorney general, the first Democrat in the job since 1999, CBS Austin reports. On his first day he announced the state is withdrawing its motion to void DACA, the program for immigrants brought to the country as children, and dropping an appeal defending Gov. Greg Abbott’s COVID-era order limiting transportation of some migrants.",
+   "source": "CBS Austin",
+   "url": "https://cbsaustin.com/news/local/new-texas-ag-nathan-johnson-makes-significant-moves-on-day-one-says-more-to-come"
+  },
+  {
+   "when": "Today, 9:21 p.m.",
+   "place": "world",
+   "status": "Developing",
+   "text": "U.S. and Israeli strikes on Iran continued Friday night, and the U.S. military said major combat operations were ongoing. Israel’s military said Iran fired missiles at Israel, and sirens sounded in Jerusalem. Iranian state TV said the Fordow nuclear site was hit, and cited Iran’s nuclear authority as saying there was no risk of radioactive contamination.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+  },
+  {
+   "when": "Today, 9:07 p.m.",
+   "place": "world",
+   "status": "Claim only",
+   "text": "President Trump told The New York Times that a U.S. strike hit a meeting believed to include Iran’s supreme leader and the head of the Revolutionary Guard. He put the chance that both were killed at “50-50, maybe 70-30.” Their deaths have not been confirmed.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+  },
+  {
+   "when": "Today, 7:48 p.m.",
+   "place": "local",
+   "status": "Confirmed",
+   "text": "Alisa Simmons was sworn in Friday as Tarrant County judge, FOX 4 reports. She is the first Democrat elected to the post since 1986 and the first woman and first African American to hold it. Her first Commissioners Court meeting as judge is January 12.",
+   "source": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.fox4news.com/news/alisa-simmons-officially-sworn-first-democratic-tarrant-county-judge-40-years"
   },
   {
    "when": "Today, 3:19 p.m.",
@@ -42,44 +74,12 @@
    "url": "https://abc7.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/"
   },
   {
-   "when": "Today, 11:35 a.m.",
-   "place": "local",
-   "status": "Confirmed",
-   "text": "Jared Williams was sworn in Friday morning as Tarrant County’s Precinct 2 commissioner at the county’s Sub-Courthouse in Arlington, the Star-Telegram reports. Newly elected County Judge Alisa Simmons and Precinct 4 Commissioner Nydia Cardenas were also due to be sworn in by the end of the day.",
-   "source": "Fort Worth Star-Telegram, via Yahoo News",
-   "url": "https://www.yahoo.com/news/politics/articles/let-tarrant-officials-sworn-commissioner-173537574.html"
-  },
-  {
    "when": "Today, 10:53 a.m.",
    "place": "us",
    "status": "Developing",
    "text": "A shooting at a shopping plaza in Aberdeen, Maryland, shortly after midnight killed one person and injured several others, the Harford County Sheriff’s Office said. Authorities also reported six people wounded by gunfire in Houston, five in Pittsburgh and one in Nashville.",
    "source": "Associated Press, via PBS News",
    "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations"
-  },
-  {
-   "when": "Event today",
-   "place": "texas",
-   "status": "Confirmed",
-   "text": "Nathan Johnson was scheduled to be sworn in as Texas attorney general at 3 p.m. today in Austin, replacing Ken Paxton. He told NBC 5 he wants to look harder at big technology companies, and he plans to review how the office handles immigration enforcement.",
-   "source": "NBC 5 Dallas-Fort Worth",
-   "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/incoming-attorney-general-nathan-johnson-outlines-administration-priorities/4123251/"
-  },
-  {
-   "when": "Since yesterday",
-   "place": "world",
-   "status": "Claim only",
-   "text": "Ukraine and Russia each say the other is breaking the New Year truce. Radio Free Europe says the claims could not be checked right away. Each side freed 350 more prisoners Thursday.",
-   "source": "Radio Free Europe/Radio Liberty",
-   "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
-  },
-  {
-   "when": "Since yesterday",
-   "place": "us",
-   "status": "Confirmed",
-   "text": "A federal judge in Massachusetts on Thursday put on hold ICE rules for fines of up to $998 a day for people who willfully do not obey an order to leave the country, Lawyer Monthly reports. The order is temporary and does not cancel fines already given. ICE can still give fines under its older steps, Lawyer Monthly says.",
-   "source": "Lawyer Monthly",
-   "url": "https://lawyer-monthly.com/2027/01/ice-immigration-fines-court-ruling/"
   }
  ]
 }
