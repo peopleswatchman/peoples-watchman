@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-02T07:19:22-06:00",
- "h0": "e1dedfe7",
+ "checked": "2027-01-02T09:19:50-06:00",
+ "h0": "49e929c4",
  "items": [
   {
    "when": "Hoy, 6:37 a.m.",
@@ -12,6 +12,15 @@
    "h": "fe9c9b01"
   },
   {
+   "when": "Hoy, 5:08 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "El pronóstico del Servicio Nacional de Meteorología para el condado de Tarrant prevé una máxima de alrededor de 75 grados el sábado, con ráfagas de viento de hasta 30 mph por la tarde. Se esperan lluvias y tormentas eléctricas después de la medianoche y el domingo por la mañana (90% de probabilidad), y que el cielo se despeje el domingo por la tarde. No aparecían avisos ni alertas de vigilancia con el pronóstico de las 5:08 a.m.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?zoneid=TXZ118&FcstType=text&TextType=2",
+   "h": "f6b710a3"
+  },
+  {
    "when": "Hoy, 4:56 a.m.",
    "place": "world",
    "status": "Developing",
@@ -21,6 +30,24 @@
    "h": "ff9e19f8"
   },
   {
+   "when": "Esta mañana",
+   "place": "world",
+   "status": "Claim only",
+   "text": "El ejército de Ucrania dice que ataques rusos mataron a 16 civiles e hirieron a 44 durante la tregua de Año Nuevo de 48 horas, que ya terminó, y contó 9,775 violaciones de la tregua. Rusia dijo el viernes que Ucrania la rompió más de 4,000 veces. Ninguno de los dos conteos ha sido confirmado de forma independiente.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire",
+   "h": "2adcc13b"
+  },
+  {
+   "when": "Esta mañana",
+   "place": "texas",
+   "status": "Developing",
+   "text": "La policía de Houston dice que seis personas recibieron disparos en una reunión afuera de un complejo de apartamentos en el noroeste de la ciudad, informa Associated Press. Un niño o niña de 8 años y un hombre de 29 años estaban en estado crítico, y la persona sospechosa seguía prófuga la madrugada del sábado.",
+   "source": "Associated Press, via ABC News",
+   "url": "https://abcnews.com/US/wireStory/multiple-people-killed-injured-gunfire-new-years-celebrations-139298221",
+   "h": "2ba282c4"
+  },
+  {
    "when": "Hoy, 2:33 a.m.",
    "place": "world",
    "status": "Developing",
@@ -28,15 +55,6 @@
    "source": "The Times of Israel",
    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear",
    "h": "6d2440ef"
-  },
-  {
-   "when": "Hoy, 12:26 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "El pronóstico del National Weather Service para el aeropuerto DFW prevé una máxima de cerca de 75 grados el sábado, con ráfagas de hasta 30 mph. Es probable que haya lluvias y tormentas eléctricas el sábado por la noche, sobre todo después de las 3 a.m. del domingo (70% de probabilidad), y se esperan el domingo, sobre todo antes de las 9 a.m. (90%). El viernes, la oficina de Fort Worth dijo que algunas tormentas podrían ser fuertes, con granizo y ráfagas de viento; no aparecían alertas del tiempo para el aeropuerto en la madrugada del sábado.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03",
-   "h": "44d49912"
   },
   {
    "when": "Ayer, 9:23 p.m.",
@@ -55,15 +73,6 @@
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
    "h": "be29dacd"
-  },
-  {
-   "when": "Ayer, 8:57 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "El ejército de Irak dijo que cuatro lugares del país fueron atacados, entre ellos una sede de las Fuerzas de Movilización Popular en la Zona Verde de Bagdad, informa The Times of Israel. Jordania dijo que estaba respondiendo a misiles que violaron su espacio aéreo; no estaba claro de inmediato si iban dirigidos a Jordania o se dirigían hacia Israel. Arabia Saudita pidió volver a la diplomacia, y el primer ministro británico, en una llamada con el presidente Trump el viernes por la noche, insistió en que se consideraran alternativas a la acción militar.",
-   "source": "The Times of Israel",
-   "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/",
-   "h": "12db02a5"
   },
   {
    "when": "Ayer, 8:26 p.m.",
@@ -91,15 +100,6 @@
    "source": "The Weather Channel",
    "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day",
    "h": "f59288ad"
-  },
-  {
-   "when": "Ayer, 1:47 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "La policía de Fort Worth dispersó una fiesta de Nochevieja de unas 500 personas, en su mayoría adolescentes, en el estacionamiento de un centro comercial en la cuadra 3400 de Altamesa Boulevard. La policía dice que hubo personas que lanzaron fuegos artificiales hacia la multitud y en dirección a los agentes, y que se hicieron disparos entre la multitud. Los agentes usaron bolas de pimienta para detener peleas, y la policía dijo que no se había arrestado a nadie, informa CBS News Texas.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/",
-   "h": "47717a2b"
   },
   {
    "when": "Ayer, 12:06 p.m.",

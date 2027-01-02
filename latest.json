@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T07:19:22-06:00",
+ "checked": "2027-01-02T09:19:50-06:00",
  "items": [
   {
    "when": "Today, 6:37 a.m.",
@@ -10,6 +10,14 @@
    "url": "https://www.cbsnews.com/texas/news/north-texas-dfw-dallas-weather-forecast-1-2-2027/"
   },
   {
+   "when": "Today, 5:08 a.m.",
+   "place": "local",
+   "status": "Forecast",
+   "text": "The National Weather Service forecast for Tarrant County calls for a high in the mid 70s Saturday, with gusts up to 30 mph in the afternoon. Showers and thunderstorms are expected after midnight and Sunday morning (90% chance), with clearing Sunday afternoon. No watches or warnings were shown with the 5:08 a.m. forecast.",
+   "source": "National Weather Service",
+   "url": "https://forecast.weather.gov/MapClick.php?zoneid=TXZ118&FcstType=text&TextType=2"
+  },
+  {
    "when": "Today, 4:56 a.m.",
    "place": "world",
    "status": "Developing",
@@ -18,20 +26,28 @@
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   },
   {
+   "when": "This morning",
+   "place": "world",
+   "status": "Claim only",
+   "text": "Ukraine’s military says Russian attacks killed 16 civilians and hurt 44 during the 48-hour New Year truce, which has ended, and it counted 9,775 violations. Russia said Friday that Ukraine broke the truce more than 4,000 times. Neither side’s count has been independently confirmed.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire"
+  },
+  {
+   "when": "This morning",
+   "place": "texas",
+   "status": "Developing",
+   "text": "Houston police say six people were shot at a gathering outside an apartment complex in the northwest part of the city, the Associated Press reports. An 8-year-old and a 29-year-old man were in critical condition, and the suspect was still at large early Saturday.",
+   "source": "Associated Press, via ABC News",
+   "url": "https://abcnews.com/US/wireStory/multiple-people-killed-injured-gunfire-new-years-celebrations-139298221"
+  },
+  {
    "when": "Today, 2:33 a.m.",
    "place": "world",
    "status": "Developing",
    "text": "Israel’s military said its overnight strikes on Iran targeted the country’s supreme leader, Mojtaba Khamenei. Its spokesman said the results were still under review and did not say whether he was killed.",
    "source": "The Times of Israel",
    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear"
-  },
-  {
-   "when": "Today, 12:26 a.m.",
-   "place": "local",
-   "status": "Forecast",
-   "text": "The National Weather Service forecast for DFW Airport calls for a high near 75 Saturday, with gusts up to 30 mph. Showers and thunderstorms are likely Saturday night, mainly after 3 a.m. Sunday (70% chance), and expected Sunday, mainly before 9 a.m. (90%). On Friday the Fort Worth office said a few storms could be strong, with hail and gusty winds; no weather alerts were showing for the airport early Saturday.",
-   "source": "National Weather Service",
-   "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03"
   },
   {
    "when": "Yesterday, 9:23 p.m.",
@@ -48,14 +64,6 @@
    "text": "U.S. and Israeli strikes on Iran continued Friday night, and the U.S. military said major combat operations were ongoing. Israel’s military said Iran fired missiles at Israel, and an ABC correspondent in Jerusalem reported hearing explosions overhead. Iranian state TV said the Fordow nuclear site was hit, and cited Iran’s nuclear authority as saying there was no risk of radioactive contamination.",
    "source": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
-  },
-  {
-   "when": "Yesterday, 8:57 p.m.",
-   "place": "world",
-   "status": "Developing",
-   "text": "Iraq’s military said four sites in the country were attacked, including a headquarters of the Popular Mobilization Forces in Baghdad’s Green Zone, The Times of Israel reports. Jordan said it was responding to missiles that breached its airspace; it was not immediately clear whether they were aimed at Jordan or heading toward Israel. Saudi Arabia called for a return to diplomacy, and Britain’s prime minister, in a Friday evening call with President Trump, pressed for alternatives to military action to be considered.",
-   "source": "The Times of Israel",
-   "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/"
   },
   {
    "when": "Yesterday, 8:26 p.m.",
@@ -80,14 +88,6 @@
    "text": "A weak tornado damaged homes in a mobile home park in Oxnard, California, early Friday, the second tornado from the storm hitting the state, The Weather Channel reports. Los Angeles ordered people to leave at least 227 properties, mostly in the area burned by the Palisades Fire. The Rose Parade and the Rose Bowl game were postponed until Saturday.",
    "source": "The Weather Channel",
    "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day"
-  },
-  {
-   "when": "Yesterday, 1:47 p.m.",
-   "place": "local",
-   "status": "Developing",
-   "text": "Fort Worth police broke up a New Year’s Eve party of about 500 people, mostly teens, in a shopping center lot in the 3400 block of Altamesa Boulevard. Police say people threw fireworks into the crowd and toward officers, and that guns were fired in the crowd. Officers used pepper balls to break up fights, and police said no arrests had been made, CBS News Texas reports.",
-   "source": "CBS News Texas",
-   "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/"
   },
   {
    "when": "Yesterday, 12:06 p.m.",
