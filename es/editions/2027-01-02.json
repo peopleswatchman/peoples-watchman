@@ -1,0 +1,480 @@
+{
+ "date": "2027-01-02",
+ "updated": "5:57 a.m. Central",
+ "h0": "b518cce9",
+ "stories": [
+  {
+   "id": "us-israel-strike-iran-again",
+   "place": "world",
+   "topic": "War & conflict",
+   "lead": true,
+   "headline": "Estados Unidos e Israel vuelven a atacar a Irán; no se sabe qué pasó con el líder supremo iraní",
+   "summary": "Los ataques empezaron el viernes por la noche, hora de Estados Unidos, la madrugada del sábado en Irán. Irán respondió con misiles y drones.",
+   "photo": {
+    "file": "photos/tehran-skyline.jpg",
+    "alt": "Vista en blanco y negro de Teherán y sus montañas",
+    "credit": "Foto de archivo: Julia Maudlin, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El presidente Trump dijo que ordenó ataques con misiles, aviones y drones contra Irán.",
+    "El ejército de Israel dice que sus primeros ataques iban dirigidos al líder supremo de Irán, Mojtaba Jameneí. Dice que todavía está revisando el resultado.",
+    "La Media Luna Roja de Irán dice que fueron atacadas 27 de las 31 provincias del país.",
+    "Medios estatales iraníes dicen que mataron a dos altos funcionarios, a Saeed Jalili y a Ali Bagheri Kani.",
+    "La agencia nuclear de la ONU dijo que fue atacado el sitio nuclear iraní de Fordow. Irán dice que no hubo fuga de radiación.",
+    "Un titular de AP dice que casi 100 personas murieron en Irán el sábado, según el Ministerio de Salud de Irán. No pudimos abrir esa nota. Antes, CNN habló de al menos 37, citando a medios vinculados al Estado iraní. No encontramos ningún conteo independiente."
+   ],
+   "claims": [
+    {
+     "claim": "Mataron al líder supremo Jameneí",
+     "verdict": "Not proven yet",
+     "why": "El Canal 12 de Israel lo informó citando fuentes israelíes sin nombre. Israel no lo ha confirmado. Trump calculó la probabilidad en “50-50, tal vez 70-30”. Según informes, el ministro de Relaciones Exteriores de Irán dijo a líderes de la región que está vivo."
+    },
+    {
+     "claim": "Irán planeaba rociar fentanilo, una droga muy potente, sobre grandes ciudades",
+     "verdict": "Not proven yet",
+     "why": "Trump lo dijo para explicar los ataques, pero no dio pruebas. Dos fuentes de inteligencia de Estados Unidos, sin nombre, dijeron a Reuters que Irán había empezado a convertir el fentanilo en un arma. ABC News Australia dice que los documentos publicados no describen un plan específico contra Estados Unidos. El titular de una agencia de noticias ucraniana dice que Irán rechaza las afirmaciones sobre armas químicas."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "La guerra está activa otra vez. Trump dijo a Fox News que “durará mucho tiempo”. Todos los gobiernos en guerra tienen motivos para contar la historia a su manera, así que tome con cuidado lo que se diga sobre quién murió hasta que se confirme.",
+   "note": "Actualización: La edición del viernes decía que Trump no había decidido si haría nuevos ataques. Los ataques empezaron más tarde ese día.",
+   "sources": [
+    {
+     "name": "ABC News Australia live updates",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/khamenei-irgc-chief-killed-in-overnight-airstrike-israeli-sources-say-iran-said-to-deny/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Shafaq News, Iraq",
+     "url": "https://shafaq.com/en/Middle-East/Iran-launches-retaliatory-attacks-after-US-Israeli-strikes",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "PBS News live updates",
+     "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Associated Press, via WSPA (headline only)",
+     "url": "https://www.wspa.com/news/top-stories/ap-us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+     "lean": "center",
+     "read": false
+    },
+    {
+     "name": "UNN, Ukraine (headline only)",
+     "url": "https://unn.ua/en/news/trump-claimed-that-iran-was-planning-fentanyl-attacks-tehran-rejects-claims-about-chemical-weapons",
+     "lean": "center",
+     "read": false
+    }
+   ],
+   "h": "1b1d5843"
+  },
+  {
+   "id": "simmons-sworn-in-tarrant-judge",
+   "place": "local",
+   "topic": "Politics",
+   "headline": "Alisa Simmons toma posesión como jueza del condado de Tarrant; los demócratas ahora dirigen el condado",
+   "summary": "Es la primera mujer y la primera persona afroamericana en el cargo. El cargo dirige el gobierno del condado, no un tribunal.",
+   "photo": {
+    "file": "photos/tarrant-courthouse.jpg",
+    "alt": "Palacio de justicia del condado de Tarrant en Fort Worth bajo un cielo azul",
+    "credit": "Foto de archivo: Jruizalvarez, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Simmons, demócrata, prestó juramento el viernes en el centro de Fort Worth.",
+    "Le ganó al republicano Tim O’Hare en noviembre con más del 56% de los votos, informa FOX 4.",
+    "Los demócratas ahora tienen cuatro de los cinco puestos de la Corte de Comisionados, el grupo que fija el presupuesto y la tasa de impuestos del condado.",
+    "Quiere dos reuniones al mes en lugar de una, además de un taller público. También planea cambiar las reglas de O’Hare sobre cómo debe comportarse la gente en las reuniones.",
+    "Su primera reunión como jueza del condado es el 12 de enero.",
+    "Tiffany Burks también asumió como fiscal de distrito, la fiscal principal del condado. Mencionó los delitos violentos como una prioridad."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "La gran pregunta para las familias es el dinero. Simmons dice: “No están entrando los ingresos que necesitamos”. Con los republicanos, el condado fijó su tasa de impuesto a la propiedad por debajo de la tasa “sin nuevos ingresos” cuatro años seguidos, informa CBS News Texas. Esa es la tasa que recaudaría más o menos el mismo dinero que el año anterior de las mismas propiedades. Matt Krause, el único republicano que queda en la corte, dice que las carreteras y el transporte son temas en los que pueden estar de acuerdo. Simmons dijo a FOX 4: “Lo último que queremos hacer es llegar y subir la tasa de impuestos”, pero agregó que “tenemos que tomar decisiones responsables”.",
+   "note": "Actualización: Esto da seguimiento a la nota del viernes sobre los horarios de los juramentos.",
+   "sources": [
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/alisa-simmons-historic-tarrant-county-judge-swearing-in-january-2027/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "FOX 4 Dallas-Fort Worth, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/alisa-simmons-officially-sworn-first-014837290.html",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "e2b0a172"
+  },
+  {
+   "id": "texas-drops-daca-fight",
+   "place": "texas",
+   "topic": "Immigration",
+   "headline": "El nuevo fiscal general de Texas se retira de la lucha para acabar con DACA en su primer día",
+   "summary": "DACA permite que algunas personas traídas a Estados Unidos cuando eran niños se queden y trabajen por ahora.",
+   "photo": {
+    "file": "photos/texas-capitol.jpg",
+    "alt": "Capitolio del Estado de Texas en Austin",
+    "credit": "Foto de archivo: Alex Garrido, CC BY 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Nathan Johnson, demócrata, prestó juramento el viernes. Reemplazó al republicano Ken Paxton.",
+    "Su oficina dijo a un tribunal federal que Texas ahora se opone a una solicitud para acabar con DACA en todo el país. Texas había encabezado ese caso desde 2018.",
+    "Texas también dice que planea retirar para siempre todas sus reclamaciones en el caso, informa Law Dork a partir del documento judicial.",
+    "Johnson también está retirando una apelación que defendía una orden de 2021 del gobernador Greg Abbott. La orden decía a la policía estatal que detuviera vehículos sospechosos de llevar migrantes.",
+    "Dijo que la gente “no tiene que temer que nos estemos ablandando en la frontera”."
+   ],
+   "claims": [],
+   "left": "Law Dork, un sitio de noticias legales, destacó que Texas cambió de lado y que el caso ahora podría terminar.",
+   "right": "No encontramos un reporte de un medio de tendencia de derecha sobre esto.",
+   "bottom": "Esto no ha salvado ni terminado DACA. Un juez todavía tiene que actuar, y otros estados son parte del caso. Hasta ahora, los tribunales le habían dado la razón a Texas en gran parte contra DACA. Pero un tribunal de apelaciones dijo que Texas era el único estado que demostró que fue perjudicado, así que el caso podría terminar sin Texas. La oficina de Paxton no había respondido a la solicitud de comentarios de CBS Austin.",
+   "note": "Actualización: Esto da seguimiento a la nota del viernes sobre los planes de Johnson.",
+   "sources": [
+    {
+     "name": "CBS Austin",
+     "url": "https://cbsaustin.com/news/local/new-texas-ag-nathan-johnson-makes-significant-moves-on-day-one-says-more-to-come",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Houston Chronicle, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/nathan-johnson-sworn-texas-first-233725150.html",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Law Dork",
+     "url": "https://www.lawdork.com/p/the-new-texas-ag-reversed-course",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "4e78b531"
+  },
+  {
+   "id": "congress-war-powers-plan",
+   "place": "us",
+   "topic": "Politics",
+   "headline": "Los demócratas toman el control del Congreso el domingo y planean una votación rápida para detener la guerra con Irán",
+   "summary": "Trump puede vetar la medida. Para anular un veto se necesitan dos tercios de la Cámara de Representantes y dos tercios del Senado.",
+   "photo": {
+    "file": "photos/capitol.jpg",
+    "alt": "Fachada oeste del Capitolio de Estados Unidos",
+    "credit": "Foto de archivo: Arquitecto del Capitolio, dominio público"
+   },
+   "facts": [
+    "El nuevo Congreso empieza el domingo. Los demócratas dirigirán tanto la Cámara de Representantes como el Senado.",
+    "Se espera que la Cámara de Representantes vote en sus primeras 100 horas sobre ordenar que las fuerzas de Estados Unidos salgan de los combates con Irán, informa AP.",
+    "Los demócratas también trabajan en medidas sobre Cuba, que Estados Unidos atacó el lunes.",
+    "Hakeem Jeffries, quien está por ser presidente de la Cámara de Representantes, prometió “legislación vinculante” para terminar la guerra.",
+    "El representante Ro Khanna, demócrata de California, dice que presentará el domingo una medida para hacerle un juicio político a Trump.",
+    "El senador John Thune, de Dakota del Sur, quien el domingo pasa a ser líder de la minoría del Senado, dijo que apoya el “compromiso de proteger a nuestro país” del presidente Trump."
+   ],
+   "claims": [],
+   "left": "Encontramos reportes de medios de tendencia de izquierda en HuffPost y CNN, pero no pudimos abrirlos.",
+   "right": "Fox News destacó lo enojados que están los demócratas, los republicanos que apoyan a Trump y que un veto probablemente se mantendría.",
+   "bottom": "La Constitución le da al Congreso el poder de declarar la guerra. Trump dice que la información de inteligencia mostró que tenía “el deber absoluto de actuar”. Ambas cámaras aprobaron medidas sobre la guerra con Irán el año pasado, pero ninguna llegó al escritorio del presidente, informa AP. El sitio web Diplomacy and Law dice que la aprobada en junio era de un tipo que no va al presidente, y que su fuerza legal está en disputa. Dice que una versión que sí habría llegado a él fracasó en el Senado. Ahora los demócratas parecen tener los votos para aprobar una que sí llegaría a él. No parecen tener suficientes para superar un veto.",
+   "sources": [
+    {
+     "name": "Associated Press, via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Fox News, via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/democrats-furious-promise-swift-response-002308017.html",
+     "lean": "right",
+     "read": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Diplomacy and Law, on last year’s votes",
+     "url": "https://www.diplomacyandlaw.com/post/new-congress-takes-office-sunday",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "ec244fea"
+  },
+  {
+   "id": "north-texas-storms-sunday",
+   "place": "local",
+   "topic": "Weather",
+   "headline": "Hoy, cálido y con viento; probables tormentas tarde esta noche y el domingo por la mañana",
+   "summary": "Si tiene planes temprano el domingo, como ir a la iglesia, salga con más tiempo.",
+   "photo": {
+    "file": "photos/texas-supercell.jpg",
+    "alt": "Nubes oscuras de tormenta sobre un campo arado en Texas",
+    "credit": "Foto de archivo de una tormenta de 2019 cerca de Needmore, Texas, no del clima de hoy: Raychel Sanner, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Hoy: máxima cerca de 75 grados, con ráfagas de viento de hasta 30 mph, dice el pronóstico del Servicio Nacional de Meteorología para el aeropuerto DFW.",
+    "Esta noche: 70% de probabilidad de lluvias y tormentas, sobre todo después de las 3 a.m.",
+    "Domingo: 90% de probabilidad, sobre todo antes de las 9 a.m. La máxima será de cerca de 71 grados.",
+    "El domingo podría caer hasta entre un cuarto de pulgada y media pulgada de lluvia.",
+    "El lunes se ve mayormente soleado, con una máxima cerca de 70 grados."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Texas Storm Chasers, un servicio privado de pronósticos, dijo el viernes que el mayor riesgo de viento fuerte está al noroeste de nosotros esta noche y en el este de Texas el domingo. Calificó ese riesgo con 1 en una escala de 5. Los pronósticos cambian, así que revise otra vez antes de acostarse y deje encendidas las alertas de su teléfono.",
+   "sources": [
+    {
+     "name": "National Weather Service, DFW Airport forecast",
+     "url": "https://forecast.weather.gov/MapClick.php?textField1=32.92&textField2=-97.03",
+     "lean": "official",
+     "read": true
+    },
+    {
+     "name": "Texas Storm Chasers",
+     "url": "https://texasstormchasers.com/forecast/texas-weather-roundup-2027-01-01-weekend-storms-gusty-winds/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "5060413f"
+  },
+  {
+   "id": "ukraine-truce-over",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Termina la tregua de Año Nuevo en Ucrania; Kiev dice que murieron 16 civiles durante ella",
+   "summary": "Cada lado dice que el otro rompió la tregua. Hay otra tregua corta planeada para la próxima semana.",
+   "photo": {
+    "file": "photos/kyiv-lavra.jpg",
+    "alt": "Iglesia blanca con cúpulas verdes y doradas en Kiev",
+    "credit": "Foto de archivo antigua del monasterio Pechersk Lavra en Kyiv, no el lugar de ningún ataque: Jorge Láscar, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El ejército de Ucrania dice que ataques rusos mataron a 16 civiles e hirieron a 44 durante la tregua de 48 horas.",
+    "Contó 9,775 violaciones, la mayoría ataques con drones. Dice que Rusia no disparó misiles en ese tiempo.",
+    "Rusia dijo el viernes que Ucrania había roto la tregua más de 4,000 veces, incluido un ataque con misil.",
+    "El Comando Europeo de Estados Unidos, que dirige las fuerzas estadounidenses en Europa, dijo que no hubo grandes ataques de largo alcance después de que empezó la tregua.",
+    "Ucrania dice que derribó 92 drones de ataque rusos durante la noche, después de que terminó la tregua."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Estos conteos vienen de los dos ejércitos, y nadie independiente los ha confirmado. La tregua parece haber reducido los ataques más grandes, pero aun así murió gente, según el conteo de Ucrania. Una tercera tregua organizada por Estados Unidos está fijada para entre el 6 y el 8 de enero, por la Navidad ortodoxa.",
+   "note": "Actualización: Esto da seguimiento a la nota del viernes sobre la tregua.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "dece99be"
+  },
+  {
+   "id": "paxton-river-barrier-deal",
+   "place": "texas",
+   "topic": "Immigration",
+   "headline": "Paxton anuncia un acuerdo de 30 años con funcionarios de Trump sobre barreras flotantes en la frontera, horas antes de dejar el cargo",
+   "summary": "Su reemplazo dice que lo revisará.",
+   "photo": {
+    "file": "photos/card-politics.jpg",
+    "alt": "Tarjeta azul oscuro sencilla con la palabra Politics",
+    "credit": "Sin foto: no teníamos una que correspondiera a esta noticia."
+   },
+   "facts": [
+    "La oficina de Ken Paxton anunció el acuerdo a las 10 p.m. del 31 de diciembre, su última noche como fiscal general.",
+    "Permite que Texas ponga más de 330 millas de barreras flotantes en el río Bravo (Rio Grande), informa el Texas Tribune.",
+    "Resuelve una demanda que presentó el gobierno de Biden después de que Texas puso unos 1,000 pies de barreras cerca de Eagle Pass en 2023.",
+    "Paxton dijo que “ayudará a proteger a los texanos” de la inmigración ilegal y el crimen durante décadas.",
+    "El nuevo fiscal general, Nathan Johnson, dijo que verá si pone al estado “en una mala posición”."
+   ],
+   "claims": [],
+   "left": "El Texas Tribune destacó lo tarde que se anunció y que el nuevo fiscal general revisará el acuerdo.",
+   "right": "No encontramos un reporte de un medio de tendencia de derecha sobre esto.",
+   "bottom": "El acuerdo permite las barreras. No significa que se construirán 330 millas. Johnson señaló que los acuerdos legales se pueden cambiar, informa el Texas Tribune. El reporte no dice cuánto costarían las barreras.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2027/01/01/texas-immigration-trump-river-buoys-border-rio-grande-paxton/",
+     "lean": "left",
+     "read": true
+    }
+   ],
+   "h": "9f31b52a"
+  },
+  {
+   "id": "oil-price-iran-strikes",
+   "place": "us",
+   "topic": "Money",
+   "headline": "El petróleo subió con fuerza antes de los nuevos ataques a Irán; expertos esperan que vuelva a subir el lunes",
+   "summary": "El precio de la gasolina suele seguir al del petróleo, pero no de inmediato.",
+   "photo": {
+    "file": "photos/gas-pump.jpg",
+    "alt": "Bomba de gasolina con varios tipos de combustible",
+    "credit": "Foto de archivo: The Bushranger, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "El crudo Brent, el principal precio mundial del petróleo, cerró el jueves a $90.33 el barril, informa The National.",
+    "Subió cerca de 7% ese día por reportes de que Estados Unidos pensaba en nuevos ataques.",
+    "Subió cerca de 48% en 2026, dice el mismo reporte.",
+    "El experto en energía Umud Shokri, de la Universidad George Mason, espera unos $95 en los próximos días.",
+    "Dice que un precio de más de $100 dependería de cómo responda Irán."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Nadie sabe todavía cuánto subirán los precios. Los mercados del petróleo abren de nuevo después del fin de semana. Gran parte del petróleo del mundo pasa en barco por el estrecho de Ormuz, junto a Irán. Aun antes de estos ataques, el petróleo que pasaba era cerca de dos tercios de la cantidad de antes de la guerra. El reporte no da un pronóstico del precio de la gasolina en Estados Unidos.",
+   "sources": [
+    {
+     "name": "The National, United Arab Emirates",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "45a41405"
+  },
+  {
+   "id": "iran-war-spreads-gulf-iraq",
+   "place": "world",
+   "topic": "War & conflict",
+   "headline": "Reportan muertes en Kuwait, Dubái e Irak mientras la guerra de Irán se extiende otra vez",
+   "summary": "Irán dice que apuntó a bases de Estados Unidos y a Israel. No está claro quién hizo los ataques en Irak.",
+   "photo": {
+    "file": "photos/baghdad.jpg",
+    "alt": "Vista amplia de Bagdad y el río Tigris",
+    "credit": "Foto de archivo de Bagdad, no del lugar del ataque: Mohammed Qays, CC BY-SA 4.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Kuwait dice que restos de misiles y drones que derribó mataron a tres egipcios e hirieron a tres personas. Dice que Irán los disparó.",
+    "Funcionarios de Dubái dicen que restos que cayeron mataron a una persona de la India e hirieron a 12.",
+    "En Irak, las Fuerzas de Movilización Popular dicen que ataques mataron a 10 de sus combatientes e hirieron a 10. No dijeron quién hizo los ataques. El grupo está formado por milicias armadas, muchas cercanas a Irán, y es parte de las fuerzas de seguridad de Irak.",
+    "La Guardia Revolucionaria de Irán dice que destruyó sistemas de defensa antimisiles hechos en Estados Unidos en los Emiratos Árabes Unidos, Arabia Saudita y Jordania."
+   ],
+   "claims": [
+    {
+     "claim": "Irán destruyó defensas antimisiles hechas en Estados Unidos en tres países",
+     "verdict": "Not proven yet",
+     "why": "Solo lo dice la Guardia Revolucionaria de Irán. Shafaq News informa que los países del Golfo dijeron que detuvieron ataques, pero no dijeron cuánto daño hubo."
+    }
+   ],
+   "left": "",
+   "right": "",
+   "bottom": "Las muertes en Kuwait y Dubái las informan esos gobiernos. El conteo de Irak viene de la propia milicia. Los reportes que leímos no mencionaban muertes de estadounidenses hasta ahora. ABC News Australia dice que la embajada de Estados Unidos en Riad, Arabia Saudita, fue alcanzada y se incendió, y que no estaba claro si hubo heridos. Las cifras pueden cambiar durante el día.",
+   "sources": [
+    {
+     "name": "ABC News Australia live updates",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Shafaq News, Iraq",
+     "url": "https://shafaq.com/en/Middle-East/Iran-launches-retaliatory-attacks-after-US-Israeli-strikes",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "1349d87c"
+  },
+  {
+   "id": "fort-worth-new-years-party",
+   "place": "local",
+   "topic": "Crime",
+   "headline": "La policía de Fort Worth dispersa una fiesta de fin de año de unas 500 personas, la mayoría adolescentes",
+   "summary": "La policía dice que lanzaron fuegos artificiales y que hubo disparos entre la multitud.",
+   "photo": {
+    "file": "photos/fort-worth-skyline.jpg",
+    "alt": "Edificios del centro de Fort Worth bajo un cielo gris",
+    "credit": "Foto de archivo: Nicolas Henderson, CC BY 2.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "Llamaron a los agentes cerca de las 11:30 p.m. al estacionamiento de un centro comercial en la cuadra 3400 de Altamesa Boulevard.",
+    "La policía dice que algunas personas lanzaron fuegos artificiales a la multitud y hacia los agentes.",
+    "Los agentes informaron de disparos entre la multitud y de balas que pasaban cerca de ellos.",
+    "La policía dice que de 70 a 100 personas entraron en un restaurante de comida rápida cercano y encendieron fuegos artificiales adentro.",
+    "Los agentes usaron bolas de pimienta, que revientan e irritan los ojos, para detener peleas.",
+    "La policía dijo que no había arrestos hasta el reporte del viernes."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Este relato viene de la policía. CBS News Texas no incluyó a nadie que estuviera en la fiesta, y su reporte no menciona que alguien recibiera un disparo. Si tiene un hijo o hija adolescente, vale la pena preguntarle dónde estuvo y hablar de qué hacer cuando una multitud se vuelve peligrosa.",
+   "sources": [
+    {
+     "name": "CBS News Texas",
+     "url": "https://www.cbsnews.com/texas/news/fort-worth-new-years-eve-party-altamesa-blvd-guns-fireworks-fights-1-1-27/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "f5df5e48"
+  },
+  {
+   "id": "houston-new-year-gunfire",
+   "place": "texas",
+   "topic": "Crime",
+   "headline": "Disparos de Año Nuevo en Houston: un hombre muerto y seis personas heridas en una reunión",
+   "summary": "Hay un menor de 8 años entre los heridos. También se reportaron tiroteos en otros estados.",
+   "photo": {
+    "file": "photos/houston-city-hall.jpg",
+    "alt": "Ayuntamiento de Houston bajo un cielo azul",
+    "credit": "Foto de archivo: Another Believer, CC BY-SA 3.0, vía Wikimedia Commons"
+   },
+   "facts": [
+    "La policía de Houston dice que seis personas recibieron disparos en una reunión afuera de un complejo de apartamentos en el noroeste de la ciudad, informa AP.",
+    "Un menor de 8 años y un hombre de 29 años estaban en estado crítico. Una niña de 14 años estaba estable.",
+    "En otra parte de Houston, un hombre murió por disparos hechos para celebrar, informa AP.",
+    "En Aberdeen, Maryland, un tiroteo en un centro comercial mató a una persona e hirió a varias.",
+    "Cinco personas recibieron disparos en Pittsburgh. Se espera que todas sobrevivan. Una bala perdida hirió gravemente a una mujer en Nashville."
+   ],
+   "claims": [],
+   "left": "",
+   "right": "",
+   "bottom": "Las balas que se disparan al aire caen, y pueden matar. El teniente Michael Pulido, de la policía de Houston, lo dijo de forma sencilla: “Podría darle a alguien. Podría matar a alguien”. En el tiroteo de los apartamentos, la policía dice que testigos le contaron que unas personas disparaban al suelo antes de que una empezara a disparar hacia la multitud. El sospechoso seguía prófugo, informó AP la madrugada del sábado.",
+   "sources": [
+    {
+     "name": "Associated Press, via ABC News",
+     "url": "https://abcnews.com/US/wireStory/multiple-people-killed-injured-gunfire-new-years-celebrations-139298221",
+     "lean": "center",
+     "read": true
+    },
+    {
+     "name": "Associated Press, via WDTV",
+     "url": "https://www.wdtv.com/2027/01/02/new-years-gunfire-leads-deaths-injuries-across-us/",
+     "lean": "center",
+     "read": true
+    }
+   ],
+   "h": "4be07c5a"
+  }
+ ]
+}
